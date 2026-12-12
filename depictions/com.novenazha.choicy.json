@@ -1,66 +1,38 @@
 {
-  "minVersion": "0.1",
-  "headerImage": "https://nuozena.github.io/zena-repo/CydiaIcon.png",
-  "tintColor": "#e83e9c",
-  "class": "DepictionTabView",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "tintColor": "#e83e9c",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "插件描述",
-      "views": [
-        {
-          "class": "DepictionSubheaderView",
-          "title": "Choicy 屏蔽越狱",
-          "useBoldText": true
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "高级插件注入管理，可按 App 精细控制 tweak 加载，常用于屏蔽越狱检测。已改为独立包名与原源脱钩，设置面板已汉化。\nAdvanced tweak configuration. Allows per-app tweak injection control, commonly used to bypass jailbreak detection. Repackaged under an independent package id; Chinese localization included.\n【更新日志】\n1.5.4-2\n- 屏蔽越狱检测，可按 App 精细配置\n- 改包名版，安装时顶掉原包",
-          "useSpacing": true
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionLabelView",
-          "text": "插件版本",
-          "textColor": "#777",
-          "margins": "{16,0,8,0}"
-        },
-        {
-          "class": "DepictionLabelView",
-          "text": "1.5.4-2",
-          "fontWeight": "semibold",
-          "fontSize": 16,
-          "usePadding": false
-        },
-        {
-          "class": "DepictionLabelView",
-          "text": "更新日志",
-          "textColor": "#777",
-          "margins": "{16,8,8,0}"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 屏蔽越狱检测，可按 App 精细配置\n- 改包名版，安装时顶掉原包",
-          "useSpacing": true
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "高级插件注入管理，可按 App 精细控制 tweak 加载，常用于屏蔽越狱检测。已改为独立包名与原源脱钩，设置面板已汉化。\nAdvanced tweak configuration. Allows per-app tweak injection control, commonly used to bypass jailbreak detection. Repackaged under an independent package id; Chinese localization included."
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "更改记录",
-      "views": [
-        {
-          "class": "DepictionHeaderView",
-          "title": "版本 1.5.4-2"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 屏蔽越狱检测，可按 App 精细配置\n- 改包名版，安装时顶掉原包",
-          "useSpacing": true
-        }
-      ]
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.5.4-2**\n- 开发者：opa334"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "更新记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.5.4-2\n\n- 屏蔽越狱检测，可按 App 精细配置\n- 改包名版，安装时顶掉原包"
+    }
+   ]
+  }
+ ]
 }

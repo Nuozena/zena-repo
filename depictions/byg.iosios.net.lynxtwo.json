@@ -1,66 +1,38 @@
 {
-  "minVersion": "0.1",
-  "headerImage": "https://nuozena.github.io/zena-repo/CydiaIcon.png",
-  "tintColor": "#e83e9c",
-  "class": "DepictionTabView",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "tintColor": "#e83e9c",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "插件描述",
-      "views": [
-        {
-          "class": "DepictionSubheaderView",
-          "title": "系统优化",
-          "useBoldText": true
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "该插件为iOS各项系统优化，已全部汉化。支持系统范围：iOS 14.0 – 16.x（rootless / iphoneos-arm64，最低 iOS 14.0，编译 SDK 16.4；官方标注适配 iOS 14–16，含 16.5/16.7 等）；iOS 17 及以上未适配，慎装。\n【更新日志】\n2.5.4\n- 系统优化合集，整合多项实用开关\n- 修复 iOS 15 部分机型兼容问题",
-          "useSpacing": true
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionLabelView",
-          "text": "插件版本",
-          "textColor": "#777",
-          "margins": "{16,0,8,0}"
-        },
-        {
-          "class": "DepictionLabelView",
-          "text": "2.5.4",
-          "fontWeight": "semibold",
-          "fontSize": 16,
-          "usePadding": false
-        },
-        {
-          "class": "DepictionLabelView",
-          "text": "更新日志",
-          "textColor": "#777",
-          "margins": "{16,8,8,0}"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 系统优化合集，整合多项实用开关\n- 修复 iOS 15 部分机型兼容问题",
-          "useSpacing": true
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "该插件为iOS各项系统优化，已全部汉化。支持系统范围：iOS 14.0 – 16.x（rootless / iphoneos-arm64，最低 iOS 14.0，编译 SDK 16.4；官方标注适配 iOS 14–16，含 16.5/16.7 等）；iOS 17 及以上未适配，慎装。"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "更改记录",
-      "views": [
-        {
-          "class": "DepictionHeaderView",
-          "title": "版本 2.5.4"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 系统优化合集，整合多项实用开关\n- 修复 iOS 15 部分机型兼容问题",
-          "useSpacing": true
-        }
-      ]
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.5.4**\n- 开发者：MTAC"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "更新记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 2.5.4\n\n- 系统优化合集，整合多项实用开关\n- 修复 iOS 15 部分机型兼容问题"
+    }
+   ]
+  }
+ ]
 }

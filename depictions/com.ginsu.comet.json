@@ -1,66 +1,38 @@
 {
-  "minVersion": "0.1",
-  "headerImage": "https://nuozena.github.io/zena-repo/CydiaIcon.png",
-  "tintColor": "#e83e9c",
-  "class": "DepictionTabView",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "tintColor": "#e83e9c",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "插件描述",
-      "views": [
-        {
-          "class": "DepictionSubheaderView",
-          "title": "Comet",
-          "useBoldText": true
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "A SwiftUI Prefs Framework\n【更新日志】\n2.0.1\n- Comet 依赖库\n- 请勿单独卸载，否则依赖插件会失效",
-          "useSpacing": true
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionLabelView",
-          "text": "插件版本",
-          "textColor": "#777",
-          "margins": "{16,0,8,0}"
-        },
-        {
-          "class": "DepictionLabelView",
-          "text": "2.0.1",
-          "fontWeight": "semibold",
-          "fontSize": 16,
-          "usePadding": false
-        },
-        {
-          "class": "DepictionLabelView",
-          "text": "更新日志",
-          "textColor": "#777",
-          "margins": "{16,8,8,0}"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- Comet 依赖库\n- 请勿单独卸载，否则依赖插件会失效",
-          "useSpacing": true
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "A SwiftUI Prefs Framework"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "更改记录",
-      "views": [
-        {
-          "class": "DepictionHeaderView",
-          "title": "版本 2.0.1"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- Comet 依赖库\n- 请勿单独卸载，否则依赖插件会失效",
-          "useSpacing": true
-        }
-      ]
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.0.1**\n- 开发者：Ginsu"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "更新记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 2.0.1\n\n- Comet 依赖库\n- 请勿单独卸载，否则依赖插件会失效"
+    }
+   ]
+  }
+ ]
 }
