@@ -17,6 +17,23 @@ Author: 诺泽娜
 Icon: https://ac06617ffe01aaceb.app.workbuddy.host/NZN_icon.png?sharecode=SKTHKGPIJB
 Name: 泽娜整合
 
+Package: com.novenazha.statusbarspeed
+Version: 4.8
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 96
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.novenazha.statusbarspeed_4.8_iphoneos-arm64.deb
+Size: 14248
+MD5sum: 6d86fd90791713c3e6ef6a25f746fcd8
+SHA1: afcbacc3122750412c73c6f1d77dec3311d3aa4c
+SHA256: 0c7608994c4d8dbe4cf33f1a1ed2dfca6f8b06a79e8b6fe97d82e9e40c5bdba7
+Section: Tweaks
+Description: 该插件仅适配A9处理器ios15系统设备，其他设备慎装
+Author: 诺泽娜
+Icon: https://nuozena.github.io/zena-repo/netspeed-icon.png
+Name: 状态栏网速显示
+
 Package: com.novenazha.xgesture
 Version: 1.1
 Architecture: iphoneos-arm64
