@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{263, 148}",
+  "itemCornerRadius": 10,
+  "banners": [
+    {
+      "url": "https://nuozena.github.io/zena-repo/banner-zena.jpg",
+      "title": "",
+      "package": "",
+      "hideShadow": false
+    }
+  ]
+}
