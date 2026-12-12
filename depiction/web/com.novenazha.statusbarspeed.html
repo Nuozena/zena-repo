@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>状态栏网速显示</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;background:#f2f2f7;color:#1c1c1e;padding-bottom:40px}
+.hero{background:linear-gradient(135deg,#e83e9c,#b8327f);padding:28px 20px 22px;color:#fff;text-align:center}
+.hero img{width:76px;height:76px;border-radius:16px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.2);object-fit:cover}
+.hero h1{font-size:20px;margin:12px 0 4px}
+.hero .ver{font-size:13px;opacity:.9}
+.tabs{display:flex;background:#fff;border-bottom:1px solid #e5e5ea;position:sticky;top:0;z-index:5}
+.tabs div{flex:1;text-align:center;padding:13px 0;font-size:15px;color:#8e8e93;position:relative}
+.tabs div.on{color:#e83e9c;font-weight:600}
+.tabs div.on:after{content:"";position:absolute;bottom:0;left:25%;right:25%;height:2px;background:#e83e9c;border-radius:2px}
+.page{display:none;padding:16px}
+.page.on{display:block}
+.card{background:#fff;border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.card h2{font-size:15px;margin-bottom:10px;color:#e83e9c}
+.desc{font-size:14px;line-height:1.7;color:#3a3a3c;white-space:pre-wrap;word-break:break-word}
+.info{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #f2f2f7;font-size:14px}
+.info:last-child{border-bottom:0}
+.info .k{color:#8e8e93}
+.info .v{color:#1c1c1e;font-weight:500}
+.log{border-left:3px solid #e83e9c;padding-left:12px;margin:14px 0}
+.log .lv{font-weight:600;color:#e83e9c;font-size:15px;margin-bottom:6px}
+.log ul{margin:0;padding-left:18px}
+.log li{font-size:14px;line-height:1.8;color:#3a3a3c}
+.foot{text-align:center;color:#b0b0b5;font-size:12px;margin-top:20px}
+</style>
+</head>
+<body>
+<div class="hero">
+  <img src="https://nuozena.github.io/zena-repo/CydiaIcon.png" alt="icon">
+  <h1>状态栏网速显示</h1>
+  <div class="ver">版本 4.8 · 泽娜源</div>
+</div>
+<div class="tabs">
+  <div id="t1" class="on" onclick="sw(1)">详情</div>
+  <div id="t2" onclick="sw(2)">更新日志</div>
+</div>
+<div id="p1" class="page on">
+  <div class="card">
+    <h2>插件介绍</h2>
+    <div class="desc">该插件仅适配A9处理器ios15系统设备，其他设备慎装</div>
+  </div>
+  <div class="card">
+    <h2>软件信息</h2>
+    <div class="info"><span class="k">包名</span><span class="v">com.novenazha.statusbarspeed</span></div><div class="info"><span class="k">版本</span><span class="v">4.8</span></div><div class="info"><span class="k">作者</span><span class="v">诺泽娜</span></div><div class="info"><span class="k">分类</span><span class="v">Tweaks</span></div><div class="info"><span class="k">来源</span><span class="v">泽娜源</span></div>
+  </div>
+</div>
+<div id="p2" class="page">
+  <div class="card">
+    <h2>更新日志</h2>
+    <div class="log"><div class="lv">版本 4.8</div><ul><li>状态栏实时网速显示</li><li>支持自定义刷新频率与显示样式</li></ul></div>
+  </div>
+</div>
+<div class="foot">泽娜源 · nuozena.github.io/zena-repo</div>
+<script>
+function sw(n){
+  document.getElementById('p1').className='page'+(n==1?' on':'');
+  document.getElementById('p2').className='page'+(n==2?' on':'');
+  document.getElementById('t1').className=(n==1?'on':'');
+  document.getElementById('t2').className=(n==2?'on':'');
+}
+</script>
+</body>
+</html>

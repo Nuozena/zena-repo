@@ -19,6 +19,7 @@ Changes: 2.5.4
  - 系统优化合集，整合多项实用开关
  - 修复 iOS 15 部分机型兼容问题
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/byg.iosios.net.lynxtwo.html
 
 Package: byg.iosios.net.pinanim
 Version: 2.0
@@ -40,6 +41,7 @@ Changes: 2.0
  - 密码输入弹跳动画，支持自定义样式
  - 本源版本与依赖一并收录
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.pinanim.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/byg.iosios.net.pinanim.html
 
 Package: com.clearapplibrary.tweak
 Version: 5.2.0
@@ -61,6 +63,7 @@ Changes: 5.2.0
  - 资源库美化，支持自定义壁纸与透明效果
  - 适配 rootless (iphoneos-arm64)
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.clearapplibrary.tweak.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.clearapplibrary.tweak.html
 
 Package: com.cydia.love.speedster-rootless
 Version: 2.1.2
@@ -82,6 +85,7 @@ Changes: 2.1.2
  - 全局加速，优化系统动画与响应速度
  - rootless 适配版本
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.cydia.love.speedster-rootless.html
 
 Package: com.ginsu.comet
 Version: 2.0.1
@@ -98,13 +102,13 @@ Section: Tweaks
 Description: A SwiftUI Prefs Framework
 Tag: compatible_min::ios14.0
 Author: Ginsu
-Depiction: https://chariz.com/get/comet
 Icon: https://nuozena.github.io/zena-repo/comet-icon.png
 Name: Comet
 Changes: 2.0.1
  - Comet 依赖库
  - 请勿单独卸载，否则依赖插件会失效
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.ginsu.comet.html
 
 Package: com.novenazha.chargelimiter
 Version: 1.7
@@ -130,6 +134,7 @@ Changes: 1.7
  - 自带中文界面，保护电池健康
  - 改包名版，安装时顶掉 local.chargelimiter
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.novenazha.chargelimiter.html
 
 Package: com.novenazha.choicy
 Version: 1.5.4-2
@@ -154,6 +159,7 @@ Changes: 1.5.4-2
  - 屏蔽越狱检测，可按 App 精细配置
  - 改包名版，安装时顶掉原包
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.novenazha.choicy.html
 
 Package: com.novenazha.dfterm
 Version: 2.0.0
@@ -179,6 +185,7 @@ Changes: 2.0.0
  - 设备端终端工具
  - 本源独立包名
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dfterm.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.novenazha.dfterm.html
 
 Package: com.novenazha.keyboard
 Version: 2.0
@@ -203,6 +210,7 @@ Changes: 2.0
  - 强制使用第三方输入法，想用啥键盘用啥键盘
  - 改包名版，安装时自动顶掉蚂蚁源原包
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.keyboard.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.novenazha.keyboard.html
 
 Package: com.novenazha.kodelay
 Version: 1.0
@@ -228,6 +236,7 @@ Changes: 1.0
  - 全局生效（含 Safari），无需重启或注销
  - 改包名版，安装时自动顶掉多米诺源原包
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.kodelay.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.novenazha.kodelay.html
 
 Package: com.novenazha.nzn
 Version: 2.0
@@ -253,6 +262,7 @@ Changes: 2.0
  - 一个整合入口，开关即时生效
  - 本源版本，安装时自动顶掉旧的分散单插件
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.novenazha.nzn.html
 
 Package: com.novenazha.statusbarspeed
 Version: 4.8
@@ -274,6 +284,7 @@ Changes: 4.8
  - 状态栏实时网速显示
  - 支持自定义刷新频率与显示样式
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.statusbarspeed.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.novenazha.statusbarspeed.html
 
 Package: com.novenazha.xgesture
 Version: 1.1
@@ -295,6 +306,7 @@ Changes: 1.1
  - 修复部分机型偶发失效问题
  - 本源独立包名，不与旧源冲突
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xgesture.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.novenazha.xgesture.html
 
 Package: com.opa334.altlist
 Version: 1.0.11
@@ -317,6 +329,7 @@ Changes: 1.0.11
  - AltList 依赖，供相关插件调用
  - 请勿单独卸载
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.altlist.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/com.opa334.altlist.html
 
 Package: dev.theos.orion14
 Version: 1.0.2
@@ -334,13 +347,13 @@ Section: System
 Description: Runtime for tweaks built using Orion and Swift
 Tag: role::developer, compatible_min::ios14.0
 Author: Theos Team
-Depiction: https://chariz.com/get/orion-runtime14
 Icon: https://nuozena.github.io/zena-repo/orion-icon.png
 Name: Orion Runtime (iOS 14 – 17)
 Changes: 1.0.2
  - Orion 运行时，供依赖它的插件使用
  - 请勿单独卸载，否则依赖插件会失效
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/dev.theos.orion14.html
 
 Package: ellekit
 Version: 1.2
@@ -365,6 +378,7 @@ Changes: 1.2
  - 本源收录各历史版本，Sileo 仅显示适配的最高版本
  - 请勿单独卸载
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/ellekit.html
 
 Package: oldabi
 Version: 2.0.1
@@ -385,3 +399,4 @@ Changes: 2.0.1
  - 旧 arm64e ABI 兼容支持（iOS 15+）
  - ElleKit 配套组件，请勿单独卸载
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json
+Depiction: https://nuozena.github.io/zena-repo/depiction/web/oldabi.html
