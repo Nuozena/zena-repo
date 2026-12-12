@@ -1,7 +1,7 @@
 {
  "class": "DepictionTabView",
  "minVersion": "0.4",
- "tintColor": "#5B9BD5",
+ "tintColor": "#A2E9FC",
  "tabs": [
   {
    "class": "DepictionStackView",
