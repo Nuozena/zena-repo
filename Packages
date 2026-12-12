@@ -167,6 +167,26 @@ Author: 来了老弟
 Icon: https://nuozena.github.io/zena-repo/keyboard-icon.png
 Name: 强制使用第三方键盘
 
+Package: com.novenazha.kodelay
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 200
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.wxhbts.qcjpyc
+Replaces: com.wxhbts.qcjpyc
+Filename: debs/com.novenazha.kodelay_1.0_iphoneos-arm64.deb
+Size: 3540
+MD5sum: 5f39b501d50dc0ec128c0eeb369e54da
+SHA1: ef9004b24adca829ea687d5f8e8f2a466d061c9d
+SHA256: adfe956c66b8ce2c3a0c958a5f94f34b6367f9be301462e01df5780909d35eb0
+Section: 系统插件
+Priority: optional
+Description: 去除系统键盘输入延迟，让打字跟手无卡顿，全局生效（含 Safari）。
+Author: 来了老弟
+Icon: https://nuozena.github.io/zena-repo/kodelay-icon.png
+Name: KOdelay 去除键盘延迟
+
 Package: com.novenazha.nzn
 Version: 2.0
 Architecture: iphoneos-arm64
