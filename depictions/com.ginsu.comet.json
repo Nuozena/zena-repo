@@ -15,7 +15,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A SwiftUI Prefs Framework",
+          "markdown": "A SwiftUI Prefs Framework\n【更新日志】\n2.0.1\n- Comet 依赖库\n- 请勿单独卸载，否则依赖插件会失效",
           "useSpacing": true
         },
         {

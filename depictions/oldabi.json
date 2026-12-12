@@ -15,7 +15,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Support for legacy arm64e ABI in iOS 15.0+",
+          "markdown": "Support for legacy arm64e ABI in iOS 15.0+\n【更新日志】\n2.0.1\n- 旧 arm64e ABI 兼容支持（iOS 15+）\n- ElleKit 配套组件，请勿单独卸载",
           "useSpacing": true
         },
         {

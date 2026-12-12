@@ -15,7 +15,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Choicy 依赖库 - 现代化 AppList 替代组件（依赖包，请勿单独卸载）。\nA modern AppList alternative, dependency for Choicy.",
+          "markdown": "Choicy 依赖库 - 现代化 AppList 替代组件（依赖包，请勿单独卸载）。\nA modern AppList alternative, dependency for Choicy.\n【更新日志】\n1.0.11\n- AltList 依赖，供相关插件调用\n- 请勿单独卸载",
           "useSpacing": true
         },
         {

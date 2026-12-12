@@ -15,7 +15,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。已改为独立包名，与原源脱离关联\nA modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,\ncopy/paste, pinch-to-zoom, scrollback, and local AI context helpers.",
+          "markdown": "现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。已改为独立包名，与原源脱离关联\nA modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,\ncopy/paste, pinch-to-zoom, scrollback, and local AI context helpers.\n【更新日志】\n2.0.0\n- 设备端终端工具\n- 本源独立包名",
           "useSpacing": true
         },
         {

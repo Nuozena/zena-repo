@@ -15,7 +15,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "加速系统动画效果，为旧设备提速。本版为修复版：已修复旧版 2.1.1 与 Cask 3（滚动特效）的动画冲突，可与 Cask 3 共存。设置面板已汉化，可调节动画速度。偏好域 com.hoangdus.speedsterprefs，仅注入 SpringBoard，安装后请用包管理器重启桌面生效。",
+          "markdown": "加速系统动画效果，为旧设备提速。本版为修复版：已修复旧版 2.1.1 与 Cask 3（滚动特效）的动画冲突，可与 Cask 3 共存。设置面板已汉化，可调节动画速度。偏好域 com.hoangdus.speedsterprefs，仅注入 SpringBoard，安装后请用包管理器重启桌面生效。\n【更新日志】\n2.1.2\n- 全局加速，优化系统动画与响应速度\n- rootless 适配版本",
           "useSpacing": true
         },
         {

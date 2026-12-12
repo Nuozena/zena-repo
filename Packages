@@ -11,6 +11,10 @@ SHA1: a00674f415aa97a21642b076d47273b0a90ce0f8
 SHA256: bc4aa46c7c3ec71503d162687cf84abf1f87e5e534a5b59e03b308f23404eb44
 Section: Tweaks
 Description: 该插件为iOS各项系统优化，已全部汉化。支持系统范围：iOS 14.0 – 16.x（rootless / iphoneos-arm64，最低 iOS 14.0，编译 SDK 16.4；官方标注适配 iOS 14–16，含 16.5/16.7 等）；iOS 17 及以上未适配，慎装。
+ 【更新日志】
+  2.5.4
+  - 系统优化合集，整合多项实用开关
+  - 修复 iOS 15 部分机型兼容问题
 Author: MTAC
 Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
 Name: 系统优化
@@ -34,6 +38,10 @@ SHA1: 6bc84eef65f1c5f9e9423ac2f822c94ce99800d0
 SHA256: 3b13f8e819a1f075c3693180e1c59b21fd1b01ccb4d2cde13301db2fbfb0247a
 Section: Tweaks
 Description: 输密码界面的密码弹跳动画，丝滑酷炫。本包为汉化重写版：设置面板已改为中文（样式、解锁动画、删除动画、放大倍数、速度等），偏好域 net.sourceloc.pinanim.prefs，默认开启。安装后在「设置」中可调；多巴胺下需注销（sbreload）生效。依赖 Orion 运行时与 Comet 框架，请先安装这两个依赖。
+ 【更新日志】
+  2.0
+  - 密码输入弹跳动画，支持自定义样式
+  - 本源版本与依赖一并收录
 Author: sourcelocation / 诺泽娜（汉化重写）
 Icon: https://nuozena.github.io/zena-repo/pinanim-icon.png
 Name: 密码弹跳动画
@@ -56,6 +64,10 @@ SHA1: 248479c345171da6aa0f96f76e6733542409217c
 SHA256: ff37020f12eecb0fc7d3c8062f0f4d6ee555a74f739fc7b5b37125a92b947667
 Section: Tweaks
 Description: 支持资源库透明以及自定义壁纸。资源库背景透明化，并可自定义壁纸；零 Hook、约一帧低延迟、来回滑动不闪，保留文件夹蒙版并兼容 Lynx2，设置面板可选图并预览当前壁纸。适配上限：A9/A9x 处理器设备（iPhone SE 一代、iPhone 6s/6s Plus、iPad 等）运行 iOS 15.x（编译最低 iOS 15.0、SDK 15.6，实机验证 15.8.8）；iOS 16 及以上系统、A10 及更新处理器与更新机型未适配，慎装。
+ 【更新日志】
+  5.2.0
+  - 资源库美化，支持自定义壁纸与透明效果
+  - 适配 rootless (iphoneos-arm64)
 Author: 诺泽娜
 Icon: https://nuozena.github.io/zena-repo/library-icon.png
 Name: 资源库美化
@@ -78,6 +90,10 @@ SHA1: 7dfaecb92ae8b58f3b603384d4c630117a7d40b1
 SHA256: fa746075817ee1ed160e55aee19fc77e1015e464ab587798a8b20ef3fac49b8e
 Section: Tweaks
 Description: 加速系统动画效果，为旧设备提速。本版为修复版：已修复旧版 2.1.1 与 Cask 3（滚动特效）的动画冲突，可与 Cask 3 共存。设置面板已汉化，可调节动画速度。偏好域 com.hoangdus.speedsterprefs，仅注入 SpringBoard，安装后请用包管理器重启桌面生效。
+ 【更新日志】
+  2.1.2
+  - 全局加速，优化系统动画与响应速度
+  - rootless 适配版本
 Author: Hoangdus
 Icon: https://nuozena.github.io/zena-repo/speedster-icon.png
 Name: 全局加速
@@ -100,6 +116,10 @@ SHA1: 7e1509f1545512b08a0f62478be258663d256fb5
 SHA256: fe85e15bf9cbc323f81bc1c302c1ba66c777c89aa57679cd548344dce95cf070
 Section: Tweaks
 Description: A SwiftUI Prefs Framework
+ 【更新日志】
+  2.0.1
+  - Comet 依赖库
+  - 请勿单独卸载，否则依赖插件会失效
 Tag: compatible_min::ios14.0
 Author: Ginsu
 Icon: https://nuozena.github.io/zena-repo/comet-icon.png
@@ -126,6 +146,11 @@ SHA256: c93a54550380ddb0c94690cc2bffae512878c2446cf46e60fbad6eeebecab83a
 Section: 系统插件
 Priority: optional
 Description: 充电限制器，可设置电量上限，充满自动停止充电，保护电池健康，自带中文界面。
+ 【更新日志】
+  1.7
+  - 充电限制器，可设置电量上限，充满自动停止充电
+  - 自带中文界面，保护电池健康
+  - 改包名版，安装时顶掉 local.chargelimiter
 Author: chaoge
 Icon: https://nuozena.github.io/zena-repo/chargelimiter-icon.png
 Name: ChargeLimiter 充电限制器
@@ -152,6 +177,10 @@ SHA256: 38a3501c8739e67cf42132f03ba184c47e356d7148f3f7bda4e75447b27e2437
 Section: Tweaks
 Description: 高级插件注入管理，可按 App 精细控制 tweak 加载，常用于屏蔽越狱检测。已改为独立包名与原源脱钩，设置面板已汉化。
  Advanced tweak configuration. Allows per-app tweak injection control, commonly used to bypass jailbreak detection. Repackaged under an independent package id; Chinese localization included.
+ 【更新日志】
+  1.5.4-2
+  - 屏蔽越狱检测，可按 App 精细配置
+  - 改包名版，安装时顶掉原包
 Author: opa334
 Icon: https://nuozena.github.io/zena-repo/choicy-icon.png
 Name: Choicy 屏蔽越狱
@@ -178,6 +207,10 @@ Section: Terminal Support
 Description: 现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。已改为独立包名，与原源脱离关联
  A modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,
  copy/paste, pinch-to-zoom, scrollback, and local AI context helpers.
+ 【更新日志】
+  2.0.0
+  - 设备端终端工具
+  - 本源独立包名
 Author: DaFei
 Icon: https://nuozena.github.io/zena-repo/dfterm-icon.png
 Name: DFTerminal
@@ -203,6 +236,10 @@ SHA256: e971565504b4a9586b275c2e6fc2bc41ab2bcb989e37ad595ff16345c76a0b18
 Section: 系统插件
 Priority: optional
 Description: 强制使用第三方输入法，想用啥键盘用啥键盘（第三方输入法都可以）
+ 【更新日志】
+  2.0
+  - 强制使用第三方输入法，想用啥键盘用啥键盘
+  - 改包名版，安装时自动顶掉蚂蚁源原包
 Author: 来了老弟
 Icon: https://nuozena.github.io/zena-repo/keyboard-icon.png
 Name: 强制使用第三方键盘
@@ -228,6 +265,11 @@ SHA256: adfe956c66b8ce2c3a0c958a5f94f34b6367f9be301462e01df5780909d35eb0
 Section: 系统插件
 Priority: optional
 Description: 去除系统键盘输入延迟，让打字跟手无卡顿，全局生效（含 Safari）。
+ 【更新日志】
+  1.0
+  - 去除系统键盘输入延迟，打字跟手无卡顿
+  - 全局生效（含 Safari），无需重启或注销
+  - 改包名版，安装时自动顶掉多米诺源原包
 Author: 来了老弟
 Icon: https://nuozena.github.io/zena-repo/kodelay-icon.png
 Name: KOdelay 去除键盘延迟
@@ -253,6 +295,12 @@ SHA1: 6561f81d0f9472fdf3f61ae71707e2a8ef2e61e4
 SHA256: 20d89b81ba66a5e1cfd05ed817d6c1ddd21076491535727ccd01bb68d2651c8b
 Section: Tweaks
 Description: 三十五合一：X手势、智能朝下锁屏、锁屏自动低电量、隐藏静音弹窗、双击锁屏、自定义音效、清理后台按钮、资源库背景透明、Actra手势与事件自动化、通知管理、全局透明、应用数据、锁屏通知不亮屏、锁屏光栅壁纸、电池美化、旋转随心、SmartLight快捷手电、PicoBanner多彩横幅、CCLess控制中心多模块(32合一)、DownloadBar13下载进度、隐藏序列号、系统动画加速、改个应用、改状态栏、系统优化、智能返回、控制美化、多彩通知、声音定义、控制中心百分比、注销免密、悬浮底栏、更懂WiFi、静音图标(默认全开)、图标随意摆、密码动画、滚动特效、目录定义、清理垃圾、主题工坊、网络速度。一个泽娜整合入口，开关即时生效；Actra 入口读取其原有偏好。
+ 【更新日志】
+  2.0
+  - 十四合一：X手势、智能朝下锁屏、锁屏自动低电量、隐藏静音弹窗、双击锁屏等
+  - 新增 Actra 手势与事件自动化入口，读取其原有偏好
+  - 一个整合入口，开关即时生效
+  - 本源版本，安装时自动顶掉旧的分散单插件
 Author: 诺泽娜
 Icon: https://ac06617ffe01aaceb.app.workbuddy.host/NZN_icon.png?sharecode=SKTHKGPIJB
 Name: 泽娜整合
@@ -277,6 +325,10 @@ SHA1: afcbacc3122750412c73c6f1d77dec3311d3aa4c
 SHA256: 0c7608994c4d8dbe4cf33f1a1ed2dfca6f8b06a79e8b6fe97d82e9e40c5bdba7
 Section: Tweaks
 Description: 该插件仅适配A9处理器ios15系统设备，其他设备慎装
+ 【更新日志】
+  4.8
+  - 状态栏实时网速显示
+  - 支持自定义刷新频率与显示样式
 Author: 诺泽娜
 Icon: https://nuozena.github.io/zena-repo/netspeed-icon.png
 Name: 状态栏网速显示
@@ -298,6 +350,11 @@ SHA1: e45f3bc51644a4e96351ebeb791bb805bfa29c30
 SHA256: 0cdb0de43d7e1c06eb75696e69ce2dca68a4722f6355e423c26c4e979143a737
 Section: Tweaks
 Description: 为旧设备提供X手势功能
+ 【更新日志】
+  1.1
+  - 优化手势识别，提升响应速度
+  - 修复部分机型偶发失效问题
+  - 本源独立包名，不与旧源冲突
 Author: 诺泽娜
 Icon: https://nuozena.github.io/zena-repo/xgesture-icon.png
 Name: X手势
@@ -322,6 +379,10 @@ SHA256: 8979e674cbd127d77d70005d40452232b233dbe1c382dc149d0fc882322d0c46
 Section: System
 Description: Choicy 依赖库 - 现代化 AppList 替代组件（依赖包，请勿单独卸载）。
  A modern AppList alternative, dependency for Choicy.
+ 【更新日志】
+  1.0.11
+  - AltList 依赖，供相关插件调用
+  - 请勿单独卸载
 Author: opa334
 Icon: https://nuozena.github.io/zena-repo/altlist-icon.png
 Name: AltList
@@ -345,6 +406,10 @@ SHA1: 6bb15e00579f2765366ccc3249e433914a53e396
 SHA256: 5d53b4401f0c44e7d9ce7a3706f964462425b5384d7d3ae888435e31ab8074f3
 Section: System
 Description: Runtime for tweaks built using Orion and Swift
+ 【更新日志】
+  1.0.2
+  - Orion 运行时，供依赖它的插件使用
+  - 请勿单独卸载，否则依赖插件会失效
 Tag: role::developer, compatible_min::ios14.0
 Author: Theos Team
 Icon: https://nuozena.github.io/zena-repo/orion-icon.png
@@ -370,6 +435,11 @@ SHA256: e21dc91bdc1be193dc915daecfff45256239b4fe583a36861e662ab1f43906dc
 Section: Tweak Injection
 Priority: optional
 Description: ElleKit tweak injection libraries and loader
+ 【更新日志】
+  1.2
+  - 注入框架，多个越狱插件的公共依赖
+  - 本源收录各历史版本，Sileo 仅显示适配的最高版本
+  - 请勿单独卸载
 Author: ElleKit Team
 Icon: https://ellekit.space/logos/logo.png
 Name: ElleKit
@@ -393,6 +463,10 @@ SHA1: 4b2e8027b1a696c7aa97510cad96ffe34300abdd
 SHA256: 82ad764e1bcb7e8edc5f66512fad19400769fc54e494a1fd6212279e14553b87
 Section: Tweaks
 Description: Support for legacy arm64e ABI in iOS 15.0+
+ 【更新日志】
+  2.0.1
+  - 旧 arm64e ABI 兼容支持（iOS 15+）
+  - ElleKit 配套组件，请勿单独卸载
 Author: Nightwind
 Name: Legacy arm64e Support
 Changes: 2.0.1

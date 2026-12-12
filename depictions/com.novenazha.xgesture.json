@@ -15,7 +15,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "为旧设备提供X手势功能",
+          "markdown": "为旧设备提供X手势功能\n【更新日志】\n1.1\n- 优化手势识别，提升响应速度\n- 修复部分机型偶发失效问题\n- 本源独立包名，不与旧源冲突",
           "useSpacing": true
         },
         {

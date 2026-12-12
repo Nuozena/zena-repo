@@ -15,7 +15,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "ElleKit tweak injection libraries and loader",
+          "markdown": "ElleKit tweak injection libraries and loader\n【更新日志】\n1.2\n- 注入框架，多个越狱插件的公共依赖\n- 本源收录各历史版本，Sileo 仅显示适配的最高版本\n- 请勿单独卸载",
           "useSpacing": true
         },
         {

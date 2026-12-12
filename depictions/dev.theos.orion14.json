@@ -15,7 +15,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Runtime for tweaks built using Orion and Swift",
+          "markdown": "Runtime for tweaks built using Orion and Swift\n【更新日志】\n1.0.2\n- Orion 运行时，供依赖它的插件使用\n- 请勿单独卸载，否则依赖插件会失效",
           "useSpacing": true
         },
         {
