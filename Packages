@@ -16,6 +16,23 @@ Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
 Name: 系统优化
 Sponsor: 诺泽娜
 
+Package: byg.iosios.net.pinanim
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 604
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 14.0), com.ginsu.comet, preferenceloader
+Filename: debs/byg.iosios.net.pinanim_2.0_iphoneos-arm64.deb
+Size: 59380
+MD5sum: b1656fde6b35897a7868d7c0ee9c631a
+SHA1: 6bc84eef65f1c5f9e9423ac2f822c94ce99800d0
+SHA256: 3b13f8e819a1f075c3693180e1c59b21fd1b01ccb4d2cde13301db2fbfb0247a
+Section: Tweaks
+Description: 输密码界面的密码弹跳动画，丝滑酷炫。本包为汉化重写版：设置面板已改为中文（样式、解锁动画、删除动画、放大倍数、速度等），偏好域 net.sourceloc.pinanim.prefs，默认开启。安装后在「设置」中可调；多巴胺下需注销（sbreload）生效。依赖 Orion 运行时与 Comet 框架，请先安装这两个依赖。
+Author: sourcelocation / 诺泽娜（汉化重写）
+Icon: https://nuozena.github.io/zena-repo/pinanim-icon.png
+Name: 密码弹跳动画
+
 Package: com.clearapplibrary.tweak
 Version: 5.2.0
 Architecture: iphoneos-arm64
@@ -32,6 +49,25 @@ Description: 支持资源库透明以及自定义壁纸。资源库背景透明�
 Author: 诺泽娜
 Icon: https://nuozena.github.io/zena-repo/library-icon.png
 Name: 资源库美化
+
+Package: com.ginsu.comet
+Version: 2.0.1
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 687
+Depends: firmware (>= 14.0)
+Filename: debs/com.ginsu.comet_2.0.1_iphoneos-arm64.deb
+Size: 105204
+MD5sum: 61958679dc104903f517def3f97ff5e0
+SHA1: 7e1509f1545512b08a0f62478be258663d256fb5
+SHA256: fe85e15bf9cbc323f81bc1c302c1ba66c777c89aa57679cd548344dce95cf070
+Section: Tweaks
+Description: A SwiftUI Prefs Framework
+Tag: compatible_min::ios14.0
+Author: Ginsu
+Depiction: https://chariz.com/get/comet
+Icon: https://nuozena.github.io/zena-repo/comet-icon.png
+Name: Comet
 
 Package: com.novenazha.nzn
 Version: 2.0
@@ -84,4 +120,24 @@ Description: 为旧设备提供X手势功能
 Author: 诺泽娜
 Icon: https://nuozena.github.io/zena-repo/xgesture-icon.png
 Name: X手势
+
+Package: dev.theos.orion14
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 514
+Depends: firmware (>= 14.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000)
+Provides: dev.theos.orion (= 1.0.2)
+Filename: debs/dev.theos.orion14_1.0.2_iphoneos-arm64.deb
+Size: 93528
+MD5sum: 6f4eeae12c10fa301569ae83e5406264
+SHA1: 6bb15e00579f2765366ccc3249e433914a53e396
+SHA256: 5d53b4401f0c44e7d9ce7a3706f964462425b5384d7d3ae888435e31ab8074f3
+Section: System
+Description: Runtime for tweaks built using Orion and Swift
+Tag: role::developer, compatible_min::ios14.0
+Author: Theos Team
+Depiction: https://chariz.com/get/orion-runtime14
+Icon: https://nuozena.github.io/zena-repo/orion-icon.png
+Name: Orion Runtime (iOS 14 – 17)
 
