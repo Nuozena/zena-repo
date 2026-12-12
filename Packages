@@ -257,3 +257,38 @@ Depiction: https://chariz.com/get/orion-runtime14
 Icon: https://nuozena.github.io/zena-repo/orion-icon.png
 Name: Orion Runtime (iOS 14 – 17)
 
+Package: ellekit
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Filename: debs/ellekit_1.2_iphoneos-arm64.deb
+Size: 331444
+MD5sum: 08cc1616ce6387b573c7c9fd21ed5cf9
+SHA1: bd232da8335cd9e2dc5d4911d99bd99d0331b279
+SHA256: e21dc91bdc1be193dc915daecfff45256239b4fe583a36861e662ab1f43906dc
+Section: Tweak Injection
+Priority: optional
+Description: ElleKit tweak injection libraries and loader
+Author: ElleKit Team
+Icon: https://ellekit.space/logos/logo.png
+Name: ElleKit
+
+Package: oldabi
+Version: 2.0.1
+Architecture: iphoneos-arm64
+Maintainer: Nightwind
+Installed-Size: 68
+Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
+Filename: debs/oldabi_2.0.1_iphoneos-arm64.deb
+Size: 3420
+MD5sum: 7e88b7f873f58b63391aaff1f123d16d
+SHA1: 4b2e8027b1a696c7aa97510cad96ffe34300abdd
+SHA256: 82ad764e1bcb7e8edc5f66512fad19400769fc54e494a1fd6212279e14553b87
+Section: Tweaks
+Description: Support for legacy arm64e ABI in iOS 15.0+
+Author: Nightwind
+Name: Legacy arm64e Support
+
