@@ -1,12 +1,12 @@
 {
-  "minVersion": "0.4",
-  "class": "DepictionTabView",
-  "headerImage": "https://nuozena.github.io/zena-repo/speedster-icon.png",
+  "minVersion": "0.1",
+  "headerImage": "https://nuozena.github.io/zena-repo/CydiaIcon.png",
   "tintColor": "#e83e9c",
+  "class": "DepictionTabView",
   "tabs": [
     {
       "class": "DepictionStackView",
-      "tabname": "插件详情",
+      "tabname": "插件描述",
       "views": [
         {
           "class": "DepictionSubheaderView",
@@ -16,6 +16,33 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "加速系统动画效果，为旧设备提速。本版为修复版：已修复旧版 2.1.1 与 Cask 3（滚动特效）的动画冲突，可与 Cask 3 共存。设置面板已汉化，可调节动画速度。偏好域 com.hoangdus.speedsterprefs，仅注入 SpringBoard，安装后请用包管理器重启桌面生效。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "插件版本",
+          "textColor": "#777",
+          "margins": "{16,0,8,0}"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "2.1.2",
+          "fontWeight": "semibold",
+          "fontSize": 16,
+          "usePadding": false
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "更新日志",
+          "textColor": "#777",
+          "margins": "{16,8,8,0}"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 全局加速，优化系统动画与响应速度\n- rootless 适配版本",
           "useSpacing": true
         }
       ]

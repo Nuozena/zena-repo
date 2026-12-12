@@ -1,12 +1,12 @@
 {
-  "minVersion": "0.4",
-  "class": "DepictionTabView",
-  "headerImage": "https://nuozena.github.io/zena-repo/dfterm-icon.png",
+  "minVersion": "0.1",
+  "headerImage": "https://nuozena.github.io/zena-repo/CydiaIcon.png",
   "tintColor": "#e83e9c",
+  "class": "DepictionTabView",
   "tabs": [
     {
       "class": "DepictionStackView",
-      "tabname": "插件详情",
+      "tabname": "插件描述",
       "views": [
         {
           "class": "DepictionSubheaderView",
@@ -16,6 +16,33 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。已改为独立包名，与原源脱离关联\nA modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,\ncopy/paste, pinch-to-zoom, scrollback, and local AI context helpers.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "插件版本",
+          "textColor": "#777",
+          "margins": "{16,0,8,0}"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "2.0.0",
+          "fontWeight": "semibold",
+          "fontSize": 16,
+          "usePadding": false
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "更新日志",
+          "textColor": "#777",
+          "margins": "{16,8,8,0}"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 设备端终端工具\n- 本源独立包名",
           "useSpacing": true
         }
       ]

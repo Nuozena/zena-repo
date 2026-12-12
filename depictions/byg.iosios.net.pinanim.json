@@ -1,12 +1,12 @@
 {
-  "minVersion": "0.4",
-  "class": "DepictionTabView",
-  "headerImage": "https://nuozena.github.io/zena-repo/pinanim-icon.png",
+  "minVersion": "0.1",
+  "headerImage": "https://nuozena.github.io/zena-repo/CydiaIcon.png",
   "tintColor": "#e83e9c",
+  "class": "DepictionTabView",
   "tabs": [
     {
       "class": "DepictionStackView",
-      "tabname": "插件详情",
+      "tabname": "插件描述",
       "views": [
         {
           "class": "DepictionSubheaderView",
@@ -16,6 +16,33 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "输密码界面的密码弹跳动画，丝滑酷炫。本包为汉化重写版：设置面板已改为中文（样式、解锁动画、删除动画、放大倍数、速度等），偏好域 net.sourceloc.pinanim.prefs，默认开启。安装后在「设置」中可调；多巴胺下需注销（sbreload）生效。依赖 Orion 运行时与 Comet 框架，请先安装这两个依赖。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "插件版本",
+          "textColor": "#777",
+          "margins": "{16,0,8,0}"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "2.0",
+          "fontWeight": "semibold",
+          "fontSize": 16,
+          "usePadding": false
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "更新日志",
+          "textColor": "#777",
+          "margins": "{16,8,8,0}"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 密码输入弹跳动画，支持自定义样式\n- 本源版本与依赖一并收录",
           "useSpacing": true
         }
       ]

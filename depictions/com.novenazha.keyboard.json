@@ -1,12 +1,12 @@
 {
-  "minVersion": "0.4",
-  "class": "DepictionTabView",
-  "headerImage": "https://nuozena.github.io/zena-repo/keyboard-icon.png",
+  "minVersion": "0.1",
+  "headerImage": "https://nuozena.github.io/zena-repo/CydiaIcon.png",
   "tintColor": "#e83e9c",
+  "class": "DepictionTabView",
   "tabs": [
     {
       "class": "DepictionStackView",
-      "tabname": "插件详情",
+      "tabname": "插件描述",
       "views": [
         {
           "class": "DepictionSubheaderView",
@@ -16,6 +16,33 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "强制使用第三方输入法，想用啥键盘用啥键盘（第三方输入法都可以）",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "插件版本",
+          "textColor": "#777",
+          "margins": "{16,0,8,0}"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "2.0",
+          "fontWeight": "semibold",
+          "fontSize": 16,
+          "usePadding": false
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "更新日志",
+          "textColor": "#777",
+          "margins": "{16,8,8,0}"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 强制使用第三方输入法，想用啥键盘用啥键盘\n- 改包名版，安装时自动顶掉蚂蚁源原包",
           "useSpacing": true
         }
       ]
