@@ -127,6 +127,26 @@ Author: DaFei
 Icon: https://nuozena.github.io/zena-repo/dfterm-icon.png
 Name: DFTerminal
 
+Package: com.novenazha.keyboard
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 168
+Depends: mobilesubstrate
+Conflicts: com.cydia.love.keyboard-rootless
+Replaces: com.cydia.love.keyboard-rootless
+Filename: debs/com.novenazha.keyboard_2.0_iphoneos-arm64.deb
+Size: 4172
+MD5sum: 235f0408887bb8c706c7fd7470721dc6
+SHA1: f41e48bd6cadfd6e519c11bb2dbfa09dd8786b6f
+SHA256: e971565504b4a9586b275c2e6fc2bc41ab2bcb989e37ad595ff16345c76a0b18
+Section: 系统插件
+Priority: optional
+Description: 强制使用第三方输入法，想用啥键盘用啥键盘（第三方输入法都可以）
+Author: 来了老弟
+Icon: https://nuozena.github.io/zena-repo/keyboard-icon.png
+Name: 强制使用第三方键盘
+
 Package: com.novenazha.nzn
 Version: 2.0
 Architecture: iphoneos-arm64
