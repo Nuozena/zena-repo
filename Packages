@@ -15,6 +15,9 @@ Author: MTAC
 Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
 Name: 系统优化
 Sponsor: 诺泽娜
+Changes: 2.5.4
+ - 系统优化合集，整合多项实用开关
+ - 修复 iOS 15 部分机型兼容问题
 
 Package: byg.iosios.net.pinanim
 Version: 2.0
@@ -32,6 +35,9 @@ Description: 输密码界面的密码弹跳动画，丝滑酷炫。本包为汉�
 Author: sourcelocation / 诺泽娜（汉化重写）
 Icon: https://nuozena.github.io/zena-repo/pinanim-icon.png
 Name: 密码弹跳动画
+Changes: 2.0
+ - 密码输入弹跳动画，支持自定义样式
+ - 本源版本与依赖一并收录
 
 Package: com.clearapplibrary.tweak
 Version: 5.2.0
@@ -49,6 +55,9 @@ Description: 支持资源库透明以及自定义壁纸。资源库背景透明�
 Author: 诺泽娜
 Icon: https://nuozena.github.io/zena-repo/library-icon.png
 Name: 资源库美化
+Changes: 5.2.0
+ - 资源库美化，支持自定义壁纸与透明效果
+ - 适配 rootless (iphoneos-arm64)
 
 Package: com.cydia.love.speedster-rootless
 Version: 2.1.2
@@ -66,6 +75,9 @@ Description: 加速系统动画效果，为旧设备提速。本版为修复版�
 Author: Hoangdus
 Icon: https://nuozena.github.io/zena-repo/speedster-icon.png
 Name: 全局加速
+Changes: 2.1.2
+ - 全局加速，优化系统动画与响应速度
+ - rootless 适配版本
 
 Package: com.ginsu.comet
 Version: 2.0.1
@@ -85,6 +97,9 @@ Author: Ginsu
 Depiction: https://chariz.com/get/comet
 Icon: https://nuozena.github.io/zena-repo/comet-icon.png
 Name: Comet
+Changes: 2.0.1
+ - Comet 依赖库
+ - 请勿单独卸载，否则依赖插件会失效
 
 Package: com.novenazha.chargelimiter
 Version: 1.7
@@ -105,6 +120,10 @@ Description: 充电限制器，可设置电量上限，充满自动停止充电�
 Author: chaoge
 Icon: https://nuozena.github.io/zena-repo/chargelimiter-icon.png
 Name: ChargeLimiter 充电限制器
+Changes: 1.7
+ - 充电限制器，可设置电量上限，充满自动停止充电
+ - 自带中文界面，保护电池健康
+ - 改包名版，安装时顶掉 local.chargelimiter
 
 Package: com.novenazha.choicy
 Version: 1.5.4-2
@@ -125,6 +144,9 @@ Description: 高级插件注入管理，可按 App 精细控制 tweak 加载，�
 Author: opa334
 Icon: https://nuozena.github.io/zena-repo/choicy-icon.png
 Name: Choicy 屏蔽越狱
+Changes: 1.5.4-2
+ - 屏蔽越狱检测，可按 App 精细配置
+ - 改包名版，安装时顶掉原包
 
 Package: com.novenazha.dfterm
 Version: 2.0.0
@@ -146,6 +168,9 @@ Description: 现代化 iOS 终端，支持多标签、主题、中文/emoji、�
 Author: DaFei
 Icon: https://nuozena.github.io/zena-repo/dfterm-icon.png
 Name: DFTerminal
+Changes: 2.0.0
+ - 设备端终端工具
+ - 本源独立包名
 
 Package: com.novenazha.keyboard
 Version: 2.0
@@ -166,6 +191,9 @@ Description: 强制使用第三方输入法，想用啥键盘用啥键盘（第�
 Author: 来了老弟
 Icon: https://nuozena.github.io/zena-repo/keyboard-icon.png
 Name: 强制使用第三方键盘
+Changes: 2.0
+ - 强制使用第三方输入法，想用啥键盘用啥键盘
+ - 改包名版，安装时自动顶掉蚂蚁源原包
 
 Package: com.novenazha.kodelay
 Version: 1.0
@@ -186,6 +214,10 @@ Description: 去除系统键盘输入延迟，让打字跟手无卡顿，全局�
 Author: 来了老弟
 Icon: https://nuozena.github.io/zena-repo/kodelay-icon.png
 Name: KOdelay 去除键盘延迟
+Changes: 1.0
+ - 去除系统键盘输入延迟，打字跟手无卡顿
+ - 全局生效（含 Safari），无需重启或注销
+ - 改包名版，安装时自动顶掉多米诺源原包
 
 Package: com.novenazha.nzn
 Version: 2.0
@@ -205,6 +237,11 @@ Description: 三十五合一：X手势、智能朝下锁屏、锁屏自动低电
 Author: 诺泽娜
 Icon: https://ac06617ffe01aaceb.app.workbuddy.host/NZN_icon.png?sharecode=SKTHKGPIJB
 Name: 泽娜整合
+Changes: 2.0
+ - 十四合一：X手势、智能朝下锁屏、锁屏自动低电量、隐藏静音弹窗、双击锁屏等
+ - 新增 Actra 手势与事件自动化入口，读取其原有偏好
+ - 一个整合入口，开关即时生效
+ - 本源版本，安装时自动顶掉旧的分散单插件
 
 Package: com.novenazha.statusbarspeed
 Version: 4.8
@@ -222,6 +259,9 @@ Description: 该插件仅适配A9处理器ios15系统设备，其他设备慎装
 Author: 诺泽娜
 Icon: https://nuozena.github.io/zena-repo/netspeed-icon.png
 Name: 状态栏网速显示
+Changes: 4.8
+ - 状态栏实时网速显示
+ - 支持自定义刷新频率与显示样式
 
 Package: com.novenazha.xgesture
 Version: 1.1
@@ -238,6 +278,10 @@ Description: 为旧设备提供X手势功能
 Author: 诺泽娜
 Icon: https://nuozena.github.io/zena-repo/xgesture-icon.png
 Name: X手势
+Changes: 1.1
+ - 优化手势识别，提升响应速度
+ - 修复部分机型偶发失效问题
+ - 本源独立包名，不与旧源冲突
 
 Package: com.opa334.altlist
 Version: 1.0.11
@@ -256,6 +300,9 @@ Description: Choicy 依赖库 - 现代化 AppList 替代组件（依赖包，请
 Author: opa334
 Icon: https://nuozena.github.io/zena-repo/altlist-icon.png
 Name: AltList
+Changes: 1.0.11
+ - AltList 依赖，供相关插件调用
+ - 请勿单独卸载
 
 Package: dev.theos.orion14
 Version: 1.0.2
@@ -276,6 +323,9 @@ Author: Theos Team
 Depiction: https://chariz.com/get/orion-runtime14
 Icon: https://nuozena.github.io/zena-repo/orion-icon.png
 Name: Orion Runtime (iOS 14 – 17)
+Changes: 1.0.2
+ - Orion 运行时，供依赖它的插件使用
+ - 请勿单独卸载，否则依赖插件会失效
 
 Package: ellekit
 Version: 1.2
@@ -295,6 +345,10 @@ Description: ElleKit tweak injection libraries and loader
 Author: ElleKit Team
 Icon: https://ellekit.space/logos/logo.png
 Name: ElleKit
+Changes: 1.2
+ - 注入框架，多个越狱插件的公共依赖
+ - 本源收录各历史版本，Sileo 仅显示适配的最高版本
+ - 请勿单独卸载
 
 Package: oldabi
 Version: 2.0.1
@@ -311,4 +365,6 @@ Section: Tweaks
 Description: Support for legacy arm64e ABI in iOS 15.0+
 Author: Nightwind
 Name: Legacy arm64e Support
-
+Changes: 2.0.1
+ - 旧 arm64e ABI 兼容支持（iOS 15+）
+ - ElleKit 配套组件，请勿单独卸载
