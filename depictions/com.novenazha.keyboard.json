@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://nuozena.github.io/zena-repo/keyboard-icon.png",
+  "tintColor": "#e83e9c",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "插件详情",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "强制使用第三方键盘",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "强制使用第三方输入法，想用啥键盘用啥键盘（第三方输入法都可以）",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更改记录",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本 2.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 强制使用第三方输入法，想用啥键盘用啥键盘\n- 改包名版，安装时自动顶掉蚂蚁源原包",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

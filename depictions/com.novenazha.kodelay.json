@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://nuozena.github.io/zena-repo/kodelay-icon.png",
+  "tintColor": "#e83e9c",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "插件详情",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "KOdelay 去除键盘延迟",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "去除系统键盘输入延迟，让打字跟手无卡顿，全局生效（含 Safari）。",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更改记录",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本 1.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 去除系统键盘输入延迟，打字跟手无卡顿\n- 全局生效（含 Safari），无需重启或注销\n- 改包名版，安装时自动顶掉多米诺源原包",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

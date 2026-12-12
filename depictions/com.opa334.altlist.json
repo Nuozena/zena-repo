@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://nuozena.github.io/zena-repo/altlist-icon.png",
+  "tintColor": "#e83e9c",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "插件详情",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "AltList",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Choicy 依赖库 - 现代化 AppList 替代组件（依赖包，请勿单独卸载）。\nA modern AppList alternative, dependency for Choicy.",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更改记录",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本 1.0.11"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- AltList 依赖，供相关插件调用\n- 请勿单独卸载",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

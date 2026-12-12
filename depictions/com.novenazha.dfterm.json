@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://nuozena.github.io/zena-repo/dfterm-icon.png",
+  "tintColor": "#e83e9c",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "插件详情",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "DFTerminal",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。已改为独立包名，与原源脱离关联\nA modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,\ncopy/paste, pinch-to-zoom, scrollback, and local AI context helpers.",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更改记录",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本 2.0.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 设备端终端工具\n- 本源独立包名",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

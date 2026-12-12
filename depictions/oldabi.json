@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "",
+  "tintColor": "#e83e9c",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "插件详情",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Legacy arm64e Support",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Support for legacy arm64e ABI in iOS 15.0+",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更改记录",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本 2.0.1"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 旧 arm64e ABI 兼容支持（iOS 15+）\n- ElleKit 配套组件，请勿单独卸载",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

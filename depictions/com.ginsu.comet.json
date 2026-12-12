@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://nuozena.github.io/zena-repo/comet-icon.png",
+  "tintColor": "#e83e9c",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "插件详情",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Comet",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "A SwiftUI Prefs Framework",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更改记录",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本 2.0.1"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Comet 依赖库\n- 请勿单独卸载，否则依赖插件会失效",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

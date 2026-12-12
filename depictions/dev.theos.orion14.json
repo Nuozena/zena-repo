@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://nuozena.github.io/zena-repo/orion-icon.png",
+  "tintColor": "#e83e9c",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "插件详情",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Orion Runtime (iOS 14 – 17)",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Runtime for tweaks built using Orion and Swift",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更改记录",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本 1.0.2"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Orion 运行时，供依赖它的插件使用\n- 请勿单独卸载，否则依赖插件会失效",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

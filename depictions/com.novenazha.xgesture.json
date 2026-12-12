@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://nuozena.github.io/zena-repo/xgesture-icon.png",
+  "tintColor": "#e83e9c",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "插件详情",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "X手势",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "为旧设备提供X手势功能",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更改记录",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本 1.1"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 优化手势识别，提升响应速度\n- 修复部分机型偶发失效问题\n- 本源独立包名，不与旧源冲突",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

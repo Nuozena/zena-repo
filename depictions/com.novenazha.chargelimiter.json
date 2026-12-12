@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://nuozena.github.io/zena-repo/chargelimiter-icon.png",
+  "tintColor": "#e83e9c",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "插件详情",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "ChargeLimiter 充电限制器",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "充电限制器，可设置电量上限，充满自动停止充电，保护电池健康，自带中文界面。",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更改记录",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本 1.7"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 充电限制器，可设置电量上限，充满自动停止充电\n- 自带中文界面，保护电池健康\n- 改包名版，安装时顶掉 local.chargelimiter",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
