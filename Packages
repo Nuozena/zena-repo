@@ -86,6 +86,26 @@ Depiction: https://chariz.com/get/comet
 Icon: https://nuozena.github.io/zena-repo/comet-icon.png
 Name: Comet
 
+Package: com.novenazha.chargelimiter
+Version: 1.7
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 2412
+Depends: firmware (>= 5.0)
+Conflicts: local.chargelimiter
+Replaces: local.chargelimiter
+Filename: debs/com.novenazha.chargelimiter_1.7_iphoneos-arm64.deb
+Size: 2015844
+MD5sum: 7333120ff1ebb741bcb06fd88bab1ad2
+SHA1: 6971a000bd373104f9486131040471908602918c
+SHA256: c93a54550380ddb0c94690cc2bffae512878c2446cf46e60fbad6eeebecab83a
+Section: 系统插件
+Priority: optional
+Description: 充电限制器，可设置电量上限，充满自动停止充电，保护电池健康，自带中文界面。
+Author: chaoge
+Icon: https://nuozena.github.io/zena-repo/chargelimiter-icon.png
+Name: ChargeLimiter 充电限制器
+
 Package: com.novenazha.choicy
 Version: 1.5.4-2
 Architecture: iphoneos-arm64
