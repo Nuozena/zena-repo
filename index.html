@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zena Repo 泽娜源</title>
+<style>
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0f1117;color:#e8eaf0;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px}
+  .card{background:#1a1d28;border:1px solid #2a2e3d;border-radius:16px;max-width:560px;width:100%;padding:32px;box-shadow:0 12px 40px rgba(0,0,0,.4)}
+  h1{margin:0 0 4px;font-size:26px}
+  .sub{color:#9aa3b8;font-size:14px;margin-bottom:24px}
+  .url{display:flex;align-items:center;gap:10px;background:#10131b;border:1px solid #2a2e3d;border-radius:10px;padding:12px 14px}
+  .url code{flex:1;font-size:13px;color:#7db4ff;word-break:break-all}
+  button{background:#4a7dff;color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:13px;cursor:pointer;white-space:nowrap}
+  button:active{transform:scale(.96)}
+  h2{font-size:15px;margin:26px 0 10px;color:#cfd5e4}
+  .pkg{background:#141722;border-radius:8px;padding:10px 14px;margin-bottom:8px;font-size:13px;display:flex;justify-content:space-between;align-items:center}
+  .pkg b{color:#e8eaf0}
+  .pkg span{color:#8b94a8;font-size:12px}
+  .tip{margin-top:24px;font-size:12px;color:#7c859a;line-height:1.7}
+  .ok{color:#5ad19a}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Zena Repo <span style="font-size:14px;color:#7db4ff">泽娜源</span></h1>
+  <div class="sub">iOS 15 rootless (Dopamine) · iphoneos-arm64</div>
+
+  <h2>源地址（复制到 Sileo / Zebra 添加）</h2>
+  <div class="url">
+    <code id="u">https://Nuozena.github.io/zena-repo/</code>
+    <button onclick="cp()">复制</button>
+  </div>
+
+  <h2>包含的包</h2>
+  <div class="pkg"><b>泽娜整合 2.0</b><span>com.novenazha.nzn</span></div>
+
+  <div class="tip">
+    <span class="ok">●</span> 添加方法：Sileo → 源 → ＋ → 粘贴上面的地址。<br>
+    装前若设备有真 SnowBoard 本体，先卸载并重启桌面，再装整合包。
+  </div>
+</div>
+<script>
+function cp(){
+  var t=document.getElementById('u').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){alert('已复制')})}
+  else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();document.execCommand('copy');document.body.removeChild(i);alert('已复制')}
+}
+</script>
+</body>
+</html>

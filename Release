@@ -1,0 +1,28 @@
+Origin: Zena Repo
+Label: Zena Repo
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm64
+Components: main
+Description: Zena tweak repo - iOS 15 rootless
+Date: Sat, 12 Dec 2026 11:21:36 GMT
+MD5Sum:
+ 669d0f477304c964432708877117c1a1         5744 Packages
+ 08619d7ff75970bace2171c35a36b227         2267 Packages.bz2
+ 3262ec898be447a640b6aaba33bac837         2019 Packages.gz
+ 108aa21bccb1a29ee5b3a721f776b4ba         1920 Packages.xz
+SHA1:
+ 59cf277f1e5cb6208b92e92d9e048b7ac0b45d74         5744 Packages
+ a690d225f1d3137a9a8c3639e908542d1da0be04         2267 Packages.bz2
+ 517e1200fa7bae43511d2bec3ec5aecefa4240f8         2019 Packages.gz
+ 75d3aec91876b3f831cd322c32b5dff79525778a         1920 Packages.xz
+SHA256:
+ 0151cacbb577c16a663c973ab3ff0b0d0b4bb902588f43554d29762d61afe6f0         5744 Packages
+ 179304bb33fa45a5f7ba57db10989a15c7995a32f5dd4556de24648cee139b8f         2267 Packages.bz2
+ 063104717d5d98cafed80905d1931828e492869a1eb7f7d0ee8fadfa395c00d2         2019 Packages.gz
+ 3f62251221046cef7825237418b2ea61bb426c5ea85d6987fd9bf2ec29e628f8         1920 Packages.xz
+SHA512:
+ b539dd2c90bf1922ee2f9f487531394aa94d0004456bb70bdd97dd5db160c7335e775bc91bed26357a02cd0668d50837aa71a8697e85f4cdf9b45757ab1c649f         5744 Packages
+ 8c49f2f0e0ecf2ce1e345adb763136adda489844a677227ff1f8ea4fb9f4abb27412acbdc71d63cb55219319fd20dc9180505a61e00e4c7cb0b16db443e06193         2267 Packages.bz2
+ bd9a70f785d571adce284a841681240a8ad2dd68b09ee8a948601b324b59eed8eda53e2e8ece8d96e2ce5d3367f73a261afb812e3808a8a92dfa71c588a14fdd         2019 Packages.gz
+ 61b4329417934bcf2161ff2f997d40e9fd719aa0b1148705deafd84d15ce3c28b23468c5a65d75ce21c08253d3bc3d498e92678d6739ac2c82743f2f14cf2c9c         1920 Packages.xz
