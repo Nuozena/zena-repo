@@ -86,6 +86,26 @@ Depiction: https://chariz.com/get/comet
 Icon: https://nuozena.github.io/zena-repo/comet-icon.png
 Name: Comet
 
+Package: com.novenazha.choicy
+Version: 1.5.4-2
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 1102
+Depends: firmware (>= 10.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Conflicts: com.opa334.choicy
+Replaces: com.opa334.choicy
+Filename: debs/com.novenazha.choicy_1.5.4-2_iphoneos-arm64.deb
+Size: 162204
+MD5sum: bc3b459cf90a59756ad94ee8dd3655cf
+SHA1: ecd7ee1bfb8a1ae8856ada44c9fe91e39219501d
+SHA256: 38a3501c8739e67cf42132f03ba184c47e356d7148f3f7bda4e75447b27e2437
+Section: Tweaks
+Description: 高级插件注入管理，可按 App 精细控制 tweak 加载，常用于屏蔽越狱检测。已改为独立包名与原源脱钩，设置面板已汉化。
+ Advanced tweak configuration. Allows per-app tweak injection control, commonly used to bypass jailbreak detection. Repackaged under an independent package id; Chinese localization included.
+Author: opa334
+Icon: https://nuozena.github.io/zena-repo/choicy-icon.png
+Name: Choicy 屏蔽越狱
+
 Package: com.novenazha.dfterm
 Version: 2.0.0
 Architecture: iphoneos-arm64
@@ -158,6 +178,24 @@ Description: 为旧设备提供X手势功能
 Author: 诺泽娜
 Icon: https://nuozena.github.io/zena-repo/xgesture-icon.png
 Name: X手势
+
+Package: com.opa334.altlist
+Version: 1.0.11
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 340
+Depends: firmware (>= 7.0)
+Filename: debs/com.opa334.altlist_1.0.11_iphoneos-arm64.deb
+Size: 27048
+MD5sum: d9ca30c97a894fae9cd061bb51ba7eeb
+SHA1: 803678e675b4c938197a422923b85d9d11d555d3
+SHA256: 8979e674cbd127d77d70005d40452232b233dbe1c382dc149d0fc882322d0c46
+Section: System
+Description: Choicy 依赖库 - 现代化 AppList 替代组件（依赖包，请勿单独卸载）。
+ A modern AppList alternative, dependency for Choicy.
+Author: opa334
+Icon: https://nuozena.github.io/zena-repo/altlist-icon.png
+Name: AltList
 
 Package: dev.theos.orion14
 Version: 1.0.2
