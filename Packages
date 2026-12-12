@@ -50,6 +50,23 @@ Author: 诺泽娜
 Icon: https://nuozena.github.io/zena-repo/library-icon.png
 Name: 资源库美化
 
+Package: com.cydia.love.speedster-rootless
+Version: 2.1.2
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 380
+Depends: firmware (>= 13.0)
+Filename: debs/com.cydia.love.speedster-rootless_2.1.2_iphoneos-arm64.deb
+Size: 41368
+MD5sum: cda41ac432c16251540b6beab463bee1
+SHA1: 7dfaecb92ae8b58f3b603384d4c630117a7d40b1
+SHA256: fa746075817ee1ed160e55aee19fc77e1015e464ab587798a8b20ef3fac49b8e
+Section: Tweaks
+Description: 加速系统动画效果，为旧设备提速。本版为修复版：已修复旧版 2.1.1 与 Cask 3（滚动特效）的动画冲突，可与 Cask 3 共存。设置面板已汉化，可调节动画速度。偏好域 com.hoangdus.speedsterprefs，仅注入 SpringBoard，安装后请用包管理器重启桌面生效。
+Author: Hoangdus
+Icon: https://nuozena.github.io/zena-repo/speedster-icon.png
+Name: 全局加速
+
 Package: com.ginsu.comet
 Version: 2.0.1
 Architecture: iphoneos-arm64
