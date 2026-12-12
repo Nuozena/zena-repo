@@ -23,12 +23,13 @@ Architecture: iphoneos-arm64
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.novenazha.xgesture_1.1_iphoneos-arm64.deb
-Size: 3184
-MD5sum: 5c178d638033531c39e00a705351c4ef
-SHA1: 80157074b56a6434e7f3298d839ce1dc370d387a
-SHA256: 89648e6dd738657d6261ca99520973ef801ea1c3c5131cc04d41becdf2829704
+Size: 3236
+MD5sum: b22835db50d3f2f58a6dadc1a06f3258
+SHA1: e45f3bc51644a4e96351ebeb791bb805bfa29c30
+SHA256: 0cdb0de43d7e1c06eb75696e69ce2dca68a4722f6355e423c26c4e979143a737
 Section: Tweaks
 Description: 为旧设备提供X手势功能
 Author: 诺泽娜
+Icon: https://nuozena.github.io/zena-repo/xgesture-icon.png
 Name: X手势
 
