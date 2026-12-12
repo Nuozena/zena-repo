@@ -1,3 +1,21 @@
+Package: byg.iosios.net.lynxtwo
+Version: 2.5.4
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 2952
+Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common
+Filename: debs/byg.iosios.net.lynxtwo_2.5.4_iphoneos-arm64.deb
+Size: 697688
+MD5sum: 26d4d9a890c48b4ec7db9809fdf962de
+SHA1: a00674f415aa97a21642b076d47273b0a90ce0f8
+SHA256: bc4aa46c7c3ec71503d162687cf84abf1f87e5e534a5b59e03b308f23404eb44
+Section: Tweaks
+Description: 该插件为iOS各项系统优化，已全部汉化。支持系统范围：iOS 14.0 – 16.x（rootless / iphoneos-arm64，最低 iOS 14.0，编译 SDK 16.4；官方标注适配 iOS 14–16，含 16.5/16.7 等）；iOS 17 及以上未适配，慎装。
+Author: MTAC
+Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
+Name: 系统优化
+Sponsor: 诺泽娜
+
 Package: com.clearapplibrary.tweak
 Version: 5.2.0
 Architecture: iphoneos-arm64
