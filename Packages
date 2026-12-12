@@ -67,6 +67,25 @@ Author: Hoangdus
 Icon: https://nuozena.github.io/zena-repo/speedster-icon.png
 Name: 全局加速
 
+Package: com.dafei.terminal
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: 诺泽娜
+Installed-Size: 596
+Depends: firmware (>= 14.0), libvterm-bin (>= 0.1)
+Filename: debs/com.dafei.terminal_2.0.0_iphoneos-arm64.deb
+Size: 181456
+MD5sum: e46d3af27774ee44eab6c120ec39e34c
+SHA1: b7952f5a9e56d7422bcaaa48acd912f1524303c4
+SHA256: e263a1668366c51a06f090711d1891d9116ff76c7982d52edd68a0717d7d8583
+Section: Terminal Support
+Description: 现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。更新了一些功能
+ A modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,
+ copy/paste, pinch-to-zoom, scrollback, and local AI context helpers.
+Author: DaFei
+Icon: https://nuozena.github.io/zena-repo/dfterm-icon.png
+Name: DFTerminal
+
 Package: com.ginsu.comet
 Version: 2.0.1
 Architecture: iphoneos-arm64
