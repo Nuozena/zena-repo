@@ -11,6 +11,7 @@ https://Nuozena.github.io/zena-repo/
 ## Packages
 
 - 泽娜整合 2.0 (`com.novenazha.nzn`)
+- X手势 1.1 (`com.novenazha.xgesture`) - 为旧设备提供 X 手势功能
 
 ## Update
 
