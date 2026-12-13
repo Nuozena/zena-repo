@@ -21,7 +21,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**2.5.4**\n- 开发者：MTAC"
+     "markdown": "- 当前版本：**2.5.5**\n- 开发者：MTAC"
     }
    ]
   },
@@ -31,7 +31,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.5.4\n\n- 系统优化合集，整合多项实用开关\n- 修复 iOS 15 部分机型兼容问题"
+     "markdown": "### 2.5.5\n\n- 修复汉化：补齐 zh-Hans.lproj 简体中文目录，之前部分用户显示英文的问题已解决\n- 已安装旧版的用户可直接更新到此版本\n\n### 2.5.4\n\n- 系统优化合集，整合多项实用开关\n- 修复 iOS 15 部分机型兼容问题"
     }
    ]
   }

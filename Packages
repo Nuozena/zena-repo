@@ -1,6 +1,6 @@
 Package: byg.iosios.net.lynxtwo
 Name: 系统优化
-Version: 2.5.4
+Version: 2.5.5
 Architecture: iphoneos-arm64
 Section: Tweaks
 Author: MTAC
@@ -10,11 +10,11 @@ Description: 该插件为iOS各项系统优化，已全部汉化。支持系统�
 Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.html
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.json
-Filename: debs/byg.iosios.net.lynxtwo_2.5.4_iphoneos-arm64.deb
-Size: 697688
-MD5sum: 26d4d9a890c48b4ec7db9809fdf962de
-SHA1: a00674f415aa97a21642b076d47273b0a90ce0f8
-SHA256: bc4aa46c7c3ec71503d162687cf84abf1f87e5e534a5b59e03b308f23404eb44
+Filename: debs/byg.iosios.net.lynxtwo_2.5.5_iphoneos-arm64.deb
+Size: 696496
+MD5sum: 80f61df17c02d099083c21b579605840
+SHA1: 15ed7bdb8bb3be27ad0e3c1f9f94bcb46820fa50
+SHA256: defa16af3447789825c1643fa60c8c4ffdc2c9d9d11049faceddd80259a9a25e
 Installed-Size: 2952
 Sponsor: 诺泽娜
 
