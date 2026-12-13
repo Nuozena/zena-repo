@@ -13,10 +13,10 @@ Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.html?v=2.6.0
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.json?v=2.6.0
 Filename: debs/byg.iosios.net.lynxtwo_2.6.0_iphoneos-arm64.deb
-Size: 697792
-MD5sum: 16fe97d8b95d9d9128b73f883554eac6
-SHA1: 3ca6e20b4878ecbe2deaa64be5027f54ea94483c
-SHA256: 0e7aa884585f2bae1841ff688eba741cc2e632529cf3d1cf182757bb81f6a258
+Size: 699292
+MD5sum: 7571fa8a69732384f31cc72efe685229
+SHA1: 2eb807a2dc3d512ede92606a2e6658b8d272daf2
+SHA256: cb324fd35a8def1c900025c1cf8c2a2a0862fe5725945ceffcd48ef82f681eb8
 Installed-Size: 3018
 Sponsor: 诺泽娜
 
@@ -345,7 +345,7 @@ Installed-Size: 168
 
 Package: com.novenazha.nzn
 Name: 泽娜整合
-Version: 5.2.0
+Version: 5.2.1
 Architecture: iphoneos-arm64
 Section: Tweaks
 Author: 诺泽娜
@@ -356,13 +356,13 @@ Replaces: com.novenazha.homegesture15, com.novenazha.facedownlockpocket, com.cus
 Provides: com.spark.snowboard (= 1.5.36)
 Description: 三十五合一：原生X手势（由内置系统优化开关控制）、智能朝下锁屏、锁屏自动低电量、隐藏静音弹窗、双击锁屏、自定义音效、清理后台按钮、资源库背景透明、Actra手势与事件自动化、通知管理、全局透明、应用数据、锁屏通知不亮屏、锁屏光栅壁纸、电池美化、旋转随心、SmartLight快捷手电、PicoBanner多彩横幅、CCLess控制中心多模块(32合一)、DownloadBar13下载进度、隐藏序列号、系统动画加速、改个应用、改状态栏、系统优化、智能返回、控制美化、多彩通知、声音定义、控制中心百分比、注销免密、悬浮底栏、更懂WiFi、静音图标(默认全开)、图标随意摆、密码动画、滚动特效、目录定义、清理垃圾、主题工坊、网络速度。一个泽娜整合入口，开关即时生效；Actra 入口读取其原有偏好。
 Icon: https://nuozena.github.io/zena-repo/nzn-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html?v=5.2.0
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json?v=5.2.0
-Filename: debs/com.novenazha.nzn_5.2.0_iphoneos-arm64.deb
-Size: 14768052
-MD5sum: a4a27fc522fabc7f1ce8612175c4bd6b
-SHA1: f54d727d3601cce6e2b2ddbf3c0f6dc7ba0046fb
-SHA256: dc99a0a133fc17870d706a3e49dd1ddee8121d6d03e7c406ec38ac68af18aa21
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html?v=5.2.1
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json?v=5.2.1
+Filename: debs/com.novenazha.nzn_5.2.1_iphoneos-arm64.deb
+Size: 14768444
+MD5sum: 1abf43d6f8033157f9bf211b9e931923
+SHA1: ff5741353d5a8030ec08aef06a9fa30c77166dfe
+SHA256: 5a8eaf46410df15d01d83b5116e2c70ae81d7c06a7deb4d46ac57649fe182e15
 
 Package: com.novenazha.rootbridge
 Name: RootBridge Framework-Rootless
