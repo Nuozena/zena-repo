@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Localization support for Lynx 2"
+     "markdown": "Lynx 2 系统优化完整中文汉化包，覆盖全部设置页面翻译，适配 iOS 15 及以上新设备"
     },
     {
      "class": "DepictionSeparatorView"
@@ -27,7 +27,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**2.6.0**\n- 开发者：MTAC"
+     "markdown": "- 当前版本：**2.6.0**\n- 开发者：诺泽娜"
     }
    ]
   },
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.5\n\n- Lynx 2 官方完整汉化包，覆盖全部设置页面的简体中文翻译（含副标题、字体、颜色等细节）\n- 适配新系统：提供 zh-Hans.lproj，iPhone X 及以上设备（iOS 15+）也能正常显示中文\n- 依赖泽娜源的「系统优化」主包，装好后设置页即显示完整中文\n- 已顶替官方原包名 com.mtac.lynxtwo.localizations，无需卸载官方包即可安装"
+     "markdown": "### 2.6.0\n\n- Lynx 2 官方完整汉化包，覆盖全部设置页面的简体中文翻译（含副标题、字体、颜色等细节）\n- 适配新系统：提供 zh-Hans.lproj，iPhone X 及以上设备（iOS 15+）也能正常显示中文\n- 依赖泽娜源的「系统优化」主包，装好后设置页即显示完整中文\n- 已顶替官方原包名 com.mtac.lynxtwo.localizations，无需卸载官方包即可安装"
     }
    ]
   }

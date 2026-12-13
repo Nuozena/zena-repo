@@ -322,25 +322,25 @@ SHA256: adfe956c66b8ce2c3a0c958a5f94f34b6367f9be301462e01df5780909d35eb0
 Installed-Size: 200
 
 Package: com.novenazha.lynxtwo.localizations
-Name: Lynx 2 Localizations
+Name: Lynx 2 完整汉化
 Version: 2.6.0
 Architecture: iphoneos-arm64
 Section: Tweaks
-Author: MTAC
-Maintainer: MTAC
+Author: 诺泽娜
+Maintainer: 诺泽娜
 Depends: byg.iosios.net.lynxtwo
 Conflicts: com.mtac.lynxtwo.localizations
 Replaces: com.mtac.lynxtwo.localizations
 Provides: com.mtac.lynxtwo.localizations
-Description: Localization support for Lynx 2
+Description: Lynx 2 系统优化完整中文汉化包，覆盖全部设置页面翻译，适配 iOS 15 及以上新设备
 Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.html?v=2.6.0
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.json?v=2.6.0
 Filename: debs/com.novenazha.lynxtwo.localizations_2.6.0_iphoneos-arm64.deb
-Size: 115144
-MD5sum: 2b401573e1668fdbf4ff253b1c982144
-SHA1: fcfc445fb4b0714e3d09423128e3fb451d3939ae
-SHA256: 6ecc40892d8d3be5840c335620eb67a852c6f5da47593aeecf4d6a1b648fcc93
+Size: 115236
+MD5sum: 9558fc640a076679a4f89a754f73de4a
+SHA1: 4cf673992d398264daa4053526b23495c873a535
+SHA256: 2c7d510b4f11ca7fdd3be048109d21f5dc4a94e8f97e651d9b0513456142837c
 Installed-Size: 984
 Sileodepiction: https://mtac.app/repo/depiction/native/com.mtac.lynxtwo.localizations.json
 
