@@ -398,16 +398,16 @@ Pre-Depends: dpkg
 Conflicts: com.cydia.love.shadow-rootless, me.jjolano.shadow.beta
 Replaces: com.cydia.love.shadow-rootless, me.jjolano.shadow.beta
 Provides: me.jjolano.shadow.beta
-Description: 一款屏蔽越狱插件，屏蔽软件越狱检测。有没有效自行测试，应该是没啥用的！应群友要求，所以上架！
+Description: 一款屏蔽越狱插件，屏蔽软件越狱检测。有没有效自行测试，应该是没啥用的！
 Tag: 1
 Icon: https://nuozena.github.io/zena-repo/shadow-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.shadow.html?v=3.7.6
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.shadow.json?v=3.7.6
 Filename: debs/com.novenazha.shadow_3.7.6_iphoneos-arm64.deb
-Size: 164180
-MD5sum: b3449e1a1362d6c6d72f2b6a211d9474
-SHA1: 3a29607a443b43d44c0c53312ccbb1feb9113514
-SHA256: 252da1080e7188793e7e23bfabfcf73c2bd53d63a29a91689b3e87b91c750779
+Size: 164332
+MD5sum: 65dd3af3843c2e6c35fb8e009fddc04c
+SHA1: bf3f787b1ab9467933cea708b1c770154ce203b1
+SHA256: 4caac4e42ba6bad6902b472c64307682aeb5595b0ea1190cc9ffedd89d20c1e8
 Installed-Size: 1076
 Recommends: preferenceloader, com.novenazha.hkfishhook
 Suggests: com.ps.injectionfoundation
