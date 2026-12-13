@@ -1,6 +1,7 @@
 {
  "class": "DepictionTabView",
  "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
  "tintColor": "#A2E9FC",
  "tabs": [
   {
