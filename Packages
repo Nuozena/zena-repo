@@ -210,7 +210,7 @@ Installed-Size: 200
 
 Package: com.novenazha.nzn
 Name: 泽娜整合
-Version: 2.1
+Version: 5.2.0
 Architecture: iphoneos-arm64
 Section: Tweaks
 Author: 诺泽娜
@@ -223,11 +223,11 @@ Description: 三十五合一：原生X手势（由内置系统优化开关控制
 Icon: https://nuozena.github.io/zena-repo/nzn-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json
-Filename: debs/com.novenazha.nzn_2.1_iphoneos-arm64.deb
-Size: 14766924
-MD5sum: aa9549e1e17c5fc35d35e3f8bfb2de10
-SHA1: 56b72796cad036eac68ca5e989b41a8801fb89ac
-SHA256: f8d539eebfeddb19ac375fb8fbf52e01f5767530eccf9f11553b7da37a5d4672
+Filename: debs/com.novenazha.nzn_5.2.0_iphoneos-arm64.deb
+Size: 14768052
+MD5sum: a4a27fc522fabc7f1ce8612175c4bd6b
+SHA1: f54d727d3601cce6e2b2ddbf3c0f6dc7ba0046fb
+SHA256: dc99a0a133fc17870d706a3e49dd1ddee8121d6d03e7c406ec38ac68af18aa21
 
 Package: com.novenazha.statusbarspeed
 Name: 状态栏网速显示
