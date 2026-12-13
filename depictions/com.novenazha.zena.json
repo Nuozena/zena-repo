@@ -6,7 +6,7 @@
  "tabs": [
   {
    "class": "DepictionStackView",
-   "tabname": "角色详情",
+   "tabname": "留言",
    "views": [
     {
      "class": "DepictionButtonView",
@@ -28,16 +28,6 @@
     {
      "class": "DepictionMarkdownView",
      "markdown": "- 当前版本：**1.0**\n- 开发者：诺泽娜"
-    }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "### 1.0\n\n- 关于泽娜源的一点点说明"
     }
    ]
   }
