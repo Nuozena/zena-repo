@@ -109,14 +109,14 @@ Conflicts: com.cydia.love.cconandoff-rootless, com.jakeashacks.realcc
 Replaces: com.cydia.love.cconandoff-rootless, com.jakeashacks.realcc
 Description: 在控制中心完全关闭WiFi和蓝牙，不会再自动打开，非常好用！
 Tag: 1
-Icon: https://nuozena.github.io/zena-repo/nzn-icon.png
+Icon: https://nuozena.github.io/zena-repo/cconoff-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cconoff.html?v=1.1.0
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cconoff.json?v=1.1.0
 Filename: debs/com.novenazha.cconoff_1.1.0_iphoneos-arm64.deb
-Size: 5716
-MD5sum: a1b45e760674f924b9159da8e34e0efa
-SHA1: 7237ddc3cd7f45f8c0da624453609ec9b7c1f983
-SHA256: 653b802ff9beecb10f4fc15e816197815021f2d7065ba9948540de0066b4f223
+Size: 5712
+MD5sum: 47cde5e81209f5329ca0b62b4fd47d84
+SHA1: 561e28e1e12c6ccad4004cbe665d46441c93c6e9
+SHA256: 49547bf1a9c9f2ab6364de054ff8193ce1d5215461c8b668e75f0fd755073283
 Installed-Size: 152
 Sponsor: 诺泽娜 <https://nuozena.github.io/zena-repo/>
 
