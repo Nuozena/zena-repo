@@ -10,8 +10,8 @@ Conflicts: com.novenazha.xgesture
 Replaces: com.novenazha.xgesture
 Description: 该插件为iOS各项系统优化，已全部汉化；内置原生 X 手势（"启用X手势"开关改为启用系统原生手势，替代旧版伪装 iPhone X 机型方案，更流畅稳定）。支持系统范围：iOS 14.0 – 16.x（rootless / iphoneos-arm64，最低 iOS 14.0，编译 SDK 16.4；官方标注适配 iOS 14–16，含 16.5/16.7 等）；iOS 17 及以上未适配，慎装。
 Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.html?v=2.6.0
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.json?v=2.6.0
 Filename: debs/byg.iosios.net.lynxtwo_2.6.0_iphoneos-arm64.deb
 Size: 697792
 MD5sum: 16fe97d8b95d9d9128b73f883554eac6
@@ -30,8 +30,8 @@ Maintainer: 诺泽娜
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 14.0), com.ginsu.comet, preferenceloader
 Description: 输密码界面的密码弹跳动画，丝滑酷炫。本包为汉化重写版：设置面板已改为中文（样式、解锁动画、删除动画、放大倍数、速度等），偏好域 net.sourceloc.pinanim.prefs，默认开启。安装后在「设置」中可调；多巴胺下需注销（sbreload）生效。依赖 Orion 运行时与 Comet 框架，请先安装这两个依赖。
 Icon: https://nuozena.github.io/zena-repo/pinanim-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.pinanim.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.pinanim.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.pinanim.html?v=2.0
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.pinanim.json?v=2.0
 Filename: debs/byg.iosios.net.pinanim_2.0_iphoneos-arm64.deb
 Size: 59380
 MD5sum: b1656fde6b35897a7868d7c0ee9c631a
@@ -49,8 +49,8 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
 Description: 支持资源库透明以及自定义壁纸。资源库背景透明化，并可自定义壁纸；零 Hook、约一帧低延迟、来回滑动不闪，保留文件夹蒙版并兼容 Lynx2，设置面板可选图并预览当前壁纸。适配上限：A9/A9x 处理器设备（iPhone SE 一代、iPhone 6s/6s Plus、iPad 等）运行 iOS 15.x（编译最低 iOS 15.0、SDK 15.6，实机验证 15.8.8）；iOS 16 及以上系统、A10 及更新处理器与更新机型未适配，慎装。
 Icon: https://nuozena.github.io/zena-repo/library-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.clearapplibrary.tweak.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.clearapplibrary.tweak.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.clearapplibrary.tweak.html?v=5.2.0
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.clearapplibrary.tweak.json?v=5.2.0
 Filename: debs/com.clearapplibrary.tweak_5.2.0_iphoneos-arm64.deb
 Size: 29512
 MD5sum: 7f15ace32ee8f11c2897fda31e4901f7
@@ -68,8 +68,8 @@ Maintainer: 诺泽娜
 Depends: firmware (>= 13.0)
 Description: 加速系统动画效果，为旧设备提速。本版为修复版：已修复旧版 2.1.1 与 Cask 3（滚动特效）的动画冲突，可与 Cask 3 共存。设置面板已完整汉化（本次补齐 zh-Hans.lproj 简体中文目录，修复部分设备显示英文的问题），可调节动画速度。偏好域 com.hoangdus.speedsterprefs，仅注入 SpringBoard，安装后请用包管理器重启桌面生效。
 Icon: https://nuozena.github.io/zena-repo/speedster-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.html?v=2.1.3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.json?v=2.1.3
 Filename: debs/com.cydia.love.speedster-rootless_2.1.3_iphoneos-arm64.deb
 Size: 41488
 MD5sum: df22b82a83cfc987d2a889f46a4315f2
@@ -88,8 +88,8 @@ Depends: firmware (>= 14.0)
 Description: A SwiftUI Prefs Framework
 Tag: compatible_min::ios14.0
 Icon: https://nuozena.github.io/zena-repo/comet-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.html?v=2.0.1
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.json?v=2.0.1
 Filename: debs/com.ginsu.comet_2.0.1_iphoneos-arm64.deb
 Size: 105204
 MD5sum: 61958679dc104903f517def3f97ff5e0
@@ -110,8 +110,8 @@ Conflicts: local.chargelimiter
 Replaces: local.chargelimiter
 Description: 充电限制器，可设置电量上限，充满自动停止充电，保护电池健康，自带中文界面。
 Icon: https://nuozena.github.io/zena-repo/chargelimiter-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.html?v=1.7
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.json?v=1.7
 Filename: debs/com.novenazha.chargelimiter_1.7_iphoneos-arm64.deb
 Size: 2015844
 MD5sum: 7333120ff1ebb741bcb06fd88bab1ad2
@@ -132,8 +132,8 @@ Replaces: com.opa334.choicy
 Description: 高级插件注入管理，可按 App 精细控制 tweak 加载，常用于屏蔽越狱检测。已改为独立包名与原源脱钩，设置面板已汉化。
  Advanced tweak configuration. Allows per-app tweak injection control, commonly used to bypass jailbreak detection. Repackaged under an independent package id; Chinese localization included.
 Icon: https://nuozena.github.io/zena-repo/choicy-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.html?v=1.5.4-2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.json?v=1.5.4-2
 Filename: debs/com.novenazha.choicy_1.5.4-2_iphoneos-arm64.deb
 Size: 162204
 MD5sum: bc3b459cf90a59756ad94ee8dd3655cf
@@ -155,8 +155,8 @@ Description: 现代化 iOS 终端，支持多标签、主题、中文/emoji、�
  A modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,
  copy/paste, pinch-to-zoom, scrollback, and local AI context helpers.
 Icon: https://nuozena.github.io/zena-repo/dfterm-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dfterm.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dfterm.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dfterm.html?v=2.0.0
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dfterm.json?v=2.0.0
 Filename: debs/com.novenazha.dfterm_2.0.0_iphoneos-arm64.deb
 Size: 181504
 MD5sum: a28e922d31014dd358242112bee1af39
@@ -177,8 +177,8 @@ Conflicts: com.cydia.love.keyboard-rootless
 Replaces: com.cydia.love.keyboard-rootless
 Description: 强制使用第三方输入法，想用啥键盘用啥键盘（第三方输入法都可以）
 Icon: https://nuozena.github.io/zena-repo/keyboard-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.keyboard.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.keyboard.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.keyboard.html?v=2.0
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.keyboard.json?v=2.0
 Filename: debs/com.novenazha.keyboard_2.0_iphoneos-arm64.deb
 Size: 4172
 MD5sum: 235f0408887bb8c706c7fd7470721dc6
@@ -199,8 +199,8 @@ Conflicts: com.wxhbts.qcjpyc
 Replaces: com.wxhbts.qcjpyc
 Description: 去除系统键盘输入延迟，让打字跟手无卡顿，全局生效（含 Safari）。
 Icon: https://nuozena.github.io/zena-repo/kodelay-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.kodelay.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.kodelay.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.kodelay.html?v=1.0
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.kodelay.json?v=1.0
 Filename: debs/com.novenazha.kodelay_1.0_iphoneos-arm64.deb
 Size: 3540
 MD5sum: 5f39b501d50dc0ec128c0eeb369e54da
@@ -221,8 +221,8 @@ Replaces: com.novenazha.homegesture15, com.novenazha.facedownlockpocket, com.cus
 Provides: com.spark.snowboard (= 1.5.36)
 Description: 三十五合一：原生X手势（由内置系统优化开关控制）、智能朝下锁屏、锁屏自动低电量、隐藏静音弹窗、双击锁屏、自定义音效、清理后台按钮、资源库背景透明、Actra手势与事件自动化、通知管理、全局透明、应用数据、锁屏通知不亮屏、锁屏光栅壁纸、电池美化、旋转随心、SmartLight快捷手电、PicoBanner多彩横幅、CCLess控制中心多模块(32合一)、DownloadBar13下载进度、隐藏序列号、系统动画加速、改个应用、改状态栏、系统优化、智能返回、控制美化、多彩通知、声音定义、控制中心百分比、注销免密、悬浮底栏、更懂WiFi、静音图标(默认全开)、图标随意摆、密码动画、滚动特效、目录定义、清理垃圾、主题工坊、网络速度。一个泽娜整合入口，开关即时生效；Actra 入口读取其原有偏好。
 Icon: https://nuozena.github.io/zena-repo/nzn-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html?v=5.2.0
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json?v=5.2.0
 Filename: debs/com.novenazha.nzn_5.2.0_iphoneos-arm64.deb
 Size: 14768052
 MD5sum: a4a27fc522fabc7f1ce8612175c4bd6b
@@ -239,8 +239,8 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
 Description: 该插件仅适配A9处理器ios15系统设备，其他设备慎装
 Icon: https://nuozena.github.io/zena-repo/netspeed-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.statusbarspeed.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.statusbarspeed.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.statusbarspeed.html?v=4.8
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.statusbarspeed.json?v=4.8
 Filename: debs/com.novenazha.statusbarspeed_4.8_iphoneos-arm64.deb
 Size: 14248
 MD5sum: 6d86fd90791713c3e6ef6a25f746fcd8
@@ -258,8 +258,8 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
 Description: 为旧设备提供X手势功能
 Icon: https://nuozena.github.io/zena-repo/xgesture-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xgesture.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xgesture.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xgesture.html?v=1.1
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xgesture.json?v=1.1
 Filename: debs/com.novenazha.xgesture_1.1_iphoneos-arm64.deb
 Size: 3236
 MD5sum: b22835db50d3f2f58a6dadc1a06f3258
@@ -277,8 +277,8 @@ Depends: firmware (>= 7.0)
 Description: Choicy 依赖库 - 现代化 AppList 替代组件（依赖包，请勿单独卸载）。
  A modern AppList alternative, dependency for Choicy.
 Icon: https://nuozena.github.io/zena-repo/altlist-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.altlist.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.altlist.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.altlist.html?v=1.0.11
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.altlist.json?v=1.0.11
 Filename: debs/com.opa334.altlist_1.0.11_iphoneos-arm64.deb
 Size: 27048
 MD5sum: d9ca30c97a894fae9cd061bb51ba7eeb
@@ -298,8 +298,8 @@ Provides: dev.theos.orion (= 1.0.2)
 Description: Runtime for tweaks built using Orion and Swift
 Tag: role::developer, compatible_min::ios14.0
 Icon: https://nuozena.github.io/zena-repo/orion-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.html?v=1.0.2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.json?v=1.0.2
 Filename: debs/dev.theos.orion14_1.0.2_iphoneos-arm64.deb
 Size: 93528
 MD5sum: 6f4eeae12c10fa301569ae83e5406264
@@ -320,8 +320,8 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
 Icon: https://ellekit.space/logos/logo.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.2
 Filename: debs/ellekit_1.2_iphoneos-arm64.deb
 Size: 331444
 MD5sum: 08cc1616ce6387b573c7c9fd21ed5cf9
@@ -337,8 +337,8 @@ Author: Nightwind
 Maintainer: Nightwind
 Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
 Description: Support for legacy arm64e ABI in iOS 15.0+
-Depiction: https://nuozena.github.io/zena-repo/depictions/oldabi.html
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json
+Depiction: https://nuozena.github.io/zena-repo/depictions/oldabi.html?v=2.0.1
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json?v=2.0.1
 Filename: debs/oldabi_2.0.1_iphoneos-arm64.deb
 Size: 3420
 MD5sum: 7e88b7f873f58b63391aaff1f123d16d
