@@ -97,6 +97,29 @@ SHA1: 7e1509f1545512b08a0f62478be258663d256fb5
 SHA256: fe85e15bf9cbc323f81bc1c302c1ba66c777c89aa57679cd548344dce95cf070
 Installed-Size: 687
 
+Package: com.novenazha.cconoff
+Name: CC On & Off完全关闭WiFi蓝牙
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Section: 系统插件
+Author: PoomSmart
+Maintainer: 诺泽娜
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0)
+Conflicts: com.cydia.love.cconandoff-rootless, com.jakeashacks.realcc
+Replaces: com.cydia.love.cconandoff-rootless, com.jakeashacks.realcc
+Description: 在控制中心完全关闭WiFi和蓝牙，不会再自动打开，非常好用！
+Tag: 1
+Icon: https://nuozena.github.io/zena-repo/nzn-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cconoff.html?v=1.1.0
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cconoff.json?v=1.1.0
+Filename: debs/com.novenazha.cconoff_1.1.0_iphoneos-arm64.deb
+Size: 5716
+MD5sum: a1b45e760674f924b9159da8e34e0efa
+SHA1: 7237ddc3cd7f45f8c0da624453609ec9b7c1f983
+SHA256: 653b802ff9beecb10f4fc15e816197815021f2d7065ba9948540de0066b4f223
+Installed-Size: 152
+Sponsor: 诺泽娜 <https://nuozena.github.io/zena-repo/>
+
 Package: com.novenazha.chargelimiter
 Name: ChargeLimiter 充电限制器
 Version: 1.7
