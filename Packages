@@ -337,12 +337,11 @@ Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.html?v=2.6.0
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.json?v=2.6.0
 Filename: debs/com.novenazha.lynxtwo.localizations_2.6.0_iphoneos-arm64.deb
-Size: 115236
-MD5sum: 9558fc640a076679a4f89a754f73de4a
-SHA1: 4cf673992d398264daa4053526b23495c873a535
-SHA256: 2c7d510b4f11ca7fdd3be048109d21f5dc4a94e8f97e651d9b0513456142837c
+Size: 115200
+MD5sum: 08d995b5aab9d7730c80d626328b4de5
+SHA1: d5ab3d205d94ff0c182c07ab9102c12af7b70cf2
+SHA256: 165fd950861a67170cf44c87918888c38e0cddff8956601fdc1ca61057aeb45d
 Installed-Size: 984
-Sileodepiction: https://mtac.app/repo/depiction/native/com.mtac.lynxtwo.localizations.json
 
 Package: com.novenazha.modulous
 Name: Modulous Framework-Rootless
