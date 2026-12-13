@@ -1,0 +1,45 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Localization support for Lynx 2"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.5**\n- 开发者：MTAC"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 2.5\n\n- Lynx 2 官方完整汉化包，覆盖全部设置页面的简体中文翻译（含副标题、字体、颜色等细节）\n- 适配新系统：提供 zh-Hans.lproj，iPhone X 及以上设备（iOS 15+）也能正常显示中文\n- 依赖泽娜源的「系统优化」主包，装好后设置页即显示完整中文\n- 已顶替官方原包名 com.mtac.lynxtwo.localizations，无需卸载官方包即可安装"
+    }
+   ]
+  }
+ ]
+}

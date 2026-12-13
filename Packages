@@ -321,6 +321,29 @@ SHA1: ef9004b24adca829ea687d5f8e8f2a466d061c9d
 SHA256: adfe956c66b8ce2c3a0c958a5f94f34b6367f9be301462e01df5780909d35eb0
 Installed-Size: 200
 
+Package: com.novenazha.lynxtwo.localizations
+Name: Lynx 2 Localizations
+Version: 2.5
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: MTAC
+Maintainer: MTAC
+Depends: byg.iosios.net.lynxtwo
+Conflicts: com.mtac.lynxtwo.localizations
+Replaces: com.mtac.lynxtwo.localizations
+Provides: com.mtac.lynxtwo.localizations
+Description: Localization support for Lynx 2
+Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.html?v=2.5
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.json?v=2.5
+Filename: debs/com.novenazha.lynxtwo.localizations_2.5_iphoneos-arm64.deb
+Size: 115136
+MD5sum: 497b47e772a13d41a509f7df2a9546a9
+SHA1: 960abaff952f28e072685e36e7f84038f222b0d9
+SHA256: 31d83f347fd5a0e9dba96c65112abb8526abbd45d8e7d8f728b1ca05707cd7d1
+Installed-Size: 984
+Sileodepiction: https://mtac.app/repo/depiction/native/com.mtac.lynxtwo.localizations.json
+
 Package: com.novenazha.modulous
 Name: Modulous Framework-Rootless
 Version: 1.0.8
