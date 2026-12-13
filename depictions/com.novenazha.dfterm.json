@@ -9,6 +9,12 @@
    "tabname": "角色详情",
    "views": [
     {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
      "class": "DepictionMarkdownView",
      "markdown": "现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。已改为独立包名，与原源脱离关联\nA modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,\ncopy/paste, pinch-to-zoom, scrollback, and local AI context helpers."
     },

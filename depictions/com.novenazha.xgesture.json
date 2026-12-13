@@ -9,6 +9,12 @@
    "tabname": "角色详情",
    "views": [
     {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
      "class": "DepictionMarkdownView",
      "markdown": "为旧设备提供X手势功能"
     },

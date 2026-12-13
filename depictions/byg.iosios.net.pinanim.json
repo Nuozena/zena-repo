@@ -9,6 +9,12 @@
    "tabname": "角色详情",
    "views": [
     {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
      "class": "DepictionMarkdownView",
      "markdown": "输密码界面的密码弹跳动画，丝滑酷炫。本包为汉化重写版：设置面板已改为中文（样式、解锁动画、删除动画、放大倍数、速度等），偏好域 net.sourceloc.pinanim.prefs，默认开启。安装后在「设置」中可调；多巴胺下需注销（sbreload）生效。依赖 Orion 运行时与 Comet 框架，请先安装这两个依赖。"
     },
