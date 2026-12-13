@@ -479,16 +479,16 @@ Architecture: iphoneos-arm64
 Section: Tweaks
 Author: 诺泽娜
 Maintainer: 诺泽娜
-Description: 这个越狱源本来是泽娜自己用的，但是有很多小伙伴想要越狱的插件，所以就公开了；有时间的话就会搬运一些插件，或者是自己写一些；泽娜也只是个普通人，平日里还要上班呢，所以可能没时间上架新的插件；请大家不要责怪泽娜～︎♥︎
+Description: 这个越狱源本来是泽娜自己用的，但是有很多小伙伴想要越狱设备的插件，所以就公开了；有时间的话就会搬运一些插件，或者是自己写一些；泽娜也只是个普通人，平日里还要上班呢，所以可能没时间上架新的插件；请大家不要责怪泽娜～︎♥︎
 Tag: cydia::commercial, role::cydia
 Icon: https://nuozena.github.io/zena-repo/CydiaIcon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.html?v=1.0.1ad92aa0
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.json?v=1.0.3f2d8b6a
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.html?v=1.0.5a8cfb04
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.json?v=1.0.a4c4cd5a
 Filename: debs/com.novenazha.zena_1.0_iphoneos-arm64.deb
-Size: 992
-MD5sum: 58e59dcc44e7c4b50517a2e894f3d0aa
-SHA1: 4142966e8accc9d44b1c65edc9457ccab4949ec2
-SHA256: 475f7321056a9e090c5ac7d89be48ad2dcd6994e74eb8b3160386e8cc76d6329
+Size: 996
+MD5sum: cffa84b937653a9d84289d1e20681c50
+SHA1: d7f44dc161bcd09d585f611e5b86242e87cfbc14
+SHA256: da6cae8f074bbc3fb7d376e6fcb17f30c91802ceb99f2951278bb2bec755b67d
 
 Package: com.opa334.libsandy
 Name: libSandy
@@ -562,16 +562,16 @@ Architecture: iphoneos-arm64
 Section: Tweaks
 Author: 诺泽娜
 Maintainer: 诺泽娜
-Description: 这个越狱源本来是泽娜自己用的，但是有很多小伙伴想要越狱的插件，所以就公开了；有时间的话就会搬运一些插件，或者是自己写一些；泽娜也只是个普通人，平日里还要上班呢，所以可能没时间上架新的插件；请大家不要责怪泽娜～︎♥︎
+Description: 这个越狱源本来是泽娜自己用的，但是有很多小伙伴想要越狱设备的插件，所以就公开了；有时间的话就会搬运一些插件，或者是自己写一些；泽娜也只是个普通人，平日里还要上班呢，所以可能没时间上架新的插件；请大家不要责怪泽娜～︎♥︎
 Tag: cydia::commercial
 Icon: https://nuozena.github.io/zena-repo/CydiaIcon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.html?v=1.0.1ad92aa0
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.json?v=1.0.3f2d8b6a
+Depiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.html?v=1.0.5a8cfb04
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.json?v=1.0.a4c4cd5a
 Filename: debs/gsc.novenazha.zena_1.0_iphoneos-arm64.deb.unavailable
-Size: 980
-MD5sum: 9aad77a6a1474a6ee7b6c25bdea3125a
-SHA1: 2bd23d1b16e20efae17147782a47d65e49332f8f
-SHA256: 89ccfc1e8cb78ade5098deb3f63f19bbada978f5812e495d5533aabe61c60997
+Size: 988
+MD5sum: 35c241ec83535ae3792dce7c8197c1a7
+SHA1: 0291e0c371a1d31925e019a879677ea15e722527
+SHA256: 3fd2d393ec43df0a6a8dbfabe80de830ae1738e4d76150d8a8ae5a9367249177
 
 Package: oldabi
 Name: Legacy arm64e Support
