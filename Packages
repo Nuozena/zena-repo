@@ -97,6 +97,29 @@ SHA1: 7e1509f1545512b08a0f62478be258663d256fb5
 SHA256: fe85e15bf9cbc323f81bc1c302c1ba66c777c89aa57679cd548344dce95cf070
 Installed-Size: 687
 
+Package: com.novenazha.altlist
+Name: AltList
+Version: 1.0.11
+Architecture: iphoneos-arm64
+Section: System
+Author: opa334
+Maintainer: 诺泽娜
+Depends: firmware (>= 7.0)
+Conflicts: com.opa334.altlist
+Replaces: com.opa334.altlist
+Provides: com.opa334.altlist
+Description: Choicy 依赖库 - 现代化 AppList 替代组件（依赖包，请勿单独卸载）。
+ A modern AppList alternative, dependency for Choicy.
+Icon: https://nuozena.github.io/zena-repo/altlist-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.altlist.html?v=1.0.11
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.altlist.json?v=1.0.11
+Filename: debs/com.novenazha.altlist_1.0.11_iphoneos-arm64.deb
+Size: 27084
+MD5sum: f72c84e849122c287ab8ec5577beac3f
+SHA1: a5bf33fe73bc151eba5044de2db180fd4226ad2c
+SHA256: fca2c18a7db275ea8c67712d0d4faa91ef63cb24a904fe10aa73f3460097092a
+Installed-Size: 340
+
 Package: com.novenazha.cconoff
 Name: CC On & Off完全关闭WiFi蓝牙
 Version: 1.1.0
@@ -149,7 +172,7 @@ Architecture: iphoneos-arm64
 Section: Tweaks
 Author: opa334
 Maintainer: 诺泽娜
-Depends: firmware (>= 10.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Depends: firmware (>= 10.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.novenazha.altlist (>= 1.0.4)
 Conflicts: com.opa334.choicy
 Replaces: com.opa334.choicy
 Description: 高级插件注入管理，可按 App 精细控制 tweak 加载，常用于屏蔽越狱检测。已改为独立包名与原源脱钩，设置面板已汉化。
@@ -158,10 +181,10 @@ Icon: https://nuozena.github.io/zena-repo/choicy-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.html?v=1.5.4-2
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.json?v=1.5.4-2
 Filename: debs/com.novenazha.choicy_1.5.4-2_iphoneos-arm64.deb
-Size: 162204
-MD5sum: bc3b459cf90a59756ad94ee8dd3655cf
-SHA1: ecd7ee1bfb8a1ae8856ada44c9fe91e39219501d
-SHA256: 38a3501c8739e67cf42132f03ba184c47e356d7148f3f7bda4e75447b27e2437
+Size: 162208
+MD5sum: d0621a6a6e7d7561eec71a757c9c901a
+SHA1: 218c6c7dd994446c434dcc7baad4a0bd925bdc36
+SHA256: 71e8aca63054ab431aa54944b36140c7b98e8ab426b3fca1de35729456df8004
 Installed-Size: 1102
 
 Package: com.novenazha.dfterm
@@ -370,7 +393,7 @@ Architecture: iphoneos-arm64
 Section: 系统插件
 Author: jjolano
 Maintainer: 诺泽娜
-Depends: firmware (>= 8.0), com.opa334.altlist, com.opa334.libsandy, com.novenazha.hookkit, com.novenazha.hksubstrate, com.novenazha.rootbridge
+Depends: firmware (>= 8.0), com.novenazha.altlist, com.opa334.libsandy, com.novenazha.hookkit, com.novenazha.hksubstrate, com.novenazha.rootbridge
 Pre-Depends: dpkg
 Conflicts: com.cydia.love.shadow-rootless, me.jjolano.shadow.beta
 Replaces: com.cydia.love.shadow-rootless, me.jjolano.shadow.beta
@@ -382,9 +405,9 @@ Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.shadow.h
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.shadow.json?v=3.7.6
 Filename: debs/com.novenazha.shadow_3.7.6_iphoneos-arm64.deb
 Size: 164180
-MD5sum: 4e3a3e23854f820871be219a3094e2e0
-SHA1: e2d32bdcbaf306bb4ace0f14b55f5f8c66cfce87
-SHA256: cab304fcf49a6c8a2fd42276d1bd8ed407c2ae358b5dc0bb2a6e63cd3987b30e
+MD5sum: b3449e1a1362d6c6d72f2b6a211d9474
+SHA1: 3a29607a443b43d44c0c53312ccbb1feb9113514
+SHA256: 252da1080e7188793e7e23bfabfcf73c2bd53d63a29a91689b3e87b91c750779
 Installed-Size: 1076
 Recommends: preferenceloader, com.novenazha.hkfishhook
 Suggests: com.ps.injectionfoundation
@@ -426,26 +449,6 @@ Size: 3236
 MD5sum: b22835db50d3f2f58a6dadc1a06f3258
 SHA1: e45f3bc51644a4e96351ebeb791bb805bfa29c30
 SHA256: 0cdb0de43d7e1c06eb75696e69ce2dca68a4722f6355e423c26c4e979143a737
-
-Package: com.opa334.altlist
-Name: AltList
-Version: 1.0.11
-Architecture: iphoneos-arm64
-Section: System
-Author: opa334
-Maintainer: 诺泽娜
-Depends: firmware (>= 7.0)
-Description: Choicy 依赖库 - 现代化 AppList 替代组件（依赖包，请勿单独卸载）。
- A modern AppList alternative, dependency for Choicy.
-Icon: https://nuozena.github.io/zena-repo/altlist-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.altlist.html?v=1.0.11
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.altlist.json?v=1.0.11
-Filename: debs/com.opa334.altlist_1.0.11_iphoneos-arm64.deb
-Size: 27048
-MD5sum: d9ca30c97a894fae9cd061bb51ba7eeb
-SHA1: 803678e675b4c938197a422923b85d9d11d555d3
-SHA256: 8979e674cbd127d77d70005d40452232b233dbe1c382dc149d0fc882322d0c46
-Installed-Size: 340
 
 Package: com.opa334.libsandy
 Name: libSandy
