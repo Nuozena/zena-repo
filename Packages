@@ -322,7 +322,7 @@ SHA256: adfe956c66b8ce2c3a0c958a5f94f34b6367f9be301462e01df5780909d35eb0
 Installed-Size: 200
 
 Package: com.novenazha.lynxtwo.localizations
-Name: Lynx 2 完整汉化
+Name: 系统优化完整汉化
 Version: 2.6.0
 Architecture: iphoneos-arm64
 Section: Tweaks
@@ -338,9 +338,9 @@ Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.json?v=2.6.0
 Filename: debs/com.novenazha.lynxtwo.localizations_2.6.0_iphoneos-arm64.deb
 Size: 115200
-MD5sum: 08d995b5aab9d7730c80d626328b4de5
-SHA1: d5ab3d205d94ff0c182c07ab9102c12af7b70cf2
-SHA256: 165fd950861a67170cf44c87918888c38e0cddff8956601fdc1ca61057aeb45d
+MD5sum: 734a9f094744b6902f881da856e5f934
+SHA1: 83e5f0a76743c5bc9f1980c54e943a5dee8a56bc
+SHA256: f462eaab52d55df7ec0df348f4033cf5ba5319513804e23dd9076f41424681fb
 Installed-Size: 984
 
 Package: com.novenazha.modulous
