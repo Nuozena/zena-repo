@@ -58,22 +58,22 @@ Installed-Size: 120
 
 Package: com.cydia.love.speedster-rootless
 Name: 全局加速
-Version: 2.1.2
+Version: 2.1.3
 Architecture: iphoneos-arm64
 Section: Tweaks
 Author: Hoangdus
 Maintainer: 诺泽娜
 Depends: firmware (>= 13.0)
-Description: 加速系统动画效果，为旧设备提速。本版为修复版：已修复旧版 2.1.1 与 Cask 3（滚动特效）的动画冲突，可与 Cask 3 共存。设置面板已汉化，可调节动画速度。偏好域 com.hoangdus.speedsterprefs，仅注入 SpringBoard，安装后请用包管理器重启桌面生效。
+Description: 加速系统动画效果，为旧设备提速。本版为修复版：已修复旧版 2.1.1 与 Cask 3（滚动特效）的动画冲突，可与 Cask 3 共存。设置面板已完整汉化（本次补齐 zh-Hans.lproj 简体中文目录，修复部分设备显示英文的问题），可调节动画速度。偏好域 com.hoangdus.speedsterprefs，仅注入 SpringBoard，安装后请用包管理器重启桌面生效。
 Icon: https://nuozena.github.io/zena-repo/speedster-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.html
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.json
-Filename: debs/com.cydia.love.speedster-rootless_2.1.2_iphoneos-arm64.deb
-Size: 41368
-MD5sum: cda41ac432c16251540b6beab463bee1
-SHA1: 7dfaecb92ae8b58f3b603384d4c630117a7d40b1
-SHA256: fa746075817ee1ed160e55aee19fc77e1015e464ab587798a8b20ef3fac49b8e
-Installed-Size: 380
+Filename: debs/com.cydia.love.speedster-rootless_2.1.3_iphoneos-arm64.deb
+Size: 41488
+MD5sum: df22b82a83cfc987d2a889f46a4315f2
+SHA1: a362d7d31912766b4004de27ac326c6acd6020b4
+SHA256: da0e23f9e118ddbac59dcdda19b3f52f04647ed75fbdb8e5026e1d9d4421c8ef
+Installed-Size: 381
 
 Package: com.ginsu.comet
 Name: Comet
