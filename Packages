@@ -3,7 +3,7 @@ Name: 系统优化
 Version: 2.6.0
 Architecture: iphoneos-arm64
 Section: Tweaks
-Author: MTAC
+Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common
 Conflicts: com.novenazha.xgesture
@@ -13,10 +13,10 @@ Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.html?v=2.6.0
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.json?v=2.6.0
 Filename: debs/byg.iosios.net.lynxtwo_2.6.0_iphoneos-arm64.deb
-Size: 699648
-MD5sum: fe5bc1fa2dd8c09e4190e25423dbccea
-SHA1: b94f41e436a377a6fa635061a13630fa0e2e9525
-SHA256: 1927c16245819c2a0f9cce062da2de869d0e81151dff212f3707bf0a6866c422
+Size: 699972
+MD5sum: 0171cd4ccc3f153596bf26689b6d9342
+SHA1: 7a2fadb7a43d43eb5603ef840dc2d7fa6e1449f2
+SHA256: e1c97e124d28bb83a28ac5718d75f324cbe2e2740bfaa6d69bcd0d531cf71733
 Installed-Size: 3018
 Sponsor: 诺泽娜
 
