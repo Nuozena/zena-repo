@@ -6,7 +6,7 @@
  "tabs": [
   {
    "class": "DepictionStackView",
-   "tabname": "详情",
+   "tabname": "角色详情",
    "views": [
     {
      "class": "DepictionMarkdownView",
@@ -27,7 +27,7 @@
   },
   {
    "class": "DepictionStackView",
-   "tabname": "更新记录",
+   "tabname": "抽取记录",
    "views": [
     {
      "class": "DepictionMarkdownView",
