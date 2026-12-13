@@ -252,6 +252,33 @@ MD5sum: a4a27fc522fabc7f1ce8612175c4bd6b
 SHA1: f54d727d3601cce6e2b2ddbf3c0f6dc7ba0046fb
 SHA256: dc99a0a133fc17870d706a3e49dd1ddee8121d6d03e7c406ec38ac68af18aa21
 
+Package: com.novenazha.shadow
+Name: Shadow屏蔽越狱
+Version: 3.7.6
+Architecture: iphoneos-arm64
+Section: 系统插件
+Author: jjolano
+Maintainer: 诺泽娜
+Depends: firmware (>= 8.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit, me.jjolano.hkmodule.substrate, me.jjolano.fmwk.rootbridge
+Pre-Depends: dpkg
+Conflicts: com.cydia.love.shadow-rootless, me.jjolano.shadow.beta
+Replaces: com.cydia.love.shadow-rootless, me.jjolano.shadow.beta
+Provides: me.jjolano.shadow.beta
+Description: 一款屏蔽越狱插件，屏蔽软件越狱检测。有没有效自行测试，应该是没啥用的！应群友要求，所以上架！
+Tag: 1
+Icon: https://nuozena.github.io/zena-repo/shadow-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.shadow.html?v=3.7.6
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.shadow.json?v=3.7.6
+Filename: debs/com.novenazha.shadow_3.7.6_iphoneos-arm64.deb
+Size: 164188
+MD5sum: 142ed81903cc9356681f02a29d9c4077
+SHA1: e612d15fb0e0fb82e655dab2cb4a6c02cf98158b
+SHA256: 1ff371b319e86684fe032b784bb45880a4c5b757948792d7902d1b682163e696
+Installed-Size: 1076
+Recommends: preferenceloader, me.jjolano.hkmodule.fishhook
+Suggests: com.ps.injectionfoundation
+Sponsor: 诺泽娜 <https://nuozena.github.io/zena-repo/>
+
 Package: com.novenazha.statusbarspeed
 Name: 状态栏网速显示
 Version: 4.8
