@@ -1,0 +1,39 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "An iOS developer framework for unified hooking methods."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.15**\n- 开发者：jjolano"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.0\n\n- HookKit Framework 1.0.15，作者 jjolano\n- 统一 hook 方法的 iOS 开发框架（Shadow 依赖）\n- 搬运改名自原包，已声明冲突顶替原包，功能文件与原包一致"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Securely extend the sandbox of system processes and user applications"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.1.6-4**\n- 开发者：opa334 <opa334@protonmail.com>"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.1.6-4\n\n- libSandy，作者 opa334，安全扩展系统进程与应用沙盒\n- 保持原包名 com.opa334.libsandy 搬运，供本源及你的其他依赖包共同调用\n- 功能文件与原包一致，未做改动"
+    }
+   ]
+  }
+ ]
+}

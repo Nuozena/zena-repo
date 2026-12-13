@@ -187,6 +187,73 @@ SHA1: d4f434a6bd035e2ff5ff72a894b037fca2bd74b8
 SHA256: 272becd54e5e01d2f6ac46eb07f11095b90a3162467e31f600160b4a3018551f
 Installed-Size: 596
 
+Package: com.novenazha.hkfishhook
+Name: HookKit Module (fishhook)-Rootless
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Section: 系统插件
+Author: jjolano
+Maintainer: 诺泽娜
+Pre-Depends: com.novenazha.hookkit
+Conflicts: me.jjolano.hkmodule.fishhook
+Replaces: me.jjolano.hkmodule.fishhook
+Provides: me.jjolano.hkmodule.fishhook
+Description: This module provides fishhook library support for HookKit Framework.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hkfishhook.html?v=1.0.8
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hkfishhook.json?v=1.0.8
+Filename: debs/com.novenazha.hkfishhook_1.0.8_iphoneos-arm64.deb
+Size: 6588
+MD5sum: d893f7acbcaa8fdbb3b09b4d6203d3f8
+SHA1: e9b780bcde86fe524b9bac45b468c57d573522dc
+SHA256: 50fbf04fe5645705780a048a4d10f808cbb6589b53536de8c7e8bdd5e2663be6
+Installed-Size: 172
+
+Package: com.novenazha.hksubstrate
+Name: HookKit Module (Cydia Substrate)-Rootless
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Section: 系统插件
+Author: jjolano
+Maintainer: 诺泽娜
+Depends: mobilesubstrate
+Pre-Depends: com.novenazha.hookkit
+Conflicts: me.jjolano.hkmodule.substrate
+Replaces: me.jjolano.hkmodule.substrate
+Provides: me.jjolano.hkmodule.substrate
+Description: This module provides the Cydia Substrate API for HookKit Framework.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hksubstrate.html?v=1.0.8
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hksubstrate.json?v=1.0.8
+Filename: debs/com.novenazha.hksubstrate_1.0.8_iphoneos-arm64.deb
+Size: 4048
+MD5sum: 0b17e04276190037e84be1c713f69332
+SHA1: 1408442417298068b63a03ab83204475f201693a
+SHA256: 2e602cfcfed34e1011d843e9d052675876e648a129fc2e9555ebec84598c333c
+Installed-Size: 168
+
+Package: com.novenazha.hookkit
+Name: HookKit Framework-Rootless
+Version: 1.0.15
+Architecture: iphoneos-arm64
+Section: 系统插件
+Author: jjolano
+Maintainer: 诺泽娜
+Depends: firmware (>= 8.0), com.novenazha.modulous, com.novenazha.rootbridge
+Conflicts: me.jjolano.fmwk.hookkit
+Replaces: me.jjolano.fmwk.hookkit
+Provides: me.jjolano.fmwk.hookkit
+Description: An iOS developer framework for unified hooking methods.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hookkit.html?v=1.0.15
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hookkit.json?v=1.0.15
+Filename: debs/com.novenazha.hookkit_1.0.15_iphoneos-arm64.deb
+Size: 12992
+MD5sum: 9bfc6d0f92d4a3a97365ef48bfca846d
+SHA1: 2b6a4818e557da41f4fa65bba56951906a303d2f
+SHA256: f13bfc11add7accb8bbcb036fd66a60253bedb23320e7362680d1ed8a4c4d7ff
+Installed-Size: 172
+
 Package: com.novenazha.keyboard
 Name: 强制使用第三方键盘
 Version: 2.0
@@ -231,6 +298,28 @@ SHA1: ef9004b24adca829ea687d5f8e8f2a466d061c9d
 SHA256: adfe956c66b8ce2c3a0c958a5f94f34b6367f9be301462e01df5780909d35eb0
 Installed-Size: 200
 
+Package: com.novenazha.modulous
+Name: Modulous Framework-Rootless
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Section: 系统插件
+Author: jjolano
+Maintainer: 诺泽娜
+Depends: firmware (>= 8.0)
+Conflicts: me.jjolano.fmwk.modulous
+Replaces: me.jjolano.fmwk.modulous
+Provides: me.jjolano.fmwk.modulous
+Description: An iOS developer framework for modular software.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.modulous.html?v=1.0.8
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.modulous.json?v=1.0.8
+Filename: debs/com.novenazha.modulous_1.0.8_iphoneos-arm64.deb
+Size: 6120
+MD5sum: 52c460ea7f0eba954123ac2d06b72921
+SHA1: 34c81ac1db02050128651e48792eedb2cd851824
+SHA256: 95187949d0081fc2dca4d60dca33ce7eb7561459a197c79834231670fdcc94ec
+Installed-Size: 168
+
 Package: com.novenazha.nzn
 Name: 泽娜整合
 Version: 5.2.0
@@ -252,6 +341,28 @@ MD5sum: a4a27fc522fabc7f1ce8612175c4bd6b
 SHA1: f54d727d3601cce6e2b2ddbf3c0f6dc7ba0046fb
 SHA256: dc99a0a133fc17870d706a3e49dd1ddee8121d6d03e7c406ec38ac68af18aa21
 
+Package: com.novenazha.rootbridge
+Name: RootBridge Framework-Rootless
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Section: 系统插件
+Author: jjolano
+Maintainer: 诺泽娜
+Depends: firmware (>= 8.0)
+Conflicts: me.jjolano.fmwk.rootbridge
+Replaces: me.jjolano.fmwk.rootbridge
+Provides: me.jjolano.fmwk.rootbridge
+Description: An iOS developer framework for rootless tweak development.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.rootbridge.html?v=1.0.1
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.rootbridge.json?v=1.0.1
+Filename: debs/com.novenazha.rootbridge_1.0.1_iphoneos-arm64.deb
+Size: 4016
+MD5sum: 1bfdb5f5827d3e56059a5f1a293d5236
+SHA1: 20913595b03999ae067d0be9383dbbb9885acb20
+SHA256: 11d9d123739b61dc87a0b89876a0ad28b6f0d364ce8638c2b4a0e7d8df904d87
+Installed-Size: 168
+
 Package: com.novenazha.shadow
 Name: Shadow屏蔽越狱
 Version: 3.7.6
@@ -259,7 +370,7 @@ Architecture: iphoneos-arm64
 Section: 系统插件
 Author: jjolano
 Maintainer: 诺泽娜
-Depends: firmware (>= 8.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit, me.jjolano.hkmodule.substrate, me.jjolano.fmwk.rootbridge
+Depends: firmware (>= 8.0), com.opa334.altlist, com.opa334.libsandy, com.novenazha.hookkit, com.novenazha.hksubstrate, com.novenazha.rootbridge
 Pre-Depends: dpkg
 Conflicts: com.cydia.love.shadow-rootless, me.jjolano.shadow.beta
 Replaces: com.cydia.love.shadow-rootless, me.jjolano.shadow.beta
@@ -270,12 +381,12 @@ Icon: https://nuozena.github.io/zena-repo/shadow-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.shadow.html?v=3.7.6
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.shadow.json?v=3.7.6
 Filename: debs/com.novenazha.shadow_3.7.6_iphoneos-arm64.deb
-Size: 164188
-MD5sum: 142ed81903cc9356681f02a29d9c4077
-SHA1: e612d15fb0e0fb82e655dab2cb4a6c02cf98158b
-SHA256: 1ff371b319e86684fe032b784bb45880a4c5b757948792d7902d1b682163e696
+Size: 164180
+MD5sum: 4e3a3e23854f820871be219a3094e2e0
+SHA1: e2d32bdcbaf306bb4ace0f14b55f5f8c66cfce87
+SHA256: cab304fcf49a6c8a2fd42276d1bd8ed407c2ae358b5dc0bb2a6e63cd3987b30e
 Installed-Size: 1076
-Recommends: preferenceloader, me.jjolano.hkmodule.fishhook
+Recommends: preferenceloader, com.novenazha.hkfishhook
 Suggests: com.ps.injectionfoundation
 Sponsor: 诺泽娜 <https://nuozena.github.io/zena-repo/>
 
@@ -335,6 +446,29 @@ MD5sum: d9ca30c97a894fae9cd061bb51ba7eeb
 SHA1: 803678e675b4c938197a422923b85d9d11d555d3
 SHA256: 8979e674cbd127d77d70005d40452232b233dbe1c382dc149d0fc882322d0c46
 Installed-Size: 340
+
+Package: com.opa334.libsandy
+Name: libSandy
+Version: 1.1.6-4
+Architecture: iphoneos-arm64
+Section: 系统插件
+Author: opa334 <opa334@protonmail.com>
+Maintainer: 诺泽娜
+Depends: firmware (>= 8.0), mobilesubstrate (>= 0.9.5000)
+Conflicts: ws.hbang.stopcrashingpls (<= 1.0.2)
+Description: Securely extend the sandbox of system processes and user applications
+Tag: purpose::extension, role::developer
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.libsandy.html?v=1.1.6-4
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.libsandy.json?v=1.1.6-4
+Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm64.deb
+Size: 18444
+MD5sum: dd96fc3e02156973fbb4f1e4c57500e7
+SHA1: aabc415f9abb25f8056c6d594d9c6bae06abd77f
+SHA256: f418c4a25ac9903f20b99cdfa6f6215f909531e77d98a36c84eb4e9c42613dad
+Installed-Size: 416
+Dev: opa334
+Sponsor: 诺泽娜 <https://nuozena.github.io/zena-repo/>
 
 Package: dev.theos.orion14
 Name: Orion Runtime (iOS 14 – 17)
