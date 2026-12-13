@@ -481,14 +481,14 @@ Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: firmware (>= 999.0)
 Description: 这个源本来是自己用的，但是有很多人想要越狱的插件，所以就公开给所有人用了；有时间的话就会搬运一些插件，或者是自己写一些；泽娜也只是个普通人，平日里还要上班呢，所以可能没时间上架新的插件；请大家不要责怪泽娜。
-Icon: https://nuozena.github.io/zena-repo/zena-icon.png
+Icon: https://nuozena.github.io/zena-repo/CydiaIcon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.html?v=1.0.4292c43f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.json?v=1.0.4a56ed64
 Filename: debs/com.novenazha.zena_1.0_iphoneos-arm64.deb
-Size: 968
-MD5sum: 83225eb2bb1aaf87565e3a6983bc0823
-SHA1: f70692d3790bc0c3334d191cb2416ba6dfbfebaf
-SHA256: 66c32e1fcd6340caf9966c255383565ed8f55d89d570e52c80cf81a0434b5cd7
+Size: 972
+MD5sum: 0a4e29da39bfdce4d44ff0f2df91a586
+SHA1: d7f5df28839bfde071489d27eb1e13e4f27d32d4
+SHA256: ebfa7b2078d1bdef3719c1bd0c899a9e82c29aa6ca3557ab4bd9e3a90184fd41
 
 Package: com.opa334.libsandy
 Name: libSandy
