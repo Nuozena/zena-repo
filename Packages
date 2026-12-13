@@ -483,7 +483,7 @@ Description: 这个越狱源本来是泽娜自己用的，但是有很多小伙�
 Tag: cydia::commercial, role::cydia
 Icon: https://nuozena.github.io/zena-repo/CydiaIcon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.html?v=1.0.1ad92aa0
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.json?v=1.0.3f2d8b6a
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.json?v=1.0.d657c5cd
 Filename: debs/com.novenazha.zena_1.0_iphoneos-arm64.deb
 Size: 992
 MD5sum: 58e59dcc44e7c4b50517a2e894f3d0aa
@@ -566,7 +566,7 @@ Description: 这个越狱源本来是泽娜自己用的，但是有很多小伙�
 Tag: cydia::commercial
 Icon: https://nuozena.github.io/zena-repo/CydiaIcon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.html?v=1.0.1ad92aa0
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.json?v=1.0.3f2d8b6a
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.json?v=1.0.d657c5cd
 Filename: debs/gsc.novenazha.zena_1.0_iphoneos-arm64.deb.unavailable
 Size: 980
 MD5sum: 9aad77a6a1474a6ee7b6c25bdea3125a
