@@ -1974,7 +1974,7 @@ Package: com.novenazha.dfterm
 Name: DFTerminal
 Version: 2.0.0
 Architecture: iphoneos-arm64
-Section: Terminal Support
+Section: 终端工具
 Author: DaFei
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), libvterm-bin (>= 0.1)
@@ -1987,10 +1987,10 @@ Icon: https://nuozena.github.io/zena-repo/dfterm-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dfterm.html?v=2.0.0.c0218235
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dfterm.json?v=2.0.0.c34be94d
 Filename: debs/com.novenazha.dfterm_2.0.0_iphoneos-arm64.deb
-Size: 181504
-MD5sum: a28e922d31014dd358242112bee1af39
-SHA1: d4f434a6bd035e2ff5ff72a894b037fca2bd74b8
-SHA256: 272becd54e5e01d2f6ac46eb07f11095b90a3162467e31f600160b4a3018551f
+Size: 181408
+MD5sum: 7ad7f06f9f6ce86852a38cc527bb595f
+SHA1: d6faed77bb6cce318843b487a4c6e9840f04a583
+SHA256: 47a1203a084f03a7af915f70a41b0c2114fc65e0ce1d3d5d6e4daff9a2b26d75
 Installed-Size: 596
 
 Package: com.novenazha.fkj233.watchfix
@@ -14762,7 +14762,7 @@ Package: com.novenazha.newterm3
 Name: NewTerm 3 Beta
 Version: 3.0~beta1
 Architecture: iphoneos-arm64
-Section: Terminal Support
+Section: 终端工具
 Author: HASHBANG Productions
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
@@ -14775,10 +14775,10 @@ Icon: https://nuozena.github.io/zena-repo/newterm3-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.newterm3.html?v=3.0~beta1.90d9d674
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.newterm3.json?v=3.0~beta1.784faab4
 Filename: debs/com.novenazha.newterm3_3.0~beta1_iphoneos-arm64.deb
-Size: 3835408
-MD5sum: 74be27b512ecd2c518e13bad7b73ad90
-SHA1: 16a9144ded6ca396bbbf313d6ef1e9ec996f3ba2
-SHA256: 2485fafea8e3925da0459d557a0fc14e137b55f473da4cba12896f570183956e
+Size: 3837644
+MD5sum: 8587fc83e2372140829847e915bf2cff
+SHA1: 1599694787ee6c8b1c69191babe2b9af7963ec5d
+SHA256: 852ad288244888b762d4fe4343fcf07948a1fea119da0b65d1c32b2057d1b3f8
 Installed-Size: 14899
 
 Package: com.novenazha.niceios.nicebarx
