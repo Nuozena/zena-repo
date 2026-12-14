@@ -1,0 +1,45 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Telegram 增强插件 * 最后在 .9.3 进行测试 * 去除广告 * 虚拟定位 * 隐藏一些输入状态 * 允许保存频道限制下载的文件 * 设置界面-长按倒数第三个选项“客服”或者三指长按打开插件 * 支持 Telegram、Turrit 等第三方客户端，具体自测"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.7.8**\n- 开发者：choco"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.7.8\n\n- 搬运自公开源，已改为本源版本并声明与原包冲突/替换/提供\n- 功能与外部插件一致，无额外改动"
+    }
+   ]
+  }
+ ]
+}

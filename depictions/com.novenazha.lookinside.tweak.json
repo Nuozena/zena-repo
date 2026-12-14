@@ -1,0 +1,45 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "将 LookInside 服务注入你选定的 App，这样你就能在 Mac 端的 LookInside 里通过 USB 调试查看这些应用。在设置里勾选目标 App，打开这些 App，即可在 Mac 的 LookInside 中检视视图与图层。无需修改 App，也不用重签名。Load LookInside Server into the apps you choose, so LookInside on your Mac can inspect them over USB. Pick apps in Settings, open them, and inspect their views and layers with LookInside on your Mac. The apps need no changes and no re-signing."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**0.1.2**\n- 开发者：LookInside <https://github.com/LookInsideApp/LookInside-Tweak>"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 0.1.2\n\n- 搬运自公开源，已改为本源版本并声明与原包冲突/替换/提供\n- 功能与外部插件一致，无额外改动"
+    }
+   ]
+  }
+ ]
+}

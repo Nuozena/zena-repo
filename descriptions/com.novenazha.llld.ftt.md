@@ -1,0 +1,1 @@
+This is just the Chinese version of "ftt", the English version in（ ）Download。。。。工具作用：把Flex3补丁转换为Theos项目，原版( Support/Flex3/patches.plist或前面加/var/jb
