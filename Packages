@@ -126,7 +126,7 @@ Architecture: iphoneos-arm64
 Section: 常用插件
 Author: 0xkuj
 Maintainer: 0xkuj
-Depends: mobilesubstrate, com.opa334.ccsupport, com.opa334.altlist, firmware (>= 17.0)
+Depends: mobilesubstrate, com.opa334.ccsupport, com.novenazha.altlist, firmware (>= 17.0)
 Conflicts: com.0xkuj.ccbackgrounder17
 Replaces: com.0xkuj.ccbackgrounder17
 Provides: com.0xkuj.ccbackgrounder17
@@ -134,10 +134,10 @@ Description: Add "Toggle Background Mode" action to Control Center, with an opti
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.0xkuj.ccbackgrounder17.html?v=1.0.0.19fc4265
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.0xkuj.ccbackgrounder17.json?v=1.0.0.913756d0
 Filename: debs/com.novenazha.0xkuj.ccbackgrounder17_1.0.0_iphoneos-arm64.deb
-Size: 36468
-MD5sum: 3fe5989e295e82463398f42dd362727d
-SHA1: 0c20c7e5074880ec4029458a48420f5bbd83cb37
-SHA256: 20fb7743dbf75f22a933f8b414404a9b79de48e412ecde5b573e27ecee61f3d6
+Size: 36480
+MD5sum: cc26a671689a9e4e7a32764e71ab4d16
+SHA1: 8d7732a4f7e07bec597f429a89cac0e1e08d0c9f
+SHA256: d3fdf9402756b367acd8fd07ee878a0893b8e9013e2ac166e8c325d05b617458
 Installed-Size: 568
 
 Package: com.novenazha.0xkuj.safarix
@@ -190,7 +190,7 @@ Architecture: iphoneos-arm64e
 Section: 常用插件
 Author: Mao
 Maintainer: admin@25mao.com
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>=1.0.4)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.novenazha.altlist (>=1.0.4)
 Conflicts: com.25mao.leftpan
 Replaces: com.25mao.leftpan
 Provides: com.25mao.leftpan
@@ -199,10 +199,10 @@ Icon: https://huayuarc.github.io/icon/leftPan.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.leftpan.html?v=2.0-1.57903cca
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.leftpan.json?v=2.0-1.5fef655b
 Filename: debs/com.novenazha.25mao.leftpan_2.0-1_iphoneos-arm64e.deb
-Size: 32900
-MD5sum: ab4f3724d36bc8033062607d9be07a38
-SHA1: e6fa3832da0cf28953cb0bb60977da322c1c2d15
-SHA256: 84988765aa3393e2c9c12d01f02388b7c2ccd19096781c2948f11ee7c7ceb32f
+Size: 32920
+MD5sum: 22a2b8dfc5bf5db7210ea109722bf3b1
+SHA1: 1957640e5186b733a99fee1cc49391cf43629df1
+SHA256: 12c65d814816f2aece41d16db1fa53898b429a38dddd7d0523add23b0d37acf3
 Installed-Size: 376
 Sponsor: admin@25mao.com
 
@@ -572,7 +572,7 @@ Architecture: iphoneos-arm64
 Section: 系统优化
 Author: jjolano
 Maintainer: Zena
-Depends: firmware (>= 8.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit, me.jjolano.hkmodule.substrate, me.jjolano.fmwk.rootbridge
+Depends: firmware (>= 8.0), com.novenazha.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit, me.jjolano.hkmodule.substrate, me.jjolano.fmwk.rootbridge
 Pre-Depends: dpkg
 Conflicts: me.jjolano.shadow.beta, acreson.rootless.cj.shadow
 Replaces: me.jjolano.shadow.beta, acreson.rootless.cj.shadow
@@ -582,10 +582,10 @@ Description: Shadow屏蔽越狱-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.acreson.rootless.cj.shadow.html?v=3.7.6.f2b1fd8f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.acreson.rootless.cj.shadow.json?v=3.7.6.ceefd043
 Filename: debs/com.novenazha.acreson.rootless.cj.shadow_3.7.6_iphoneos-arm64.deb
-Size: 101304
-MD5sum: 9e5b71c6fbdbb6644402637aa05a48eb
-SHA1: 8c2f93f7ce7f3b98676c22e61df533db9b9888bc
-SHA256: fc0f3759b8f80d187862ca494704ee38af33408e00c92fe7bff4803a2c61714b
+Size: 101076
+MD5sum: 1ef8b573851eeba93708fd6de218f580
+SHA1: 8d1d73c6e9446be0225f7c77964b762c1891341c
+SHA256: 30b4f6257848a2d267aec24f5f2de97917cfa51d8b609b07174393708b7781dd
 Installed-Size: 1076
 Recommends: preferenceloader, me.jjolano.hkmodule.fishhook
 Suggests: com.ps.injectionfoundation
@@ -1087,7 +1087,7 @@ Architecture: iphoneos-arm64
 Section: 常用插件
 Author: Axs<qiaozhani000@163.com>
 Maintainer: Axs<qiaozhani000@163.com>
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Depends: mobilesubstrate, preferenceloader, com.novenazha.altlist
 Conflicts: com.axs.cpufree
 Replaces: com.axs.cpufree
 Provides: com.axs.cpufree
@@ -1116,10 +1116,10 @@ Icon: https://axs66.github.io/pro/icon/cpufree.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.cpufree.html?v=5.2.0-72.567a5eb3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.cpufree.json?v=5.2.0-72.7ced4073
 Filename: debs/com.novenazha.axs.cpufree_5.2.0-72_iphoneos-arm64.deb
-Size: 146792
-MD5sum: 98288d0cf217b1f6469227754c4e733e
-SHA1: d4043cd4090526784ceb1fcce4d381daf0956f9b
-SHA256: 7d615a0d058e8c0436fdc34dc5f04e0ef2fece3106740674080edaef638fa71c
+Size: 146572
+MD5sum: ce9581a4b941e8ce7dd9f3f844d446bb
+SHA1: 673dd79dcf0cde7740fc509be61a2b4978125d2f
+SHA256: 86c894fb75245cbc7eb4762d33026207385cf0465978f0f43e7bf9a39568d24d
 Installed-Size: 1492
 
 Package: com.novenazha.axs.ipslog
@@ -1420,7 +1420,7 @@ Architecture: iphoneos-arm64
 Section: 常用插件
 Author: 小菜
 Maintainer: 小菜
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), preferenceloader, com.novenazha.altlist
 Conflicts: com.be-huge.bullet
 Replaces: com.be-huge.bullet
 Provides: com.be-huge.bullet
@@ -1429,10 +1429,10 @@ Icon: https://qi-ting-zhang.github.io/sileo/images/icon/bullet.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.be-huge.bullet.html?v=1.0.10.a0af9e6d
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.be-huge.bullet.json?v=1.0.10.c4980279
 Filename: debs/com.novenazha.be-huge.bullet_1.0.10_iphoneos-arm64.deb
-Size: 205880
-MD5sum: f0d6c07165c4c26df4842510d0454e42
-SHA1: 5b5db8a839c3ea19c833e4b2c34ff42e24ede300
-SHA256: 6ed685ac67626b5374b4faac9724cbc50c6a97b36b40cb0a86fc511d6450c7dc
+Size: 205900
+MD5sum: 716ee839ebb0ec91280b77bd2f75266b
+SHA1: ac0a5030d1e84d325000bd1e27b2b8eec8360da5
+SHA256: 37683eb8ede15e68013c1b82db2f0c15e7b68f927aa7f392d372d741afec1d53
 Installed-Size: 1072
 
 Package: com.novenazha.be-huge.custom-notification-sound
@@ -1616,7 +1616,7 @@ Architecture: iphoneos-arm64e
 Section: 常用插件
 Author: Brend0n <brendonjkding@126.com>
 Maintainer: Brend0n <brendonjkding@126.com>
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Depends: mobilesubstrate, preferenceloader, com.novenazha.altlist
 Pre-Depends: rootless-compat(>= 0.9)
 Conflicts: com.brend0n.volumemixer
 Replaces: com.brend0n.volumemixer
@@ -1626,10 +1626,10 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.brend0n.volumemixer.html?v=0.0.7.ca76a9b6
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.brend0n.volumemixer.json?v=0.0.7.8c4f5787
 Filename: debs/com.novenazha.brend0n.volumemixer_0.0.7_iphoneos-arm64e.deb
-Size: 172148
-MD5sum: e03275ce801138dc7f4debaf306b9b61
-SHA1: e21b6d98a6118527a41c9cb768a8a2fd06067966
-SHA256: 556b76b14a59b5b415937af2b4cee1bdf025cd57d3178b219ddc2b040f71a2c0
+Size: 172188
+MD5sum: 50a06fcac6057be2f3ddea28a5fc9e2a
+SHA1: 49a715e336ed7a32d0a5bba34fc9704ec4ad272e
+SHA256: d1eec275fcaa36e8168ba479fd5d91c2a3ece8234d6bdddb6beac41b4d07cdaf
 
 Package: com.novenazha.brkr1.tweaks.betterccvpn
 Name: VPN切换
@@ -1704,7 +1704,7 @@ Architecture: iphoneos-arm64
 Section: 常用插件
 Author: leftyfl1p <carbridge@havoc.app>
 Maintainer: BVN Repo <bienvannhat97@gmail.com>
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.novenazha.altlist (>= 1.0.10)
 Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable, com.bvn.carbridge13
 Replaces: com.bvn.carbridge13
 Provides: com.bvn.carbridge13
@@ -1713,10 +1713,10 @@ Icon: https://huayuarc.github.io/icon/CarBridge@3x.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.bvn.carbridge13.html?v=2.0.18k.3a6d33d3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.bvn.carbridge13.json?v=2.0.18k.67341abc
 Filename: debs/com.novenazha.bvn.carbridge13_2.0.18k_iphoneos-arm64.deb
-Size: 408228
-MD5sum: 321b3567f7462bcfa004f2eae5b909fc
-SHA1: edd8da122ffe5ff7beffcc6aa2a4efc0f6e27802
-SHA256: c6a0d064b23bc0da5a28c3b5b9c178ce6aa5507e81454386f4a63b23a9254925
+Size: 408664
+MD5sum: e3da1bf8421e7d255be5269e99c1d543
+SHA1: f4a5103dd09f2b8ad85984135cdae0226826e241
+SHA256: 1d2db157ce2cd1a4615fea67d926bf3f49fb12f82aa392239f60a70ab7747cbb
 Installed-Size: 7176
 
 Package: com.novenazha.callassist.caiphoneduostatus
@@ -2238,7 +2238,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: 0xkuj
 Maintainer: Zena
-Depends: com.opa334.altlist
+Depends: com.novenazha.altlist
 Conflicts: byg.iosios.net.3dappversionspoofer
 Replaces: byg.iosios.net.3dappversionspoofer
 Provides: byg.iosios.net.3dappversionspoofer
@@ -2247,10 +2247,10 @@ Description: 伪装版本号
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.3dappversionspoofer.html?v=2.1.1-1.24c21c5e
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.3dappversionspoofer.json?v=2.1.1-1.2ada3d7f
 Filename: debs/com.novenazha.iosios.net.3dappversionspoofer_2.1.1-1_iphoneos-arm64.deb
-Size: 61384
-MD5sum: bd343a158ce0212747b13c86dc909e1f
-SHA1: 70d6a599d95ab21381191e22be94349aea8e912c
-SHA256: a772a207ddeab716c4837fb6ddb1ef5550731fd421df7bbbb116f132e33c4966
+Size: 61420
+MD5sum: 4cdfd5d935d9e927b20a324d6e04e2c7
+SHA1: b8fbed1fd655639c1e3fad7c439a7538cac76536
+SHA256: e57f925dd12ec752e320fd82ef8bc5618a0a8a9f73e27bae8bd7a216b93525d6
 Installed-Size: 492
 
 Package: com.novenazha.iosios.net.3dbadgeclear
@@ -2474,7 +2474,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: Brend0n
 Maintainer: Zena
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Depends: mobilesubstrate, preferenceloader, com.novenazha.altlist
 Conflicts: byg.iosios.net.accdemo
 Replaces: byg.iosios.net.accdemo
 Provides: byg.iosios.net.accdemo
@@ -2483,10 +2483,10 @@ Description: AccDemo游戏加速器-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.accdemo.html?v=0.2.5.3dd023de
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.accdemo.json?v=0.2.5.e5d39fc8
 Filename: debs/com.novenazha.iosios.net.accdemo_0.2.5_iphoneos-arm64.deb
-Size: 108580
-MD5sum: 74685525fb50ecdada15d7a72a96db1c
-SHA1: ad39a018031dc4be1f1df77236716210e66a934a
-SHA256: 5d1c71cec63502fe44b8142b63bfcb5eeb1eace18e5f9499b2adc61bb323a4fb
+Size: 108552
+MD5sum: 50ac0be098c9871e74940e1ad5e1eb57
+SHA1: d47321de112fa712fb3c2d0f22bee139c8a317f8
+SHA256: ca5a1fe586ff34d581eda16000b0ba13f413e92abf1ea2f2a83c7a2775d44dc3
 Installed-Size: 828
 
 Package: com.novenazha.iosios.net.actionbarreborn
@@ -3104,7 +3104,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: Paisseon
 Maintainer: Zena
-Depends: mobilesubstrate, firmware (>= 12.2), com.opa334.altlist
+Depends: mobilesubstrate, firmware (>= 12.2), com.novenazha.altlist
 Conflicts: byg.iosios.net.apphide
 Replaces: byg.iosios.net.apphide
 Provides: byg.iosios.net.apphide
@@ -3113,10 +3113,10 @@ Description: App Hider应用隐藏-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.apphide.html?v=0.0.2.c3627702
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.apphide.json?v=0.0.2.a4aa7d6c
 Filename: debs/com.novenazha.iosios.net.apphide_0.0.2_iphoneos-arm64.deb
-Size: 76948
-MD5sum: 223b3f26397fa5c00c83ed6fdd699ca7
-SHA1: f21a4659d17a39cacbcb1b253f1c81de08717755
-SHA256: da9a6588b0756bd15dab6a1a2f0cbd1511201b6073eb299e1d07a0c49c0cc981
+Size: 76988
+MD5sum: 9476f55cad4f8d6d1e67789d68a7fb23
+SHA1: 793a8383560e5f8e711d1a86c02385779e34ef9c
+SHA256: 30644f1681285bbf7040a11d79325dd18ee964b70677ddb8e0a42d1983db741c
 
 Package: com.novenazha.iosios.net.apphider-rootless
 Name: 应用隐藏-Rootless
@@ -3191,7 +3191,7 @@ Architecture: iphoneos-arm64
 Section: 系统优化
 Author: PoomSmart
 Maintainer: Zena
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.4), firmware (>= 9.0)
+Depends: mobilesubstrate, preferenceloader, com.novenazha.altlist (>= 1.0.4), firmware (>= 9.0)
 Conflicts: com.yourepo.isaact1012.requirefullarm64e, com.matrix.requirefull, byg.iosios.net.apppad
 Replaces: byg.iosios.net.apppad
 Provides: byg.iosios.net.apppad
@@ -3200,10 +3200,10 @@ Description: 平板应用强制全屏/竖横屏
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.apppad.html?v=1.1.3.9f91b51a
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.apppad.json?v=1.1.3.cb29821d
 Filename: debs/com.novenazha.iosios.net.apppad_1.1.3_iphoneos-arm64.deb
-Size: 4720
-MD5sum: 6d7167328d2969f04cb96d3563ce23d1
-SHA1: f90c306b37b7c9497d87839e7aaf12480f2567dc
-SHA256: c311cca1d8c451017a7f3d7f44ef97d1ce918ec488d1c8a9057eb0c37ce5b0b7
+Size: 4708
+MD5sum: cfb47d51b203edf124fd1fcee7e09e07
+SHA1: 64972683bd54ceda2bb89842871d3e68f91f586f
+SHA256: 45fc991645c41c38903c4d4526ec7a058a6b2182a4460d910bb7bf493557e773
 Installed-Size: 172
 
 Package: com.novenazha.iosios.net.appstoreplusplus
@@ -3604,7 +3604,7 @@ Architecture: iphoneos-arm64
 Section: 系统优化
 Author: 0xkuj
 Maintainer: Zena
-Depends: com.novenazha.iosios.net.backgrounderaction15, com.opa334.altlist
+Depends: com.novenazha.iosios.net.backgrounderaction15, com.novenazha.altlist
 Conflicts: byg.iosios.net.backgrounderaction15autostate
 Replaces: byg.iosios.net.backgrounderaction15autostate
 Provides: byg.iosios.net.backgrounderaction15autostate
@@ -3613,10 +3613,10 @@ Description: AutoState自动真后台-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.backgrounderaction15autostate.html?v=1.0.3.e1b202de
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.backgrounderaction15autostate.json?v=1.0.3.65d57f41
 Filename: debs/com.novenazha.iosios.net.backgrounderaction15autostate_1.0.3_iphoneos-arm64.deb
-Size: 25876
-MD5sum: 3bc7fd61ff6916033bd177e8ae3f5d3f
-SHA1: 7572f063f49e19b373923628708d6af559e4989e
-SHA256: ef259de44cac74aec4f5593f2514c07f1ef3870b3faa9dad69447e008708b4ce
+Size: 25860
+MD5sum: 603abbeabb3a2373015ac7b97d94da75
+SHA1: 457c29e4b92fc429659209501042110ed11220b0
+SHA256: 2783506b7adb60d5b019f71a172a2b824036cf4a8dfe39b161eee789a78da17c
 Installed-Size: 384
 
 Package: com.novenazha.iosios.net.backgroundretainer
@@ -4276,7 +4276,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: 0xkuj
 Maintainer: Zena
-Depends: com.opa334.altlist
+Depends: com.novenazha.altlist
 Conflicts: byg.iosios.net.bubbleapps
 Replaces: byg.iosios.net.bubbleapps
 Provides: byg.iosios.net.bubbleapps
@@ -4285,10 +4285,10 @@ Description: Bubble Apps气泡环绕-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.bubbleapps.html?v=3.0.0.e930a518
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.bubbleapps.json?v=3.0.0.c5252d3f
 Filename: debs/com.novenazha.iosios.net.bubbleapps_3.0.0_iphoneos-arm64.deb
-Size: 256708
-MD5sum: 424e9b3fd0d0340d46d0672b01ba0b71
-SHA1: 198a82d2abebb3decc333d2d94edcb3a74fb9f10
-SHA256: 472289f0640589d7584904855732f90fa6dbeb2bd08f95d5576239fc72c37608
+Size: 256728
+MD5sum: c65c7c901e050f20408121eea0b14944
+SHA1: 820454ad44b3fec32b435adf12995d666ba55e53
+SHA256: 9331e4b65bbc391b77a7bb802b76873c4238a8652fd8731196a36556e4dceb6d
 Installed-Size: 808
 
 Package: com.novenazha.iosios.net.cachemagicrootless
@@ -4320,7 +4320,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: PoomSmart
 Maintainer: Zena
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 7.0), com.opa334.altlist (>= 1.0.4)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 7.0), com.novenazha.altlist (>= 1.0.4)
 Conflicts: byg.iosios.net.cahighfps
 Replaces: byg.iosios.net.cahighfps
 Provides: byg.iosios.net.cahighfps
@@ -4329,10 +4329,10 @@ Description: CAHighFPS120刷新率-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cahighfps.html?v=2.1.2.29154b1a
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cahighfps.json?v=2.1.2.c04d60ba
 Filename: debs/com.novenazha.iosios.net.cahighfps_2.1.2_iphoneos-arm64.deb
-Size: 12584
-MD5sum: 59c4d9a8a7946dba5ea2bf2d313e1daf
-SHA1: f183460d001fcbf48d1b7b8b9be8038757715289
-SHA256: f0a89bd699e1d2907c165eae8d4ad344f7f4733bb3771079eba6c6e90f8340a1
+Size: 12588
+MD5sum: 90c737da29db285711eb2ccde6164a6c
+SHA1: 6b7f15ee20d91020146454c89b886f9413951c5e
+SHA256: 0aaca7bec4cc9a28d7dbdc8910bff505fd00ff1c40aa0134d33e989aea22ff59
 
 Package: com.novenazha.iosios.net.caise.siri
 Name: Edge个性Siri-Rootless
@@ -5039,7 +5039,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: zxc
 Maintainer: Zena
-Depends: mobilesubstrate , preferenceloader,com.opa334.altlist
+Depends: mobilesubstrate , preferenceloader,com.novenazha.altlist
 Conflicts: byg.iosios.net.checkproxybypass-rootless
 Replaces: byg.iosios.net.checkproxybypass-rootless
 Provides: byg.iosios.net.checkproxybypass-rootless
@@ -5048,10 +5048,10 @@ Description: 禁止代理检测-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.checkproxybypass-rootless.html?v=0.1.1-2.5f856157
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.checkproxybypass-rootless.json?v=0.1.1-2.6fc51e22
 Filename: debs/com.novenazha.iosios.net.checkproxybypass-rootless_0.1.1-2_iphoneos-arm64.deb
-Size: 4708
-MD5sum: 65be9c4d82b421ae5b02011092437e0c
-SHA1: 5ed902e2642352c7c0eee50bc9764a0d4b1f0ce0
-SHA256: 8a0c829e44f2413152bd8bcdbaf68381ab6f5c2719c7be1933a9fdbb0ee23639
+Size: 4700
+MD5sum: 291766f6dfd2fd5cb185cc7b2f88243c
+SHA1: 0e445072fa988679d095904b2a20c0bd02e4b0f5
+SHA256: 047663075942a835fe80995fa283ccbed5532194b57a68af5ddd892041bb69c1
 Installed-Size: 172
 
 Package: com.novenazha.iosios.net.chelaile.rootless
@@ -5127,7 +5127,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: sugiuta
 Maintainer: Zena
-Depends: mobilesubstrate, preferenceloader, ws.hbang.common, com.opa334.altlist
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common, com.novenazha.altlist
 Conflicts: byg.iosios.net.circleapps15
 Replaces: byg.iosios.net.circleapps15
 Provides: byg.iosios.net.circleapps15
@@ -5136,10 +5136,10 @@ Description: CircleApps圆形启动器-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.circleapps15.html?v=1.0.2.adbab2ed
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.circleapps15.json?v=1.0.2.4e85eb76
 Filename: debs/com.novenazha.iosios.net.circleapps15_1.0.2_iphoneos-arm64.deb
-Size: 1510372
-MD5sum: 10f2c0b6f1fcefbc88749b96d65bd849
-SHA1: 48ecca163f9eb8d6ce64a19a5aeb2c9aa8832dbb
-SHA256: 751b89a38e2e25616f8dc76014b2485f0f291b99ee21a1577e73217434439493
+Size: 1510264
+MD5sum: 791f816a45e766b005ba2b9004afcbeb
+SHA1: 34e58551eba046c54e1a9a7fe1bb047d99f23863
+SHA256: 817f7bcda762c7fea7aaca15b76f1eeb285fa1e16576806476a9c74e5888e04d
 Installed-Size: 2116
 
 Package: com.novenazha.iosios.net.classicfolders3
@@ -5847,7 +5847,7 @@ Architecture: iphoneos-arm64
 Section: 系统优化
 Author: zqbb
 Maintainer: Zena
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.novenazha.altlist
 Conflicts: byg.iosios.net.disupdateapp
 Replaces: byg.iosios.net.disupdateapp
 Provides: byg.iosios.net.disupdateapp
@@ -5856,10 +5856,10 @@ Description: BlockAppUpdate屏蔽AppStore软件更新
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.disupdateapp.html?v=1.0-1.4e73d5d4
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.disupdateapp.json?v=1.0-1.0cbfe3a4
 Filename: debs/com.novenazha.iosios.net.disupdateapp_1.0-1_iphoneos-arm64.deb
-Size: 97136
-MD5sum: 7c233d617955d2ffbea238d1249ac32a
-SHA1: 37cc110c79b1abc1c5c83d5c901cbeb2eef1d304
-SHA256: ae21df096ed675dae6c1019eeafc9cd8c128534a0c1aeadd77dae1a058b2e444
+Size: 96712
+MD5sum: c7b4f4593c47e695fa6afb43a0f7a814
+SHA1: 010f3347b0e4686ba6d1d6b0bfb6a06befb6e29d
+SHA256: 920c64508f415c1190307d18577d02dfeaaaa5c396fce6f0d21b912d0ec422d0
 Installed-Size: 612
 
 Package: com.novenazha.iosios.net.dndbannerpypass
@@ -6569,7 +6569,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: yan
 Maintainer: Zena
-Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, firmware(>= 14.0), com.mrgcgamer.libgcuniversal
+Depends: mobilesubstrate (>= 0.9.5000), com.novenazha.altlist, firmware(>= 14.0), com.mrgcgamer.libgcuniversal
 Conflicts: byg.iosios.net.fiona
 Replaces: byg.iosios.net.fiona
 Provides: byg.iosios.net.fiona
@@ -6578,10 +6578,10 @@ Description: Fiona底栏调整-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.fiona.html?v=1.0.6.272a91cb
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.fiona.json?v=1.0.6.af667e50
 Filename: debs/com.novenazha.iosios.net.fiona_1.0.6_iphoneos-arm64.deb
-Size: 121800
-MD5sum: 229b3f764117f107c52dab135afd83aa
-SHA1: 1e34cd5833d638fedaf54f7b4ea93e52f2798630
-SHA256: 350b6fc637b0ff5a912d90dc8c0793f1bdb6780957ddaab71787ed94900531c6
+Size: 121792
+MD5sum: 4538ef6cc25aa7e4b43d8b2e5488573f
+SHA1: d9a76516f70c2367214c6f80385d9418498f2aa5
+SHA256: 3583a382855cce1fbb3caf952ac6886f1c4aaa11f41430c09690c66c623adddd
 
 Package: com.novenazha.iosios.net.fivecolumnscc
 Name: FiveColumnsCC控制中心5行-Rootless
@@ -6918,7 +6918,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: Janis
 Maintainer: Zena
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), com.ginsu.comet, com.opa334.altlist
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), com.ginsu.comet, com.novenazha.altlist
 Conflicts: byg.iosios.net.glance
 Replaces: byg.iosios.net.glance
 Provides: byg.iosios.net.glance
@@ -6927,10 +6927,10 @@ Description: Glance全屏通知-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.glance.html?v=1.2.2.d50ff82a
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.glance.json?v=1.2.2.7e08bba0
 Filename: debs/com.novenazha.iosios.net.glance_1.2.2_iphoneos-arm64.deb
-Size: 486148
-MD5sum: 7b61afd4c81806e76029bd665f400b55
-SHA1: a1eaeeab400add0191e7eaca08ea2f33b8eee2c9
-SHA256: 5900743e9c0d0e8f6bd32902dfa1c9e01b2717b82c8a3c41032370d5ea8bc7a7
+Size: 486144
+MD5sum: e1d7aeae6a32157561a5d24a0b9f050c
+SHA1: 83d94b326341747a5182d3828a358ecd0f68e089
+SHA256: 2fe07361cbc68140d6df21067fb38558047ee0ec468cb4ed5dfb6debddca92c2
 
 Package: com.novenazha.iosios.net.goodwifi16
 Name: GoodWiFi中文版
@@ -7375,7 +7375,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: Hiraku
 Maintainer: Zena
-Depends: preferenceloader, mobilesubstrate, firmware (>= 11.0), com.opa334.altlist
+Depends: preferenceloader, mobilesubstrate, firmware (>= 11.0), com.novenazha.altlist
 Conflicts: byg.iosios.net.ikeywi4
 Replaces: byg.iosios.net.ikeywi4
 Provides: byg.iosios.net.ikeywi4
@@ -7384,10 +7384,10 @@ Description: iKeywi 4键盘拓展-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.ikeywi4.html?v=4.2.1.4327707a
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.ikeywi4.json?v=4.2.1.1a325131
 Filename: debs/com.novenazha.iosios.net.ikeywi4_4.2.1_iphoneos-arm64.deb
-Size: 215408
-MD5sum: 603cfcbf3e103729a1e178e0a06eab69
-SHA1: 4f25d484421ab5e119bcb59cab3c14477dd29528
-SHA256: 6c5512c83b91f199c5b91c8c0d6927e443140dbaf6f1dc5faaa09874f8b54b7e
+Size: 215072
+MD5sum: e3748451f2215672bb520b0c3c012aec
+SHA1: f73717b534542a6ce94726084d2175d255d4846d
+SHA256: d44ad99e1220fa3a8e010ef39886f2399d5d78a9b50d8ef3d9c5c51b4f7b2d97
 
 Package: com.novenazha.iosios.net.ikset
 Name: iKSettings设置美化
@@ -8198,7 +8198,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: dylv
 Maintainer: Zena
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.novenazha.altlist
 Conflicts: dylv.liquidass, byg.iosios.net.liquidas
 Replaces: byg.iosios.net.liquidas
 Provides: byg.iosios.net.liquidas
@@ -8207,10 +8207,10 @@ Description: Liquid (Gl)ass 液态玻璃
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.liquidas.html?v=0.1.1b+banana54.c4271a05
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.liquidas.json?v=0.1.1b+banana54.8f1bd686
 Filename: debs/com.novenazha.iosios.net.liquidas_0.1.1b+banana54_iphoneos-arm64.deb
-Size: 3865192
-MD5sum: 826a6d9a9ba9781952f05bac3f472f24
-SHA1: 254b0696a03ebed453be41ccd27052d822404337
-SHA256: 9591e12c41eaee5a6015c50a43a788effb909f5aec54558d1f3aeb3a35828ea3
+Size: 3862288
+MD5sum: 85801d5dfe4ebe363d6671e123a5ea8b
+SHA1: fd1cda52cd64b3cd70a969241494c92f153fbaeb
+SHA256: 81ef083f5a1adb2c94678e15ad78418ac6bcbcd170181ae797384aae26b5042d
 Installed-Size: 9336
 
 Package: com.novenazha.iosios.net.liquidass
@@ -8681,7 +8681,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: @akusio_RR
 Maintainer: Zena
-Depends: mobilesubstrate, com.opa334.altlist, preferenceloader
+Depends: mobilesubstrate, com.novenazha.altlist, preferenceloader
 Conflicts: byg.iosios.net.milkyway4.rootless
 Replaces: byg.iosios.net.milkyway4.rootless
 Provides: byg.iosios.net.milkyway4.rootless
@@ -8690,10 +8690,10 @@ Description: MilkyWay4分屏-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.milkyway4.rootless.html?v=0.1.1.b9b75776
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.milkyway4.rootless.json?v=0.1.1.8c781b9a
 Filename: debs/com.novenazha.iosios.net.milkyway4.rootless_0.1.1_iphoneos-arm64.deb
-Size: 1300052
-MD5sum: d62e727266cd9c7fb1a762ade7cb9e56
-SHA1: 010e5a45ec9f635125d58a516cec057b2978e9ed
-SHA256: d1668001fd6a3ebe27c70e6f267a8f3fb2f7388b155c23ac174b8bdc8db58591
+Size: 1300028
+MD5sum: 5a7eb0bead675a03ebf4524690904384
+SHA1: 5f66e0c95c97b02e320e04124c5a740c091af340
+SHA256: f3736a2d0d861bcab3082893959163224f6434215aee773feb4a3c68aff8006e
 
 Package: com.novenazha.iosios.net.mineland
 Name: Mineland灵动岛调整-Rootless
@@ -9315,7 +9315,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: Lessica
 Maintainer: Zena
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.libsandy
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.novenazha.altlist, com.opa334.libsandy
 Conflicts: com.82flex.noredirect, byg.iosios.net.noredirects
 Replaces: byg.iosios.net.noredirects
 Provides: byg.iosios.net.noredirects
@@ -9324,10 +9324,10 @@ Description: NoRedirect禁止跳转
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.noredirects.html?v=2.1.73556708
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.noredirects.json?v=2.1.b2415087
 Filename: debs/com.novenazha.iosios.net.noredirects_2.1_iphoneos-arm64.deb
-Size: 90704
-MD5sum: 76b32e27b22b602b3a44ed24b08c7f7b
-SHA1: a176b3ed592a5ce0957ea17994bc1e1fb9c8fe5e
-SHA256: 3f0f51785a71c130523894d9395ed4fd65179edb8538f151797b84ba0dbc8d15
+Size: 90860
+MD5sum: 8db9c30e43bd68a3794780f9a4eecfc5
+SHA1: 30c60d5ceff62263adece763c3d61638e0a39d49
+SHA256: a0cd8a9bb2bcefc6085ea55a197c8a6f8ac85efe79de6d34c561205e8d971b01
 Installed-Size: 832
 
 Package: com.novenazha.iosios.net.notificationsgroupcount
@@ -9578,7 +9578,7 @@ Architecture: iphoneos-arm64
 Section: 系统优化
 Author: AnthoPak
 Maintainer: Zena
-Depends: firmware (>=11.0), mobilesubstrate, ws.hbang.common (>= 1.14), com.opa334.altlist, firmware (>= 11.0)
+Depends: firmware (>=11.0), mobilesubstrate, ws.hbang.common (>= 1.14), com.novenazha.altlist, firmware (>= 11.0)
 Conflicts: byg.iosios.net.pancake-rootless
 Replaces: byg.iosios.net.pancake-rootless
 Provides: byg.iosios.net.pancake-rootless
@@ -9587,10 +9587,10 @@ Description: PanCake手势插件
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.pancake-rootless.html?v=2.3.bf15bd5c
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.pancake-rootless.json?v=2.3.5f6b85df
 Filename: debs/com.novenazha.iosios.net.pancake-rootless_2.3_iphoneos-arm64.deb
-Size: 113076
-MD5sum: 87b7ab14b0031ebce8fbddf0295a7d19
-SHA1: 8952f3bd44bc17112fc38e99330d47f65100c5ff
-SHA256: b0057dd3611062dd9f5eb3a11955807bd988b1f4d18d38cf44bdc5f970056271
+Size: 113040
+MD5sum: 802ad2a8b8916c149f95fc774fc88fa6
+SHA1: f998c92ede00b4dd81e838eae8c535a3b7935700
+SHA256: 917c7e063bca85ec3c655100e73959b2d0a742c4dca55e01ce114842d673ea36
 
 Package: com.novenazha.iosios.net.panoramicview
 Name: PanoramicView全景虚拟屏
@@ -9774,7 +9774,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: rugmj
 Maintainer: Zena
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.0), com.ginsu.comet, com.opa334.altlist
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.0), com.ginsu.comet, com.novenazha.altlist
 Conflicts: byg.iosios.net.pinnacle
 Replaces: byg.iosios.net.pinnacle
 Provides: byg.iosios.net.pinnacle
@@ -9783,10 +9783,10 @@ Description: Pinnacle应用堆叠-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.pinnacle.html?v=1.0.0.6b739d5b
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.pinnacle.json?v=1.0.0.5732418b
 Filename: debs/com.novenazha.iosios.net.pinnacle_1.0.0_iphoneos-arm64.deb
-Size: 122172
-MD5sum: 2b6e7af1524e94185b5e7b647167da7a
-SHA1: a196782f12ebb29c875140e603fa13f642b729cc
-SHA256: ef7faa1cd109cc1e11bb2a7bc4f5cb8995e34114b04e8b301a825fdec12ea553
+Size: 122328
+MD5sum: efb7153b9e7d3ae4a13c4fb5e078a138
+SHA1: 4712ec0440e141df1227160ba1afa36645d12c25
+SHA256: 0dd052b07e5e027743dba997136765cb4cbe6fab24afabb9ceebcaad7253834a
 Installed-Size: 880
 
 Package: com.novenazha.iosios.net.pixelomer.oneko
@@ -10584,7 +10584,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: Lessica
 Maintainer: Zena
-Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.altlist
+Depends: firmware (>= 15.0), mobilesubstrate, com.novenazha.altlist
 Conflicts: byg.iosios.net.removewidgetbg
 Replaces: byg.iosios.net.removewidgetbg
 Provides: byg.iosios.net.removewidgetbg
@@ -10593,10 +10593,10 @@ Description: 移除小组件背景-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.removewidgetbg.html?v=1.7.644b73ff
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.removewidgetbg.json?v=1.7.54f8656a
 Filename: debs/com.novenazha.iosios.net.removewidgetbg_1.7_iphoneos-arm64.deb
-Size: 29868
-MD5sum: 670dcee6a7921776492815c125a16d18
-SHA1: b2f468f1fa84b50ccdb707a55f90f4b412890eff
-SHA256: 359b5d48df21cfa172973fb80ab22e246ac24185db6428dc3076602f91ec7d3e
+Size: 29852
+MD5sum: 15d14b05fec0eb932bf4093ddd2f9843
+SHA1: c446a97caea3158212552b9a2c2391c64e824e92
+SHA256: 026012cb10b9dcbd3a4c15a3727a96ec83458000dff2a96e5e356fbdf9dbf0e3
 Installed-Size: 436
 
 Package: com.novenazha.iosios.net.rena
@@ -10606,7 +10606,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: sugiuta
 Maintainer: Zena
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, ws.hbang.common
+Depends: mobilesubstrate, preferenceloader, com.novenazha.altlist, ws.hbang.common
 Conflicts: byg.iosios.net.rena
 Replaces: byg.iosios.net.rena
 Provides: byg.iosios.net.rena
@@ -10615,10 +10615,10 @@ Description: Rena锁屏应用美化-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.rena.html?v=1.0.1.3839fd8e
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.rena.json?v=1.0.1.b7f09ac5
 Filename: debs/com.novenazha.iosios.net.rena_1.0.1_iphoneos-arm64.deb
-Size: 62016
-MD5sum: 2babd2af18fd09f5524ba16b6148527a
-SHA1: 06e9fde9adbb74b043a4690d4d7d6b981c91752e
-SHA256: 7128d87fd343f18a4f53f00b97c642a49a649778ec807e3495981c821684cf09
+Size: 62028
+MD5sum: b43f9eecb2d3674b7448a98c63d21ce5
+SHA1: 2c7a65db60fa6599d86d9ba55e505cadc9701b34
+SHA256: cfca12ab6512c81b135027696e27d6aad5642bd83d4e08c935a342fe2c10b279
 Installed-Size: 416
 
 Package: com.novenazha.iosios.net.reo
@@ -11468,7 +11468,7 @@ Architecture: iphoneos-arm64
 Section: 杂项收藏
 Author: b4db1r3
 Maintainer: Zena
-Depends: mobilesubstrate (>= 0.9.5000), com.kingpuffdaddi.control-center.ccvpn, com.opa334.altlist
+Depends: mobilesubstrate (>= 0.9.5000), com.kingpuffdaddi.control-center.ccvpn, com.novenazha.altlist
 Conflicts: com.skypain.ccvpn, byg.iosios.net.smartvpn
 Replaces: byg.iosios.net.smartvpn
 Provides: byg.iosios.net.smartvpn
@@ -11477,10 +11477,10 @@ Description: SmartVPN智能VPN-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.smartvpn.html?v=2.5.f36bf28f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.smartvpn.json?v=2.5.0bf5bb75
 Filename: debs/com.novenazha.iosios.net.smartvpn_2.5_iphoneos-arm64.deb
-Size: 45084
-MD5sum: 90ac388ce44eed5a773d0d6888f7308d
-SHA1: 5b95e9a6ce98ec4977f49af1d7ad1e5569890905
-SHA256: a4fe11ac63c0215db284231ed57d86c04f8578241af663dda92f1475b47e629d
+Size: 45104
+MD5sum: f7a1effd92b10bd7fff4f7a1c9095127
+SHA1: 17ad3e3dbbc533e4f468c7ee0ee2364eef2448b3
+SHA256: f4813f7bd0d52ea51098c228da0a5e051c8fdca9d264418bb6cefc51b1141bd9
 Installed-Size: 424
 
 Package: com.novenazha.iosios.net.smoothlockx
@@ -12555,7 +12555,7 @@ Architecture: iphoneos-arm64
 Section: 系统优化
 Author: Maxim Shnirman
 Maintainer: Zena
-Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Depends: mobilesubstrate (>= 0.9.5000), com.novenazha.altlist
 Conflicts: byg.iosios.net.twistnturn
 Replaces: byg.iosios.net.twistnturn
 Provides: byg.iosios.net.twistnturn
@@ -12564,10 +12564,10 @@ Description: TwistNTurn智能旋转-Rootless
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.twistnturn.html?v=1.3.c26c3057
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.twistnturn.json?v=1.3.8251007d
 Filename: debs/com.novenazha.iosios.net.twistnturn_1.3_iphoneos-arm64.deb
-Size: 512540
-MD5sum: 976a91ede72763f97a4f778ca6220386
-SHA1: ca22fa35e2265353d12baabe7b783bbdc4378f58
-SHA256: 9e3489ad43c11ef273cba4e56e0b49e6ab5b95e2921c27062abed95db094152c
+Size: 512640
+MD5sum: 0d62db5a5b58db6876c214d61feda912
+SHA1: dcff3fe8d292c7b2473788a37c4034368db0e014
+SHA256: 570f1682a01494c431fa04804840e11a1b3f3b2eb330aa0cf37298d2aa309847
 Installed-Size: 1016
 
 Package: com.novenazha.iosios.net.txsport.rootless
@@ -13012,7 +13012,7 @@ Architecture: iphoneos-arm64
 Section: 系统优化
 Author: Brend0n
 Maintainer: Zena
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Depends: mobilesubstrate, preferenceloader, com.novenazha.altlist
 Conflicts: byg.iosios.net.volumemixer
 Replaces: byg.iosios.net.volumemixer
 Provides: byg.iosios.net.volumemixer
@@ -13021,10 +13021,10 @@ Description: VolumeMixer音量控制
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.volumemixer.html?v=0.0.7~beta3.383a8d4d
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.volumemixer.json?v=0.0.7~beta3.97e5b582
 Filename: debs/com.novenazha.iosios.net.volumemixer_0.0.7~beta3_iphoneos-arm64.deb
-Size: 174748
-MD5sum: e23bea4a6e33545817a56c33b100e6eb
-SHA1: 9d30531ad51abd6b15582919034b0905aa907d57
-SHA256: 2636d082ebc0bd2d08a6e2f163364a3df76e943e783e87f0ad9362e7c676e424
+Size: 174700
+MD5sum: ac8480997620fd35e0d65ce51d095319
+SHA1: 31acabce2f3e57c6501afa715294125923e7d57f
+SHA256: 21557269cc742de399bbc3be4c676a8457d562a870be9d46eb49b082588a5074
 Installed-Size: 1016
 
 Package: com.novenazha.iosios.net.vpnindicator
@@ -16095,7 +16095,7 @@ Architecture: iphoneos-arm64
 Section: 常用插件
 Author: zqbb
 Maintainer: zqbb
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.altlist, com.opa334.ccsupport
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.novenazha.altlist, com.opa334.ccsupport
 Conflicts: com.yourepo.0xash.powercuff, byg.iosios.net.powercuff, com.dao.powercuff, com.rpetrich.powercuff, com.yourepo.0xash.devicemonitor, com.yourepo.0xash.fuckthermal, com.shadow.fuckthermal, com.dao.fuckthermal, byg.iosios.net.monitor, byg.iosios.net.disablethermalmonitord, com.nan.disablethermalmonitord, cn.zqbb.holdcpu
 Replaces: cn.zqbb.holdcpu
 Provides: cn.zqbb.holdcpu
@@ -16103,10 +16103,10 @@ Description: (解除温控) (锁定低电量CPU频率)
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.holdcpu.html?v=2.0.0-6.cffca8a3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.holdcpu.json?v=2.0.0-6.0afdb56d
 Filename: debs/com.novenazha.zqbb.holdcpu_2.0.0-6_iphoneos-arm64.deb
-Size: 547800
-MD5sum: 422b8eccad7a06b837c978cf0e620978
-SHA1: 02c73724e08824ea6b2b2ae912b91bf76a392c51
-SHA256: 3f1e1d951f7be2cffae29c12c6e9bf910e21cb171f754d0752b9adf3d9687adb
+Size: 547748
+MD5sum: 1032eb43dde490e5f4f358a97304b6e4
+SHA1: ff829bc9304070954ae46376a7ef4b5b0acf790f
+SHA256: 06466edb2b221c2578a8ff54ae1f6d9817e7fd730cc5f4d86e21ef4c36aa999d
 Installed-Size: 2208
 
 Package: com.novenazha.zqbb.jailfools
