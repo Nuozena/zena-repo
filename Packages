@@ -1993,6 +1993,28 @@ SHA1: d6faed77bb6cce318843b487a4c6e9840f04a583
 SHA256: 47a1203a084f03a7af915f70a41b0c2114fc65e0ce1d3d5d6e4daff9a2b26d75
 Installed-Size: 596
 
+Package: com.novenazha.duckduck.randomapp
+Name: 随机时间打开app
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.duckduck.randomapp
+Replaces: com.duckduck.randomapp
+Provides: com.duckduck.randomapp
+Description: 随机时间打开app
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.duckduck.randomapp.html?v=1.0.0.d8e1bb7a
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.duckduck.randomapp.json?v=1.0.0.03dc3d2b
+Filename: debs/com.novenazha.duckduck.randomapp_1.0.0_iphoneos-arm64.deb
+Size: 53832
+MD5sum: 5104da5bfa608afacf9eab268749ace6
+SHA1: 7c4d13ebfff1b0bb240cfa8a40b61fb8867c822a
+SHA256: b1787a3d6674867d3926b495ef1602843427c6faace9bd6aa5dfc295b5dc61e2
+Installed-Size: 464
+
 Package: com.novenazha.fkj233.watchfix
 Name: WatchFix
 Version: 2.0.1
@@ -14669,6 +14691,28 @@ SHA1: b55dea63933872eeb5169030ab6ba047e23b6a2c
 SHA256: 373f5946b01b3525a099b46b2d30b37793d36d82e29a475a46ef8ae250659c89
 Installed-Size: 204
 
+Package: com.novenazha.local.mygestures
+Name: 我的手势
+Version: 0.11.13
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Conflicts: com.local.mygestures
+Replaces: com.local.mygestures
+Provides: com.local.mygestures
+Description: 我的手势
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.local.mygestures.html?v=0.11.13.29cc99d8
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.local.mygestures.json?v=0.11.13.0bfbabb4
+Filename: debs/com.novenazha.local.mygestures_0.11.13_iphoneos-arm64.deb
+Size: 64216
+MD5sum: a3bb539915df76b5d15e367fac55c865
+SHA1: ea0b4cc86c8fa29618b1e8b66899d44301e517f1
+SHA256: 7d87d5368665a4840d020af09aeaadd80c88b4b3b925528bb14bf5089b2c536a
+Installed-Size: 488
+
 Package: com.novenazha.lookinside.tweak
 Name: LookInsideTweak
 Version: 0.1.2
@@ -14900,6 +14944,49 @@ MD5sum: b8ccb7e8685123fd679d0472e4c02f54
 SHA1: b08ca13c249b10724d5e2dee00ade10730c87dd2
 SHA256: 99bf3fd823061dde57207648202363836a5131fbddebaf962a9448c84c1ca069
 Installed-Size: 6232
+
+Package: com.novenazha.ntm.notifymanager
+Name: 通知管理
+Version: 2.3.50
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.ntm.notifymanager
+Firmware: >= 14.0
+Replaces: com.ntm.notifymanager
+Provides: com.ntm.notifymanager
+Description: 通知管理
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ntm.notifymanager.html?v=2.3.50.5179b10d
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ntm.notifymanager.json?v=2.3.50.2a3f2c8a
+Filename: debs/com.novenazha.ntm.notifymanager_2.3.50_iphoneos-arm64.deb
+Size: 108808
+MD5sum: a714fd9cef5994a2c371c566be97e05e
+SHA1: 2328f3b12a2a100ddba40f91fce5ff6f704ddcfc
+SHA256: 907fae9962295e02a8539ef71d4e25f2bbb9ea229bd826e676321258b1983ab5
+
+Package: com.novenazha.ntm.privacymanager
+Name: 隐私总开关
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: preferenceloader
+Conflicts: com.ntm.privacymanager
+Replaces: com.ntm.privacymanager
+Provides: com.ntm.privacymanager
+Description: 隐私总开关
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ntm.privacymanager.html?v=1.1.0.4649742d
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ntm.privacymanager.json?v=1.1.0.de4998ea
+Filename: debs/com.novenazha.ntm.privacymanager_1.1.0_iphoneos-arm64.deb
+Size: 58432
+MD5sum: 5f938d2997d0bc7f9a767594c9154e7c
+SHA1: 4722213fecb68b7dd80e8deae6c5d116efa0bcbe
+SHA256: 97826945a5c879ac8531528a146652f7e336641a472057a8f3b91dd1dfc2a48d
 
 Package: com.novenazha.nzn
 Name: 泽娜整合
@@ -15366,6 +15453,268 @@ Installed-Size: 4020
 Dev: tinyapps
 Sponsor: thebigboss.org
 
+Package: com.novenazha.wacljcr.batteryanalyzer
+Name: 电池耗电分析
+Version: 1.6.7
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: wacljcr.batteryanalyzer
+Replaces: wacljcr.batteryanalyzer
+Provides: wacljcr.batteryanalyzer
+Description: 电池耗电分析
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.batteryanalyzer.html?v=1.6.7.aec2455e
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.batteryanalyzer.json?v=1.6.7.661a74c0
+Filename: debs/com.novenazha.wacljcr.batteryanalyzer_1.6.7_iphoneos-arm64.deb
+Size: 126472
+MD5sum: 42dc00b9190281136a08cad6e5dfcb9d
+SHA1: 9d2f06ee8a5f8b9eee5bfaef63237237cd15bf0a
+SHA256: 788fea29136eab23ee3fb29874454d5741fe0d32960e5a116dbe518aad87a008
+
+Package: com.novenazha.wacljcr.desktoporganizer
+Name: 桌面整理
+Version: 1.0.24
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: wacljcr.desktoporganizer
+Replaces: wacljcr.desktoporganizer
+Provides: wacljcr.desktoporganizer
+Description: 桌面整理
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.desktoporganizer.html?v=1.0.24.6caebef6
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.desktoporganizer.json?v=1.0.24.f1300436
+Filename: debs/com.novenazha.wacljcr.desktoporganizer_1.0.24_iphoneos-arm64.deb
+Size: 104288
+MD5sum: 87f21c4f71750a7a7a8e2470993bac9e
+SHA1: 11f5d18f81eed4e9337e902ae5207bcb3ef36382
+SHA256: d5708828c0b648d1d76bf9c95672ae72ed4dfd72c611d3c69cbda409ff53b868
+Installed-Size: 668
+
+Package: com.novenazha.wacljcr.floatingurl
+Name: 悬浮URL
+Version: 1.4.3-1+debug
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.wacljcr.floatingurl
+Replaces: com.wacljcr.floatingurl
+Provides: com.wacljcr.floatingurl
+Description: 悬浮URL
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.floatingurl.html?v=1.4.3-1+debug.6ce622b8
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.floatingurl.json?v=1.4.3-1+debug.16493aa9
+Filename: debs/com.novenazha.wacljcr.floatingurl_1.4.3-1+debug_iphoneos-arm64.deb
+Size: 194908
+MD5sum: 03912bd1571a2f0e5000b70ced7edaf1
+SHA1: e7563ea1b17c16e964540e003da025b69af9cd78
+SHA256: bf1daabffb81f586ed98a5312bd219f5f83f2eed272c69f722b8a5dfe64cd8b3
+Installed-Size: 1296
+
+Package: com.novenazha.wacljcr.hideglobe
+Name: 隐藏地球图标
+Version: 1.0.6-1+debug
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.wacljcr.hideglobe
+Replaces: com.wacljcr.hideglobe
+Provides: com.wacljcr.hideglobe
+Description: 隐藏地球图标
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.hideglobe.html?v=1.0.6-1+debug.81e79b78
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.hideglobe.json?v=1.0.6-1+debug.aa12c8b3
+Filename: debs/com.novenazha.wacljcr.hideglobe_1.0.6-1+debug_iphoneos-arm64.deb
+Size: 17320
+MD5sum: 9672fc755daf0b2ff67f00475db4f8a6
+SHA1: 0bd131d12a2ca57c8e61020f154c3d37cce2ac47
+SHA256: 66ceae7dfea3c7d7de02c9207c476a36341b1608d9be2a97c14d10d7d7a413b6
+Installed-Size: 364
+
+Package: com.novenazha.wacljcr.keepalive
+Name: 常驻后台
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: wacljcr.keepalive
+Replaces: wacljcr.keepalive
+Provides: wacljcr.keepalive
+Description: 常驻后台
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.keepalive.html?v=1.0.5.b25a6868
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.keepalive.json?v=1.0.5.52f31ca0
+Filename: debs/com.novenazha.wacljcr.keepalive_1.0.5_iphoneos-arm64.deb
+Size: 37416
+MD5sum: 842f42d0011289dc887b0fb723a852c6
+SHA1: 65731b090beb701d9b92b1c97734065ecea4a686
+SHA256: 9ca1968a0b2a5dc8fce8dfe796fff2fcbf856bb88c0baddfda1bcf3a7ec09e43
+Installed-Size: 612
+
+Package: com.novenazha.wacljcr.keyboardstatus
+Name: 键盘下方状态
+Version: 1.4.48
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.wacljcr.keyboardstatus
+Replaces: com.wacljcr.keyboardstatus
+Provides: com.wacljcr.keyboardstatus
+Description: 键盘下方状态
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.keyboardstatus.html?v=1.4.48.f43fd823
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.keyboardstatus.json?v=1.4.48.2c47b1a6
+Filename: debs/com.novenazha.wacljcr.keyboardstatus_1.4.48_iphoneos-arm64.deb
+Size: 244008
+MD5sum: 2faddaaef00c092e25d59547f2a80e32
+SHA1: ed5e5fd241203e927db6195f5b09619fd12f9036
+SHA256: abce67cea2310696a900aabd7397a52747445d37f99b880dc1d8673639798ce5
+Installed-Size: 1308
+
+Package: com.novenazha.wacljcr.lockscreenclock
+Name: 锁屏时钟
+Version: 1.0.0-18
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.wacljcr.lockscreenclock
+Replaces: com.wacljcr.lockscreenclock
+Provides: com.wacljcr.lockscreenclock
+Description: 锁屏时钟
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.lockscreenclock.html?v=1.0.0-18.d18607b7
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.lockscreenclock.json?v=1.0.0-18.abf100b6
+Filename: debs/com.novenazha.wacljcr.lockscreenclock_1.0.0-18_iphoneos-arm64.deb
+Size: 30412
+MD5sum: e862f7463c41d1dfe8b27bb1c506f234
+SHA1: e806504859714537633b917b78bb7c07db065813
+SHA256: 45814812bc145ee15765746e31f9453243661a44a7aebeeb24cf32996ed2736a
+Installed-Size: 396
+
+Package: com.novenazha.wacljcr.nomutebanner
+Name: 隐藏静音弹窗
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.wacljcr.nomutebanner
+Replaces: com.wacljcr.nomutebanner
+Provides: com.wacljcr.nomutebanner
+Description: 隐藏静音弹窗
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.nomutebanner.html?v=1.0.1.7cce264d
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.nomutebanner.json?v=1.0.1.7b597502
+Filename: debs/com.novenazha.wacljcr.nomutebanner_1.0.1_iphoneos-arm64.deb
+Size: 78588
+MD5sum: c45d1ce3993bdef9f1d291df69ebcd17
+SHA1: b28a01a53deec6060ab4f78603bac2d480f174b0
+SHA256: 9d4f96f9d9f3665185ee141cd31da6b9b0ba40aae633488d11082bcffea72d11
+Installed-Size: 820
+
+Package: com.novenazha.wacljcr.qqmixtxtimg
+Name: QQ图文同发
+Version: 1.2
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.wacljcr.qqmixtxtimg
+Replaces: com.wacljcr.qqmixtxtimg
+Provides: com.wacljcr.qqmixtxtimg
+Description: QQ图文同发
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.qqmixtxtimg.html?v=1.2.29f219ea
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.qqmixtxtimg.json?v=1.2.d137b570
+Filename: debs/com.novenazha.wacljcr.qqmixtxtimg_1.2_iphoneos-arm64.deb
+Size: 99008
+MD5sum: 1d62ea4ad48b926d258799c3da51841b
+SHA1: 84d1618769a2066d15317ba9a5ac4ad607f2ec6e
+SHA256: 74518c5ac66ee7a441e7b1dbef31028b954c30ecd69ab60ce110bc939f576e0b
+Installed-Size: 888
+
+Package: com.novenazha.wacljcr.restartcctop
+Name: 重启/注销（控制中心顶部按钮）
+Version: 1.0.11
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.wacljcr.restartcctop
+Replaces: com.wacljcr.restartcctop
+Provides: com.wacljcr.restartcctop
+Description: 重启/注销（控制中心顶部按钮）
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.restartcctop.html?v=1.0.11.70385f46
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.restartcctop.json?v=1.0.11.6b28494d
+Filename: debs/com.novenazha.wacljcr.restartcctop_1.0.11_iphoneos-arm64.deb
+Size: 32948
+MD5sum: 81535451c60ea92dbf3cbd12e30a3be5
+SHA1: 0ee2635a5c703c891f4593f2cde482ba042e847f
+SHA256: fa3b0c9f6a9962a00ab3a318948f2d319482c8fd92e47f871704296f2a710377
+Installed-Size: 432
+
+Package: com.novenazha.wacljcr.superscreenshot
+Name: 超级截图
+Version: 8.0.45
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
+Conflicts: com.wacljcr.superscreenshot
+Replaces: com.wacljcr.superscreenshot
+Provides: com.wacljcr.superscreenshot
+Description: 超级截图
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.superscreenshot.html?v=8.0.45.d432af9c
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.superscreenshot.json?v=8.0.45.7cc5a084
+Filename: debs/com.novenazha.wacljcr.superscreenshot_8.0.45_iphoneos-arm64.deb
+Size: 496704
+MD5sum: 31db462412113817edd992f69ed0ad9d
+SHA1: de2e947451d52bd35998f30550ed65d369729a4a
+SHA256: 251dab109dd5bba6af1596ef2ffef9c1e3bd4866fe257ccc881479d61485c2f0
+Installed-Size: 2548
+
+Package: com.novenazha.wacljcr.wxkbtoolbar10
+Name: 输入法自定义优化
+Version: 4.0
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wacljcr.nativekb, com.wacljcr.wxkbtoolbar10
+Replaces: com.wacljcr.nativekb, com.wacljcr.wxkbtoolbar10
+Provides: com.wacljcr.wxkbtoolbar10
+Description: 输入法自定义优化
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.wxkbtoolbar10.html?v=4.0.d8ab0422
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.wxkbtoolbar10.json?v=4.0.22960c34
+Filename: debs/com.novenazha.wacljcr.wxkbtoolbar10_4.0_iphoneos-arm64.deb
+Size: 595936
+MD5sum: f779c847e523d715b38636cd280e21ff
+SHA1: 2b3df779805132a7332e586572aee6e5706fc642
+SHA256: 38d89518fdb813813e0f5bee6484d3bc0334761010d212b418a470cb03ea2054
+
 Package: com.novenazha.wingchan.ve-enhanced
 Name: VE Enhanced
 Version: 2.1-1+debug
@@ -15591,6 +15940,28 @@ Size: 875572
 MD5sum: a9fc38f2fc42d5c124a868793c6aaf1f
 SHA1: 73301d1272eaabe0789f031e1fb851394c782c24
 SHA256: a07e12eccebcf9563fe186349f4daf271ad9cef773c1891cf5cb7deb2b324ddd
+
+Package: com.novenazha.yzdmm2024.myvoice
+Name: 我的语音
+Version: 2.8.83
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 原作者
+Maintainer: 诺泽娜
+Depends: firmware (>=14.0), mobilesubstrate (>= 0.9.7100) | com.rpetrich.ellekit
+Conflicts: com.yzdmm2024.myvoice
+Replaces: com.yzdmm2024.myvoice
+Provides: com.yzdmm2024.myvoice
+Description: 我的语音
+ 一款实用的越狱增强插件，为日常使用带来更多个性化功能与便捷操作。安装后在设置中开启对应开关即可生效，适配本源当前版本。
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.yzdmm2024.myvoice.html?v=2.8.83.2be44411
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.yzdmm2024.myvoice.json?v=2.8.83.60c8b2f4
+Filename: debs/com.novenazha.yzdmm2024.myvoice_2.8.83_iphoneos-arm64.deb
+Size: 413160
+MD5sum: 4b7fe9f9607296321c4dcb9bb1e2f5aa
+SHA1: 74d7126e97c53330b1eda81ffa6ab8a4c071e57a
+SHA256: f6f3b80f2ca7be0112b3c32af3bbf162764825c2141a3ae324e2b0710e804c0e
+Installed-Size: 2020
 
 Package: com.novenazha.zena
 Name: 源主
