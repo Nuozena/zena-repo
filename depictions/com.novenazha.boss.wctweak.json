@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "微信手势(左滑自己撤回/对方删除、双击复读) + 小丑改字 + 插件聚合 (基于 CW-5200 移植)"
+     "markdown": "微信手势(左滑自己撤回/对方删除、双击复读) + 小丑改字 + 插件聚合 (基于 CW-5200 移植)。"
     },
     {
      "class": "DepictionSeparatorView"

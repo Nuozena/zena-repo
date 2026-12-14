@@ -1,1 +1,1 @@
-Sakal天气锁屏-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Useful at a glance information on your lockscreen！锁屏界面显示天气等信息！如果重启或注销，要打开 天气 App，刷新一次天气，锁屏才会显示。它是读取系统天气 App 的天气数据。

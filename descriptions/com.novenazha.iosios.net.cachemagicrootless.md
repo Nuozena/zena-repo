@@ -1,1 +1,1 @@
-Cache Magic控制中心快捷小扫把-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Add a button to your Control Center to clear the cache for the entire system. Simply tap the button and confirm the action to remove all cache files and see how much space you have freed up.控制中心添加快捷小扫把清理垃圾！

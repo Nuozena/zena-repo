@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "CCBorder控制中心发光-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "像CoolCC一样，删除控制中心模块背景并添加边框，如果安全模式就缷载之后再注销几次就恢复了！建议更新之前备份旧版本。"
     },
     {
      "class": "DepictionSeparatorView"

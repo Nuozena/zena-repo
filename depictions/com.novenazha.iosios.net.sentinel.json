@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Sentinel越狱守护 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Stop losing your jailbreak when your battery dies！当你的电池耗尽时，不要失去越狱！说是越狱守护，就是没电重启了，你的越狱不用重新激活，这个插件小编没测试，因为电太多了，没时间等到它耗尽，大家自行测试，无效就卸载！"
     },
     {
      "class": "DepictionSeparatorView"

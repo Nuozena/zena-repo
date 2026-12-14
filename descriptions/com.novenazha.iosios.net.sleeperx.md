@@ -1,1 +1,1 @@
-SleeperX闹钟优化-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Set custom snooze times,skip alarms,and more with SleeperX.闹钟优化调整，已汉化！插件功能还不错！

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "System Info系统信息-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "显示 iOS 所有系统信息，由大佬来了老弟修复支持多巴胺越狱，仅测试，有问题请卸载！"
     },
     {
      "class": "DepictionSeparatorView"

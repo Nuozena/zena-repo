@@ -1,1 +1,1 @@
-AIM Pro锁屏美化 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+iOS 16 Style Time & Date Lockscreen锁屏美化，iOS16风格！

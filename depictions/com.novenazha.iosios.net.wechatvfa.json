@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "微信公众号去广告 —— 一款针对微信的增强插件，扩展聊天、主题与交互等实用功能。安装后在设置中开启对应开关即可生效。"
+     "markdown": "（修复不显示阅读数量和“在看”）去掉微信公众号文章内置、底部的广告。"
     },
     {
      "class": "DepictionSeparatorView"

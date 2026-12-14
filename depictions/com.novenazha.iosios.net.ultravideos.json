@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "UltraVideos视频播放 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "说是能关闭内嵌视频播放，不再使用低劣的html5视频播放器。在第三方应用程序工作，强制使用iOS的原生播放器。至于有没有效，自己测试！"
     },
     {
      "class": "DepictionSeparatorView"

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Auto短信验证码自动填充-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Fix for autofill not working after restarting backboard or sbreload修复越狱后，某些软件，短信验证码不自动填充问题，应该是有作用的，有需要的用户可以尝试一下，无效请缷载！"
     },
     {
      "class": "DepictionSeparatorView"

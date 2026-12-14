@@ -1,1 +1,1 @@
-Shuffle插件归类-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Organize your settings插件归类，功能与Settingrevamp类似，大家不要两个一起装，有冲突。感觉这个不太好用。

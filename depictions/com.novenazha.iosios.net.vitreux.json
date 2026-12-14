@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Vitreux液态玻璃 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "模仿iOS 26 系统液态玻璃风格插件，无需更新系统，一键体验液态玻璃风格。锁屏、主屏、控制中心、通知、App 资源库、小组件等都有效果。自定义选项丰富，仅支持 iOS 15.x - 17.x 系统。已汉化！免费下载！"
     },
     {
      "class": "DepictionSeparatorView"

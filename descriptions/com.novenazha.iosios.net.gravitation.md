@@ -1,1 +1,1 @@
-Gravitation图标重力感应-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Shake your phone to unhinge your icons！图标重力感应插件，摇一摇图标掉下来，再摇一摇恢复！非常的狂拽酷帅吊炸天，修复支持多巴胺越狱，已中文汉化！

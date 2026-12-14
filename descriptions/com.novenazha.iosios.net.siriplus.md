@@ -1,1 +1,1 @@
-SiriPlus智能Siri —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Replace Siri with ChatGPT/Gemini用ChatGPT或Gemini取代Siri。SiriPlus是用ChatGPT或Gemini取代Siri的一个调整，通过最强大的大型语言模型为用户提供增强的功能、广泛的知识和个性化帮助。需要自己购买API，淘宝或者拼多多。

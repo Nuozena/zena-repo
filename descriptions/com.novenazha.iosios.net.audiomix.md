@@ -1,1 +1,1 @@
-AudioMix同时播放-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Tweak to play two or more audio sources simultaneously. Doesn't work well with all apps！Sometimes the first audio still gets paused,so you will have to start it again.调整以同时播放两个或多个音频源。不适用于所有应用程序！有时第一个音频仍然会暂停，所以你必须重新启动它。不是什么软件都有用，不用反馈！

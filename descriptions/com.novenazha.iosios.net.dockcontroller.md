@@ -1,1 +1,1 @@
-Dock Controller神器-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+Control Your Dock一款可以透明dock栏，添加多个图标到dock栏的插件。

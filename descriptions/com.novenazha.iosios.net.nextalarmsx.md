@@ -1,1 +1,1 @@
-NextAlarmSX闹钟优化-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+An add-on to SleeperX that will display the next alarm on the lock screen and the time until an alarm will fire within the Clock application.一款闹钟优化插件，需要配合sleeper插件使用！可以耐心等待更新！

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "VolumeManager音量管理-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。"
+     "markdown": "音量管理，就是这么简单。包含功能：混响、多元化音量。本插件可以给每个APP单独设置音量等，但是不确定没有bug，不用反馈！"
     },
     {
      "class": "DepictionSeparatorView"

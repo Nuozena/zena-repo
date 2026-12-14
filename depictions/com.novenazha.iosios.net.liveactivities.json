@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Live Activities锁屏增强-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Tweak inspired by iOS 16 with live activity timers on your lockscreen锁屏增强！本插件的作用是为iOS15以下的旧系统锁屏提供实时模块，就是你开启了计时器锁屏之后能看到实时在动！应该可以像iOS16一样的感觉，没精力更新汉化！介绍截图是用了aimpro插件和souvenir插件才那么好看！"
     },
     {
      "class": "DepictionSeparatorView"

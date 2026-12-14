@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Floating Music音乐浮窗-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Awesome Floating Music Controller作用：当播放音乐的时候桌面会出现一个小的浮窗，可进行下一首上一首暂停等操作，插件免费，无设置项，单击浮窗可出现调节设置。"
     },
     {
      "class": "DepictionSeparatorView"

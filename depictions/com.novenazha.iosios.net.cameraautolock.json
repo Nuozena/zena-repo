@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "CameraAutoLock相机锁定 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Enables auto-lock in the Camera app to prevent battery loss and overheating if left open.相机自动锁定，在相机应用程序中启用自动锁定，以防止电池在打开时丢失和过热。据说是能省电，也不知道是不是心理作用，大家自行测试，无效就卸载！"
     },
     {
      "class": "DepictionSeparatorView"

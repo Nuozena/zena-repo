@@ -1,1 +1,1 @@
-Frame 视频壁纸-rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+视频壁纸，我测试是闪退的，但是很多用户反馈可以，闪退的话等我更新新版本再用！Frame 的视频路径：/var/mobile/Documents/com.zx02/frame/videos。

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Lock Master锁屏美化-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "一款美化锁屏的插件，比如说修改锁屏声音，锁屏动画等等，内置很多种锁屏动画，尽情享受吧！目前暂不支持iOS16，至于15.4.1-15.8.1行不行，自行测试，没效果就卸载！"
     },
     {
      "class": "DepictionSeparatorView"

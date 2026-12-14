@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Battery Health Enabler-电池健康修复-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。"
+     "markdown": "修复更换第三方电池后，电池健康显示维修或者无法验证正品的弹窗，修复使用多巴胺越狱后，电池一直显示加载中的问题。效果非常的明显，推荐使用！其它源的可能会导致电池出问题！"
     },
     {
      "class": "DepictionSeparatorView"

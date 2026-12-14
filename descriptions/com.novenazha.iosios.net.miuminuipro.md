@@ -1,1 +1,1 @@
-Miumin UI Pro控制中心美化-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Miumin UI Pro is custumize CC on Jailbroken devices for iOS 15 & 16.一款控制中心美化插件，非常的好看，还好动呢，可以替换控制中心壁纸，喜欢美化的朋友们不要错过啦，已汉化！

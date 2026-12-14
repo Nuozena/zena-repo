@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "TrollLEDs手电筒设置 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Controls flashlight LEDs with eases.手机背面的手电筒有四个 LED，TrollLEDs 可以单独控制每一个 LED,开启，或关闭，或调节亮度。插件安装之后在桌面上有个图标，没什么卵用的插件！"
     },
     {
      "class": "DepictionSeparatorView"

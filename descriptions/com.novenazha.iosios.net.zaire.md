@@ -1,1 +1,1 @@
-Zaire软件数量-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Displays the number of installed apps in the storage page显示存储页面中已安装的应用程序的数量。

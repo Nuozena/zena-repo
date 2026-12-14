@@ -1,1 +1,1 @@
-3Dtouch透明-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+An awesome MobileSubstrate tweak indeed这是一款让你的3Dtouch透明的插件，看起来还不错，安装注销生效！

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "MashPlayer音乐波浪 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "手机有声音时会跳动波浪，有偶尔失效的bug，如果造成安全模式了，请及时卸载！"
     },
     {
      "class": "DepictionSeparatorView"

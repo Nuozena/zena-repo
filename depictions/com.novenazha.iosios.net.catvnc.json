@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "CatVNC远程控制-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。"
+     "markdown": "CatVNC是iOS平台上的VNC服务器，不需要使用的时候关闭插件；可以使用电脑上的VNC客户端（如UltraVNC）连接到iOS设备，从而远程控制iOS设备。具体怎么用我也不知道，有需要的小伙们自己研究。"
     },
     {
      "class": "DepictionSeparatorView"

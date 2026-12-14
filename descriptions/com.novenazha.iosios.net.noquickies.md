@@ -1,1 +1,1 @@
-Noquickies隐藏手电筒相机-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Hide these anyoing quick action buttons on the Lockscreen.本插件主要功能去除锁屏界面手电筒和相机按钮，安装注销后生效，无设置选项。

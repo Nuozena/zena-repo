@@ -1,1 +1,1 @@
-CCSIM-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+For dual-SIM cards,you can quickly enable or disable one of the SIM cards through the Control Center对于双SIM卡，您可以通过控制中心快速启用或禁用其中一个SIM卡。

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Zone视频壁纸 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17。"
     },
     {
      "class": "DepictionSeparatorView"

@@ -1,1 +1,1 @@
-Jellyfish锁屏美化-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Natural,Simple,Beautiful. Redesign your Lock screen with Jellyfish.锁屏美化插件，锁屏显示天气，字体修改等等！

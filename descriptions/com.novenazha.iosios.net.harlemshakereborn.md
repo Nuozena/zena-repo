@@ -1,1 +1,1 @@
-HarlemShake摇晃音乐 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+You probably thought the Harlem Shake was over,didn't youHarlemShake是一款2013年的老插件，距今已经是十多年前的事情了。摇晃手机，就会播放 HarlemShake 音乐，并且手机图标跟随节奏摇晃，非常炫酷。音乐替换路径在/private/preboot/4E0ECEEAA7385/dopamine-doMmTa/procursus/Library/PreferenceBundles大家自行替换mp3音乐文件即可，名字要和原来的一样！

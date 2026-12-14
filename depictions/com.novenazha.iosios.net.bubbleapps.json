@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Bubble Apps气泡环绕-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "仅仅在iOS15.4.1上测试可行，iOS 16不行就卸载等更新，Bubble Apps 是一种新的自由方式，可让您的应用程序在 iPhone 上的任何位置都随处可见。创建这些气泡后，您可以将它们拖动到屏幕上的任何位置，然后选择哪些屏幕将包含这些气泡。它是精心制作的，考虑到了很多用户驱动的体验和温柔的爱的触感。效果看截图介绍！"
     },
     {
      "class": "DepictionSeparatorView"

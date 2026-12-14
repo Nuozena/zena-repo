@@ -1,1 +1,1 @@
-微信头像 —— 一款针对微信的增强插件，扩展聊天、主题与交互等实用功能。安装后在设置中开启对应开关即可生效。
+Display Notification Avatars for WeChat App using iOS15 APIs微信来消息通知显示好友头像，仅越狱Rootless可用！可以说是非常的骚气的！效果看截图！

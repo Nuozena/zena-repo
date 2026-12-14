@@ -1,1 +1,1 @@
-Arise锁屏增强-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Customize and automate your lock screen.锁屏增强，界面显示通知视图等等。

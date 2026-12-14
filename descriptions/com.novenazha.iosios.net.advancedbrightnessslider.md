@@ -1,1 +1,1 @@
-AdvancedBright降低亮度-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Tweak to dim the screen even further with the brightness slider in Control Center使用Control Center中的亮度滑块进行调整以进一步调暗屏幕。

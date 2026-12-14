@@ -1,1 +1,1 @@
-BetterCCBrightness亮度增强-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Add more controls to the expanded brightness CC module为控制中心亮度模块，拓展出很多功能，插件无设置项，安装注销即生效！长按控制中心亮度模块出来界面！

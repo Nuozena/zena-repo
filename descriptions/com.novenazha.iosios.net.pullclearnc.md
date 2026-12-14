@@ -1,1 +1,1 @@
-PullClear下拉清理通知-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+Notifications page quick drop down to clean up all notifications通知栏快速下拉即可清理通知，并显示清理成功几条。

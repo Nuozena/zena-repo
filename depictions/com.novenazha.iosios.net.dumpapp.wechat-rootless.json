@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "锤子助手 —— 一款针对微信的增强插件，扩展聊天、主题与交互等实用功能。安装后在设置中开启对应开关即可生效。"
+     "markdown": "锤子助手插件，感觉就是微信净化换了个名字重现江湖，喜欢微信净化的用户可以试试此插件，可以防撤回，抢红包，转发语音等功能。"
     },
     {
      "class": "DepictionSeparatorView"

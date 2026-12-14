@@ -1,1 +1,1 @@
-KBAPP键盘增加APP跳转 —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+You can arrange apps on the dock of keyboard ⌨️.键盘上增加APP跳转，看截图介绍，第三方键盘也可以！请大家多多支持！

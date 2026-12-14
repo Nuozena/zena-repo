@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "NoLine去分割线-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "去除弹窗/UI/长按菜单等地方的分割线，没什么卵用的插件。"
     },
     {
      "class": "DepictionSeparatorView"

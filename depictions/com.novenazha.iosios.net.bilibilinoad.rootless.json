@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "哔哩哔哩 去广告-Rootless —— 一款实用的越狱增强插件，针对具体使用场景提供便捷的解决方案。安装后按提示启用即可。"
+     "markdown": "去掉哔哩哔哩首页广告。Remove the home ad of BiliBili这是rootless版本，不要安装错。"
     },
     {
      "class": "DepictionSeparatorView"

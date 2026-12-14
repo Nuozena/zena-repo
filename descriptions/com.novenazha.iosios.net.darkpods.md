@@ -1,1 +1,1 @@
-DarkPods耳机iOS17风格弹窗-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Backport the iOS 17 AirPods popup to iOS 15在iOS15系统设备上激活AirPodsiOS17风格弹窗，有暗黑模式哦！非常的nice！

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "bullet(弹幕通知)"
+     "markdown": "bullet(弹幕通知)。"
     },
     {
      "class": "DepictionSeparatorView"

@@ -1,1 +1,1 @@
-Aria控制中心背景图-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Enhance the stock CC or Prysm on the fly(修改控制中心背景图，有没有bug自行测试！

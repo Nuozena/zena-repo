@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Tappy日历显示-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。"
+     "markdown": "Tap the time systemwide to reveal the date！Tappy is a convenient tweak that allows you to view the date with a simple tap on the time in the status bar.这是一款让你点击状态栏上的时间就能显示日历的小插件，适合不用电话助手或者nicebar插件的用户，如果你使用了这两款插件，可能会导致不生效！插件非常的不错，不喜欢就别用，sileo还舍不得删，别让萌萌瞧不起你！"
     },
     {
      "class": "DepictionSeparatorView"

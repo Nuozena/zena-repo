@@ -1,1 +1,1 @@
-OCD彩色角标-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+OCD will let the option to color icon lables & badges background based on app color！一款彩色角标插件，适配多巴胺，本插件也很好看，大家自行选择！

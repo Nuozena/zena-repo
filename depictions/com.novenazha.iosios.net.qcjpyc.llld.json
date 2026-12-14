@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "KOdelay去键盘延迟-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "去除键盘的延迟，安装即生效。无设置选项，不一定有效，感觉无效可以卸载哈！"
     },
     {
      "class": "DepictionSeparatorView"

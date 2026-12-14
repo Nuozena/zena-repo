@@ -1,1 +1,1 @@
-BigSurCenter控制中心美化-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+BigSurCenter replaces the default iOS control center with a new lightweight and elegant one inspired by the control center in MacOS Big Sur. Cracked by CBZ控制中心美化，非常的好看，已汉化，大家先尝尝鲜吧！本插件一直没更新，但是能用，凑合着用吧，好像有点卡顿！

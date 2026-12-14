@@ -1,1 +1,1 @@
-3DBadgeClear清角标-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Clear your badges from the Force Touch / 3D Touch Menu！Only appears on apps that have badges.一款快速清理角标的插件，安装之后注销生效，长按APP图标选择清理！

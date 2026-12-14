@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Symplo主题-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "一款Snowboard插件使用的主题！下载完本主题插件后直接注销生效，想使用自己的主题可以使用filza去var/jb/Library/Themes目录参考格式以便修改其它主题目录格式！"
     },
     {
      "class": "DepictionSeparatorView"

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "独立下载可编辑雾凇词表，再与本机系统基础词库离线合并"
+     "markdown": "独立下载可编辑雾凇词表，再与本机系统基础词库离线合并。"
     },
     {
      "class": "DepictionSeparatorView"

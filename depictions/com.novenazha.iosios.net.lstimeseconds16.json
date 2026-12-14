@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "LSTimeSeconds时间显秒-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Adds seconds to lockscreen time.这是一款让锁屏时间显示秒数的插件，还不错，效果看截图介绍。"
     },
     {
      "class": "DepictionSeparatorView"

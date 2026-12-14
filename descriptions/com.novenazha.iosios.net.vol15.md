@@ -1,1 +1,1 @@
-Vol15音量UI调整-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Change your volume UI colors and more！更改音量UI颜色等！

@@ -1,1 +1,1 @@
-Watched手表配对 —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+Paired your Apple Watch on new watchOS with older iOS另一款手表配对插件，不行就用这个！无需升级系统，低版本系统设备也可以配对高版本系统的手表。

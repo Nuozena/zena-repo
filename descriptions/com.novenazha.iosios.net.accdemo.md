@@ -1,1 +1,1 @@
-AccDemo游戏加速器-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Control the speed of your game游戏加速器，会玩的玩，有任何问题请缷载！

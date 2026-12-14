@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "QuitAll清理后台-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Swipe down on app switcher card to kill all apps！在应用程序切换卡向下滑动以结束所有程序，清理后台。"
     },
     {
      "class": "DepictionSeparatorView"

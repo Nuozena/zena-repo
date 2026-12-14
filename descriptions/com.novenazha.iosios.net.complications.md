@@ -1,1 +1,1 @@
-Complications手表锁屏 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+watchOS widgets on your lock screen锁屏界面仿iWatch手表，非常的不错。

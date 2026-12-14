@@ -1,1 +1,1 @@
-SettingsButtons设置按钮-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Useful buttons in the Settings Nav Bar.这是一款可以自定义设置按钮的插件，可以换不同的图标。自定义主题所有图标都在/var/jb/Library/Application Support/SettingsButton上。主题用户可以将图标放置在/var/jb/Library/Themes/YOURTHEME.theme/Folders/SettingsButton上，爱美化的用户自行研究！

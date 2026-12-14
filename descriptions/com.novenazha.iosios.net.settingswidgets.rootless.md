@@ -1,1 +1,1 @@
-SettingsWidgets小组件-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Bring good looking widgets to the front page of settings！将好看的小部件带到设置的首页！详情看截图介绍！

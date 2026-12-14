@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "StartupOptimize启动优化 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "越狱后自动优化系统！优化运存，优化杀后台策略，清理内存！最新编写的脚本修复RootHide！因为大幅度修改，有问题降级2.3.3版本！如果越狱后进入系统自动重启桌面，说明已经生效！转换一下应该就能用！如果不能用，你可以拆deb，找到里面的bash.sh，直接运行，也可以达到一样效果！Enjoy！错误日志路径/var/jb/var/log/startup.err 日志路径/var/jb/var/log/startup.log！"
     },
     {
      "class": "DepictionSeparatorView"

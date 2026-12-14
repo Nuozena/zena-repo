@@ -1,1 +1,1 @@
-FingerLock个性化锁屏按钮-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+An intuitive way to unlock your device个性化锁屏按钮，自定义图标。

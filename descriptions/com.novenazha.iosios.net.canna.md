@@ -1,1 +1,1 @@
-Canna锁屏音-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+iOS 6 (or custom) charging & lock sounds这是一款模仿iOS 6充电和锁屏声音的插件，无设置项，安装注销即生效。如果你想自定义声音，请替换connect_power.caf和lock.caf文件。路径/var/jb/Library/Tweak Support/Canna/（文件的名称必须相同）。

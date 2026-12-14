@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "移除资源库-Rootless —— 一款实用的越狱增强插件，针对具体使用场景提供便捷的解决方案。安装后按提示启用即可。"
+     "markdown": "移除主屏幕最后一页资源库。"
     },
     {
      "class": "DepictionSeparatorView"

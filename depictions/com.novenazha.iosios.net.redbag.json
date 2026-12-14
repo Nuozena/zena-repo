@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "红包达人 —— 一款针对微信的增强插件，扩展聊天、主题与交互等实用功能。安装后在设置中开启对应开关即可生效。"
+     "markdown": "(支持微信8.0)微信自动抢红包，自动收款，支持提醒、自动回复、延迟、指定不抢！若有不行，请降低微信版本！"
     },
     {
      "class": "DepictionSeparatorView"

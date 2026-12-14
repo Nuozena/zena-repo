@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "StoreSwitcher商店账号切换-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。"
+     "markdown": "Adds a button to switch account in App Store account page on iOS 11+.使用先前登录的多个 Apple 账户直接从 Appstore 切换！操作方法：打开 Appstore，点击个人资料，点击导航栏上的 2 个箭头，选择所需账户！对于拥有多个来自不同国家的 Appstore 账户的用户来说，这是一个不错的选择。"
     },
     {
      "class": "DepictionSeparatorView"

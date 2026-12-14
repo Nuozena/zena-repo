@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "AlwaysDark强制深浅-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Run specific apps always in Dark/Light Mode始终在暗/亮模式下运行特定应用程序。"
     },
     {
      "class": "DepictionSeparatorView"

@@ -1,1 +1,1 @@
-DesktopLyrics桌面歌词-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Show lyrics anywhere桌面歌词，任意位置显示，可能支持Spotify，放心玩吧！

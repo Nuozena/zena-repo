@@ -1,1 +1,1 @@
-LetMeDecline来电按扭-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+This tweak will show the Accept/Decline buttons when the phone is locked！此插件将在手机锁定时，增加来电话显示“接受/拒绝”按钮！

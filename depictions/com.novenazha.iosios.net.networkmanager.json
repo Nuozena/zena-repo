@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "NetworkManager切换网络-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Force 2G/3G/4G/5G connection from the Control Center可以在控制中心便捷切换2G、3G、4G、5G、LTE等等网络模式，下载插件之后去控制中心添加然后注销即可！"
     },
     {
      "class": "DepictionSeparatorView"

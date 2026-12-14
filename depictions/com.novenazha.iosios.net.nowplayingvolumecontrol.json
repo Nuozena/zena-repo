@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "NowPlayingVolumeControl音量常显-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Always show volume control on the media controls！始终在媒体控件上显示音量控制！"
     },
     {
      "class": "DepictionSeparatorView"

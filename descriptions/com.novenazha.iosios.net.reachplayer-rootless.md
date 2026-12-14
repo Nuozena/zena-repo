@@ -1,1 +1,1 @@
-ReachPlayer音乐窗口-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Now Playing info in Reachability Window！一个好看的音乐窗口，可能有偶尔失效的bug！

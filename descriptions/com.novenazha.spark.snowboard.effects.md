@@ -1,1 +1,1 @@
-SnowBoard Icon Effects Extension滑雪板遮罩拓展-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Icon Effects for SnowBoard滑雪板遮罩拓展，有需要的安装，不需要的无视1降低版本号以证明我不劫持依赖，我对你的依赖不感兴趣，为了用户方便才上传，被喷子一直喷，何必如此呢！

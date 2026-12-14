@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "(解除温控) (锁定低电量CPU频率)"
+     "markdown": "(解除温控) (锁定低电量CPU频率)。"
     },
     {
      "class": "DepictionSeparatorView"

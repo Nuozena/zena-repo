@@ -1,1 +1,1 @@
-Akara控制中心美化-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Minimal design without compromise一款控制中心美化插件，尽情享受吧！

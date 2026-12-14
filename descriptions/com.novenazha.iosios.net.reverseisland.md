@@ -1,1 +1,1 @@
-ReverseIsland快捷灵动岛-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Single Tap on the Island to launch widget & hold to launch the app！轻点或者长按灵动岛上的图标即可快速启动小工具或者应用程序，但不是100%支持！

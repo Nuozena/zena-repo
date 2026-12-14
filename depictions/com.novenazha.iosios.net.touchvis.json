@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Touch-Viz触摸轨迹 —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。"
+     "markdown": "一款新的触摸显示轨迹插件。由乌龙工作室 82flex 开发。现已免费。支持多巴胺无根，支持Relaxin 隐根，支持多巴胺隐根。更好的动画和绘图性能，没有烦恼的触摸阻隔。支持仅录屏时显示，支持多点触控，支持使用图片效果，支持 iPad。支持控制中心一键开关。"
     },
     {
      "class": "DepictionSeparatorView"

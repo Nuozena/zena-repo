@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "WCIsOver微信通行密钥-Rootless —— 一款针对微信的增强插件，扩展聊天、主题与交互等实用功能。安装后在设置中开启对应开关即可生效。"
+     "markdown": "* 仅支持微信 8.0.54 及以上，仅支持 iOS 16 及以上，86+ 号码强制激活“通行密钥”补丁（该功能原生仅支持海外号码，小编也不知道！作用如下：通过iCloud账号创建一个通行密钥；创建后可凭指纹，面容解锁方式登录微信账号；在使用相同iCloud账号的设备中可免密码登录。"
     },
     {
      "class": "DepictionSeparatorView"

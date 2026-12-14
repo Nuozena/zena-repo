@@ -1,1 +1,1 @@
-CoolCC控制中心透明-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+This tweak makes ControlCenter cool！Compatible with iOS15、iOS16/rootless.控制中心透明插件！

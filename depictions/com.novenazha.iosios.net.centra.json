@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Centra控制中心大小-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Customize the size of modules in the Control Center,including Connectivity and other modules.一款可以调整控制中心模块大小的插件，自带中文。"
     },
     {
      "class": "DepictionSeparatorView"

@@ -1,1 +1,1 @@
-OledKeyboard纯黑键盘-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+OLED Dark Mode for iOS System Keyboard深色模式下键盘背景显示为纯黑，效果看截图，一款小插件，喜欢的小伙伴们可以试试！

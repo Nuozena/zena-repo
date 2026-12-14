@@ -1,1 +1,1 @@
-CC On & Off完全关闭WiFi蓝牙-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+Toggle Wi-Fi and Bluetooth On/Off from Control Center (iOS 15+).在控制中心完全关闭WiFi和蓝牙，不会再自动打开，非常好用！

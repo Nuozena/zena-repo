@@ -1,1 +1,1 @@
-Fix Apple watch connection issues
+Fix Apple watch connection issues。

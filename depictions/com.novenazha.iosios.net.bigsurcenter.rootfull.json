@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "BigSurCenter控制中心美化 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "将默认的iOS控制中心替换为一个新的轻量级和优雅的控制中心，其灵感来自MacOS BigSurCenter中的新控制中心。"
     },
     {
      "class": "DepictionSeparatorView"

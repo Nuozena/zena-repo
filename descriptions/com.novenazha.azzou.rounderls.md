@@ -1,1 +1,1 @@
-A little tweak to make your LockScreen rounder ! 下拉通知圆角
+A little tweak to make your LockScreen rounder！下拉通知圆角。

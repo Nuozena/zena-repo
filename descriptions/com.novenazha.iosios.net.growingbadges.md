@@ -1,1 +1,1 @@
-GrowingBadges图标通知-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+App badges scale with how many notifications you have！一款非常鸡肋的插件，把你的软件图标变成你的软件通知条数，非常的丑！效果看截图，但是可以调整大小，比较鸡肋的插件就暂时不汉化了！

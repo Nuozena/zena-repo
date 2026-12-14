@@ -1,1 +1,1 @@
-eggNotch隐藏刘海-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Hide the notch on notched iPhones. Choose status bar background color,text color,corner radius,and Y-axis adjustment for newer devices.有些用户觉得刘海屏丑，使用此插件可以进行隐藏！

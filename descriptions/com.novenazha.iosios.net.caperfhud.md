@@ -1,1 +1,1 @@
-CAPerfHUD手机性能显示-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Enable system-wide performance HUD手机性能显示，比如显示帧率，显示fps，显示网络延迟，非常的酷帅！安装之后在桌面上，打开设置即可！

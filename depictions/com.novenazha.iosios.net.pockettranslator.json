@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "PocketTranslator控制中心翻译-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "Lightweight & convenient translator.Pocket Translator 向控制中心添加了一个 CC 模块，当点击该模块时，会显示您选择的翻译器（即 Google、DeepL 等）。感觉有点鸡肋。"
     },
     {
      "class": "DepictionSeparatorView"

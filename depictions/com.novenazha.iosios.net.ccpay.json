@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "CCPay快捷支付-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "本插件的作用是在控制中心添加收付款码，比如支付宝，微信。安装之后去控制中心添加即可！"
     },
     {
      "class": "DepictionSeparatorView"

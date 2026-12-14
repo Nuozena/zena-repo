@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "ZoomAnimation交互动画 —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "桌面缩放动画，灵感来自SpringAnimations插件，但是不喜欢他的转圈，不支持隐根转换安装！"
     },
     {
      "class": "DepictionSeparatorView"

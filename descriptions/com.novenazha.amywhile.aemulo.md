@@ -1,1 +1,1 @@
-NFC Frickery
+NFC Frickery。

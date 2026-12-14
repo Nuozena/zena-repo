@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "中华万年历 去广告-Rootless —— 一款实用的越狱增强插件，针对具体使用场景提供便捷的解决方案。安装后按提示启用即可。"
+     "markdown": "去除启动广告、精简首页日历和黄历页面、去除右侧悬浮广告、禁用首页日历下拉、去除天气横幅广告。软件在App Store里搜索下载。"
     },
     {
      "class": "DepictionSeparatorView"

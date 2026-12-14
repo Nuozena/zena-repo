@@ -1,1 +1,1 @@
-Soundy系统音修改-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Change System Sounds！更改系统声音。

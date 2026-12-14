@@ -1,1 +1,1 @@
-SmoothLockX高级优化-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Give Smooth and Clean Views to the LockScreen on the phone。高级优化，很多优化项！详情见预览截图，听我说。

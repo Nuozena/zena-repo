@@ -1,1 +1,1 @@
-Resentment播放器美化-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Bring iOS 16 LS music player to older iOS！Cracked by CBZ又一款播放器美化插件，需要的可以下载使用！

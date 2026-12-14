@@ -1,1 +1,1 @@
-Open any app in CarPlay!
+Open any app in CarPlay！

@@ -1,1 +1,1 @@
-Record 'n' Led录像手电筒-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+Toggles flashlight LEDs while recording video.在录像的时候开启手电筒？不知道行不行，自行测试，无效就卸载！上传备份一下，仅此而已。

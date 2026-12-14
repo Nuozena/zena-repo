@@ -1,1 +1,1 @@
-Misaki系统调整-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+Customize your iOS 15 & 16 experience with Misaki. customization options to make your iPhone truly yours.一款系统调整插件，主要对锁屏、主屏幕、文件夹、系统设置等多地方进行优化！

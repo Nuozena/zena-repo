@@ -1,1 +1,1 @@
-EZSwipe手势插件-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+Give your hand a rest by using gestures instead！EZSwipe 是一款主屏幕向下滑动手势插件，可以自定义下滑的动作。

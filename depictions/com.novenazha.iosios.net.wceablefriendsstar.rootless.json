@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "微信朋友圈置顶-Rootless —— 一款针对微信的增强插件，扩展聊天、主题与交互等实用功能。安装后在设置中开启对应开关即可生效。"
+     "markdown": "直接启用微信朋友圈置顶功能，无设置，应该仅支持8.0.36及以上。"
     },
     {
      "class": "DepictionSeparatorView"

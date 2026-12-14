@@ -1,1 +1,1 @@
-CCMusic控制中心音乐模块背景-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Shows album artwork behind the music module in the iOS 11-13 control center控制中心音乐模块显示音乐专辑背景！

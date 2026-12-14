@@ -1,1 +1,1 @@
-CircleApps圆形启动器-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Circular application launcher for iOS15 above.在任何地方显示圆形应用程序启动器，以轻松打开您喜欢的应用程序，还不错的一款插件。

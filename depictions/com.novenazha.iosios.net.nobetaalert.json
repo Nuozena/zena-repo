@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "移除Beta版弹窗-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。"
+     "markdown": "很多人会莫名其妙的升级到iOS的beta版系统，过段时间就会弹窗，但为了越狱，又不愿意升级新系统，本插件就是为了解决此问题，有需要的人使用。"
     },
     {
      "class": "DepictionSeparatorView"

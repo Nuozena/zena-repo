@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "微信磨砂玻璃-Rootless —— 一款针对微信的增强插件，扩展聊天、主题与交互等实用功能。安装后在设置中开启对应开关即可生效。"
+     "markdown": "微信顶部和底部显示磨砂玻璃效果，效果看截图！"
     },
     {
      "class": "DepictionSeparatorView"

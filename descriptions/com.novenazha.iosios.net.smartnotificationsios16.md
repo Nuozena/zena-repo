@@ -1,1 +1,1 @@
-SmartNotifications自定义铃声-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。
+An awesome MobileSubstrate tweak！这是一款自定义APP铃声、自定义APP通知时间插件，插件非常的不错，有需要的小伙伴们赶紧下载啦！

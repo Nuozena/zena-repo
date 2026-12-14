@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "ColorBadges彩色角标-Rootless —— 一款实用的系统增强插件，为越狱设备补充个性化功能与便捷操作。安装后可在设置或桌面中直接使用相关功能。"
+     "markdown": "ColorBadges彩色角标，已带汉化包。安装前确保使用的Fugu15和ElleKit是最新版。可能会出现闪退、卡注销、卡用户空间重启等bug，若出现风险，自行承担！"
     },
     {
      "class": "DepictionSeparatorView"

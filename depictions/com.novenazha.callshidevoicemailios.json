@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "隐藏语音留言。微信电话"
+     "markdown": "隐藏语音留言。微信电话。"
     },
     {
      "class": "DepictionSeparatorView"

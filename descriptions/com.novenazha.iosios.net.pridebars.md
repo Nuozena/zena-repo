@@ -1,1 +1,1 @@
-PrideBars个性状态栏-Rootless —— 一款功能向的越狱插件，为日常使用带来更多便利与可玩性。安装后按提示启用即可体验。
+Colorful signal bars. Now with Wi-Fi support！The default colors are the first four rainbow colors,which coincidentally line up from red to green,as in from the weakest signal to the strongest.个性状态栏，花哩胡哨！
