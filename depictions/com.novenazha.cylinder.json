@@ -1,0 +1,45 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Cylinder Reborn 完整中文汉化版 - 让你的桌面图标滑动时跳舞。基于官方 1.2.0 rootless 双架构（arm64/arm64e），补全全部界面中文翻译及 62 个特效名称。适配多巴胺 rootless 越狱。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.2.0-3**\n- 开发者：Ryan Nair <ryannairtweaks@gmail.com>"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.2.0-3\n\n- Cylinder Reborn 完整中文汉化版，桌面图标滑动特效插件\n- 补全全部界面中文翻译及 62 个特效名称\n- 基于官方 1.2.0 rootless 版，适配多巴胺 rootless 越狱\n- 已改为本源版本并声明与原包冲突/替换/提供"
+    }
+   ]
+  }
+ ]
+}

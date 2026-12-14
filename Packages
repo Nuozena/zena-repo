@@ -1745,6 +1745,31 @@ SHA1: 218c6c7dd994446c434dcc7baad4a0bd925bdc36
 SHA256: 71e8aca63054ab431aa54944b36140c7b98e8ab426b3fca1de35729456df8004
 Installed-Size: 1102
 
+Package: com.novenazha.cylinder
+Name: 桌面特效
+Version: 1.2.0-3
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: Ryan Nair <ryannairtweaks@gmail.com>
+Maintainer: Ryan Nair <ryannairtweaks@gmail.com>
+Depends: firmware (>= 11.0), mobilesubstrate (>= 0.9.6011), preferenceloader
+Conflicts: com.ryannair05.cylinder
+Replaces: com.ryannair05.cylinder
+Provides: com.ryannair05.cylinder
+Description: Cylinder Reborn 完整中文汉化版 - 让你的桌面图标滑动时跳舞。基于官方1.2.0 rootless双架构(arm64/arm64e)，补全全部界面中文翻译及62个特效名称。适配多巴胺rootless越狱。
+Tag: compatible_min::ios11.0
+Icon: https://nuozena.github.io/zena-repo/cylinder-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cylinder.html?v=1.2.0-3.295ce3e6
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cylinder.json?v=1.2.0-3.2f5475df
+Filename: debs/com.novenazha.cylinder_1.2.0-3_iphoneos-arm64.deb
+Size: 288452
+MD5sum: a861ab732c991e2d626be37f68d7e360
+SHA1: 0c58fcd875523d2d96351e1857ba7981c7e3cacb
+SHA256: 968945b40510ce680ae4fe1ca35648a36fef2a3b520cfa67638a4314f51ea1bd
+Installed-Size: 1527
+Breaks: com.ryannair05.cylinder
+Original-Author: Ryan Nair
+
 Package: com.novenazha.dao.sbtweaker
 Name: SBTweaker
 Version: 1.3.9
