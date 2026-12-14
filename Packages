@@ -14967,23 +14967,23 @@ SHA256: 6c73bb9cc856e7bffd21572673c9982f4fc7595b29166598c757a8b270c88b35
 
 Package: com.novenazha.postbox
 Name: PostBox插件邮库
-Version: 9.1
+Version: 9.2
 Architecture: iphoneos-arm64
 Section: Apps
 Author: PostBox Team
 Maintainer: 诺泽娜
 Conflicts: com.simplycode.PostBox, com.yourepo.arm64-debs.postboxrootless
 Replaces: com.simplycode.PostBox, com.yourepo.arm64-debs.postboxrootless
-Provides: com.simplycode.PostBox (= 0.6)
-Description: News, package lists, and repo lists, all community centered.
+Provides: com.simplycode.PostBox (= 0.5)
+Description: News, tweak lists, and repo lists, all community centered.
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.html?v=9.1.83b84064
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.json?v=9.1.5c2ad46a
-Filename: debs/com.novenazha.postbox_9.1_iphoneos-arm64.deb
-Size: 12397852
-MD5sum: e352a13ed2ebf256671bba1696bfb80c
-SHA1: 64ca3bd2774b4c19a15b7f95e858497c83578bd5
-SHA256: 3440d9dfc0e32c6d26aa8d14e42835b9eb8e8694481de0008a8a72aff7e2180a
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.html?v=9.2.7a87179f
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.json?v=9.2.68d981a6
+Filename: debs/com.novenazha.postbox_9.2_iphoneos-arm64.deb
+Size: 16018184
+MD5sum: 555504d38e0b1151dea9691c07c3e8b7
+SHA1: f9ec67f1ed5641ef1e41da9e5544aacf26347219
+SHA256: 7bab181836e926f2385c0deea6f8ef525ec7f342870f6825fcda8b5638689bf9
 
 Package: com.novenazha.qwq.wxrelay
 Name: WxRelay

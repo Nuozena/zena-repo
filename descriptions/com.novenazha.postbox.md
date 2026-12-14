@@ -13,4 +13,4 @@ PostBox 是一个越狱社区资讯与插件浏览 App（并非插件管理器�
 - Storyboard：创建并分享你自己的资讯内容
 - 支持简体中文 / 繁体中文
 
-说明：本包为 rootless（iphoneos-arm64）兼容版（版本 9.1），基于 PostBox 老版本（iOS 14.4 SDK 构建）转换而来，已绕过导致 iOS 15 闪退的 Swift 并发运行时，适配多巴胺等 rootless 越狱环境。
+说明：本包为 rootless（iphoneos-arm64）兼容版（版本 9.2），基于 PostBox 老版本（iOS 14.4 SDK 构建）转换而来，已移除会导致 iOS 15 后台闪退的 Firestore 组件，适配多巴胺等 rootless 越狱环境。数据源直接读取官方 JSON，核心的资讯浏览、插件发现、软件源管理功能均可正常使用。
