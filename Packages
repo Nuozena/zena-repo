@@ -14980,10 +14980,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.html?v=0.8.1.d61395ec
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.json?v=0.8.1.8fef8d06
 Filename: debs/com.novenazha.postbox_0.8.1_iphoneos-arm64.deb
-Size: 5931136
-MD5sum: 7926070ffcfb489d1cf90f336ce5c0ee
-SHA1: 760ee3e6ee8370bea1f55d886d90a9891413e28c
-SHA256: a89776db32f0fce1190e06eb548bb7a05bddc093cdfb1b6179737900431c0272
+Size: 5930468
+MD5sum: 537a668e5407fd4cfb604bde8b8e16d9
+SHA1: 2ea2f20a1bcf31e71e117ea1b2ffae2ca81494b1
+SHA256: 71011d8916868ef40e5ef772924b72dc1c9a6beded70bc6dd1e23c2ba2130a14
 
 Package: com.novenazha.qwq.wxrelay
 Name: WxRelay
