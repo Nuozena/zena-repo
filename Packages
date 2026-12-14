@@ -16192,6 +16192,546 @@ SHA256: fabc8f5a81a49880dfe0cea1360823d59f9d574dccaa9dd48ac1e1df5f088fcd
 Installed-Size: 514
 
 Package: ellekit
+Name: ElleKit (Beta)
+Version: 0.3-1
+Architecture: iphoneos-arm
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ ElleKit tweak injection libraries and loader. Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.3-1.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.3-1.87126964
+Filename: debs/ellekit_0.3-1_iphoneos-arm.deb
+Size: 326212
+MD5sum: b072569a7b6f757c6b4d82bb65f0d4e5
+SHA1: 3ac6a141d4abe7fd040bf4e68268ef3416ce7f03
+SHA256: 9560ac4f1b11c20c61fcb45d909a083c9e5b428c0a9d58725d45326825a011f5
+
+Package: ellekit
+Name: ElleKit (Beta)
+Version: 0.3-1
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ ElleKit tweak injection libraries and loader. Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.3-1.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.3-1.87126964
+Filename: debs/ellekit_0.3-1_iphoneos-arm64.deb
+Size: 327488
+MD5sum: c9e6bf6b443bd76727152674e2a5e851
+SHA1: 4c27347c774eec0cb24c16c2d2adea1da86830be
+SHA256: 67a938dbce3b9db6b32e554dbefc7b71f12ea02bfe2c9b1c478b7eaa9691e35e
+
+Package: ellekit
+Name: ElleKit (Beta)
+Version: 0.4
+Architecture: iphoneos-arm
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ ElleKit tweak injection libraries and loader. Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.4.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.4.87126964
+Filename: debs/ellekit_0.4_iphoneos-arm.deb
+Size: 327280
+MD5sum: 19bb0a42d39a4d0626743340beab30ef
+SHA1: 9a075983529668db114e848c09a61a17e8584926
+SHA256: f0552c6592bf5a51ab998c5159b92d4854c4b859ddf6c9830c9bd872d89c9a88
+
+Package: ellekit
+Name: ElleKit (Beta)
+Version: 0.4
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ ElleKit tweak injection libraries and loader. Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.4.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.4.87126964
+Filename: debs/ellekit_0.4_iphoneos-arm64.deb
+Size: 326520
+MD5sum: 2c80dc1f942b1c193ee841ee2f0f5755
+SHA1: 27bd3ec39c85f1e32cc3e619ecc77ed270563fdd
+SHA256: 84f42ab5f5bea045deb99c3c453f5cef88c41acce30b35352ad5379917fa4cec
+
+Package: ellekit
+Name: ElleKit
+Version: 0.4.3
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ ElleKit tweak injection libraries and loader. Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.4.3.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.4.3.87126964
+Filename: debs/ellekit_0.4.3_iphoneos-arm64.deb
+Size: 327984
+MD5sum: a1a7aa45e75e4b844407a397ab3be27b
+SHA1: 49d063980d0ab845e0ab10d0db4bedfebd7c28c8
+SHA256: 9f86ee1b13310cda050f38bb95b02c94ee70f513fecb02418b5e4663213fbd22
+
+Package: ellekit
+Name: ElleKit
+Version: 0.4.5
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ ElleKit tweak injection libraries and loader. Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.4.5.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.4.5.87126964
+Filename: debs/ellekit_0.4.5_iphoneos-arm64.deb
+Size: 324512
+MD5sum: 9c7f89b6dabd6d051c175dcf26ae99ab
+SHA1: d30e531f7f7b6a9656a1e5a98dca3a9f9a7e59ab
+SHA256: 4c6d61e204d3abf08831cbe0a8890d6d3747f4db49e5d1b2588263c8f196b41a
+
+Package: ellekit
+Name: ElleKit
+Version: 0.5.3
+Architecture: iphoneos-arm
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ ElleKit tweak injection libraries and loader. Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.5.3.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.5.3.87126964
+Filename: debs/ellekit_0.5.3_iphoneos-arm.deb
+Size: 327592
+MD5sum: e01c1a359d495b825576b6d822db3f56
+SHA1: c1c2aa720d9b6297a45c714994bffae8cefad88d
+SHA256: 3048b09d9eabb871b56d0f0e5b6a19f5ecfe43713da2f35cedf639600b046a90
+
+Package: ellekit
+Name: ElleKit
+Version: 0.5.3
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ ElleKit tweak injection libraries and loader. Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.5.3.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.5.3.87126964
+Filename: debs/ellekit_0.5.3_iphoneos-arm64.deb
+Size: 328436
+MD5sum: 171ba45af1c496b0592d9753c89ee7ea
+SHA1: 16c9f0f52f0ba646ca26c2f376ae0db9d77c696d
+SHA256: 21f7e3cc8c70eebd747757a12a2e43f5b93e62a0decace9418911880f5d906aa
+
+Package: ellekit
+Name: ElleKit
+Version: 0.6
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.87126964
+Filename: debs/ellekit_0.6_iphoneos-arm64.deb
+Size: 350392
+MD5sum: 4e2065f89b091357baba189020a20ae6
+SHA1: 2c6f9f414f4d1aa8fee756762209e820313291ff
+SHA256: a2ceae6df61b4119fd18637835830f31651be3c86d5aad30370188e30a7ebd6c
+
+Package: ellekit
+Name: ElleKit
+Version: 0.6-1
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6-1.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6-1.87126964
+Filename: debs/ellekit_0.6-1_iphoneos-arm64.deb
+Size: 350124
+MD5sum: 696e9669c41bf1201a525ecd5fb80247
+SHA1: dfe950422c64a67ebe030ed07a3e31686f30da62
+SHA256: 2185a8b2921e69ad13e59343277335e99823c4774311ba1a2efaf33be22e33fe
+
+Package: ellekit
+Name: ElleKit
+Version: 0.6.1
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.1.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.1.87126964
+Filename: debs/ellekit_0.6.1_iphoneos-arm64.deb
+Size: 346044
+MD5sum: d59d6aea2337a5d3b00b0bc665da8abc
+SHA1: 3778b3c2167f43d7a95e186ef32f59d8a7d3e266
+SHA256: 8fdc7dc33b126d396edc76c07ce350c4a80c41537cfc16183ad03f9e57ac51a7
+
+Package: ellekit
+Name: ElleKit
+Version: 0.6.2
+Architecture: iphoneos-arm
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.2.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.2.87126964
+Filename: debs/ellekit_0.6.2_iphoneos-arm.deb
+Size: 328564
+MD5sum: 0cc49c759cbded841a1f9cc3369dce33
+SHA1: ee6f7db50e13f357ec69c32c6ba70353fd896901
+SHA256: 5cbdb0dfddf8fd1137bcdbfae4146c93938d5ecd16b108d8ab55477915c3c965
+
+Package: ellekit
+Name: ElleKit
+Version: 0.6.2
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.2.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.2.87126964
+Filename: debs/ellekit_0.6.2_iphoneos-arm64.deb
+Size: 327516
+MD5sum: 2adaac5323f99c6a99d34bd7c0e9069b
+SHA1: e46bdad3d4a973c6ffdfe0bb790838f41b3a1fca
+SHA256: caf1e9a44e6a955b961ab7a20977db241fb002bebffdf602f3b1ded2ab3a0da8
+
+Package: ellekit
+Name: ElleKit
+Version: 0.6.3
+Architecture: iphoneos-arm
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.3.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.3.87126964
+Filename: debs/ellekit_0.6.3_iphoneos-arm.deb
+Size: 325104
+MD5sum: b3f01c3948fea346e414a55000cdccb9
+SHA1: 99f022413f8e226512645e4904908d297b7829b7
+SHA256: ea45af1557228fb472eedf98f51ece4903ebc27bfcccb0d274f4bb89467cdc18
+
+Package: ellekit
+Name: ElleKit
+Version: 0.6.3
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+ Currently in beta.
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.3.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.3.87126964
+Filename: debs/ellekit_0.6.3_iphoneos-arm64.deb
+Size: 325804
+MD5sum: d43e0eb6ec5397e5bbba151d9cccc925
+SHA1: 02fd41763c846534f0be8f2dd22c746736be8999
+SHA256: 5627543aadd1a9eec1b662c497c89b2bec7a8a6e9692d34573b708eb15132150
+
+Package: ellekit
+Name: ElleKit
+Version: 1.0
+Architecture: iphoneos-arm
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.0.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.0.87126964
+Filename: debs/ellekit_1.0_iphoneos-arm.deb
+Size: 327360
+MD5sum: 2f9b9bf1e439310a5d3a306537a84683
+SHA1: 1d6f6f7b46ce9a21e35790696eeeca975d336316
+SHA256: 1a8063dbb9d24be03a7f131dec4397ac56406d87d11aa970fad1b2b6a153cdde
+
+Package: ellekit
+Name: ElleKit
+Version: 1.0
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.0.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.0.87126964
+Filename: debs/ellekit_1.0_iphoneos-arm64.deb
+Size: 327700
+MD5sum: ecdf406ac29966cf691f068dfc82b31f
+SHA1: 6c23006ec3725b8c8e399c58e813088c7d289f41
+SHA256: ed8a3dd4d30f861ea93e1f6df8cb74f4ac03dad589d0dbd7c0991a70782add82
+
+Package: ellekit
+Name: ElleKit
+Version: 1.1
+Architecture: iphoneos-arm
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.87126964
+Filename: debs/ellekit_1.1_iphoneos-arm.deb
+Size: 345468
+MD5sum: 48a18e10b7a8be41f45465ef443e5a0c
+SHA1: c643a862593d5d5fc91a4857769d7b91a7cb94b4
+SHA256: 4504d751c7b808e0e734fec8398698f50e9de10ce1251e1d62fcdb2d94c29724
+
+Package: ellekit
+Name: ElleKit
+Version: 1.1
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.87126964
+Filename: debs/ellekit_1.1_iphoneos-arm64.deb
+Size: 346012
+MD5sum: e24ef767329e521cd1494cdde2c22efc
+SHA1: 13f108d2cc9a857e790034829ab2eb2825092ce5
+SHA256: 8deaa703c67332e6efa57a25d643d7dae9d8d89909da5af82cc8ea30c666e417
+
+Package: ellekit
+Name: ElleKit
+Version: 1.1.1
+Architecture: iphoneos-arm
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.1.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.1.87126964
+Filename: debs/ellekit_1.1.1_iphoneos-arm.deb
+Size: 338936
+MD5sum: 5969f489abc83e274825c7625a2ef231
+SHA1: 09d6fd48e90292f9cf30510df854c343e0dd001e
+SHA256: bf48019630666fe8823b27d3ee1514b3e6151d14e165c37fd8f022543596e110
+
+Package: ellekit
+Name: ElleKit
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.1.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.1.87126964
+Filename: debs/ellekit_1.1.1_iphoneos-arm64.deb
+Size: 338944
+MD5sum: 6d629892a3ed91493f9454d453d70c00
+SHA1: b1ccba478bc70fa3878bb5045e4037a605dbe4da
+SHA256: e5a57ed27824fbe7db857919ad48ed8905f2a0e3a92d8e8ae83217ed1952ebd3
+
+Package: ellekit
+Name: ElleKit
+Version: 1.1.2
+Architecture: iphoneos-arm
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.2.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.2.87126964
+Filename: debs/ellekit_1.1.2_iphoneos-arm.deb
+Size: 337700
+MD5sum: 0cd1c42dda002ce554d118cc250edc1b
+SHA1: 1ffec3a79d9317fd7b5cdea11725ad0b86dac7aa
+SHA256: 8ec9c79fecc8669e537c518de32d2bd8d2bdbee2b3a1495893b50c635f9f45bd
+
+Package: ellekit
+Name: ElleKit
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.2.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.2.87126964
+Filename: debs/ellekit_1.1.2_iphoneos-arm64.deb
+Size: 336744
+MD5sum: 7aa289880c70334874d30aa88e323e37
+SHA1: dd159545bd084ebbb272051867773a56a647f094
+SHA256: 2ff82a6532b1857b96dd19c30a522f49d9c54513569ebcb10c3809171c595ef6
+
+Package: ellekit
+Name: ElleKit
+Version: 1.1.3
+Architecture: iphoneos-arm
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.3.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.3.87126964
+Filename: debs/ellekit_1.1.3_iphoneos-arm.deb
+Size: 352108
+MD5sum: 078f6615975902ee4444d98ffcdf792a
+SHA1: 2782d62c0f9a4f6d4b44e92852721c71d6eda215
+SHA256: 2f4dc53ede4d44b1ffd8c311c3820335776ecb39c24623be3712793d659e4900
+
+Package: ellekit
+Name: ElleKit
+Version: 1.1.3
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.3.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.3.87126964
+Filename: debs/ellekit_1.1.3_iphoneos-arm64.deb
+Size: 352640
+MD5sum: 94753068e220c6e0a59161f2be33f7b7
+SHA1: be6fb2b5b84a446d7d6f0ce787405968a234f992
+SHA256: 482ebb371ca533ee0df2e8f44fb4af47e7deff5811ff85ab4dcf21e622910857
+
+Package: ellekit
 Name: ElleKit
 Version: 1.2
 Architecture: iphoneos-arm
@@ -16211,6 +16751,27 @@ Size: 330120
 MD5sum: 453cd04fcefe21ef99ae8a313dc5fe97
 SHA1: 63ce50cd814ea38d4e77902f69ca4740da13bb8e
 SHA256: 7b53e3134253cfab0b21fd78250feae9c1f66a62fc9dc254d061548774f1bbb8
+
+Package: ellekit
+Name: ElleKit
+Version: 1.2
+Architecture: iphoneos-arm64
+Priority: optional
+Section: 注入框架
+Author: ElleKit Team
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Description: ElleKit tweak injection libraries and loader
+Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.2.20be27e3
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.2.87126964
+Filename: debs/ellekit_1.2_iphoneos-arm64.deb
+Size: 331772
+MD5sum: f8e54cf254bdfba47a5a44670379ba46
+SHA1: 49f3438dd377efd76a8000cc104c8b8be2c76953
+SHA256: 7796e9c8aa4c6f953187c9688a350a2e6171023a660062a66ba67fa26ddbd644
 
 Package: gsc.novenazha.zena
 Name: 源主
@@ -16232,6 +16793,112 @@ SHA256: 937a9ff488a31658e65a3caeaac3c3cc2a32977c3b8ae9bf00da872a7530a201
 
 Package: oldabi
 Name: Legacy arm64e Support
+Version: 0.2.3
+Architecture: iphoneos-arm64
+Author: Evelyn
+Maintainer: Evelyn
+Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
+Description: Support for legacy arm64e ABI in iOS 15.0+
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/oldabi.html?v=0.2.3.8ca857b2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json?v=0.2.3.566978f1
+Filename: debs/oldabi_0.2.3_iphoneos-arm64.deb
+Size: 7884
+MD5sum: 665d182a5b5668a0f0486d3d92aa4a04
+SHA1: fedd9c13b2b13fa195239001de9f59aec0524a40
+SHA256: 43e47848b33315c4d201d2ebc740b75a2b50e4c229290e275600c457d2b0f2b0
+
+Package: oldabi
+Name: Legacy arm64e Support
+Version: 0.3
+Architecture: iphoneos-arm64
+Author: Evelyn
+Maintainer: Evelyn
+Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
+Description: Support for legacy arm64e ABI in iOS 15.0+
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/oldabi.html?v=0.3.8ca857b2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json?v=0.3.566978f1
+Filename: debs/oldabi_0.3_iphoneos-arm64.deb
+Size: 8000
+MD5sum: 2c4043f4e2cd156982ce9c9cb50b4f8e
+SHA1: 157c35b0eb643fb62be4b4593e20b2c7b2dbaa2a
+SHA256: 78784fc60f5ca945acc76c445b5151b40b7fa865fea1692b0c30cbde3b8b55f8
+
+Package: oldabi
+Name: Legacy arm64e Support
+Version: 0.3.1
+Architecture: iphoneos-arm64
+Author: Evelyn
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
+Description: Support for legacy arm64e ABI in iOS 15.0+
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/oldabi.html?v=0.3.1.8ca857b2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json?v=0.3.1.566978f1
+Filename: debs/oldabi_0.3.1_iphoneos-arm64.deb
+Size: 13008
+MD5sum: f00ed9088d9366e2414447201193c113
+SHA1: efce0be8a77b1446dd4762eda8dd693330b46fb4
+SHA256: 64f11dce8f62dd3e855043c722d9536e386ff3256cf202cedb76caaef7566b56
+
+Package: oldabi
+Name: Legacy arm64e Support
+Version: 0.3.2
+Architecture: iphoneos-arm64
+Author: Evelyn
+Maintainer: Evelyn
+Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
+Description: Support for legacy arm64e ABI in iOS 15.0+
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/oldabi.html?v=0.3.2.8ca857b2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json?v=0.3.2.566978f1
+Filename: debs/oldabi_0.3.2_iphoneos-arm64.deb
+Size: 14952
+MD5sum: 689e86ccbb29a17109ac6285a2db244d
+SHA1: e867c109e1a63564969a6be72e5feda0eeb0b87d
+SHA256: 1d13feedd5e55d4d047e92c6e19a5a90785c902d1ddaeb748f82ed04cfe1bb65
+
+Package: oldabi
+Name: Legacy arm64e Support
+Version: 2.0
+Architecture: iphoneos-arm
+Section: 常用插件
+Author: Nightwind
+Maintainer: Nightwind
+Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
+Description: Support for legacy arm64e ABI in iOS 15.0+
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/oldabi.html?v=2.0.8ca857b2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json?v=2.0.566978f1
+Filename: debs/oldabi_2.0_iphoneos-arm.deb
+Size: 3528
+MD5sum: 0ff63d8c98fa29a744504ab86458dd5e
+SHA1: 1e189ffa7468e57437832a775f2f7227258f4590
+SHA256: 2a019d6cff85d9bfe3cbf372c23762d3da08a3feaac9c9966a5cb66580025048
+Installed-Size: 68
+
+Package: oldabi
+Name: Legacy arm64e Support
+Version: 2.0
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: Nightwind
+Maintainer: Nightwind
+Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
+Description: Support for legacy arm64e ABI in iOS 15.0+
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/oldabi.html?v=2.0.8ca857b2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json?v=2.0.566978f1
+Filename: debs/oldabi_2.0_iphoneos-arm64.deb
+Size: 3588
+MD5sum: 02f55107287a39086e6ff21c18013c55
+SHA1: 9bf3249b356c1509ec802fa20a8142d9a7a5d778
+SHA256: a8d6e47fe3c66220593cebd7fbcfba21b6937bf01efce358ee921fbafb18d6b1
+Installed-Size: 68
+
+Package: oldabi
+Name: Legacy arm64e Support
 Version: 2.0.1
 Architecture: iphoneos-arm
 Section: 常用插件
@@ -16247,4 +16914,23 @@ Size: 3528
 MD5sum: 35b8b8beaf558c3dc128ef9e4e1591a3
 SHA1: 0743614f317c15339e33a264dec34eb6d71a086e
 SHA256: b4a4537511710d819786794e6b06a3de2370a5d222c5dc5ecc90e24320fb46b6
+Installed-Size: 68
+
+Package: oldabi
+Name: Legacy arm64e Support
+Version: 2.0.1
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: Nightwind
+Maintainer: Nightwind
+Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
+Description: Support for legacy arm64e ABI in iOS 15.0+
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/oldabi.html?v=2.0.1.8ca857b2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json?v=2.0.1.566978f1
+Filename: debs/oldabi_2.0.1_iphoneos-arm64.deb
+Size: 3596
+MD5sum: d131e7346b3a7a4da1b456b35b4c659e
+SHA1: a54048200d302fb0b74212cb91b56189fa87e405
+SHA256: 8eab593b8f50afe34b2a33fada7519599d6bead54bf71fd743f8fb42746479af
 Installed-Size: 68
