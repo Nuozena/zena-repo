@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0\n\n- 去除系统键盘输入延迟，打字跟手无卡顿\n- 全局生效（含 Safari），无需重启或注销\n- 改包名版，安装时自动顶掉多米诺源原包"
+     "markdown": "### 1.0\n\n- 去除系统键盘输入延迟，打字跟手无卡顿\n- 全局生效（含 Safari），无需重启或注销"
     }
    ]
   }

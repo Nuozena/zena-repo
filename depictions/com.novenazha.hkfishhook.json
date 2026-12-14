@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0\n\n- HookKit Module (fishhook) 1.0.8，作者 jjolano\n- 为 HookKit 提供 fishhook 库支持（Shadow 依赖）\n- 搬运改名自原包，已声明冲突顶替原包，功能文件与原包一致"
+     "markdown": "### 1.0\n\n- HookKit Module (fishhook) 1.0.8，作者 jjolano\n- 为 HookKit 提供 fishhook 库支持（Shadow 依赖）"
     }
    ]
   }

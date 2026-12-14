@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.1.6-4\n\n- libSandy，作者 opa334，安全扩展系统进程与应用沙盒\n- 保持原包名 com.opa334.libsandy 搬运，供本源及你的其他依赖包共同调用\n- 功能文件与原包一致，未做改动"
+     "markdown": "### 1.1.6-4\n\n- libSandy，作者 opa334，安全扩展系统进程与应用沙盒"
     }
    ]
   }

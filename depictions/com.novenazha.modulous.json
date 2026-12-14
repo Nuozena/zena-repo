@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0\n\n- Modulous Framework 1.0.8，作者 jjolano\n- 模块化软件 iOS 开发框架（HookKit 依赖）\n- 搬运改名自原包，已声明冲突顶替原包，功能文件与原包一致"
+     "markdown": "### 1.0\n\n- Modulous Framework 1.0.8，作者 jjolano\n- 模块化软件 iOS 开发框架（HookKit 依赖）"
     }
    ]
   }

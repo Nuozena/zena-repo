@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.0\n\n- 强制使用第三方输入法，想用啥键盘用啥键盘\n- 改包名版，安装时自动顶掉蚂蚁源原包"
+     "markdown": "### 2.0\n\n- 强制使用第三方输入法，想用啥键盘用啥键盘"
     }
    ]
   }

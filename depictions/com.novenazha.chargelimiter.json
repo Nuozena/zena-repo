@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.7\n\n- 充电限制器，可设置电量上限，充满自动停止充电\n- 自带中文界面，保护电池健康\n- 改包名版，安装时顶掉 local.chargelimiter"
+     "markdown": "### 1.7\n\n- 充电限制器，可设置电量上限，充满自动停止充电\n- 自带中文界面，保护电池健康"
     }
    ]
   }
