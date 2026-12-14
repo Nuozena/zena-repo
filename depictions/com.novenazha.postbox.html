@@ -14,13 +14,15 @@ hr{border:0;border-top:1px solid rgba(120,120,128,.25);margin:18px 0}
 .welcome{display:block;text-align:center;font-weight:600;color:#3E9BC4;background:rgba(162,233,252,.22);border:1px solid #A2E9FC;border-radius:10px;padding:10px;margin:12px 0}
 @media (prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}code{background:rgba(120,120,128,.32)}}
 </style></head><body>
-<h1>PostBox插件邮库</h1><div class="sub">v0.8.1</div>
+<h1>PostBox插件邮库</h1><div class="sub">v9.1</div>
 <div class="welcome">欢迎使用诺泽娜的越狱源</div>
 <p>PostBox 插件邮库</p>
 <p>PostBox 是一个越狱社区资讯与插件浏览 App（并非插件管理器）。</p>
 <p>它把最新的越狱资讯、软件包和软件源列表集中在一起，让你在手机上就能查看和获取，无需反复上网搜索。内置 .deb 下载与解压功能，可以直接在设备上下载并应用主题。</p>
 <p>主要功能：</p>
 <ul><li>每日更新的资讯与订阅源（Stories / feeds）</li><li>浏览和发现适用于你设备的软件包</li><li>内置 200+ 软件源，方便查找与管理仓库</li><li>软件包的评分与评论，分享使用体验</li><li>下载并解压 .deb，直接在手机上应用主题</li><li>Storyboard：创建并分享你自己的资讯内容</li><li>支持简体中文 / 繁体中文</li></ul>
-<p>说明：本包为 rootless（iphoneos-arm64）转换版，基于 PostBox 官方 0.8.1（原为 rootful）转换而来，已适配 rootless 越狱环境。</p><hr><ul><li>当前版本：<b>0.8.1</b></li><li>开发者：PostBox Team &lt;getpostboxapp@gmail.com&gt;</li></ul><hr><h2>抽取记录</h2><h3>0.8.1</h3>
-<ul><li>基于 PostBox 官方 0.8.1 转换为 rootless（iphoneos-arm64）版本</li><li>安装路径迁移至 /var/jb，适配多巴胺等 rootless 越狱环境</li><li>保留官方全部功能与简体中文 / 繁体中文支持</li><li>已加入泽娜源，可直接在包管理器中安装</li></ul>
+<p>说明：本包为 rootless（iphoneos-arm64）兼容版（版本 9.1），基于 PostBox 老版本（iOS 14.4 SDK 构建）转换而来，已绕过导致 iOS 15 闪退的 Swift 并发运行时，适配多巴胺等 rootless 越狱环境。</p><hr><ul><li>当前版本：<b>9.1</b></li><li>开发者：PostBox Team</li></ul><hr><h2>抽取记录</h2><h3>9.1（兼容版，修复 iOS 15 闪退）</h3>
+<ul><li>改用 iOS 14.4 SDK（Xcode 12.4）构建的兼容版本，移除会导致 iOS 15 闪退的 Swift 并发运行时</li><li>保留 PostBox 全部功能与简体中文 / 繁体中文支持</li><li>已适配 rootless（iphoneos-arm64），安装路径 /var/jb，可在多巴胺等 rootless 越狱环境使用</li></ul>
+<h3>0.8.1</h3>
+<ul><li>基于 PostBox 官方 0.8.1 转换为 rootless（iphoneos-arm64）版本</li><li>安装路径迁移至 /var/jb，适配多巴胺等 rootless 越狱环境</li><li>保留官方全部功能与简体中文 / 繁体中文支持</li></ul>
 </body></html>

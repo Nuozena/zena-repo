@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "PostBox 插件邮库\n\nPostBox 是一个越狱社区资讯与插件浏览 App（并非插件管理器）。\n\n它把最新的越狱资讯、软件包和软件源列表集中在一起，让你在手机上就能查看和获取，无需反复上网搜索。内置 .deb 下载与解压功能，可以直接在设备上下载并应用主题。\n\n主要功能：\n- 每日更新的资讯与订阅源（Stories / feeds）\n- 浏览和发现适用于你设备的软件包\n- 内置 200+ 软件源，方便查找与管理仓库\n- 软件包的评分与评论，分享使用体验\n- 下载并解压 .deb，直接在手机上应用主题\n- Storyboard：创建并分享你自己的资讯内容\n- 支持简体中文 / 繁体中文\n\n说明：本包为 rootless（iphoneos-arm64）转换版，基于 PostBox 官方 0.8.1（原为 rootful）转换而来，已适配 rootless 越狱环境。"
+     "markdown": "PostBox 插件邮库\n\nPostBox 是一个越狱社区资讯与插件浏览 App（并非插件管理器）。\n\n它把最新的越狱资讯、软件包和软件源列表集中在一起，让你在手机上就能查看和获取，无需反复上网搜索。内置 .deb 下载与解压功能，可以直接在设备上下载并应用主题。\n\n主要功能：\n- 每日更新的资讯与订阅源（Stories / feeds）\n- 浏览和发现适用于你设备的软件包\n- 内置 200+ 软件源，方便查找与管理仓库\n- 软件包的评分与评论，分享使用体验\n- 下载并解压 .deb，直接在手机上应用主题\n- Storyboard：创建并分享你自己的资讯内容\n- 支持简体中文 / 繁体中文\n\n说明：本包为 rootless（iphoneos-arm64）兼容版（版本 9.1），基于 PostBox 老版本（iOS 14.4 SDK 构建）转换而来，已绕过导致 iOS 15 闪退的 Swift 并发运行时，适配多巴胺等 rootless 越狱环境。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -27,7 +27,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.8.1**\n- 开发者：PostBox Team <getpostboxapp@gmail.com>"
+     "markdown": "- 当前版本：**9.1**\n- 开发者：PostBox Team"
     }
    ]
   },
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.8.1\n\n- 基于 PostBox 官方 0.8.1 转换为 rootless（iphoneos-arm64）版本\n- 安装路径迁移至 /var/jb，适配多巴胺等 rootless 越狱环境\n- 保留官方全部功能与简体中文 / 繁体中文支持\n- 已加入泽娜源，可直接在包管理器中安装"
+     "markdown": "### 9.1（兼容版，修复 iOS 15 闪退）\n\n- 改用 iOS 14.4 SDK（Xcode 12.4）构建的兼容版本，移除会导致 iOS 15 闪退的 Swift 并发运行时\n- 保留 PostBox 全部功能与简体中文 / 繁体中文支持\n- 已适配 rootless（iphoneos-arm64），安装路径 /var/jb，可在多巴胺等 rootless 越狱环境使用\n\n### 0.8.1\n\n- 基于 PostBox 官方 0.8.1 转换为 rootless（iphoneos-arm64）版本\n- 安装路径迁移至 /var/jb，适配多巴胺等 rootless 越狱环境\n- 保留官方全部功能与简体中文 / 繁体中文支持"
     }
    ]
   }
