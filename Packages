@@ -9,14 +9,14 @@ Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common
 Conflicts: com.novenazha.xgesture
 Replaces: com.novenazha.xgesture
 Description: 该插件为iOS各项系统优化；内置原生 X 手势（"启用X手势"开关改为启用系统原生手势，替代旧版伪装 iPhone X 机型方案，更流畅稳定）。支持系统范围：iOS 14.0 – 16.x（rootless / iphoneos-arm64，最低 iOS 14.0，编译 SDK 16.4；官方标注适配 iOS 14–16，含 16.5/16.7 等）；iOS 17 及以上未适配，慎装。
-Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.html?v=2.6.0.105f57f1
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.json?v=2.6.0.021baf83
 Filename: debs/byg.iosios.net.lynxtwo_2.6.0_iphoneos-arm64.deb
-Size: 700128
-MD5sum: 31c8a3523e451aefe1cb8d46ab731614
-SHA1: 1ad56f6621ea514254b4dab8c863331de2b8633c
-SHA256: 78b190f29d7438b021c6da7d3c6f8a047286c0f0c433179414b0e530a3143f64
+Size: 699252
+MD5sum: 5da81613796c602af40faaa41416f7f8
+SHA1: cf4353df9c782ab3091bc2cf0604912d6f977020
+SHA256: 66581316d94d582b465c5d2f7b3d8f4d0d7588c0f6a77a8a8bdd36e0c9cb2447
 Installed-Size: 3018
 Sponsor: 诺泽娜
 
@@ -29,14 +29,14 @@ Author: sourcelocation / 诺泽娜（汉化重写）
 Maintainer: 诺泽娜
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 14.0), com.ginsu.comet, preferenceloader
 Description: 输密码界面的密码弹跳动画，丝滑酷炫。本包为汉化重写版：设置面板已改为中文（样式、解锁动画、删除动画、放大倍数、速度等），偏好域 net.sourceloc.pinanim.prefs，默认开启。安装后在「设置」中可调；多巴胺下需注销（sbreload）生效。依赖 Orion 运行时与 Comet 框架，请先安装这两个依赖。
-Icon: https://nuozena.github.io/zena-repo/pinanim-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.pinanim.html?v=2.0.422bb854
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.pinanim.json?v=2.0.a32404f3
 Filename: debs/byg.iosios.net.pinanim_2.0_iphoneos-arm64.deb
-Size: 59412
-MD5sum: d74423d71229abd8e662d1987ff44bb5
-SHA1: 2208f51c830831f6217eff8cdbc99e264f5e72b5
-SHA256: 3d2b8f681e2f12292dbc9bda66b19d2f99dddc7bfa9d3c381b3d12b8232bbd81
+Size: 59312
+MD5sum: 7eccdca1e08d35678425901a1f2e96d5
+SHA1: f57de4fe051a5c50266a061b64822a23a2d3a668
+SHA256: 11cd73b9b28f6cccc0dc04f32fb687e829d8f9c002064eed52858f8cdacf0ecb
 Installed-Size: 604
 
 Package: com.clearapplibrary.tweak
@@ -48,14 +48,14 @@ Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
 Description: 支持资源库透明以及自定义壁纸。资源库背景透明化，并可自定义壁纸；零 Hook、约一帧低延迟、来回滑动不闪，保留文件夹蒙版并兼容 Lynx2，设置面板可选图并预览当前壁纸。适配上限：A9/A9x 处理器设备（iPhone SE 一代、iPhone 6s/6s Plus、iPad 等）运行 iOS 15.x（编译最低 iOS 15.0、SDK 15.6，实机验证 15.8.8）；iOS 16 及以上系统、A10 及更新处理器与更新机型未适配，慎装。
-Icon: https://nuozena.github.io/zena-repo/library-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.clearapplibrary.tweak.html?v=5.2.0.2406b148
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.clearapplibrary.tweak.json?v=5.2.0.113b6a16
 Filename: debs/com.clearapplibrary.tweak_5.2.0_iphoneos-arm64.deb
-Size: 29516
-MD5sum: c586493fd9fb2324051e2db8d45e8b24
-SHA1: e99f6a4b01cb1ebc53edfa880d9eeac2f5181dd7
-SHA256: ab102030f08751790268086fbefcc0916f411cbacad8c3d9a35f2138ee06b457
+Size: 29504
+MD5sum: 4fb975ad764064d8c202a9f5578e98c3
+SHA1: 03aa16b61dd57f706595f7d08b6766a9d4b77bbe
+SHA256: 25923f88a45bacfa70f51b54181ce907bcb5922d541128db413b986bccb8cf16
 Installed-Size: 120
 
 Package: com.cydia.love.speedster-rootless
@@ -67,14 +67,14 @@ Author: Hoangdus
 Maintainer: 诺泽娜
 Depends: firmware (>= 13.0)
 Description: 加速系统动画效果，为旧设备提速。本版为修复版：已修复旧版 2.1.1 与 Cask 3（滚动特效）的动画冲突，可与 Cask 3 共存。设置面板已完整汉化（本次补齐 zh-Hans.lproj 简体中文目录，修复部分设备显示英文的问题），可调节动画速度。偏好域 com.hoangdus.speedsterprefs，仅注入 SpringBoard，安装后请用包管理器重启桌面生效。
-Icon: https://nuozena.github.io/zena-repo/speedster-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.html?v=2.1.3.0d010108
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.json?v=2.1.3.9bb06079
 Filename: debs/com.cydia.love.speedster-rootless_2.1.3_iphoneos-arm64.deb
-Size: 41520
-MD5sum: 7c576866ded13b9ba18f780adb637145
-SHA1: fb9e1f473134db2c3aa5362993ae134abbc07cf4
-SHA256: a638573880164e6409e18b274e341517520e914552336e169dbea46ea3aee680
+Size: 41528
+MD5sum: 47634f793d0d1d9baf7cfc26020c999a
+SHA1: 4eccc11b9adcad06f08ded248ffa6eaff6b574d4
+SHA256: 6b8be4423dfbf55da5746d94aa6e62a882a58b468f839ee19bf1af9469a148bd
 Installed-Size: 381
 
 Package: com.ginsu.comet
@@ -87,14 +87,14 @@ Maintainer: 诺泽娜
 Depends: firmware (>= 14.0)
 Description: A SwiftUI Prefs Framework
 Tag: compatible_min::ios14.0
-Icon: https://nuozena.github.io/zena-repo/comet-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.html?v=2.0.1.fc110e02
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.json?v=2.0.1.90e32e10
 Filename: debs/com.ginsu.comet_2.0.1_iphoneos-arm64.deb
-Size: 105024
-MD5sum: 2fbe6616b561a04e89707c043a946ca3
-SHA1: be0edc9e58c7333a77109946019eb41422c8e6d8
-SHA256: 7391d95284bf2dfeb2ff9e7a2388546155b6e99a02698c73290e28d29bac6964
+Size: 105236
+MD5sum: c6fc9acd1a768262dbea18c60887d6c7
+SHA1: c98a7ac01ca51a43694b6b35aa19e3dacbf7c0af
+SHA256: e62bf46064a1f1cd4df1ce14bce11cc7acb798b9ff5fa53d6f73d2f82017bdb5
 Installed-Size: 687
 
 Package: com.novenazha.0xkuj.bettercccrashprotect
@@ -757,14 +757,14 @@ Replaces: com.opa334.altlist
 Provides: com.opa334.altlist
 Description: Choicy 依赖库 - 现代化 AppList 替代组件（依赖包，请勿单独卸载）。
  A modern AppList alternative, dependency for Choicy.
-Icon: https://nuozena.github.io/zena-repo/altlist-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.altlist.html?v=1.0.11.0b542240
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.altlist.json?v=1.0.11.40f7e167
 Filename: debs/com.novenazha.altlist_1.0.11_iphoneos-arm64.deb
-Size: 27044
-MD5sum: 8a5a3ca10d1ca97021b0cbf2ec946361
-SHA1: 61fc91b30954e12aa4e4d4f72cef48f80c4dc230
-SHA256: c779adaa991f353a745ba27fec034136aed8f7ea0544684273efc31258f7fb0b
+Size: 27084
+MD5sum: 566e516d1365a8de076fe9c543e6f685
+SHA1: 6f160cc94bb19c47aea6c2e161a6498429c890ad
+SHA256: d1539e77aaa43699607959e036132fa05c85509c11b582ac78a29a916a8b806e
 Installed-Size: 340
 
 Package: com.novenazha.amywhile.aemulo
@@ -1683,14 +1683,14 @@ Conflicts: com.cydia.love.cconandoff-rootless, com.jakeashacks.realcc
 Replaces: com.cydia.love.cconandoff-rootless, com.jakeashacks.realcc
 Description: 在控制中心完全关闭WiFi和蓝牙，不会再自动打开，非常好用！
 Tag: 1
-Icon: https://nuozena.github.io/zena-repo/cconoff-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cconoff.html?v=1.1.0.9a07c132
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cconoff.json?v=1.1.0.7707c5eb
 Filename: debs/com.novenazha.cconoff_1.1.0_iphoneos-arm64.deb
-Size: 5712
-MD5sum: 47cde5e81209f5329ca0b62b4fd47d84
-SHA1: 561e28e1e12c6ccad4004cbe665d46441c93c6e9
-SHA256: 49547bf1a9c9f2ab6364de054ff8193ce1d5215461c8b668e75f0fd755073283
+Size: 5716
+MD5sum: 929b857f8fa122f679fc14ba4e55e4f0
+SHA1: fd67fd2e65329155b46b7ef3381339f12f617fca
+SHA256: 8f64c8119770f689c9d73b0441f94edbaf0074c3a77fb11dc1bce26c4d29fe26
 Installed-Size: 152
 Sponsor: 诺泽娜 <https://nuozena.github.io/zena-repo/>
 
@@ -1706,14 +1706,14 @@ Depends: firmware (>= 5.0)
 Conflicts: local.chargelimiter
 Replaces: local.chargelimiter
 Description: 充电限制器，可设置电量上限，充满自动停止充电，保护电池健康，自带中文界面。
-Icon: https://nuozena.github.io/zena-repo/chargelimiter-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.html?v=1.7.15d49db8
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.json?v=1.7.cdfbf869
 Filename: debs/com.novenazha.chargelimiter_1.7_iphoneos-arm64.deb
-Size: 2015844
-MD5sum: 7333120ff1ebb741bcb06fd88bab1ad2
-SHA1: 6971a000bd373104f9486131040471908602918c
-SHA256: c93a54550380ddb0c94690cc2bffae512878c2446cf46e60fbad6eeebecab83a
+Size: 2016748
+MD5sum: bae6615cceff0a1704ae9344e9f47f90
+SHA1: e1791a0f2a44337ec019f77b3002355ae0831c88
+SHA256: b3c019fc4a83024a16c9f8ee04ddd294d932cd8db5cd043612cb265fd9fbb887
 Installed-Size: 2412
 
 Package: com.novenazha.charlieleung.openmask
@@ -1815,14 +1815,14 @@ Conflicts: com.opa334.choicy
 Replaces: com.opa334.choicy
 Description: 高级插件注入管理，可按 App 精细控制 tweak 加载，常用于屏蔽越狱检测。已改为独立包名与原源脱钩，设置面板已汉化。
  Advanced tweak configuration. Allows per-app tweak injection control, commonly used to bypass jailbreak detection. Repackaged under an independent package id; Chinese localization included.
-Icon: https://nuozena.github.io/zena-repo/choicy-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.html?v=1.5.4-2.a0d4181f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.json?v=1.5.4-2.b2197bd9
 Filename: debs/com.novenazha.choicy_1.5.4-2_iphoneos-arm64.deb
-Size: 162196
-MD5sum: 4553232fa09417ec19eb6a2fc2628d8b
-SHA1: f2eee63e9faea7938f4737b50b8005979baedddb
-SHA256: 0fcb732dafc9fc6106e3b0e34931f30e24840247d74c2d3d35983029a73b4d0c
+Size: 162032
+MD5sum: df7f1c6d6217d22eb711ea8890435281
+SHA1: f681447a72600c6caa8a14f9204e3c9ab3718154
+SHA256: a269dfd2168e6fee60464d6ccdf15683f62f4ff2001cdabde76d9866502b0ac9
 Installed-Size: 1102
 
 Package: com.novenazha.cylinder
@@ -1838,14 +1838,14 @@ Replaces: com.ryannair05.cylinder
 Provides: com.ryannair05.cylinder
 Description: Cylinder Reborn 完整中文汉化版 - 让你的桌面图标滑动时跳舞。基于官方1.2.0 rootless双架构(arm64/arm64e)，补全全部界面中文翻译及62个特效名称。适配多巴胺rootless越狱。
 Tag: compatible_min::ios11.0
-Icon: https://nuozena.github.io/zena-repo/cylinder-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cylinder.html?v=1.2.0-3.7265b008
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cylinder.json?v=1.2.0-3.a8caa27e
 Filename: debs/com.novenazha.cylinder_1.2.0-3_iphoneos-arm64.deb
-Size: 288144
-MD5sum: ecef1ddcb2a926fc9a76925a5b4420d5
-SHA1: 269f1eb9a4696e8e5501e1871f5f0eade131aa02
-SHA256: 284487e65624d2174087f79d5a26b2604369eb8a1f54fef4f408879fe42b2e24
+Size: 288780
+MD5sum: 56a682bd6c30b4b624bec86dd9b779cd
+SHA1: 4fe8a5e75d2f3c6d34af3c139653ff7f39ca992a
+SHA256: 71cd307c5be9b979547f14ad09967e1984298686fc5a17563e20f4cad673d286
 Installed-Size: 1527
 Breaks: com.ryannair05.cylinder
 Original-Author: Ryan Nair
@@ -1885,14 +1885,14 @@ Replaces: com.dafei.terminal
 Description: 现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。已改为独立包名，与原源脱离关联
  A modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,
  copy/paste, pinch-to-zoom, scrollback, and local AI context helpers.
-Icon: https://nuozena.github.io/zena-repo/dfterm-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dfterm.html?v=2.0.0.c0218235
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dfterm.json?v=2.0.0.c34be94d
 Filename: debs/com.novenazha.dfterm_2.0.0_iphoneos-arm64.deb
-Size: 181408
-MD5sum: 7ad7f06f9f6ce86852a38cc527bb595f
-SHA1: d6faed77bb6cce318843b487a4c6e9840f04a583
-SHA256: 47a1203a084f03a7af915f70a41b0c2114fc65e0ce1d3d5d6e4daff9a2b26d75
+Size: 181556
+MD5sum: 3cfe2cc0b0fe92f685f6f71ede69344a
+SHA1: b87757c67cf1620448356e9ffe443225439d8ed5
+SHA256: 5eed8c3c04463f621bf6f43b000f671efbb797d8d33ada710583319cbc04c9e8
 Installed-Size: 596
 
 Package: com.novenazha.duckduck.randomapp
@@ -2013,14 +2013,14 @@ Conflicts: me.jjolano.hkmodule.fishhook
 Replaces: me.jjolano.hkmodule.fishhook
 Provides: me.jjolano.hkmodule.fishhook
 Description: This module provides fishhook library support for HookKit Framework.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hkfishhook.html?v=1.0.8.2b623b01
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hkfishhook.json?v=1.0.8.dd8fd620
 Filename: debs/com.novenazha.hkfishhook_1.0.8_iphoneos-arm64.deb
-Size: 6588
-MD5sum: d893f7acbcaa8fdbb3b09b4d6203d3f8
-SHA1: e9b780bcde86fe524b9bac45b468c57d573522dc
-SHA256: 50fbf04fe5645705780a048a4d10f808cbb6589b53536de8c7e8bdd5e2663be6
+Size: 6596
+MD5sum: 8af8756590d75566443420a3eae2cdb6
+SHA1: a7c1c8b67a3820f63355e27d433b036ffbf12833
+SHA256: a4b54cdfec2af67cd8e998aca08c0a8bf0cf475e9ab2ba382205856104b5f8dd
 Installed-Size: 172
 
 Package: com.novenazha.hksubstrate
@@ -2036,14 +2036,14 @@ Conflicts: me.jjolano.hkmodule.substrate
 Replaces: me.jjolano.hkmodule.substrate
 Provides: me.jjolano.hkmodule.substrate
 Description: This module provides the Cydia Substrate API for HookKit Framework.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hksubstrate.html?v=1.0.8.a55fc6cb
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hksubstrate.json?v=1.0.8.eb087eb3
 Filename: debs/com.novenazha.hksubstrate_1.0.8_iphoneos-arm64.deb
 Size: 4048
-MD5sum: 0b17e04276190037e84be1c713f69332
-SHA1: 1408442417298068b63a03ab83204475f201693a
-SHA256: 2e602cfcfed34e1011d843e9d052675876e648a129fc2e9555ebec84598c333c
+MD5sum: e9c9f9d91557e4b84f0b59f8391cf86d
+SHA1: bae669e377e78fbed26dd8f1d410dedfb25afdfd
+SHA256: d37e01fb348ffc9413fd0bdd2262fbc42c639899b2438e18e294eba2ee7a1498
 Installed-Size: 168
 
 Package: com.novenazha.hookkit
@@ -2058,14 +2058,14 @@ Conflicts: me.jjolano.fmwk.hookkit
 Replaces: me.jjolano.fmwk.hookkit
 Provides: me.jjolano.fmwk.hookkit
 Description: An iOS developer framework for unified hooking methods.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hookkit.html?v=1.0.15.81a101c8
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hookkit.json?v=1.0.15.3e1ebe32
 Filename: debs/com.novenazha.hookkit_1.0.15_iphoneos-arm64.deb
-Size: 12992
-MD5sum: 9bfc6d0f92d4a3a97365ef48bfca846d
-SHA1: 2b6a4818e557da41f4fa65bba56951906a303d2f
-SHA256: f13bfc11add7accb8bbcb036fd66a60253bedb23320e7362680d1ed8a4c4d7ff
+Size: 12972
+MD5sum: 8880dc61948c0da42447f3a2725e3179
+SHA1: a70ed6806b020c04f57a370cd64ff54efcf9401d
+SHA256: f923c20140b3bc47e91ba691251f6bf11483ddfb2b516d25b81aa208426fd8c8
 Installed-Size: 172
 
 Package: com.novenazha.huam.wcenablecleanorigmsg
@@ -14049,14 +14049,14 @@ Depends: mobilesubstrate
 Conflicts: com.cydia.love.keyboard-rootless
 Replaces: com.cydia.love.keyboard-rootless
 Description: 强制使用第三方输入法，想用啥键盘用啥键盘（第三方输入法都可以）
-Icon: https://nuozena.github.io/zena-repo/keyboard-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.keyboard.html?v=2.0.2cddd549
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.keyboard.json?v=2.0.f4b4803e
 Filename: debs/com.novenazha.keyboard_2.0_iphoneos-arm64.deb
-Size: 4172
-MD5sum: 235f0408887bb8c706c7fd7470721dc6
-SHA1: f41e48bd6cadfd6e519c11bb2dbfa09dd8786b6f
-SHA256: e971565504b4a9586b275c2e6fc2bc41ab2bcb989e37ad595ff16345c76a0b18
+Size: 4176
+MD5sum: 1384247096dfc4bd2e749942bdc7b743
+SHA1: 00cd528aae8c02190a711cae68e6e8cfefab06b9
+SHA256: f28aceb38f14c143470cd88413605bbaedea0c07a531a5f60c35f776d3b97c24
 Installed-Size: 168
 
 Package: com.novenazha.kodelay
@@ -14071,14 +14071,14 @@ Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: com.wxhbts.qcjpyc
 Replaces: com.wxhbts.qcjpyc
 Description: 去除系统键盘输入延迟，让打字跟手无卡顿，全局生效（含 Safari）。
-Icon: https://nuozena.github.io/zena-repo/kodelay-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.kodelay.html?v=1.0.3e629a2e
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.kodelay.json?v=1.0.0112ac2f
 Filename: debs/com.novenazha.kodelay_1.0_iphoneos-arm64.deb
-Size: 3540
-MD5sum: 5f39b501d50dc0ec128c0eeb369e54da
-SHA1: ef9004b24adca829ea687d5f8e8f2a466d061c9d
-SHA256: adfe956c66b8ce2c3a0c958a5f94f34b6367f9be301462e01df5780909d35eb0
+Size: 3548
+MD5sum: b57d6064b8260c4fd0988773f8ad0bc3
+SHA1: b397977e58bb673a2b9e990914ee3a2714cd9193
+SHA256: 0dee4d1c05df1872df245adafa1514173227575843b024e96a2b50eb4d81136a
 Installed-Size: 200
 
 Package: com.novenazha.lenglengyu.milkyway2
@@ -14658,14 +14658,14 @@ Conflicts: com.mtac.lynxtwo.localizations
 Replaces: com.mtac.lynxtwo.localizations
 Provides: com.mtac.lynxtwo.localizations
 Description: 系统优化完整中文汉化包，覆盖全部设置页面翻译，适配 iOS 15 及以上新设备
-Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.html?v=2.6.0.12b74841
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.json?v=2.6.0.b849c257
 Filename: debs/com.novenazha.lynxtwo.localizations_2.6.0_iphoneos-arm64.deb
-Size: 115124
-MD5sum: 29cca40546c01a89445183029f85eded
-SHA1: 335cbd54243263bf129acce7886301a8c3f1b1b0
-SHA256: bb4db931ea7a8b05d92a09c9eaf9a595137b8adad7821b46a9d166e176e3c6f3
+Size: 115260
+MD5sum: f2b7815f40109223e4872d7e33e20996
+SHA1: a251067ccb5e9ef0af989c46f787277afe89b2dc
+SHA256: d18ecda2c51b212e527a77026b7aaccfc5f77c974e2da01501506068ae88785f
 Installed-Size: 984
 
 Package: com.novenazha.modulous
@@ -14680,14 +14680,14 @@ Conflicts: me.jjolano.fmwk.modulous
 Replaces: me.jjolano.fmwk.modulous
 Provides: me.jjolano.fmwk.modulous
 Description: An iOS developer framework for modular software.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.modulous.html?v=1.0.8.6df26445
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.modulous.json?v=1.0.8.fbd36a3e
 Filename: debs/com.novenazha.modulous_1.0.8_iphoneos-arm64.deb
-Size: 6120
-MD5sum: 52c460ea7f0eba954123ac2d06b72921
-SHA1: 34c81ac1db02050128651e48792eedb2cd851824
-SHA256: 95187949d0081fc2dca4d60dca33ce7eb7561459a197c79834231670fdcc94ec
+Size: 6116
+MD5sum: c33796663bd34ad1207a5466a70acdef
+SHA1: 186af95a05084a77937f370b88cea54c4573ff01
+SHA256: e4807d37b54e184ac5a161f0be8edba35ebb136f3166fb1ef7a690b864f1f437
 Installed-Size: 168
 
 Package: com.novenazha.net.no2theft
@@ -14726,14 +14726,14 @@ Replaces: ws.hbang.newterm, ws.hbang.newterm2, ws.hbang.newterm3
 Provides: ws.hbang.newterm3
 Description: 强大的 iOS 终端工具
  一款功能强大的 iOS 终端模拟器，支持多标签、主题定制与常用 shell 环境。安装后可在桌面打开，按需配置使用。
-Icon: https://nuozena.github.io/zena-repo/newterm3-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.newterm3.html?v=3.0~beta1.90d9d674
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.newterm3.json?v=3.0~beta1.784faab4
 Filename: debs/com.novenazha.newterm3_3.0~beta1_iphoneos-arm64.deb
-Size: 3837644
-MD5sum: 8587fc83e2372140829847e915bf2cff
-SHA1: 1599694787ee6c8b1c69191babe2b9af7963ec5d
-SHA256: 852ad288244888b762d4fe4343fcf07948a1fea119da0b65d1c32b2057d1b3f8
+Size: 3835892
+MD5sum: b27a0464112d40642232d470e494620a
+SHA1: ca489d214aea11cc8f830733ec8554f4be6707bf
+SHA256: 880ff2ee5403d418de4c7d89c56069fba0e9dd6631ffe66b7c1acefb98e8c23c
 Installed-Size: 14899
 
 Package: com.novenazha.niceios.nicebarx
@@ -14999,14 +14999,14 @@ Conflicts: me.jjolano.fmwk.rootbridge
 Replaces: me.jjolano.fmwk.rootbridge
 Provides: me.jjolano.fmwk.rootbridge
 Description: An iOS developer framework for rootless tweak development.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.rootbridge.html?v=1.0.1.7a014205
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.rootbridge.json?v=1.0.1.212706fd
 Filename: debs/com.novenazha.rootbridge_1.0.1_iphoneos-arm64.deb
 Size: 4016
-MD5sum: 1bfdb5f5827d3e56059a5f1a293d5236
-SHA1: 20913595b03999ae067d0be9383dbbb9885acb20
-SHA256: 11d9d123739b61dc87a0b89876a0ad28b6f0d364ce8638c2b4a0e7d8df904d87
+MD5sum: 0e927a9ef208901e90ed1a7ed0c4657e
+SHA1: 5fc9575a7da404b429980759dd172ade99c05478
+SHA256: 1bc79fc0974e53619d25d329e3a6ce9c07c9051c8bac6d03f4f365d0e0431025
 Installed-Size: 168
 
 Package: com.novenazha.shadow
@@ -15023,14 +15023,14 @@ Replaces: com.cydia.love.shadow-rootless, me.jjolano.shadow.beta
 Provides: me.jjolano.shadow.beta
 Description: 一款屏蔽越狱插件，屏蔽软件越狱检测。有没有效自行测试，应该是没啥用的！
 Tag: 1
-Icon: https://nuozena.github.io/zena-repo/shadow-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.shadow.html?v=3.7.6.1d18ff41
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.shadow.json?v=3.7.6.99ef344f
 Filename: debs/com.novenazha.shadow_3.7.6_iphoneos-arm64.deb
-Size: 164332
-MD5sum: 65dd3af3843c2e6c35fb8e009fddc04c
-SHA1: bf3f787b1ab9467933cea708b1c770154ce203b1
-SHA256: 4caac4e42ba6bad6902b472c64307682aeb5595b0ea1190cc9ffedd89d20c1e8
+Size: 164256
+MD5sum: 28f307a231367ae8b4e2102921b0762f
+SHA1: f82ad71c0e6d400e04c44107a8287e6df809dba8
+SHA256: 2ab17e92ace68f3ec65c3c6b67ef2063270f37a3e1d0d9150aaaa620050236d1
 Installed-Size: 1076
 Recommends: preferenceloader, com.novenazha.hkfishhook
 Suggests: com.ps.injectionfoundation
@@ -15331,14 +15331,14 @@ Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
 Description: 该插件仅适配A9处理器ios15系统设备，其他设备慎装
-Icon: https://nuozena.github.io/zena-repo/netspeed-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.statusbarspeed.html?v=4.8.c23e688b
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.statusbarspeed.json?v=4.8.03c029ab
 Filename: debs/com.novenazha.statusbarspeed_4.8_iphoneos-arm64.deb
-Size: 14240
-MD5sum: 6b3b143e93378caa6efd91aaa908883f
-SHA1: 277668bed8b9cf07315fb94a7aa3792e91dbb43c
-SHA256: 6ecddd8991660daa9386eeb55e157407901d36774a278a92df6acfde8fed04ec
+Size: 14248
+MD5sum: 7e2532c6a2a0579885ea7cfd770a4643
+SHA1: ac3fd5782e9098c8f58da6a324ba5a065b82da89
+SHA256: d257826a427e741eb35ea4f0c9c9f370497f8353bb4b2f0ee66b356b8cadfc90
 Installed-Size: 96
 
 Package: com.novenazha.tigisoftware.filza64bit
@@ -15761,14 +15761,14 @@ Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
 Description: 为旧设备提供X手势功能
-Icon: https://nuozena.github.io/zena-repo/xgesture-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xgesture.html?v=1.1.f611f10f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xgesture.json?v=1.1.0c23b987
 Filename: debs/com.novenazha.xgesture_1.1_iphoneos-arm64.deb
-Size: 3244
-MD5sum: 28ff6b87da03008cc583c7191c32c8b4
-SHA1: 5989b5d5f1b60cfe1f57a212781e51c6079bdeca
-SHA256: 967d6b10f5b43cbade1b4c4a33cf9476e0991c44139a58b570c5c3955e139553
+Size: 3248
+MD5sum: 41c98a6e18a1fa5d53ff9347be658289
+SHA1: 00373193530d03090e12f609d3d70ec4494fe99b
+SHA256: 4194fba4f70060760911e4d8a40d1461cf73abaa2785ef981ede7c749c3318a2
 
 Package: com.novenazha.xyaman.libkuro
 Name: libKuro插件依赖-Rootless
@@ -16158,14 +16158,14 @@ Depends: firmware (>= 8.0), mobilesubstrate (>= 0.9.5000)
 Conflicts: ws.hbang.stopcrashingpls (<= 1.0.2)
 Description: Securely extend the sandbox of system processes and user applications
 Tag: purpose::extension, role::developer
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.libsandy.html?v=1.1.6-4.453ff865
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.opa334.libsandy.json?v=1.1.6-4.82abd935
 Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm64.deb
-Size: 18444
-MD5sum: dd96fc3e02156973fbb4f1e4c57500e7
-SHA1: aabc415f9abb25f8056c6d594d9c6bae06abd77f
-SHA256: f418c4a25ac9903f20b99cdfa6f6215f909531e77d98a36c84eb4e9c42613dad
+Size: 18436
+MD5sum: a32b5b54b6c529ba1af327ccd0c0b600
+SHA1: 6b8d451504a1dee60cb8d7a4032c46c64ae7eef8
+SHA256: 9819da44ec1fbe545db54463aa79199df6594bb593bdc508c5846870d2b77420
 Installed-Size: 416
 Dev: opa334
 Sponsor: 诺泽娜 <https://nuozena.github.io/zena-repo/>
@@ -16181,14 +16181,14 @@ Depends: firmware (>= 14.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000)
 Provides: dev.theos.orion (= 1.0.2)
 Description: Runtime for tweaks built using Orion and Swift
 Tag: role::developer, compatible_min::ios14.0
-Icon: https://nuozena.github.io/zena-repo/orion-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.html?v=1.0.2.1da44c48
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.json?v=1.0.2.7a921563
 Filename: debs/dev.theos.orion14_1.0.2_iphoneos-arm64.deb
-Size: 93524
-MD5sum: 64a1999e3a2a5a83154577b2e2ebef2d
-SHA1: c83728e2ff204fca96f92cbc22a495fd12b1750f
-SHA256: fabc8f5a81a49880dfe0cea1360823d59f9d574dccaa9dd48ac1e1df5f088fcd
+Size: 93540
+MD5sum: cb1b11627d97accdf6767823226b06a3
+SHA1: a8a1608a915b0cd180adeef5cf5fdf8ecab95cff
+SHA256: 854c15fc2dd8180a460748c4df9c0faa14c0568e7f13228ea5c96f0c321dbf1d
 Installed-Size: 514
 
 Package: ellekit
@@ -16204,14 +16204,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  ElleKit tweak injection libraries and loader. Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.3-1.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.3-1.87126964
 Filename: debs/ellekit_0.3-1_iphoneos-arm.deb
-Size: 326212
-MD5sum: b072569a7b6f757c6b4d82bb65f0d4e5
-SHA1: 3ac6a141d4abe7fd040bf4e68268ef3416ce7f03
-SHA256: 9560ac4f1b11c20c61fcb45d909a083c9e5b428c0a9d58725d45326825a011f5
+Size: 326476
+MD5sum: 1351e38483c13e1381af91e88847c632
+SHA1: d5e6e1a6059e6e5c553a13b8334ecaba75b888ad
+SHA256: e525f42f109a39cdafd504ac2336fd5e229e58e4d98ad05ce6fbd6885e8d05bf
 
 Package: ellekit
 Name: ElleKit (Beta)
@@ -16226,14 +16226,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  ElleKit tweak injection libraries and loader. Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.3-1.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.3-1.87126964
 Filename: debs/ellekit_0.3-1_iphoneos-arm64.deb
-Size: 327488
-MD5sum: c9e6bf6b443bd76727152674e2a5e851
-SHA1: 4c27347c774eec0cb24c16c2d2adea1da86830be
-SHA256: 67a938dbce3b9db6b32e554dbefc7b71f12ea02bfe2c9b1c478b7eaa9691e35e
+Size: 326400
+MD5sum: 884e862e15da14e5b5938018c05a965a
+SHA1: 1a0daada3caa3c34a09268ae62752a27ac9057b4
+SHA256: 8ee61357cedb93242fc58bd219b791ad9e818ca2ef3892e59b751f791ac0fdba
 
 Package: ellekit
 Name: ElleKit (Beta)
@@ -16248,14 +16248,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  ElleKit tweak injection libraries and loader. Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.4.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.4.87126964
 Filename: debs/ellekit_0.4_iphoneos-arm.deb
-Size: 327280
-MD5sum: 19bb0a42d39a4d0626743340beab30ef
-SHA1: 9a075983529668db114e848c09a61a17e8584926
-SHA256: f0552c6592bf5a51ab998c5159b92d4854c4b859ddf6c9830c9bd872d89c9a88
+Size: 327212
+MD5sum: de6852d97e515b7f44e5f9db580243dc
+SHA1: 83f8e02e13050db70b6d7f1a7a876075a7956e9d
+SHA256: ba5f15dcb509b312c88b3e08a62f2df4fdffb39475db59df79a267840cfa98ca
 
 Package: ellekit
 Name: ElleKit (Beta)
@@ -16270,14 +16270,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  ElleKit tweak injection libraries and loader. Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.4.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.4.87126964
 Filename: debs/ellekit_0.4_iphoneos-arm64.deb
-Size: 326520
-MD5sum: 2c80dc1f942b1c193ee841ee2f0f5755
-SHA1: 27bd3ec39c85f1e32cc3e619ecc77ed270563fdd
-SHA256: 84f42ab5f5bea045deb99c3c453f5cef88c41acce30b35352ad5379917fa4cec
+Size: 326496
+MD5sum: bf8bdc24ae99a4ffef2453f7107fecd8
+SHA1: f478dfe9bfae103539f9019d452bd9317effa027
+SHA256: 1bbf9b8b9ef46fb4cfe3817538eba9ead3825e2a513fb07ac392e05b77584faf
 
 Package: ellekit
 Name: ElleKit
@@ -16292,14 +16292,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  ElleKit tweak injection libraries and loader. Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.4.3.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.4.3.87126964
 Filename: debs/ellekit_0.4.3_iphoneos-arm64.deb
-Size: 327984
-MD5sum: a1a7aa45e75e4b844407a397ab3be27b
-SHA1: 49d063980d0ab845e0ab10d0db4bedfebd7c28c8
-SHA256: 9f86ee1b13310cda050f38bb95b02c94ee70f513fecb02418b5e4663213fbd22
+Size: 328272
+MD5sum: 6a59a576a034c99733a312e3eeb484ba
+SHA1: 749ad96c146be6ccb262c2e21b36230dd69a3892
+SHA256: 9fade43a443c627e0beb4a24bb6262a6a85e38aacb13b8e863e5accf8d78a1bd
 
 Package: ellekit
 Name: ElleKit
@@ -16314,14 +16314,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  ElleKit tweak injection libraries and loader. Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.4.5.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.4.5.87126964
 Filename: debs/ellekit_0.4.5_iphoneos-arm64.deb
-Size: 324512
-MD5sum: 9c7f89b6dabd6d051c175dcf26ae99ab
-SHA1: d30e531f7f7b6a9656a1e5a98dca3a9f9a7e59ab
-SHA256: 4c6d61e204d3abf08831cbe0a8890d6d3747f4db49e5d1b2588263c8f196b41a
+Size: 323228
+MD5sum: cc105d71134b3395a161dda4fd36bc63
+SHA1: d6003e60290b7692cdf0d4dedb5422321681fc6f
+SHA256: 29d60e047d9577484179558fc1b35f1e8b6f95acddd238d6af18c0e2f9ee2a21
 
 Package: ellekit
 Name: ElleKit
@@ -16336,14 +16336,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  ElleKit tweak injection libraries and loader. Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.5.3.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.5.3.87126964
 Filename: debs/ellekit_0.5.3_iphoneos-arm.deb
-Size: 327592
-MD5sum: e01c1a359d495b825576b6d822db3f56
-SHA1: c1c2aa720d9b6297a45c714994bffae8cefad88d
-SHA256: 3048b09d9eabb871b56d0f0e5b6a19f5ecfe43713da2f35cedf639600b046a90
+Size: 328004
+MD5sum: 2158fd6634095a9642a885eacba18e22
+SHA1: 8d627647bfc12a2f67e8e4fb0d34d2f5bb45597e
+SHA256: cc574caa14d2a4ba5a76a28b29ce91359e415a7615201b66f980338a87223ed1
 
 Package: ellekit
 Name: ElleKit
@@ -16358,14 +16358,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  ElleKit tweak injection libraries and loader. Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.5.3.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.5.3.87126964
 Filename: debs/ellekit_0.5.3_iphoneos-arm64.deb
-Size: 328436
-MD5sum: 171ba45af1c496b0592d9753c89ee7ea
-SHA1: 16c9f0f52f0ba646ca26c2f376ae0db9d77c696d
-SHA256: 21f7e3cc8c70eebd747757a12a2e43f5b93e62a0decace9418911880f5d906aa
+Size: 328496
+MD5sum: ee6d102ae28f7ee79e14d4fa3848ed19
+SHA1: 30739fb88f45d66b88e14660c8b3067f3a98b177
+SHA256: 86c5fa80f70155d56898e651913898943280e6ca9268f12874b6bc6612a27743
 
 Package: ellekit
 Name: ElleKit
@@ -16380,14 +16380,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.87126964
 Filename: debs/ellekit_0.6_iphoneos-arm64.deb
-Size: 350392
-MD5sum: 4e2065f89b091357baba189020a20ae6
-SHA1: 2c6f9f414f4d1aa8fee756762209e820313291ff
-SHA256: a2ceae6df61b4119fd18637835830f31651be3c86d5aad30370188e30a7ebd6c
+Size: 349436
+MD5sum: c3c56fe6ef2738968c686c6411ed6e5c
+SHA1: 7f131aa6ea1098373b0f9f6e5997587855aad680
+SHA256: aafc20b55964481782d5d6a9e42cbed5a44b959c5682a9886dc39e5835e79315
 
 Package: ellekit
 Name: ElleKit
@@ -16402,14 +16402,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6-1.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6-1.87126964
 Filename: debs/ellekit_0.6-1_iphoneos-arm64.deb
-Size: 350124
-MD5sum: 696e9669c41bf1201a525ecd5fb80247
-SHA1: dfe950422c64a67ebe030ed07a3e31686f30da62
-SHA256: 2185a8b2921e69ad13e59343277335e99823c4774311ba1a2efaf33be22e33fe
+Size: 349956
+MD5sum: 85c224f4222d4591c037990aeb7aa4b5
+SHA1: e88e6fb219a83089137c049b05c05dd2b7de97e1
+SHA256: 0b2810241585ca52f36fe2720b722c4c58e3ddffa3cd99b5071cf8fe22e62850
 
 Package: ellekit
 Name: ElleKit
@@ -16424,14 +16424,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.1.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.1.87126964
 Filename: debs/ellekit_0.6.1_iphoneos-arm64.deb
-Size: 346044
-MD5sum: d59d6aea2337a5d3b00b0bc665da8abc
-SHA1: 3778b3c2167f43d7a95e186ef32f59d8a7d3e266
-SHA256: 8fdc7dc33b126d396edc76c07ce350c4a80c41537cfc16183ad03f9e57ac51a7
+Size: 345476
+MD5sum: 0ce832886c7a7bd212e5018f8aa4387d
+SHA1: 4bd2aef3964731775f828c142d0aee041722f6b5
+SHA256: a6c16b8d225f04c5da27ecc6d7f76759e5fc0c5aaaf2355b81c3a4f4109acf87
 
 Package: ellekit
 Name: ElleKit
@@ -16446,14 +16446,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.2.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.2.87126964
 Filename: debs/ellekit_0.6.2_iphoneos-arm.deb
-Size: 328564
-MD5sum: 0cc49c759cbded841a1f9cc3369dce33
-SHA1: ee6f7db50e13f357ec69c32c6ba70353fd896901
-SHA256: 5cbdb0dfddf8fd1137bcdbfae4146c93938d5ecd16b108d8ab55477915c3c965
+Size: 328860
+MD5sum: 4815554fcb5cf5d5626df0e7e372d715
+SHA1: e45d1fded0f28456288670f2e3247b26c5aa99c7
+SHA256: 3e679f167f14e3cbfd012a7377766e30c2114484f8f5d5f82eb0fbc6f5cff881
 
 Package: ellekit
 Name: ElleKit
@@ -16468,14 +16468,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.2.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.2.87126964
 Filename: debs/ellekit_0.6.2_iphoneos-arm64.deb
-Size: 327516
-MD5sum: 2adaac5323f99c6a99d34bd7c0e9069b
-SHA1: e46bdad3d4a973c6ffdfe0bb790838f41b3a1fca
-SHA256: caf1e9a44e6a955b961ab7a20977db241fb002bebffdf602f3b1ded2ab3a0da8
+Size: 328360
+MD5sum: dc731b37319d7811cb6445f6195a0055
+SHA1: 661931df0647e5de2168e09508f306903f165929
+SHA256: 500b71bdaa0a633c1a200d7a504f4960886da1667adf63464db62456479810f4
 
 Package: ellekit
 Name: ElleKit
@@ -16490,14 +16490,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.3.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.3.87126964
 Filename: debs/ellekit_0.6.3_iphoneos-arm.deb
-Size: 325104
-MD5sum: b3f01c3948fea346e414a55000cdccb9
-SHA1: 99f022413f8e226512645e4904908d297b7829b7
-SHA256: ea45af1557228fb472eedf98f51ece4903ebc27bfcccb0d274f4bb89467cdc18
+Size: 326164
+MD5sum: f2488f212045e0af2bcaccc44b442d25
+SHA1: 603b58f18eca97a8610007eccff13b1622ddbd20
+SHA256: b86ec3e416b1e1f52e6653a8c382a00ef3a40de13463003e2befb7a533bc708b
 
 Package: ellekit
 Name: ElleKit
@@ -16512,14 +16512,14 @@ Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
  Currently in beta.
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=0.6.3.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=0.6.3.87126964
 Filename: debs/ellekit_0.6.3_iphoneos-arm64.deb
-Size: 325804
-MD5sum: d43e0eb6ec5397e5bbba151d9cccc925
-SHA1: 02fd41763c846534f0be8f2dd22c746736be8999
-SHA256: 5627543aadd1a9eec1b662c497c89b2bec7a8a6e9692d34573b708eb15132150
+Size: 325640
+MD5sum: 1a1741798e66be4d11c07d79c622d16e
+SHA1: 3857a0c588ac7792c7240fdc2a1557a96d959593
+SHA256: f41b91b22e7c1bedf068bf92deba6c9e654229fd66834eb70874ec6dacc9e643
 
 Package: ellekit
 Name: ElleKit
@@ -16533,14 +16533,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.0.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.0.87126964
 Filename: debs/ellekit_1.0_iphoneos-arm.deb
-Size: 327360
-MD5sum: 2f9b9bf1e439310a5d3a306537a84683
-SHA1: 1d6f6f7b46ce9a21e35790696eeeca975d336316
-SHA256: 1a8063dbb9d24be03a7f131dec4397ac56406d87d11aa970fad1b2b6a153cdde
+Size: 325780
+MD5sum: b6b68e2647d17caca53667ade8050ca5
+SHA1: 1267e522e8dd0f6ff253dfbeeceeed4ea57eab42
+SHA256: 32e95e02beebb62a700fc3bb5c1fa500537d19445c9b17e099497e48443f071a
 
 Package: ellekit
 Name: ElleKit
@@ -16554,14 +16554,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.0.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.0.87126964
 Filename: debs/ellekit_1.0_iphoneos-arm64.deb
-Size: 327700
-MD5sum: ecdf406ac29966cf691f068dfc82b31f
-SHA1: 6c23006ec3725b8c8e399c58e813088c7d289f41
-SHA256: ed8a3dd4d30f861ea93e1f6df8cb74f4ac03dad589d0dbd7c0991a70782add82
+Size: 327604
+MD5sum: bbfaa08288f9db1333b4b6ccc5de4ea8
+SHA1: 2d57dacc58eeecf0c634c91f34836c670ea5b4e1
+SHA256: c86f24a24e5e0cf1e9496f931ec28fd05494157bd20585c072c1e6a3ea2e9eb2
 
 Package: ellekit
 Name: ElleKit
@@ -16575,14 +16575,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.87126964
 Filename: debs/ellekit_1.1_iphoneos-arm.deb
-Size: 345468
-MD5sum: 48a18e10b7a8be41f45465ef443e5a0c
-SHA1: c643a862593d5d5fc91a4857769d7b91a7cb94b4
-SHA256: 4504d751c7b808e0e734fec8398698f50e9de10ce1251e1d62fcdb2d94c29724
+Size: 345336
+MD5sum: afbe823544d0106196273f3a7c996976
+SHA1: 6e2f0e6521f7b4ad0f6e5f179beb1a8df679bc5a
+SHA256: 512751d9c1054dc8207ba210e6a9ef7cb82352ddecec81a2a32219c306068525
 
 Package: ellekit
 Name: ElleKit
@@ -16596,14 +16596,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.87126964
 Filename: debs/ellekit_1.1_iphoneos-arm64.deb
-Size: 346012
-MD5sum: e24ef767329e521cd1494cdde2c22efc
-SHA1: 13f108d2cc9a857e790034829ab2eb2825092ce5
-SHA256: 8deaa703c67332e6efa57a25d643d7dae9d8d89909da5af82cc8ea30c666e417
+Size: 344488
+MD5sum: 9da9663868de05760643d3242cb6eb29
+SHA1: 3866ad9ff3586e296f0fd6755c2f76dc39cbe29e
+SHA256: d9107e1720625a1d2aed02b6c46f4bb005e1a19886102c7a95716f57b3e7f69f
 
 Package: ellekit
 Name: ElleKit
@@ -16617,14 +16617,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.1.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.1.87126964
 Filename: debs/ellekit_1.1.1_iphoneos-arm.deb
-Size: 338936
-MD5sum: 5969f489abc83e274825c7625a2ef231
-SHA1: 09d6fd48e90292f9cf30510df854c343e0dd001e
-SHA256: bf48019630666fe8823b27d3ee1514b3e6151d14e165c37fd8f022543596e110
+Size: 339272
+MD5sum: c4c61651a28d1eae25b2a221d84994f9
+SHA1: c20ad4cc8cca4c3e436246b9839360db7a254c75
+SHA256: 358e359c59cf8bad94ccb2f3dad8d77175c585487aa092331bab9fde42b2f3bb
 
 Package: ellekit
 Name: ElleKit
@@ -16638,14 +16638,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.1.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.1.87126964
 Filename: debs/ellekit_1.1.1_iphoneos-arm64.deb
-Size: 338944
-MD5sum: 6d629892a3ed91493f9454d453d70c00
-SHA1: b1ccba478bc70fa3878bb5045e4037a605dbe4da
-SHA256: e5a57ed27824fbe7db857919ad48ed8905f2a0e3a92d8e8ae83217ed1952ebd3
+Size: 338048
+MD5sum: 43d406ba9cb7cc43999c8ced65317fce
+SHA1: 0f5d37e2fb3f2a070f5e09552939c9056fff4b5d
+SHA256: 9c1e4841bd79102a0b4c416cc4eb632ac4a58de4130404661d51176b5dc0286e
 
 Package: ellekit
 Name: ElleKit
@@ -16659,14 +16659,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.2.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.2.87126964
 Filename: debs/ellekit_1.1.2_iphoneos-arm.deb
-Size: 337700
-MD5sum: 0cd1c42dda002ce554d118cc250edc1b
-SHA1: 1ffec3a79d9317fd7b5cdea11725ad0b86dac7aa
-SHA256: 8ec9c79fecc8669e537c518de32d2bd8d2bdbee2b3a1495893b50c635f9f45bd
+Size: 338796
+MD5sum: b59365d793e2fb687436c5ffb3f0115b
+SHA1: fb4cc74dd8a10fde16a83ec476789fb180cf52b6
+SHA256: fb1a456b495cf05cb4d760c845eb06d8a2d326fa6d9f78fc0c4b704371cb0904
 
 Package: ellekit
 Name: ElleKit
@@ -16680,14 +16680,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.2.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.2.87126964
 Filename: debs/ellekit_1.1.2_iphoneos-arm64.deb
-Size: 336744
-MD5sum: 7aa289880c70334874d30aa88e323e37
-SHA1: dd159545bd084ebbb272051867773a56a647f094
-SHA256: 2ff82a6532b1857b96dd19c30a522f49d9c54513569ebcb10c3809171c595ef6
+Size: 338028
+MD5sum: 708e4824529a2e7f9fc877b11606c2ac
+SHA1: 5d8a4c0cf95ddc60d1ae7ae7a81d7972a49bfa96
+SHA256: f3d3e1f7be359c2732044c36ce520f692b92c64c71dfe1c73634e8e288440205
 
 Package: ellekit
 Name: ElleKit
@@ -16701,14 +16701,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.3.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.3.87126964
 Filename: debs/ellekit_1.1.3_iphoneos-arm.deb
-Size: 352108
-MD5sum: 078f6615975902ee4444d98ffcdf792a
-SHA1: 2782d62c0f9a4f6d4b44e92852721c71d6eda215
-SHA256: 2f4dc53ede4d44b1ffd8c311c3820335776ecb39c24623be3712793d659e4900
+Size: 352404
+MD5sum: ab028df5f302cf6abd1c20a582603592
+SHA1: 7c9df4821ba25b7edd001a94e43649c0e7b24e29
+SHA256: a676508b678b5159fd81d9f17261cb29d28d1bb98b567fcc5af9ebedd30a58ad
 
 Package: ellekit
 Name: ElleKit
@@ -16722,14 +16722,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.1.3.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.1.3.87126964
 Filename: debs/ellekit_1.1.3_iphoneos-arm64.deb
-Size: 352640
-MD5sum: 94753068e220c6e0a59161f2be33f7b7
-SHA1: be6fb2b5b84a446d7d6f0ce787405968a234f992
-SHA256: 482ebb371ca533ee0df2e8f44fb4af47e7deff5811ff85ab4dcf21e622910857
+Size: 353688
+MD5sum: f1f8b4171a9454db49a079d060180e40
+SHA1: 7b889a0088b818cdb70cf34a91ba11cbd313cabf
+SHA256: ec3552f781a25493a3195dd9452944359de8364f353e6a0fda3209177a7b5bbd
 
 Package: ellekit
 Name: ElleKit
@@ -16743,14 +16743,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.2.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.2.87126964
 Filename: debs/ellekit_1.2_iphoneos-arm.deb
-Size: 330120
-MD5sum: 453cd04fcefe21ef99ae8a313dc5fe97
-SHA1: 63ce50cd814ea38d4e77902f69ca4740da13bb8e
-SHA256: 7b53e3134253cfab0b21fd78250feae9c1f66a62fc9dc254d061548774f1bbb8
+Size: 330432
+MD5sum: 1a0831228338b7d46298bc3276fa39b9
+SHA1: 76e468b9dc3abda74e1e308c5990f35b08756fbb
+SHA256: 71f7aa7bd687abcfdc2781c60a5f7dbab8d1aacece6edbfe8944cd5bf5abb267
 
 Package: ellekit
 Name: ElleKit
@@ -16764,14 +16764,14 @@ Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mo
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Description: ElleKit tweak injection libraries and loader
-Icon: https://nuozena.github.io/zena-repo/dependency-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.2.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.2.87126964
 Filename: debs/ellekit_1.2_iphoneos-arm64.deb
-Size: 331772
-MD5sum: f8e54cf254bdfba47a5a44670379ba46
-SHA1: 49f3438dd377efd76a8000cc104c8b8be2c76953
-SHA256: 7796e9c8aa4c6f953187c9688a350a2e6171023a660062a66ba67fa26ddbd644
+Size: 331204
+MD5sum: dd922170fdbfa43054a3fc08be9e1ac4
+SHA1: dfcc05ae7fb9200659d246f1a63ba4b935d3544a
+SHA256: a38f4109dd60c4b01a83a55ec1c98b8936d09b1b08792f8ec84a837fc14c616c
 
 Package: gsc.novenazha.zena
 Name: 源主
