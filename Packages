@@ -14758,6 +14758,29 @@ SHA1: 2ead7545c10f176e6f75453cda9633e7c8927b8a
 SHA256: 6c7f718045b21b93a198aa1e3ab22bb28f1641ed5d42f8f9fc62880cde6c1cea
 Installed-Size: 2040
 
+Package: com.novenazha.newterm3
+Name: NewTerm 3 Beta
+Version: 3.0~beta1
+Architecture: iphoneos-arm64
+Section: Terminal Support
+Author: HASHBANG Productions
+Maintainer: 诺泽娜
+Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
+Conflicts: ws.hbang.newterm, ws.hbang.newterm2, ws.hbang.newterm3
+Replaces: ws.hbang.newterm, ws.hbang.newterm2, ws.hbang.newterm3
+Provides: ws.hbang.newterm3
+Description: 强大的 iOS 终端工具
+ 一款功能强大的 iOS 终端模拟器，支持多标签、主题定制与常用 shell 环境。安装后可在桌面打开，按需配置使用。
+Icon: https://nuozena.github.io/zena-repo/newterm3-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.newterm3.html?v=3.0~beta1.90d9d674
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.newterm3.json?v=3.0~beta1.784faab4
+Filename: debs/com.novenazha.newterm3_3.0~beta1_iphoneos-arm64.deb
+Size: 3835408
+MD5sum: 74be27b512ecd2c518e13bad7b73ad90
+SHA1: 16a9144ded6ca396bbbf313d6ef1e9ec996f3ba2
+SHA256: 2485fafea8e3925da0459d557a0fc14e137b55f473da4cba12896f570183956e
+Installed-Size: 14899
+
 Package: com.novenazha.niceios.nicebarx
 Name: NiceBarX(iOS11-12 免费)
 Version: 3.0.0.5-20
