@@ -2,7 +2,7 @@ Package: byg.iosios.net.lynxtwo
 Name: 系统优化
 Version: 2.6.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common
@@ -13,10 +13,10 @@ Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.html?v=2.6.0.105f57f1
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.lynxtwo.json?v=2.6.0.021baf83
 Filename: debs/byg.iosios.net.lynxtwo_2.6.0_iphoneos-arm64.deb
-Size: 699972
-MD5sum: 0171cd4ccc3f153596bf26689b6d9342
-SHA1: 7a2fadb7a43d43eb5603ef840dc2d7fa6e1449f2
-SHA256: e1c97e124d28bb83a28ac5718d75f324cbe2e2740bfaa6d69bcd0d531cf71733
+Size: 700128
+MD5sum: 31c8a3523e451aefe1cb8d46ab731614
+SHA1: 1ad56f6621ea514254b4dab8c863331de2b8633c
+SHA256: 78b190f29d7438b021c6da7d3c6f8a047286c0f0c433179414b0e530a3143f64
 Installed-Size: 3018
 Sponsor: 诺泽娜
 
@@ -24,7 +24,7 @@ Package: byg.iosios.net.pinanim
 Name: 密码弹跳动画
 Version: 2.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: sourcelocation / 诺泽娜（汉化重写）
 Maintainer: 诺泽娜
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 14.0), com.ginsu.comet, preferenceloader
@@ -33,17 +33,17 @@ Icon: https://nuozena.github.io/zena-repo/pinanim-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.pinanim.html?v=2.0.422bb854
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/byg.iosios.net.pinanim.json?v=2.0.a32404f3
 Filename: debs/byg.iosios.net.pinanim_2.0_iphoneos-arm64.deb
-Size: 59380
-MD5sum: b1656fde6b35897a7868d7c0ee9c631a
-SHA1: 6bc84eef65f1c5f9e9423ac2f822c94ce99800d0
-SHA256: 3b13f8e819a1f075c3693180e1c59b21fd1b01ccb4d2cde13301db2fbfb0247a
+Size: 59412
+MD5sum: d74423d71229abd8e662d1987ff44bb5
+SHA1: 2208f51c830831f6217eff8cdbc99e264f5e72b5
+SHA256: 3d2b8f681e2f12292dbc9bda66b19d2f99dddc7bfa9d3c381b3d12b8232bbd81
 Installed-Size: 604
 
 Package: com.clearapplibrary.tweak
 Name: 资源库美化
 Version: 5.2.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
@@ -52,17 +52,17 @@ Icon: https://nuozena.github.io/zena-repo/library-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.clearapplibrary.tweak.html?v=5.2.0.2406b148
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.clearapplibrary.tweak.json?v=5.2.0.113b6a16
 Filename: debs/com.clearapplibrary.tweak_5.2.0_iphoneos-arm64.deb
-Size: 29512
-MD5sum: 7f15ace32ee8f11c2897fda31e4901f7
-SHA1: 248479c345171da6aa0f96f76e6733542409217c
-SHA256: ff37020f12eecb0fc7d3c8062f0f4d6ee555a74f739fc7b5b37125a92b947667
+Size: 29516
+MD5sum: c586493fd9fb2324051e2db8d45e8b24
+SHA1: e99f6a4b01cb1ebc53edfa880d9eeac2f5181dd7
+SHA256: ab102030f08751790268086fbefcc0916f411cbacad8c3d9a35f2138ee06b457
 Installed-Size: 120
 
 Package: com.cydia.love.speedster-rootless
 Name: 全局加速
 Version: 2.1.3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Hoangdus
 Maintainer: 诺泽娜
 Depends: firmware (>= 13.0)
@@ -71,17 +71,17 @@ Icon: https://nuozena.github.io/zena-repo/speedster-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.html?v=2.1.3.0d010108
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.speedster-rootless.json?v=2.1.3.9bb06079
 Filename: debs/com.cydia.love.speedster-rootless_2.1.3_iphoneos-arm64.deb
-Size: 41488
-MD5sum: df22b82a83cfc987d2a889f46a4315f2
-SHA1: a362d7d31912766b4004de27ac326c6acd6020b4
-SHA256: da0e23f9e118ddbac59dcdda19b3f52f04647ed75fbdb8e5026e1d9d4421c8ef
+Size: 41520
+MD5sum: 7c576866ded13b9ba18f780adb637145
+SHA1: fb9e1f473134db2c3aa5362993ae134abbc07cf4
+SHA256: a638573880164e6409e18b274e341517520e914552336e169dbea46ea3aee680
 Installed-Size: 381
 
 Package: com.ginsu.comet
 Name: Comet
 Version: 2.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Ginsu
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0)
@@ -91,17 +91,17 @@ Icon: https://nuozena.github.io/zena-repo/comet-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.html?v=2.0.1.fc110e02
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.json?v=2.0.1.90e32e10
 Filename: debs/com.ginsu.comet_2.0.1_iphoneos-arm64.deb
-Size: 105204
-MD5sum: 61958679dc104903f517def3f97ff5e0
-SHA1: 7e1509f1545512b08a0f62478be258663d256fb5
-SHA256: fe85e15bf9cbc323f81bc1c302c1ba66c777c89aa57679cd548344dce95cf070
+Size: 105024
+MD5sum: 2fbe6616b561a04e89707c043a946ca3
+SHA1: be0edc9e58c7333a77109946019eb41422c8e6d8
+SHA256: 7391d95284bf2dfeb2ff9e7a2388546155b6e99a02698c73290e28d29bac6964
 Installed-Size: 687
 
 Package: com.novenazha.0xkuj.bettercccrashprotect
 Name: BetterCCCrashProtect
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 0xkuj
 Maintainer: 0xkuj
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -113,17 +113,17 @@ Icon: https://huayuarc.github.io/icon/Bettercc.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.0xkuj.bettercccrashprotect.html?v=1.0.0.21134ddb
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.0xkuj.bettercccrashprotect.json?v=1.0.0.eb996935
 Filename: debs/com.novenazha.0xkuj.bettercccrashprotect_1.0.0_iphoneos-arm64.deb
-Size: 3692
-MD5sum: bf6487349885ac4ec89d14ec7abeb1e2
-SHA1: 2acedc73d8aa1a7354bbe5a84452fe771e46512d
-SHA256: d3914ebeca88f584612c4fe00d38993f6bc0741fe68bb700f9e55a3b41311ce3
+Size: 3700
+MD5sum: aabfdc021aa9539ca235bc0c1daab2fc
+SHA1: 55959462506401490a178f6c243988ef484bb4e1
+SHA256: 8ed56f5afd7c957012c2e093ab3d7e58f3028ad19e631d31ff0ead49d16f5b9b
 Installed-Size: 168
 
 Package: com.novenazha.0xkuj.ccbackgrounder17
 Name: CCBackgrounder17
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 0xkuj
 Maintainer: 0xkuj
 Depends: mobilesubstrate, com.opa334.ccsupport, com.opa334.altlist, firmware (>= 17.0)
@@ -134,17 +134,17 @@ Description: Add "Toggle Background Mode" action to Control Center, with an opti
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.0xkuj.ccbackgrounder17.html?v=1.0.0.19fc4265
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.0xkuj.ccbackgrounder17.json?v=1.0.0.913756d0
 Filename: debs/com.novenazha.0xkuj.ccbackgrounder17_1.0.0_iphoneos-arm64.deb
-Size: 36440
-MD5sum: 298bb4f5189749999d1d37f4880a6a35
-SHA1: 5cd807582fbb01f17721b1aee24dce5795a5ebdc
-SHA256: 67c39c4f6a733a696bb3411728266d9b1e4b4ecd00359bc43f18e81c74560f77
+Size: 36468
+MD5sum: 3fe5989e295e82463398f42dd362727d
+SHA1: 0c20c7e5074880ec4029458a48420f5bbd83cb37
+SHA256: 20fb7743dbf75f22a933f8b414404a9b79de48e412ecde5b573e27ecee61f3d6
 Installed-Size: 568
 
 Package: com.novenazha.0xkuj.safarix
 Name: SafariX
 Version: 1.9.9.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 0xkuj
 Maintainer: 0xkuj
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
@@ -155,17 +155,17 @@ Description: Safari浏览器增强，加入刀刀源汉化
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.0xkuj.safarix.html?v=1.9.9.1.fc3bde4e
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.0xkuj.safarix.json?v=1.9.9.1.43ab5346
 Filename: debs/com.novenazha.0xkuj.safarix_1.9.9.1_iphoneos-arm64.deb
-Size: 321776
-MD5sum: 19d1aba0f5ccc8782c35e4f44171bab6
-SHA1: b406bc8e08f4b96391ce2340233506db8bc86953
-SHA256: 4200a67d7f225b0feea8aba5a8d464390c1b05712ee9684c4854bb33e56c7265
+Size: 322436
+MD5sum: 5f796b02e1810e0ef74ceee0c23939f3
+SHA1: 1225e53de24b7c4d32bba083e017f2cd5cda13af
+SHA256: 49727bcae6ca8312881d112edf218e9ea2587e13a691cc70b72f5f45c91347a4
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/safarix/js.json
 
 Package: com.novenazha.25mao.kuaipanel3
 Name: 快捷面板
 Version: 3.1-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Mao
 Maintainer: Mao
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
@@ -177,17 +177,17 @@ Icon: https://huayuarc.github.io/icon/kuaipanel3.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.kuaipanel3.html?v=3.1-1.f0ec90fd
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.kuaipanel3.json?v=3.1-1.1ac806a6
 Filename: debs/com.novenazha.25mao.kuaipanel3_3.1-1_iphoneos-arm64.deb
-Size: 2385968
-MD5sum: e51eed8add414386ac4a39f006a57d5b
-SHA1: 944431caa5e17adcb90475471e4295c8256895b5
-SHA256: 3f824f4ade92fbbe009d6445ad08c6aef97db1b09785246a0d6c653bc8f539de
+Size: 2386372
+MD5sum: 9e39255ba8d4923db1cd5012336fa4ff
+SHA1: 86218b2d8cc5afafb6dbc55edab18b9f1342f58b
+SHA256: 2c72e6ca3bea12f8dff05025b7dd8762debe9551f07ffea847bc10dc8ff1c936
 Installed-Size: 8648
 
 Package: com.novenazha.25mao.leftpan
 Name: 左滑返回
 Version: 2.0-1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Mao
 Maintainer: admin@25mao.com
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>=1.0.4)
@@ -199,10 +199,10 @@ Icon: https://huayuarc.github.io/icon/leftPan.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.leftpan.html?v=2.0-1.57903cca
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.leftpan.json?v=2.0-1.5fef655b
 Filename: debs/com.novenazha.25mao.leftpan_2.0-1_iphoneos-arm64e.deb
-Size: 32912
-MD5sum: e50b71cfae1b5847a3c8545e6c8cbffc
-SHA1: d39bd2b8d5a6f71d78c97c200d868fdb67e209e7
-SHA256: dd00dfdc6945fc69742a7479db6173eb6e133aceca5c99e7fc8b7fd0f5c8d2bc
+Size: 32900
+MD5sum: ab4f3724d36bc8033062607d9be07a38
+SHA1: e6fa3832da0cf28953cb0bb60977da322c1c2d15
+SHA256: 84988765aa3393e2c9c12d01f02388b7c2ccd19096781c2948f11ee7c7ceb32f
 Installed-Size: 376
 Sponsor: admin@25mao.com
 
@@ -211,7 +211,7 @@ Name: 消息屏蔽助手
 Version: 1.0-7
 Architecture: iphoneos-arm64e
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: Mao
 Maintainer: admin@25mao.com
 Depends: firmware (>= 5.0)
@@ -223,10 +223,10 @@ Description: 消息屏蔽助手
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.msgfilt.roothide.html?v=1.0-7.07d59ea5
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.msgfilt.roothide.json?v=1.0-7.da4d2073
 Filename: debs/com.novenazha.25mao.msgfilt.roothide_1.0-7_iphoneos-arm64e.deb
-Size: 142980
-MD5sum: 1ab72a694febf27fb078e129b203cad8
-SHA1: 91e99b3f2777434f3d593cb73dd135c7d6301909
-SHA256: 4e2cc49f28fd79b3b021b7aeca5de2fa5dbac9306fbde4164960a41fda3de001
+Size: 143044
+MD5sum: 8faed71e00af343b3884160b6888948a
+SHA1: 080a8388d91cafa83f23e275050998bc40ccbcd7
+SHA256: 7799e65b98dc1106c9b4bc4f3e404361d44392d5f54393e06c28cc8bacb6f06c
 Sponsor: admin@25mao.com
 
 Package: com.novenazha.25mao.msgfilt.rootless
@@ -234,7 +234,7 @@ Name: 消息屏蔽助手
 Version: 1.0-7
 Architecture: iphoneos-arm64
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: Mao
 Maintainer: admin@25mao.com
 Depends: firmware (>= 5.0)
@@ -245,10 +245,10 @@ Description: 消息屏蔽助手
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.msgfilt.rootless.html?v=1.0-7.07d59ea5
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.msgfilt.rootless.json?v=1.0-7.da4d2073
 Filename: debs/com.novenazha.25mao.msgfilt.rootless_1.0-7_iphoneos-arm64.deb
-Size: 144904
-MD5sum: bc4365072e42c9dcc130fed19c685028
-SHA1: 2ea3631e624429e5c017171b6154e6acc96c8628
-SHA256: 5b4740092220a9a6c96dd8d8e2e0a05bb412ef8051b742a0d781963f4b358edc
+Size: 144920
+MD5sum: d2c19987a0d0f59e56c2bddad92c0e62
+SHA1: dcb63591d35ea90eb4866517d6ac2efec728173b
+SHA256: 26db30710e926d0bc6038c09d5f82e4853b21ac843cb26b7aa059b98b26b1869
 Sponsor: admin@25mao.com
 
 Package: com.novenazha.25mao.videos.rootfull
@@ -278,7 +278,7 @@ Name: 微信插件管理
 Version: 0.1-7
 Architecture: iphoneos-arm64
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: Mao
 Maintainer: admin@25mao.com
 Depends: firmware (>= 5.0), mobilesubstrate
@@ -289,15 +289,15 @@ Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.wc
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.25mao.wcplugins.json?v=0.1-7.6a26a54a
 Filename: debs/com.novenazha.25mao.wcplugins_0.1-7_iphoneos-arm64.deb
 Size: 15160
-MD5sum: 89ac87d4106b63349af3bfa80bf59a54
-SHA1: d8d5f25a43ec91b904a10b7e2c47178dff803b76
-SHA256: 0a519bd4c9c4853bfc52b4bcbea915ecdf72bf6a6db8c0e47660577157fb1b26
+MD5sum: 6b73f8e662896bfd07bf2344385132a0
+SHA1: 1c5463ad29c5352eb208f92bf7ba3c999e74e3bf
+SHA256: 83ffefcb5edfd4b3da9effd7680be0358fa9ed0c7bcac0402823e67c66a56765
 
 Package: com.novenazha.404.facelock
 Name: 应用面容锁
 Version: 1.2.3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 404
 Maintainer: 404
 Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
@@ -309,17 +309,17 @@ Icon: https://huayuarc.github.io/icon/facelock.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.404.facelock.html?v=1.2.3.17daec59
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.404.facelock.json?v=1.2.3.590fce95
 Filename: debs/com.novenazha.404.facelock_1.2.3_iphoneos-arm64.deb
-Size: 58244
-MD5sum: 378e4672d3f2f866db314560d843fd20
-SHA1: 4b56e41b80dcbe964d0b2d6e2c40eee6231cb526
-SHA256: 122890feae0bd42bdad059a7387d4861e730d83cb93c4fa69cb39ef33e8c4c1f
+Size: 58232
+MD5sum: a7f5e8048d261981f0aaac8c1e30d2b0
+SHA1: 8224cd9dc419a4045ee670b38691a6401f8d205a
+SHA256: c71ac4b57ef396c50b570b2c2491de0eed75ff2171350a3d0680a67db2b76743
 Installed-Size: 497
 
 Package: com.novenazha.82flex.cranepkdserverfix
 Name: Crane PKDServer Fix
 Version: 0.0.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 82flex
 Maintainer: 82flex
 Depends: firmware (>= 17.0), mobilesubstrate, com.opa334.crane
@@ -331,17 +331,17 @@ Icon: https://huayuarc.github.io/icon/Crane.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.82flex.cranepkdserverfix.html?v=0.0.1.9c0e9f1f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.82flex.cranepkdserverfix.json?v=0.0.1.56a78bbe
 Filename: debs/com.novenazha.82flex.cranepkdserverfix_0.0.1_iphoneos-arm64e.deb
-Size: 2912
-MD5sum: b77c7b73f3672b1d9230c28ba40a819c
-SHA1: 5e53275d27eb46890f49a9b7134af7bfb323fd59
-SHA256: d149de1299ad6d3fcb56174dea57167a66d0ea8cf788ea67930bba3a66080cc1
+Size: 2920
+MD5sum: c2494cef34c707b2184e30cc6544f2f2
+SHA1: 2b9572b59a8514ed3af19de49fcf97d79e8781ef
+SHA256: a6b0af6e42854f52006eb7b22e0f5167d2f4896e85bf9964411b5ae89cd51165
 Installed-Size: 72
 
 Package: com.novenazha.82flex.touchvis
 Name: Touch-Viz Free
 Version: 4.2
 Architecture: iphoneos-arm
-Section: Tweaks
+Section: 常用插件
 Author: Lessica <82flex@gmail.com>
 Maintainer: Lessica <82flex@gmail.com>
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
@@ -353,17 +353,17 @@ Icon: https://huayuarc.github.io/icon/Touch-Viz.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.82flex.touchvis.html?v=4.2.a4418bda
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.82flex.touchvis.json?v=4.2.8d5c723e
 Filename: debs/com.novenazha.82flex.touchvis_4.2_iphoneos-arm.deb
-Size: 728480
-MD5sum: a0fc2e83c3c1d1e1cfba169fab5e1e91
-SHA1: 42b61062450fdaa7bee53a852d9546e83556567b
-SHA256: 1812c6256620552b7e144b395d88e2e2e911f2bb7ea86a0a487c0089f2e31a1a
+Size: 728180
+MD5sum: 9f00c0aede2cbd8e07af2ce38025ca50
+SHA1: d7d385b268b4628857b0aab2adf203153565a680
+SHA256: fcad988a8745131fa59d2173c201d0d60d27e31325d6f1fe641dfe7a543f8a99
 Installed-Size: 3644
 
 Package: com.novenazha.82flex.unseen
 Name: Unseen 屏蔽截图录制检测
 Version: 0.0.5
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 82flex
 Maintainer: 82flex
 Depends: firmware (>= 14.0), preferenceloader
@@ -374,17 +374,17 @@ Description: Neutralizes CALayer disableUpdateMask in the render server 是一�
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.82flex.unseen.html?v=0.0.5.a272584d
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.82flex.unseen.json?v=0.0.5.3c54f5ef
 Filename: debs/com.novenazha.82flex.unseen_0.0.5_iphoneos-arm64.deb
-Size: 50148
-MD5sum: 40984bcc5e49abb80b53da51dec6a37f
-SHA1: b3b1a23e47a6d13c80dd40d28fb81d3c48bbeca9
-SHA256: 64087efa1503c6a6752812bf4dd19d983ede5a09c8041b60dc0bd036a946a36e
+Size: 50128
+MD5sum: 8f29b638ece229e1cf54ee4d5581b51b
+SHA1: c71782eabcd0b4ffa0642b59db2421fb8bb3b026
+SHA256: 69d5582e95d47eab0e6c679405dfc50b61a6dd01604f0dab3afdec6f6e3b4056
 Installed-Size: 492
 
 Package: com.novenazha.Axs.keyboardcat
 Name: KeyboardCat
 Version: 5.2.0-2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: A
 Maintainer: A
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
@@ -396,10 +396,10 @@ Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.Axs.keyboardcat.html?v=5.2.0-2.b8eafc76
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.Axs.keyboardcat.json?v=5.2.0-2.799d245c
 Filename: debs/com.novenazha.Axs.keyboardcat_5.2.0-2_iphoneos-arm64.deb
-Size: 169908
-MD5sum: 966ca1c4487e4d33b34e0c284c630428
-SHA1: 47197efadc58a5a1935a7f05d87e543da8335fbe
-SHA256: 8c8c36b084d6bf71d72ce9ab1604da6f0e3cd69972f62106bf04909f9581fb4d
+Size: 169768
+MD5sum: 13406f8a17e9ae142c886fbfefba732b
+SHA1: aa6d04bbc5d71d4196dff8e67d440f6109dc237d
+SHA256: 3e7135524a1c9e0b6e580e2e9b5241892999a3780281dcb64e27eae44d869fd0
 Installed-Size: 898
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
@@ -407,7 +407,7 @@ Package: com.novenazha.a0.resumerecafterflip
 Name: Camera Resume Rec
 Version: 0.8.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 王
 Maintainer: 王
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -419,17 +419,17 @@ Icon: https://huayuarc.github.io/icon/resumerecafterflip.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.a0.resumerecafterflip.html?v=0.8.0.00148c2d
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.a0.resumerecafterflip.json?v=0.8.0.fb5610ca
 Filename: debs/com.novenazha.a0.resumerecafterflip_0.8.0_iphoneos-arm64.deb
-Size: 17000
-MD5sum: 945482f39c49503253d84a39999a8ad9
-SHA1: 95e9804491e8a629f08d29157e06d9aa7760a464
-SHA256: 2b224288fde93c10b0d1ee98c662b0b76e512d3ac322cffc7624c2b1750a4d4c
+Size: 16988
+MD5sum: 5b7e1d86653a68a22432343917efb627
+SHA1: 2031ec6d89f2380b1f6a22c16b20fafbaa47ec96
+SHA256: e699ebd34d8fb7811ff332dfa0290b5e84a4fc42550165e4d3a64956c8bf09c2
 Installed-Size: 204
 
 Package: com.novenazha.aa22qq.batterycc
 Name: BatteryCC
 Version: 3.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: aa22qq
 Maintainer: aa22qq
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -441,17 +441,17 @@ Icon: https://huayuarc.github.io/icon/batterycc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.aa22qq.batterycc.html?v=3.0.0.f10d5e58
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.aa22qq.batterycc.json?v=3.0.0.cd690905
 Filename: debs/com.novenazha.aa22qq.batterycc_3.0.0_iphoneos-arm64.deb
-Size: 8172
-MD5sum: ae9d4b7d967ecad58b7d3ad425252220
-SHA1: 3ef58464a9cd81a431b78a299a258d96e57ff596
-SHA256: c54844d70967bcb0abb79a239a4ecefe13cca47c03464fb549f814a9455d770a
+Size: 8160
+MD5sum: 001f327604f94813bc185987cfc3dcc8
+SHA1: c6d7dd361cf261dbc6b83ebfa89866dd7a70257c
+SHA256: 3f3e7b9e3a14dd5169ad586dc4240546a66ba68709bf5c70bc41628e890507fb
 Installed-Size: 172
 
 Package: com.novenazha.aa22qq.lockeventringer
 Name: LockEventRinger 静音控制
 Version: 15.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: aa22qq
 Maintainer: aa22qq
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
@@ -472,10 +472,10 @@ Icon: https://huayuarc.github.io/icon/lockeventringer.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.aa22qq.lockeventringer.html?v=15.0.0.85f22bab
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.aa22qq.lockeventringer.json?v=15.0.0.1ba45dc0
 Filename: debs/com.novenazha.aa22qq.lockeventringer_15.0.0_iphoneos-arm64.deb
-Size: 41752
-MD5sum: df2b5407ee316ab146c81f0b3a91ba97
-SHA1: c643df7c8fe6e5e6004113cc616c5608cedffeac
-SHA256: d8e7e1d70ef55d1bb4e2b858bb1d3478410c22f99830e61a9f54c271f54326cd
+Size: 41744
+MD5sum: 4bb13b274b5aa0355870675fa97c35d3
+SHA1: 571e5fb84e345570128f85bceddf6b5fc00efdcd
+SHA256: 70f33b40202975e3ef1cd180f43334a2b579077a5cec13cdb467d676a842403a
 Installed-Size: 688
 
 Package: com.novenazha.acreson.rootless.cj.atria
@@ -594,7 +594,7 @@ Package: com.novenazha.adlayer.roothide
 Name: Flex 4 Beta
 Version: 0.1.99+roothide
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: ColorBlack
 Maintainer: Flex 4 Beta Contributors
 Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit, libflex
@@ -607,17 +607,17 @@ Icon: https://huayuarc.github.io/icon/AdLayer.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.adlayer.roothide.html?v=0.1.99+roothide.1a3ed971
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.adlayer.roothide.json?v=0.1.99+roothide.b0f3b4b5
 Filename: debs/com.novenazha.adlayer.roothide_0.1.99+roothide_iphoneos-arm64e.deb
-Size: 1888152
-MD5sum: e7fa5394bc8012a609517734b4e9d039
-SHA1: 75e468b6983a64f8adf780eae3a76dbd599ecd11
-SHA256: 59b2cecb4c63459a873e03f2512737688e4762b77dcf554d14cf68efc3113dcf
+Size: 1887936
+MD5sum: 0f2b38652a8e4330c380a4ae31dd8289
+SHA1: 0fc89a44d975c30ff3509f1da589bcd1ace4448d
+SHA256: 6333fb679ca33a74a7e2d4168cd154858b3f0590eee5c2dcb0ab73847b557b49
 Installed-Size: 3084
 
 Package: com.novenazha.adlayer.rootless
 Name: Flex 4 Beta
 Version: 0.1.99+rootless
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: ColorBlack
 Maintainer: Flex 4 Beta Contributors
 Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit, libflex
@@ -630,17 +630,17 @@ Icon: https://huayuarc.github.io/icon/AdLayer.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.adlayer.rootless.html?v=0.1.99+rootless.cf258f4a
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.adlayer.rootless.json?v=0.1.99+rootless.a5c86b71
 Filename: debs/com.novenazha.adlayer.rootless_0.1.99+rootless_iphoneos-arm64.deb
-Size: 1889896
-MD5sum: eaf2b3c71ce704546d15394bb754ef1a
-SHA1: 5430d7b6173bad20a3b89bc69c6cce5d9454ade0
-SHA256: 2cef826f4985a1edf6134109e34bb512eb02f4cb77478e37cf4216e83473f7f8
+Size: 1889012
+MD5sum: 29bce0befb0192d30da2ba148cf3e994
+SHA1: 5c39bd2837c56db3d209bf49b6a241b614ddd6b5
+SHA256: 266668757380880f456243cc79168699162c655cafb301a7836b9789af5dc380
 Installed-Size: 3084
 
 Package: com.novenazha.afn
 Name: AFN
 Version: 3.2.7
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: AFN Team
 Maintainer: AFN Team
 Depends: firmware (>= 15.0)
@@ -653,17 +653,17 @@ Icon: https://huayuarc.github.io/icon/WeChat.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.afn.html?v=3.2.7.7a32d3b8
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.afn.json?v=3.2.7.45e39e4e
 Filename: debs/com.novenazha.afn_3.2.7_iphoneos-arm64.deb
-Size: 949420
-MD5sum: a9d93d8dc7fa498c337d35ba76de232f
-SHA1: 2431a4f1be197d289f6af4dc25e24aad7ed08832
-SHA256: 23a87225be7804e956054b589f7b4b6a54c026e97c81067752a25449d675709d
+Size: 948920
+MD5sum: 52cbad687ea1e3b7b8e47ec308c07316
+SHA1: 63ce6ceb3211ceff1ff067f77a368b59c7df2eaf
+SHA256: b70bd5a8552cb787121ccdf26cc448252d13668584c6172a67f07239f8660255
 Installed-Size: 3004
 
 Package: com.novenazha.ai-config-gui
 Name: AI-Config-GUI
 Version: 3.4.0-1+debug
 Architecture: iphoneos-arm64
-Section: Development
+Section: 开发工具
 Author: DaFei
 Maintainer: DaFei
 Depends: firmware (>= 14.0), libvterm0,libvterm-bin
@@ -675,17 +675,17 @@ Icon: https://huayuarc.github.io/icon/ClaudeAuth.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ai-config-gui.html?v=3.4.0-1+debug.8153b6a4
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ai-config-gui.json?v=3.4.0-1+debug.8e6a0065
 Filename: debs/com.novenazha.ai-config-gui_3.4.0-1+debug_iphoneos-arm64.deb
-Size: 200540
-MD5sum: 8bcc5ffd3754484068650f85faeab3b7
-SHA1: ec38ba20664b52c2f93b88bd37c790ae8ce97c2e
-SHA256: 525356407207737d215c48794dd2180fac955c3aa4f3b7c0ef8e5e09d6241b0b
+Size: 200916
+MD5sum: 1e9f87c7864596cb28c0052a19b86f33
+SHA1: a5bb6fcf02936a33beaf3f3eb73e4e515afe5d3a
+SHA256: 6553d3ac96bb20df75b88f4e53975e3ee39b50aef571c10ba458a0e37db3c9f1
 Installed-Size: 1000
 
 Package: com.novenazha.aipowerbutton
 Name: AiPowerButton
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: ayao
 Maintainer: ayao
 Depends: mobilesubstrate, preferenceloader
@@ -697,17 +697,17 @@ Icon: https://huayuarc.github.io/icon/AiPowerButton.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.aipowerbutton.html?v=1.0.0.43bbfc64
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.aipowerbutton.json?v=1.0.0.fc7ca0b9
 Filename: debs/com.novenazha.aipowerbutton_1.0.0_iphoneos-arm64.deb
-Size: 20284
-MD5sum: 596930c26555889a51ae7af4ecb8158b
-SHA1: 082af31385a7496bbbd63eb47f03a8cab81575ba
-SHA256: ca35f77b4e68ad09d40bac62547382a6bd80f98deac29332cee11e32b33de821
+Size: 20272
+MD5sum: 91871c2193e4d92b6f5393ebf745553f
+SHA1: 6c5c559bd1450f9507c475c2110bd7d84889f180
+SHA256: 42f38566b78e6ce2c0ea0bc378d27c601750110f936821a950d928ec6da56b54
 Installed-Size: 540
 
 Package: com.novenazha.airpodsautonoise
 Name: AirPodsAutoNoise
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: ayao
 Maintainer: ayao
 Depends: mobilesubstrate, preferenceloader
@@ -719,17 +719,17 @@ Icon: https://huayuarc.github.io/icon/AirPods.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.airpodsautonoise.html?v=1.0.0.4ea17999
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.airpodsautonoise.json?v=1.0.0.f0ca7e11
 Filename: debs/com.novenazha.airpodsautonoise_1.0.0_iphoneos-arm64.deb
-Size: 50108
-MD5sum: b9782a5b8e0304bbf4c98ab21740e37b
-SHA1: 2e41b231905088ee2da3d044b4dc92e727de1974
-SHA256: c6710886ecc11b1ff5c637f7bd18b855702845997423f51f05db16b283c0b8e4
+Size: 50104
+MD5sum: b7a17c269329c0fc321ad2899f0ddc74
+SHA1: d6704fdca36871ce4e2bc632b44be0f4d2ef8857
+SHA256: 8aec2d7abd3b2f79c8683821a2c7a4c663891c160fb7a11707ab29ae7fec201e
 Installed-Size: 380
 
 Package: com.novenazha.akemi.appsyncunified
 Name: AppSync Unified
 Version: 116.0
 Architecture: iphoneos-arm64e
-Section: System
+Section: 系统组件
 Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
 Maintainer: Karen/あけみ <karen@akemi.ai>
 Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
@@ -740,17 +740,17 @@ Description: Enables the ability to install unsigned/fakesigned iOS applications
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.akemi.appsyncunified.html?v=116.0.55cf2146
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.akemi.appsyncunified.json?v=116.0.0c94b1e9
 Filename: debs/com.novenazha.akemi.appsyncunified_116.0_iphoneos-arm64e.deb
-Size: 34968
-MD5sum: 7bee87bdd5388b843f7bf4c18bcbced8
-SHA1: d0aa12bd09e82752ea76fc8ba301a4476e5054de
-SHA256: e74054e7e2297f84426c67c310332d29eb9a30ca2603e7d91c086a43043b98a8
+Size: 34956
+MD5sum: 7bf35e6994dc146d03fbf86f0abbbd32
+SHA1: 46368cff026b6b49e17d877aebf80cd0055e8535
+SHA256: 5ed5450c0f9cc41f570a6a7b813f9e12e8855a73c4fbec48c4b83d49d44c9194
 Installed-Size: 700
 
 Package: com.novenazha.altlist
 Name: AltList
 Version: 1.0.11
 Architecture: iphoneos-arm64
-Section: System
+Section: 系统组件
 Author: opa334
 Maintainer: 诺泽娜
 Depends: firmware (>= 7.0)
@@ -763,17 +763,17 @@ Icon: https://nuozena.github.io/zena-repo/altlist-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.altlist.html?v=1.0.11.0b542240
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.altlist.json?v=1.0.11.40f7e167
 Filename: debs/com.novenazha.altlist_1.0.11_iphoneos-arm64.deb
-Size: 27084
-MD5sum: f72c84e849122c287ab8ec5577beac3f
-SHA1: a5bf33fe73bc151eba5044de2db180fd4226ad2c
-SHA256: fca2c18a7db275ea8c67712d0d4faa91ef63cb24a904fe10aa73f3460097092a
+Size: 27044
+MD5sum: 8a5a3ca10d1ca97021b0cbf2ec946361
+SHA1: 61fc91b30954e12aa4e4d4f72cef48f80c4dc230
+SHA256: c779adaa991f353a745ba27fec034136aed8f7ea0544684273efc31258f7fb0b
 Installed-Size: 340
 
 Package: com.novenazha.amywhile.aemulo
 Name: Aemulo Havor
 Version: 1.2.5
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Amy While <support@anamy.gay>
 Maintainer: Amy While <support@anamy.gay>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
@@ -784,10 +784,10 @@ Description: NFC Frickery
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.amywhile.aemulo.html?v=1.2.5.05c2356b
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.amywhile.aemulo.json?v=1.2.5.350a8280
 Filename: debs/com.novenazha.amywhile.aemulo_1.2.5_iphoneos-arm64.deb
-Size: 625044
-MD5sum: 0403ead20b25be6c7129a39361a69a96
-SHA1: 0c8c8589a1a5c8c1969d21c54c0eb078d2038b67
-SHA256: 3b0b3384f14ea391b50771daa1e1b0a71534c2da785d51db5b50b5323ff4dca5
+Size: 625056
+MD5sum: bafd7ffe4765c12639eda0c9afa1d0a4
+SHA1: a7e3c9c955cca018cdd977d3382248f3b437e5a3
+SHA256: a93d79df907d6a60daa9b0daa7f932f5e78ed8b88b93e0451e8c27d57a87392f
 Installed-Size: 2224
 Header: https://elihwyma.github.io/Aemulo/assets/Depiction-Header.png
 Native-Depiction: https://elihwyma.github.io/Aemulo/NativeDepiction.json
@@ -796,7 +796,7 @@ Package: com.novenazha.anthopak.powercuts-rootless
 Name: Powercuts
 Version: 1.2.2
 Architecture: iphoneos-arm64
-Section: System
+Section: 系统组件
 Author: AnthoPak <anthopakdev@gmail.com>
 Maintainer: AnthoPak <anthopakdev@gmail.com>
 Depends: firmware (>=14.0), mobilesubstrate, preferenceloader, firmware (>= 14.0)
@@ -807,16 +807,16 @@ Description: Powercuts是iOS“快捷指令”应用程序的库，它能够为�
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.anthopak.powercuts-rootless.html?v=1.2.2.ae400175
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.anthopak.powercuts-rootless.json?v=1.2.2.7191d123
 Filename: debs/com.novenazha.anthopak.powercuts-rootless_1.2.2_iphoneos-arm64.deb
-Size: 275080
-MD5sum: 0e18df9d1615e70bea756d8e2a056d10
-SHA1: bf8f7306fd97e6de827af341374d8b4fdac55c0a
-SHA256: 40c69fd52343863aaa20f35ebe97f6e90ac0a498f741c2e44c07c8fe6ed74e49
+Size: 274856
+MD5sum: e2f8ef3b965dd0782e48662faf022884
+SHA1: 431fb06956e7f54a143be763847d82174e528a02
+SHA256: 2111f49b5600dbbab830e40e0418d84dfa0a80d486edf0ff0e1c82e1f57ea596
 
 Package: com.novenazha.anthopak.powercutsactionspack-rootless
 Name: Powercuts Actions Pack
 Version: 1.3.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: AnthoPak <anthopakdev@gmail.com>
 Maintainer: AnthoPak <anthopakdev@gmail.com>
 Depends: firmware (>=14.0), mobilesubstrate, firmware (>= 14.0), com.anthopak.powercuts | com.anthopak.powercuts-rootless
@@ -827,16 +827,16 @@ Description: 这个包提供了几个操作，在越狱的设备上释放快捷�
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.anthopak.powercutsactionspack-rootless.html?v=1.3.1.130a2758
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.anthopak.powercutsactionspack-rootless.json?v=1.3.1.b2f3ed1e
 Filename: debs/com.novenazha.anthopak.powercutsactionspack-rootless_1.3.1_iphoneos-arm64.deb
-Size: 60732
-MD5sum: 5ba22ae2e02dbc5273786ce8c9d80d39
-SHA1: 5e8fb96db5d2e6966782531322cf5aed082d2b28
-SHA256: 41039dc02916379ebc1d65c1e159d4d398538227a50e987d69896ceddd1153f5
+Size: 60916
+MD5sum: c4996204ef07ea2756e42ad5f8a12197
+SHA1: ff6e39be680b70fef626752fe701abedfdb4e9db
+SHA256: 31ea95fbcb5522c3df06c12d3e726cddf7362a2bf5dfc7119c1ff9ea37f19b5c
 
 Package: com.novenazha.anubis.boardswipe
 Name: BoardSwipe 滑动键盘
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Anubis
 Maintainer: Anubis
 Depends: mobilesubstrate, preferenceloader
@@ -848,17 +848,17 @@ Icon: https://huayuarc.github.io/icon/boardswipe.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.anubis.boardswipe.html?v=1.0.0.2ae99ffd
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.anubis.boardswipe.json?v=1.0.0.2b210878
 Filename: debs/com.novenazha.anubis.boardswipe_1.0.0_iphoneos-arm64.deb
-Size: 486836
-MD5sum: f86d2867da3203c8fb96cadbb0eed16e
-SHA1: 8443b1244e613e3cef2b416606ce429f359f4743
-SHA256: 3d6b430cfa7a2e0a80bffbe8c16fd60a8c2faae68066eb84c4f5dd908f2000db
+Size: 486900
+MD5sum: 3e71c3096f178b46f08f61a03f3236a3
+SHA1: 559f36edbcec73c2cfc0d2584539cdfbb4aa8f5b
+SHA256: b8b75a2e4e311eedabcb101fd83eda99f83a1400a47b01abc267766f10bc7e24
 Installed-Size: 1036
 
 Package: com.novenazha.apelin.gamerskysplash
 Name: 游民星空去开屏广告
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Apelin
 Maintainer: Apelin
 Depends: firmware (>= 16.0)
@@ -870,10 +870,10 @@ Icon: https://huayuarc.github.io/icon/gamerskysplash.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.apelin.gamerskysplash.html?v=1.0.0.dec2a7e8
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.apelin.gamerskysplash.json?v=1.0.0.c7a0369d
 Filename: debs/com.novenazha.apelin.gamerskysplash_1.0.0_iphoneos-arm64.deb
-Size: 12668
-MD5sum: 2bad215b413d52f0a4558f1252ef4093
-SHA1: d7a08aecf0ab2efc5d50738726f70c4685812979
-SHA256: a8bd12a2a489c5578b5f1251a895a06a0070cd07ecfbafaab5cb8dc3c6d22868
+Size: 12664
+MD5sum: 050d8abbf1ae368ba610ce33a91d394b
+SHA1: 26e737bd83a924023b7971eb370d15686078bbbd
+SHA256: 8e1b6b52d7922e6e56e64075ce6788272e412a66c77427a0253c16b43cd490a8
 
 Package: com.novenazha.apt.tinyapps.RespringAssistant.rootless
 Name: Respring Assistant(快速注销+联网修复) -Rootless
@@ -923,7 +923,7 @@ Package: com.novenazha.aronsz26.lockscreenrestore
 Name: LockScreenRestore
 Version: 1.9.7+lunar1-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: aronsz26
 Maintainer: aronsz26
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), firmware (<< 17.0), preferenceloader
@@ -941,10 +941,10 @@ Icon: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.aronsz26.lockscreenrestore.html?v=1.9.7+lunar1-1.6d1e0c9b
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.aronsz26.lockscreenrestore.json?v=1.9.7+lunar1-1.264de868
 Filename: debs/com.novenazha.aronsz26.lockscreenrestore_1.9.7+lunar1-1_iphoneos-arm64.deb
-Size: 134008
-MD5sum: d6c86d71d5ed24cb2b902a0e15da7d17
-SHA1: 6a37dd6cc307c50da3258fded6377ec35595a53b
-SHA256: c163c044ee60f48525e2141032a088c654c06f77e20b2a2db1e81c200a891052
+Size: 133768
+MD5sum: 7f441fd0751572520bf52072e56cea48
+SHA1: 731391a234dfeea8a0a22210270fc5d02e4389b6
+SHA256: 164c3c485da9b1054ac46d9b54288f80027ba67264fbdbb7ad43c96403d1b226
 Installed-Size: 824
 
 Package: com.novenazha.assitdev.qujiankuaima
@@ -952,7 +952,7 @@ Name: 取件快码 Assit
 Version: 3.5.6-6+debug
 Architecture: iphoneos-arm64
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: AssitDev
 Maintainer: AssitDev <dev@example.com>
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -1000,17 +1000,17 @@ Icon: https://huayuarc.github.io/icon/qujiankuaima.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.assitdev.qujiankuaima.html?v=3.5.6-6+debug.aff6bacc
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.assitdev.qujiankuaima.json?v=3.5.6-6+debug.d8b19344
 Filename: debs/com.novenazha.assitdev.qujiankuaima_3.5.6-6+debug_iphoneos-arm64.deb
-Size: 542636
-MD5sum: 2df10445f0ca82098c928bdc14fbffb7
-SHA1: c86c440d3927f4a5388301bf708cbaf1d82f6d42
-SHA256: 98075530dfeaa0a24d84a48c6f66403e9c2f132da734e42cebec8eb1fdba5f15
+Size: 541336
+MD5sum: 23ccf007b36777c61f1825af22bf9514
+SHA1: 0b5514dfebdfed1fdac9c9d6ce7e78ce4f2160b2
+SHA256: 533aa5abc323e6063a8e95641e67ba4f0333b7cc8080eed7ea1deaa8f324628f
 Installed-Size: 3588
 
 Package: com.novenazha.aurora.kayoko
 Name: Hello Kayoko 剪切板
 Version: 3.6.0-9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Alexandra Aurora Göttlicher
 Maintainer: Lessica <82flex@gmail.com>
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
@@ -1021,17 +1021,17 @@ Description: Kayoko 剪切板，基于「乌龙工作室」版进行修改
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.aurora.kayoko.html?v=3.6.0-9.65fff680
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.aurora.kayoko.json?v=3.6.0-9.dd53573d
 Filename: debs/com.novenazha.aurora.kayoko_3.6.0-9_iphoneos-arm64.deb
-Size: 176216
-MD5sum: b78ff0f852f32dbb247b0d627c946192
-SHA1: f466cc0ee22fb48075060f58cb9a13981fe20433
-SHA256: 5998b4990305a52a5b7cbcd8cee22846fa92999462077767849ec0a4396fb7d6
+Size: 176976
+MD5sum: 6d4b965770cb350da24b3216b99ca245
+SHA1: 4a393fc2241c5f6b0e77782288d6976835686a3a
+SHA256: 4e62f1a388a9a1baa8756519c247a4cdbce9756fa93cd187cf96eb5560afefcc
 Installed-Size: 1244
 
 Package: com.novenazha.axs.ahsfilter
 Name: AhsFilter
 Version: 5.2.0-3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Axs <qiaozhani000@163.com>
 Maintainer: Axs <qiaozhani000@163.com>
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -1047,17 +1047,17 @@ Icon: https://huayuarc.github.io/icon/ahsfilter.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.ahsfilter.html?v=5.2.0-3.c189952d
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.ahsfilter.json?v=5.2.0-3.6fa3b097
 Filename: debs/com.novenazha.axs.ahsfilter_5.2.0-3_iphoneos-arm64.deb
-Size: 127672
-MD5sum: 5a3e4e15544ab84f2f5d97317ec33827
-SHA1: d9732ef6391ac0ac76e716aa4cf04b05c7aed7e9
-SHA256: eaee14c15e09c13523ad2f597aff623261580a485748acc60d07dc59ae63b2b2
+Size: 127948
+MD5sum: 611a49c7f469a8245299ea55c7bf1db6
+SHA1: 53bd5630d068e4d9524b0d2388c56cf071d99776
+SHA256: a675cb4117a17a4ca62c0a8c424532a0b387646920b60a7a1bad1d4de372c523
 Installed-Size: 712
 
 Package: com.novenazha.axs.bigtime
 Name: BigTime
 Version: 5.2.0-81
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Axs <qiaozhani000@163.com>
 Maintainer: Axs <qiaozhani000@163.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
@@ -1074,17 +1074,17 @@ Icon: https://axs66.github.io/pro/icon/bigtime.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.bigtime.html?v=5.2.0-81.5f72de00
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.bigtime.json?v=5.2.0-81.3d47c095
 Filename: debs/com.novenazha.axs.bigtime_5.2.0-81_iphoneos-arm64.deb
-Size: 172940
-MD5sum: 539ca1dffde2eb70e778790c4a6be6f9
-SHA1: bf908c34d53493e70000cb0c90d7c7f1e8cb6c70
-SHA256: c9d246cd10356dff91ba71674f46b0f4f908362d30e143a0340cc061dcdd1565
+Size: 172596
+MD5sum: 8c4793cf2947c388e8f4fb0e3e3f950f
+SHA1: 5d57d616537f85ca0e5987461b35746f065f6268
+SHA256: fd9f591ef4224484e37683051b783f9081327feaa49ca8ebad0c96071c0b4932
 Installed-Size: 1032
 
 Package: com.novenazha.axs.cpufree
 Name: CPU Free
 Version: 5.2.0-72
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Axs<qiaozhani000@163.com>
 Maintainer: Axs<qiaozhani000@163.com>
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
@@ -1116,17 +1116,17 @@ Icon: https://axs66.github.io/pro/icon/cpufree.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.cpufree.html?v=5.2.0-72.567a5eb3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.cpufree.json?v=5.2.0-72.7ced4073
 Filename: debs/com.novenazha.axs.cpufree_5.2.0-72_iphoneos-arm64.deb
-Size: 146912
-MD5sum: 9ae9d9a534c57573b88ef39c3f503b75
-SHA1: 47ce994c01cad35e7861da292d73d6de9dc69a6c
-SHA256: 91dc427323083aeba5b6ca2551670fcf02deccad9a4740f25588ddbb26ef9eb0
+Size: 146792
+MD5sum: 98288d0cf217b1f6469227754c4e733e
+SHA1: d4043cd4090526784ceb1fcce4d381daf0956f9b
+SHA256: 7d615a0d058e8c0436fdc34dc5f04e0ef2fece3106740674080edaef638fa71c
 Installed-Size: 1492
 
 Package: com.novenazha.axs.ipslog
 Name: IPSLog
 Version: 5.2.0-31
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Axs <qiaozhani000@163.com>
 Maintainer: Axs <qiaozhani000@163.com>
 Depends: preferenceloader
@@ -1142,16 +1142,16 @@ Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.ipsl
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.ipslog.json?v=5.2.0-31.b48092a8
 Filename: debs/com.novenazha.axs.ipslog_5.2.0-31_iphoneos-arm64.deb
 Size: 99700
-MD5sum: fdecb342d8ba3ed8fa52292f6f9fe970
-SHA1: 5075051fa62d90514b717c532b615dde7849e423
-SHA256: cc62b796ccde4e9a5954db44b3e590dfea325da429d3e409d516af3c294ec6ad
+MD5sum: e4aa7594ff1d07b309b455292acc8075
+SHA1: f89f49b911284d520f6a89316bc009993157c482
+SHA256: eb1bb0973d4de78c2b727514edc98fa7761e100bcd1037161da276883c687982
 Installed-Size: 512
 
 Package: com.novenazha.axs.keyboardcat
 Name: KeyboardCat
 Version: 5.2.0-10
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Axs
 Maintainer: Axs
 Depends: mobilesubstrate, preferenceloader
@@ -1163,10 +1163,10 @@ Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.keyboardcat.html?v=5.2.0-10.8df4f09d
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.keyboardcat.json?v=5.2.0-10.408c6b18
 Filename: debs/com.novenazha.axs.keyboardcat_5.2.0-10_iphoneos-arm64.deb
-Size: 52864
-MD5sum: 7d77a867a2a1b4921205d80e60db025b
-SHA1: 72ae05307e8a2a1706b2dd66acd9e039d0f58452
-SHA256: 95453b48dbb0c3366fd84bbd861ee94706767167732924185b20f8ed7ef3bc6e
+Size: 52880
+MD5sum: 675f38e52d21c69a7ffc6f98577feb4c
+SHA1: 761b02cdea23abed4ca507e0ef8c16a87be975d4
+SHA256: 38c194f222648a7036ef9b3caf20adc172a3645f3581e7fc29ec3304037e3718
 Installed-Size: 468
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
@@ -1174,7 +1174,7 @@ Package: com.novenazha.axs.screenlocktime
 Name: ScreenLock Time
 Version: 5.2.0-8
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Axs
 Maintainer: Axs
 Depends: mobilesubstrate, preferenceloader
@@ -1190,17 +1190,17 @@ Icon: https://axs66.github.io/pro/icon/screenlocktime.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.screenlocktime.html?v=5.2.0-8.a2333053
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.screenlocktime.json?v=5.2.0-8.e99df163
 Filename: debs/com.novenazha.axs.screenlocktime_5.2.0-8_iphoneos-arm64.deb
-Size: 89220
-MD5sum: 7f9c2b18700b6691c32b50fce6a8068d
-SHA1: 188f9061f8d3263fee9a9e95436b53f7d9034ce6
-SHA256: 07774a22a80c653fd65e21f7f24c2350fa1e9c4b0d61158d2a6c0ef80801827c
+Size: 89180
+MD5sum: d99dc94d1a0b037acfa3804def26fab2
+SHA1: 29fede386915dde9c301824a1dbd68edf34a0072
+SHA256: 6f9a5ae07c51f054553975f52d9fbd827988dd908de8e28ae5e5ab80b2e65129
 Installed-Size: 496
 
 Package: com.novenazha.axs.snapper4
 Name: Snapper 4
 Version: 5.2.0-45
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Axs <qiaozhini000@163.com>
 Maintainer: Axs <qiaozhini000@163.com>
 Depends: mobilesubstrate, preferenceloader
@@ -1229,17 +1229,17 @@ Icon: https://huayuarc.github.io/icon/snapper4.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.snapper4.html?v=5.2.0-45.dd8912b7
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.snapper4.json?v=5.2.0-45.ea8cba13
 Filename: debs/com.novenazha.axs.snapper4_5.2.0-45_iphoneos-arm64.deb
-Size: 385072
-MD5sum: 99c07c01397c5c2f5396484ce9d4640b
-SHA1: de30ee66a065706d3b117e05dd234661ef105429
-SHA256: 203d3e5c2f5dea44c76991c3b102c966701ed4333669f073a0c6e01035ac2b14
+Size: 385880
+MD5sum: 2871fdf840fd0af6b92825c726a37798
+SHA1: f6d8d3f81fe9c6614e8d587655688bb66232f9ef
+SHA256: ef781266097c6687649b1a02a06065a51fe4b16959587dde2760b265e0df05c7
 Installed-Size: 1620
 
 Package: com.novenazha.axs.zzfilter
 Name: ZZFilter
 Version: 5.2.0-8
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Axs <qiaozhani000@163.com>
 Maintainer: Axs <qiaozhani000@163.com>
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -1254,17 +1254,17 @@ Icon: https://huayuarc.github.io/icon/zhuanzhuan.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.zzfilter.html?v=5.2.0-8.14bb90bf
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.zzfilter.json?v=5.2.0-8.70bbb8ad
 Filename: debs/com.novenazha.axs.zzfilter_5.2.0-8_iphoneos-arm64.deb
-Size: 63932
-MD5sum: 390a61f5eea8df1e4dfcd45bd7f712b3
-SHA1: e8a5275bfd22cb3a327412f803ffed6b181b727e
-SHA256: 2f6c23efdbdfcafb56b9e1140363dc8fdec116a19ba1f30af90b83b7dbd6e2bd
+Size: 63756
+MD5sum: 16a847ab02f45bc9e40cf6a409a35753
+SHA1: 270d1387f433daa11a54e5966643808ed81322f7
+SHA256: e0697c9468e11b31b0bd7d8515d56ed60de51dfc7c704ff6b636b11c9f46417c
 Installed-Size: 372
 
 Package: com.novenazha.ayao.doubaopowerbutton
 Name: DoubaoPowerButton
 Version: 0.0.6
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: ayao
 Maintainer: ayao
 Depends: mobilesubstrate
@@ -1276,17 +1276,17 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ayao.doubaopowerbutton.html?v=0.0.6.8760c353
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ayao.doubaopowerbutton.json?v=0.0.6.f7b49bf3
 Filename: debs/com.novenazha.ayao.doubaopowerbutton_0.0.6_iphoneos-arm64.deb
-Size: 5036
-MD5sum: 6958acec6c2e02f25062624e51232979
-SHA1: dc05f7721858a22b34d7701ebd449c7f30391583
-SHA256: 8241abb9b0e8220ee2dafd47bbc02cad27212850c8880c741d6c2f220f7cb26b
+Size: 5048
+MD5sum: de8cf8521dd2c9fd25e77681e9f244b0
+SHA1: 02b2851ce7cd8be5948f8df7e9a6be6e2e37766b
+SHA256: 1588dc38e69c9f153ccecd787d6897a22583b73da0d15c00ed07299588999012
 Installed-Size: 168
 
 Package: com.novenazha.azzou.rounderls
 Name: RounderLS
 Version: 1.5-6+debug
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Azzou
 Maintainer: Azzou
 Depends: mobilesubstrate, firmware (>= 13), ws.hbang.common (>= 1.16), cy+cpu.arm64v8 | oldabi-xina | oldabi
@@ -1299,16 +1299,16 @@ Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.azzou.ro
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.azzou.rounderls.json?v=1.5-6+debug.9ec62afc
 Filename: debs/com.novenazha.azzou.rounderls_1.5-6+debug_iphoneos-arm64e.deb
 Size: 1888516
-MD5sum: d8207a0436f38f288bba13965ea8588e
-SHA1: a7696f5b4b8331e1434a7bf0594a3b18f22aa13d
-SHA256: 04f255c95f1b7f13ae56ebfe552b45220019715cb15ba200eaf9ba329c255f99
+MD5sum: 412462f6a27d854f850ff1172a7d4739
+SHA1: 1677ad17d13b2f49ec6a87ba66ffe7d3731a5625
+SHA256: 98aeece0bdd5e34cf006912c2fa669b601e4638469154ad582f8d3a0780c4bfc
 Installed-Size: 2208
 
 Package: com.novenazha.baiy.switchtheme
 Name: SwitchTheme 半透简约开关
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 白衣
 Maintainer: baiy（qq：961666883））
 Depends: mobilesubstrate
@@ -1320,17 +1320,17 @@ Icon: https://huayuarc.github.io/icon/switchtheme.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.baiy.switchtheme.html?v=1.0.0.44c9fe68
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.baiy.switchtheme.json?v=1.0.0.f3d0e90c
 Filename: debs/com.novenazha.baiy.switchtheme_1.0.0_iphoneos-arm64.deb
-Size: 27812
-MD5sum: 1db0314f7a671a63a76a957608569d46
-SHA1: f5e2f58f067a2306e346679b3e3ca111621b170b
-SHA256: defed05ed3d5f9918b5b9c9738365431da4575049fc5d7d8ffd6031e8cfa77c2
+Size: 27856
+MD5sum: 4a11ed2ad292052cffb5d5ff15dee270
+SHA1: 6c1ceac5101dda32e83c08921ccea3f4d17290cb
+SHA256: f6f821639ae7e3bb80e09724422f8991dadf92764b4f0280e85b5de053fa07e5
 Installed-Size: 240
 
 Package: com.novenazha.ban.mydock
 Name: MyDock
 Version: 1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 半生年华
 Maintainer: 半生年华
 Depends: mobilesubstrate
@@ -1342,17 +1342,17 @@ Icon: https://huayuarc.github.io/icon/kb.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ban.mydock.html?v=1.1.9d6addf3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ban.mydock.json?v=1.1.bede14fa
 Filename: debs/com.novenazha.ban.mydock_1.1_iphoneos-arm64.deb
-Size: 5160
-MD5sum: 5eb60a2137cf6742ec83c2d3698104b6
-SHA1: 1d7213f8fb2368226265837dd59dc253aa77ac38
-SHA256: 89f72ee73e1a70f1dd8e7da1f34b4fa07f2c31300624b387aa346f96933dce95
+Size: 5172
+MD5sum: c43645ef4743071f7329f8fe6c1c18fe
+SHA1: 3f59e615864f2a42e9e6c5d918954918c7375d9f
+SHA256: 303c60fe4c888f58a62fad596578a88791ad03b603174355b6fd7957a59c8287
 Installed-Size: 168
 
 Package: com.novenazha.banana.ipadkeyboard
 Name: FlickBar
 Version: 0.1.4
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Banana
 Maintainer: Banana
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
@@ -1364,16 +1364,16 @@ Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.banana.i
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.banana.ipadkeyboard.json?v=0.1.4.e8f2891c
 Filename: debs/com.novenazha.banana.ipadkeyboard_0.1.4_iphoneos-arm64.deb
 Size: 106368
-MD5sum: 3b619f5c6a1985fafabc964813d5e117
-SHA1: da4fc8165a84d2cf88a638f26b1ba9625e189293
-SHA256: c60b9a7e466c9e595171e72f6e03e017862b0a556286274d92abffbacdd9c248
+MD5sum: 5e187dd8e1cd8f71c4480cf28814af08
+SHA1: 5529759682de3d5a1bb5637739677ce1da51cb7f
+SHA256: 9676696ad38e37443eacda3518967c5e76cd00bac2bb1f464f32becb9b48fd53
 Installed-Size: 716
 
 Package: com.novenazha.banana.trollpadex
 Name: TrollPadEx
 Version: 2.0.8
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: khanhduytran0 & Banana
 Maintainer: Banana
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), plistbuddy
@@ -1386,16 +1386,16 @@ Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.banana.t
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.banana.trollpadex.json?v=2.0.8.dd92521c
 Filename: debs/com.novenazha.banana.trollpadex_2.0.8_iphoneos-arm64.deb
 Size: 66592
-MD5sum: 56e78c1f13cd5f7408b45b5ccfcd0403
-SHA1: 117dce0122f8e47584a61febd25925d4f5870b42
-SHA256: b13af09eeb72018e2b9cfa3990de97fec12a840bf8af1640a9f91530e607930b
+MD5sum: 1d33772480c35b2f377a7c8781625c4e
+SHA1: 3c1912e3917b119ebad5a693e1d0ad1631335bf2
+SHA256: 66af9c0501b8c8877d239360ce6342cda1574decb017f4b89b5756f1d55bb314
 Installed-Size: 704
 
 Package: com.novenazha.banshengnianhua.tracex
 Name: TraceX
 Version: 1.0.8
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 半生年华
 Maintainer: 半生年华
 Depends: mobilesubstrate, preferenceloader
@@ -1407,17 +1407,17 @@ Icon: https://huayuarc.github.io/icon/tracex.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.banshengnianhua.tracex.html?v=1.0.8.5128686c
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.banshengnianhua.tracex.json?v=1.0.8.2211fa40
 Filename: debs/com.novenazha.banshengnianhua.tracex_1.0.8_iphoneos-arm64.deb
-Size: 46760
-MD5sum: 9f2254f258b0ef110908da77f40c33f1
-SHA1: 67df6b7b4a2ebd38979ae17fcd2c085e51cac75d
-SHA256: 79abb75670261b1142356ca32a3382b5ee89c4f5efac32ec5801e22aba5ea55d
+Size: 46780
+MD5sum: f030c8c53c6c00bf7b817c49afe18832
+SHA1: 199e5ffefca27e27d0a86fd5e75a16c5309a650f
+SHA256: 7572c197ddaefe27dc894c2af57583e757b2aeaf13f3f33e53dfc09ea6bbb414
 Installed-Size: 584
 
 Package: com.novenazha.be-huge.bullet
 Name: bullet(弹幕通知)
 Version: 1.0.10
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 小菜
 Maintainer: 小菜
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), preferenceloader, com.opa334.altlist
@@ -1429,17 +1429,17 @@ Icon: https://qi-ting-zhang.github.io/sileo/images/icon/bullet.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.be-huge.bullet.html?v=1.0.10.a0af9e6d
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.be-huge.bullet.json?v=1.0.10.c4980279
 Filename: debs/com.novenazha.be-huge.bullet_1.0.10_iphoneos-arm64.deb
-Size: 205820
-MD5sum: f03e943b67777edce500e4c7ed2739e8
-SHA1: 04a82abfb846840cfaf80e094b1046226b5ff41e
-SHA256: 11a35399a696d4c5e4fa06492c34e631339ff5a2329b9068b49c22b19106baf3
+Size: 205880
+MD5sum: f0d6c07165c4c26df4842510d0454e42
+SHA1: 5b5db8a839c3ea19c833e4b2c34ff42e24ede300
+SHA256: 6ed685ac67626b5374b4faac9724cbc50c6a97b36b40cb0a86fc511d6450c7dc
 Installed-Size: 1072
 
 Package: com.novenazha.be-huge.custom-notification-sound
 Name: CustomWeChatNotificationSound
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: be-huge
 Maintainer: be-huge
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
@@ -1450,17 +1450,17 @@ Description: 自定义微信联系人通知声音（似乎对mp3文件不太友�
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.be-huge.custom-notification-sound.html?v=1.0.0.a48fd112
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.be-huge.custom-notification-sound.json?v=1.0.0.3e59037a
 Filename: debs/com.novenazha.be-huge.custom-notification-sound_1.0.0_iphoneos-arm64.deb
-Size: 58880
-MD5sum: de6e1718321da1003822fc1e73c873f0
-SHA1: 51fbaa9d3395198abf3346ddd97da7cf9da8fc4d
-SHA256: 4f6c6e970dd513795f674e3d44b109a30c048c8a22cbc71aa2a49e7efe4605b1
+Size: 58804
+MD5sum: bf4b7888e5a30821a4158f461c67a759
+SHA1: dccc060250daf31db71c37401e7629b4b66b6374
+SHA256: 1bfe7e35574d6d38e4ab6674657c56dd5b79b56540041cbc2706962ba2345626
 Installed-Size: 540
 
 Package: com.novenazha.be-huge.floating-view
 Name: floatingView
 Version: 1.6.0-6
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: be-huge
 Maintainer: be-huge
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
@@ -1472,17 +1472,17 @@ Icon: https://huayuarc.github.io/icon/floating-view.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.be-huge.floating-view.html?v=1.6.0-6.606fc741
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.be-huge.floating-view.json?v=1.6.0-6.b8e780bc
 Filename: debs/com.novenazha.be-huge.floating-view_1.6.0-6_iphoneos-arm64.deb
-Size: 661328
-MD5sum: 010b0bb8ba4b5c26b612b648049e9680
-SHA1: 2c7a5b7b945c747c8fe47c3d1f1ceda88d0972ed
-SHA256: ef4f4d80cef4e07e0b1719d9b861d11f10a81d1362034bf06c316ea5b2696d96
+Size: 660920
+MD5sum: d36bdde54b112c32e74e3879700b0737
+SHA1: 0f275f1db3a46f93e43b672d759f59d083eea693
+SHA256: 946c056143c313ccc66b436927638e75b51064cf18e54a582e24cb3ef85ad76f
 Installed-Size: 3360
 
 Package: com.novenazha.be-huge.insulation
 Name: insulation
 Version: 0.1.38.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: be-huge & doimty
 Maintainer: doimty
 Depends: firmware (>= 15.0)
@@ -1494,17 +1494,17 @@ Icon: https://huayuarc.github.io/icon/Insulation.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.be-huge.insulation.html?v=0.1.38.1.29bf26ad
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.be-huge.insulation.json?v=0.1.38.1.cd231943
 Filename: debs/com.novenazha.be-huge.insulation_0.1.38.1_iphoneos-arm64.deb
-Size: 59824
-MD5sum: d45fb25e0f8eed65732f879adb6098ee
-SHA1: d54cfdcaf4943782731ecca92fd39677a9919472
-SHA256: de279311bb66aa0151ecf28cba9b964eaad843f8522fb734fe2563421fa868de
+Size: 59864
+MD5sum: 807c20cf829003fa0de0b6c00abfcdc9
+SHA1: 5467c1aa7bee1aeca6ea673cf6964dff8e574a01
+SHA256: 3bbebe3a8425895a954ef8abdd7a183599fd474d5af4cbfda9c754b4ee0b6758
 Installed-Size: 828
 
 Package: com.novenazha.binglan.dynamicfx
 Name: DynamicFX
 Version: 1.0.7
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 冰蓝
 Maintainer: 冰蓝
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -1515,17 +1515,17 @@ Description: DynamicFX 是一款灵动岛美化插件，可自由修改灵动岛
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.binglan.dynamicfx.html?v=1.0.7.e1abd444
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.binglan.dynamicfx.json?v=1.0.7.1cdbed9c
 Filename: debs/com.novenazha.binglan.dynamicfx_1.0.7_iphoneos-arm64.deb
-Size: 116368
-MD5sum: f59be0afa47b316794464cecc9e03ed7
-SHA1: c805a0cd194208976c7430e30d03bba7c8cdf42b
-SHA256: cca096c720b6001000ca351f5d7a58d44050ac17f5ce507692d573d2a5657afe
+Size: 116296
+MD5sum: fac63f2534f711991c2ab222008c25f4
+SHA1: 7392395f7896a9e7508fabc065f6c2dfccdaf45a
+SHA256: da7f0ef9901aee360f0bc93414beb4e583fafd39971a90297d63be4e8588915b
 Installed-Size: 772
 
 Package: com.novenazha.binglan.kongzhidiy
 Name: CCPrimeX
 Version: 9.9.9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: binglan
 Maintainer: binglan
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
@@ -1537,17 +1537,17 @@ Icon: https://huayuarc.github.io/icon/binglanKongzhi.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.binglan.kongzhidiy.html?v=9.9.9.0baac711
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.binglan.kongzhidiy.json?v=9.9.9.1b2493d0
 Filename: debs/com.novenazha.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
-Size: 511784
-MD5sum: ce5961c2eeefeb811a54a97beac89831
-SHA1: 9bfc7330a74403259e68b0b0245c9cca458b82c3
-SHA256: ad83b826d6344720ebcee080110e3fc6b7285c280c6b2a7410cc05bcc9cde8e7
+Size: 511312
+MD5sum: 80458a3042f9ded6f6234bea3365420e
+SHA1: 9660628b01d7565d81b17fd548c34aa057c6b6e6
+SHA256: 2503aee4b3fb5bc88e8b5e52607c446bdd74290bba9884dcf26d1ff521841ab4
 Installed-Size: 3780
 
 Package: com.novenazha.binglanqjsy.deb
 Name: 全局水印 Pro
 Version: 4.1.6-end
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 冰蓝
 Maintainer: 冰蓝
 Depends: mobilesubstrate, preferenceloader
@@ -1559,17 +1559,17 @@ Icon: https://huayuarc.github.io/icon/IceBlue.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.binglanqjsy.deb.html?v=4.1.6-end.d9f8356c
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.binglanqjsy.deb.json?v=4.1.6-end.921aee18
 Filename: debs/com.novenazha.binglanqjsy.deb_4.1.6-end_iphoneos-arm64.deb
-Size: 337032
-MD5sum: a13d36436d671770b716a510368e6dfe
-SHA1: cc9e3de053c4f8cad0b05a7e00de3669a13ea848
-SHA256: 0a210ecd8fdb1f6d093759095672e22a53a5d8ee1d07b3ecbe8b1db6a6aee0e6
+Size: 337112
+MD5sum: f76cf146411e6826b7ce2f97cf8c77b1
+SHA1: b5462afdb36112256fab5c0a5c9e5196ba1e5b67
+SHA256: 930901c1685cda9cf3e4df354fc57c6693230a0240c32c8fbe93a8b09305d290
 Installed-Size: 2496
 
 Package: com.novenazha.boss.wctweak
 Name: 微信手势增强
 Version: 1.0.330-1+debug
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: boss
 Maintainer: boss
 Depends: mobilesubstrate | ellekit | libhooker
@@ -1581,17 +1581,17 @@ Icon: https://huayuarc.github.io/icon/WeChat.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.boss.wctweak.html?v=1.0.330-1+debug.4a8be0b4
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.boss.wctweak.json?v=1.0.330-1+debug.7c92fb74
 Filename: debs/com.novenazha.boss.wctweak_1.0.330-1+debug_iphoneos-arm64.deb
-Size: 735928
-MD5sum: 6c3cff9a91da9e447be58ab7fa30f89e
-SHA1: 11bc0bc10cdbfed98497522ea2ecb4461ac0b4d4
-SHA256: d0b8eadd03d871853e51952ef7c4ff8a6e83c9c2a0257dd98e6311e5165f667a
+Size: 734232
+MD5sum: 24723449056dc6f63f9563b6fb82943b
+SHA1: 8738f21c9ca952f68301be65c5784df01c11003a
+SHA256: dea85dea353bc141e521e484c1f385d329851fda75c5f21f143596e51de8b099
 Installed-Size: 4216
 
 Package: com.novenazha.brend0n.nopassafterrespringsafe
 Name: NoPassAfterRespring (Safe)
 Version: 0.0.3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Brend0n <brendonjkding@126.com>
 Maintainer: Brend0n <brendonjkding@126.com>
 Depends: mobilesubstrate
@@ -1603,17 +1603,17 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.brend0n.nopassafterrespringsafe.html?v=0.0.3.1f7ed485
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.brend0n.nopassafterrespringsafe.json?v=0.0.3.5c6f030e
 Filename: debs/com.novenazha.brend0n.nopassafterrespringsafe_0.0.3_iphoneos-arm64.deb
-Size: 3524
-MD5sum: 3870786b17887b870e5f1d2fc9ab2326
-SHA1: ca7fe457437abdce032dd2d2132f49355fc6138c
-SHA256: abc9da8ea8a60a3225287fa4179f14242f19d1c95c1b9fb1cb1aaaed8bca25ae
+Size: 3532
+MD5sum: 582c22fff14d1c01e00793892ef370ba
+SHA1: 7d4d7fec16667f15f40ee02780d94045c162a45d
+SHA256: b97317a3036169d1fafc68c8dc5cec2c0323a08420d3d3926bf1e04107497d6a
 Installed-Size: 168
 
 Package: com.novenazha.brend0n.volumemixer
 Name: VolumeMixer
 Version: 0.0.7
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Brend0n <brendonjkding@126.com>
 Maintainer: Brend0n <brendonjkding@126.com>
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
@@ -1626,16 +1626,16 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.brend0n.volumemixer.html?v=0.0.7.ca76a9b6
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.brend0n.volumemixer.json?v=0.0.7.8c4f5787
 Filename: debs/com.novenazha.brend0n.volumemixer_0.0.7_iphoneos-arm64e.deb
-Size: 172196
-MD5sum: 98e019dab9f64b209d81cc5b9be4326c
-SHA1: 337f66fe29a286347b89c5d6d7a92bff66f674c4
-SHA256: 5d2cab55e4568653746d6956fa93b488a08644a9073131ccf11c632030f68173
+Size: 172148
+MD5sum: e03275ce801138dc7f4debaf306b9b61
+SHA1: e21b6d98a6118527a41c9cb768a8a2fd06067966
+SHA256: 556b76b14a59b5b415937af2b4cee1bdf025cd57d3178b219ddc2b040f71a2c0
 
 Package: com.novenazha.brkr1.tweaks.betterccvpn
 Name: VPN切换
 Version: 3.6
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Ntonia
 Maintainer: Ntonia
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
@@ -1647,17 +1647,17 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.brkr1.tweaks.betterccvpn.html?v=3.6.8bb472c1
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.brkr1.tweaks.betterccvpn.json?v=3.6.dc773950
 Filename: debs/com.novenazha.brkr1.tweaks.betterccvpn_3.6_iphoneos-arm64.deb
-Size: 214760
-MD5sum: 18c2385bf95a547a3a6a8d608e975a68
-SHA1: 042798602ba719be04e3263d317e6419a6040fc3
-SHA256: 50855d2b73423b7794087df68a1b9d0fe03604432a63cb707a68d043c79f24e4
+Size: 214392
+MD5sum: 534e19b98b0092ac4a0bbf027a445cf0
+SHA1: e3240166f476b8467cd3dac584df92ff0501c37f
+SHA256: 5c8aa4399d73e8b37f1ce29c5af70ef3342193a65af7f26c288f1f60802130b8
 Installed-Size: 696
 
 Package: com.novenazha.bsnh.touch3ddeblur
 Name: Touch3DDeblur
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 半生年华
 Maintainer: 半生年华
 Depends: mobilesubstrate
@@ -1669,17 +1669,17 @@ Icon: https://huayuarc.github.io/icon/touch3ddeblur.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.bsnh.touch3ddeblur.html?v=1.0.cf51f086
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.bsnh.touch3ddeblur.json?v=1.0.d518737f
 Filename: debs/com.novenazha.bsnh.touch3ddeblur_1.0_iphoneos-arm64.deb
-Size: 5384
-MD5sum: 9f265fa7a7da8201c9c667f426bde429
-SHA1: b2a81282a45c1282b4338dfabefb1889dea2dea5
-SHA256: f1c3e96913be756b2abb24501bfe42bc0a497fe6e595a35f42efd787c99c50f0
+Size: 5376
+MD5sum: 34b39fba9fc91e0a20ad0817fffb2209
+SHA1: 343e5fb150fe97e324317273086d4f15dd1092e3
+SHA256: fd19adf6d5912b391bb44a12f91b1da7d81624f46072d544d2ae6c1c43aa42aa
 Installed-Size: 196
 
 Package: com.novenazha.bvm.wuzeililiang
 Name: 乌贼本地离线授权
 Version: 1.0.1-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: BVN
 Maintainer: BVN
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -1691,17 +1691,17 @@ Icon: https://huayuarc.github.io/icon/wuzeililiang.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.bvm.wuzeililiang.html?v=1.0.1-1.c19cc413
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.bvm.wuzeililiang.json?v=1.0.1-1.46b41d67
 Filename: debs/com.novenazha.bvm.wuzeililiang_1.0.1-1_iphoneos-arm64.deb
-Size: 38248
-MD5sum: 1cb6ca7e5f9a47f147636c09fe3dba26
-SHA1: 57fea1ab3ed1e8250e5ee69bb0fb0aef278bcd9b
-SHA256: 3130563365fdf956074df49bcc6a5b994c85b74cd9d95658c8a6e32adf2a2d8f
+Size: 38252
+MD5sum: 9119a7764f74f9a80603807479d4c123
+SHA1: 47b1d9170cd6cb1cc87925f3719099a2bec7d5d2
+SHA256: 5e08558c15a57a49ea18c134ae12e20d586cfcb9dceafa5ebaa0fa15890ece66
 Installed-Size: 328
 
 Package: com.novenazha.bvn.carbridge13
 Name: CarBridge 车机互联
 Version: 2.0.18k
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: leftyfl1p <carbridge@havoc.app>
 Maintainer: BVN Repo <bienvannhat97@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
@@ -1713,17 +1713,17 @@ Icon: https://huayuarc.github.io/icon/CarBridge@3x.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.bvn.carbridge13.html?v=2.0.18k.3a6d33d3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.bvn.carbridge13.json?v=2.0.18k.67341abc
 Filename: debs/com.novenazha.bvn.carbridge13_2.0.18k_iphoneos-arm64.deb
-Size: 407732
-MD5sum: b449aa2b89a726833c2ff0aec18cfe43
-SHA1: 043b26b4e3608668deb7c6c06257cc74c32ab2ee
-SHA256: 1979097fbecc963ef79e0951cf98091eb3e76b2961c347cb23cbcb9a1e939e73
+Size: 408228
+MD5sum: 321b3567f7462bcfa004f2eae5b909fc
+SHA1: edd8da122ffe5ff7beffcc6aa2a4efc0f6e27802
+SHA256: c6a0d064b23bc0da5a28c3b5b9c178ce6aa5507e81454386f4a63b23a9254925
 Installed-Size: 7176
 
 Package: com.novenazha.callassist.caiphoneduostatus
 Name: CAiPhoneDuoStatus
 Version: 1.5.10
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 热心网友CallAssist
 Maintainer: 热心网友CallAssist
 Depends: firmware (>= 16.0)
@@ -1735,17 +1735,17 @@ Icon: https://huayuarc.github.io/icon/iPhoneDuoStatus.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.callassist.caiphoneduostatus.html?v=1.5.10.eb006654
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.callassist.caiphoneduostatus.json?v=1.5.10.1615f9a4
 Filename: debs/com.novenazha.callassist.caiphoneduostatus_1.5.10_iphoneos-arm64e.deb
-Size: 18932
-MD5sum: b463fcf8883481f3933a6d5404739aa7
-SHA1: 62f546f3a9f6f3e5e2f3a113f6958bc690b28a94
-SHA256: 54a2e17ad088a18b3dbbc2d0dd2ccb20ad3f0eb435759e796baf6a5d0a25a6b1
+Size: 18960
+MD5sum: 90865f0b3b16c1eba58275429cf7e8f9
+SHA1: 23f6a3db674664058f9d47c0d156a6e5c2547dec
+SHA256: 14915ded384bf349ff50fa76e539b181b71a4ecae7184bf17ce1df0641211dde
 Installed-Size: 204
 
 Package: com.novenazha.callshidevoicemailios
 Name: 隐藏语音留言
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: z
 Maintainer: z
 Depends: mobilesubstrate
@@ -1757,10 +1757,10 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.callshidevoicemailios.html?v=1.0.73b70867
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.callshidevoicemailios.json?v=1.0.fb3a0a88
 Filename: debs/com.novenazha.callshidevoicemailios_1.0_iphoneos-arm64.deb
-Size: 2568
-MD5sum: b686f77dd206415ec9131bc8d3081b18
-SHA1: accb5622de516ee5b0911f034d7bea0117cd51e1
-SHA256: 289b65aab7c1ee23bc7571027330071045a70df154832392c9fb44cc261e2de9
+Size: 2576
+MD5sum: c3063aa81d42a46736309f5d3e16dc0f
+SHA1: f2a65bd6b80b8ade8a762fd10f035cca7a7e38b9
+SHA256: cf4d2a803741e24c888954c84636c47ae073f60bddc741f5dd321d1839898c4b
 Installed-Size: 88
 
 Package: com.novenazha.cconoff
@@ -1812,7 +1812,7 @@ Package: com.novenazha.charlieleung.openmask
 Name: OpenMask
 Version: 0.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: charlie
 Maintainer: charlie
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -1824,17 +1824,17 @@ Icon: https://huayuarc.github.io/icon/openmask.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.charlieleung.openmask.html?v=0.0.1.a2a7893a
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.charlieleung.openmask.json?v=0.0.1.785e5544
 Filename: debs/com.novenazha.charlieleung.openmask_0.0.1_iphoneos-arm64.deb
-Size: 3948
-MD5sum: 540ee11aa41e06f1521be08172ae0ddf
-SHA1: 4e2fed62e3a2a05082c59f95ac5628b84e05870d
-SHA256: 7d8374a1b7227b78a06799eb06fe42dc1c70aaafb2aa9790b865c71da3c2db3d
+Size: 3952
+MD5sum: 16a037f0f8f7a81d738b5a4def0f1649
+SHA1: 9efbb0a4a10f4f507c69bd7f02ff2303db56ed3f
+SHA256: 51c24863db058525c638d9cd71443a74ac2542d3532906f1f55bd034cacc05b8
 Installed-Size: 168
 
 Package: com.novenazha.charlieleung.snapvision
 Name: 长截图 区域截图OCR
 Version: 0.0.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Charlie Leung
 Maintainer: Charlie Leung
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
@@ -1846,17 +1846,17 @@ Icon: https://huayuarc.github.io/icon/SuSuOCR.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.charlieleung.snapvision.html?v=0.0.1.087102ab
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.charlieleung.snapvision.json?v=0.0.1.3497ce78
 Filename: debs/com.novenazha.charlieleung.snapvision_0.0.1_iphoneos-arm64e.deb
-Size: 182836
-MD5sum: ba6ae6666e6fae9352dd0bf3fe118807
-SHA1: e8b7027e3159d27d1cd0f3364a6712c9c5e2f24d
-SHA256: b0a044fbf2ee243bf7b29dbffb3e996c8174616cf1eefcb83711e9c1c62a5f24
+Size: 182668
+MD5sum: 9e9a0fce4487896fd3a173eb0a3cbaa4
+SHA1: 3a8de2519ceb618b87186590013d7104de2f55db
+SHA256: c15fab29fc338dd8e7dfb21cbab2eb2f7b685c99ff887015ef5b902f63356cb2
 Installed-Size: 1032
 
 Package: com.novenazha.charlieleung.watchpairingcompat
 Name: Watch Pairing Compat
 Version: 0.1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Charlie Leung
 Maintainer: Charlie Leung
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -1867,17 +1867,17 @@ Description: 仅在 iOS 17 上测试，并成功与watch OS 26.2、26.7和 27.2.
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.charlieleung.watchpairingcompat.html?v=0.1.0.1f0f5a55
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.charlieleung.watchpairingcompat.json?v=0.1.0.37ac0d7a
 Filename: debs/com.novenazha.charlieleung.watchpairingcompat_0.1.0_iphoneos-arm64.deb
-Size: 774760
-MD5sum: 48fa769b0f370590a1e9840ed65848eb
-SHA1: 03cd97292b31a246a656c71d84d5b9e961eaae0d
-SHA256: 6eb76edff1c99726efa8db0cd84b324fd2f374f51b71cbedfe61de0e491e283b
+Size: 775364
+MD5sum: f3195e7b963bcacf19f868171d45ca21
+SHA1: 37e04c09285e4f3bc1fe45222f5464cb28b651b5
+SHA256: a52d8928c6fb2013bf2493d5993b4c1e219e5f21aa9e62c7e53ac2d575bd6b1a
 Installed-Size: 3976
 
 Package: com.novenazha.choco.tgextra
 Name: Telegram TGExtra
 Version: 1.7.8
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: choco
 Maintainer: choco
 Conflicts: com.choco.tgextra
@@ -1895,17 +1895,17 @@ Icon: https://huayuarc.github.io/icon/tgextra.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choco.tgextra.html?v=1.7.8.7a68350d
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choco.tgextra.json?v=1.7.8.d9a1f894
 Filename: debs/com.novenazha.choco.tgextra_1.7.8_iphoneos-arm64.deb
-Size: 833904
-MD5sum: 95bb6e7294f2377f01bd4c185009a2d3
-SHA1: 67484bdd2c788ff1407f41ec15126df0e3c35bf6
-SHA256: 31c8a1cac8dc22453a278bf29464817514e741713f5737ddbf0881e12e73bb91
+Size: 832444
+MD5sum: b8410a9f35fb2dbcf066893362f3178b
+SHA1: e2b2974992713cfa5d97b5aaf8039d09ac0240df
+SHA256: 55e0d2685b43fadca8c9269a09aedb32c1f35258bb3a0ccb8ff1ae7651e88c78
 Installed-Size: 3256
 
 Package: com.novenazha.choicy
 Name: Choicy 屏蔽越狱
 Version: 1.5.4-2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: opa334
 Maintainer: 诺泽娜
 Depends: firmware (>= 10.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.novenazha.altlist (>= 1.0.4)
@@ -1917,17 +1917,17 @@ Icon: https://nuozena.github.io/zena-repo/choicy-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.html?v=1.5.4-2.a0d4181f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.choicy.json?v=1.5.4-2.b2197bd9
 Filename: debs/com.novenazha.choicy_1.5.4-2_iphoneos-arm64.deb
-Size: 162208
-MD5sum: d0621a6a6e7d7561eec71a757c9c901a
-SHA1: 218c6c7dd994446c434dcc7baad4a0bd925bdc36
-SHA256: 71e8aca63054ab431aa54944b36140c7b98e8ab426b3fca1de35729456df8004
+Size: 162196
+MD5sum: 4553232fa09417ec19eb6a2fc2628d8b
+SHA1: f2eee63e9faea7938f4737b50b8005979baedddb
+SHA256: 0fcb732dafc9fc6106e3b0e34931f30e24840247d74c2d3d35983029a73b4d0c
 Installed-Size: 1102
 
 Package: com.novenazha.cylinder
 Name: 桌面特效
 Version: 1.2.0-3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Ryan Nair <ryannairtweaks@gmail.com>
 Maintainer: Ryan Nair <ryannairtweaks@gmail.com>
 Depends: firmware (>= 11.0), mobilesubstrate (>= 0.9.6011), preferenceloader
@@ -1940,10 +1940,10 @@ Icon: https://nuozena.github.io/zena-repo/cylinder-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cylinder.html?v=1.2.0-3.7265b008
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cylinder.json?v=1.2.0-3.a8caa27e
 Filename: debs/com.novenazha.cylinder_1.2.0-3_iphoneos-arm64.deb
-Size: 288452
-MD5sum: a861ab732c991e2d626be37f68d7e360
-SHA1: 0c58fcd875523d2d96351e1857ba7981c7e3cacb
-SHA256: 968945b40510ce680ae4fe1ca35648a36fef2a3b520cfa67638a4314f51ea1bd
+Size: 288144
+MD5sum: ecef1ddcb2a926fc9a76925a5b4420d5
+SHA1: 269f1eb9a4696e8e5501e1871f5f0eade131aa02
+SHA256: 284487e65624d2174087f79d5a26b2604369eb8a1f54fef4f408879fe42b2e24
 Installed-Size: 1527
 Breaks: com.ryannair05.cylinder
 Original-Author: Ryan Nair
@@ -1952,7 +1952,7 @@ Package: com.novenazha.dao.sbtweaker
 Name: SBTweaker
 Version: 1.3.9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Kolbicz
 Maintainer: Kolbicz
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -1964,10 +1964,10 @@ Icon: https://huayuarc.github.io/icon/sbtweaker.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dao.sbtweaker.html?v=1.3.9.8feeeac5
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.dao.sbtweaker.json?v=1.3.9.16fc24d9
 Filename: debs/com.novenazha.dao.sbtweaker_1.3.9_iphoneos-arm64.deb
-Size: 76952
-MD5sum: 93a8eee554d73666240a4d6a577b8881
-SHA1: 60214ac3c87526e7829f780ad44c35620e785af8
-SHA256: ee81ac04534a1ccd39311f461310289db74117e10f5958e8ee57638d1b179fc9
+Size: 76872
+MD5sum: ffe2001e7e12534a4e0dbddac3bcf7ba
+SHA1: eb8decf01f671c8fc6914ec10fd1348d4e50a831
+SHA256: 1d8bda740d6d3ef5736e4662ee4473c12b88cb96793135a7096a1922179d044c
 Installed-Size: 524
 
 Package: com.novenazha.dfterm
@@ -1997,7 +1997,7 @@ Package: com.novenazha.fkj233.watchfix
 Name: WatchFix
 Version: 2.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 577FKJ
 Maintainer: 577FKJ
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
@@ -2008,17 +2008,17 @@ Description: Fix Apple watch connection issues
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.fkj233.watchfix.html?v=2.0.1.3dbd4377
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.fkj233.watchfix.json?v=2.0.1.5efa763d
 Filename: debs/com.novenazha.fkj233.watchfix_2.0.1_iphoneos-arm64.deb
-Size: 603992
-MD5sum: 4d95932e89dd080dbc342439ded4c74f
-SHA1: 4e4ea5d897a16db43e6fe9ef6fd0a1dd83e95cd2
-SHA256: 5e0b0fd84c861e92364aaf8df17f7152b4c36a00e8ce3553a6fbbfe35a550f49
+Size: 603116
+MD5sum: ce6db52fdb19fa2c7932b2acce4639cb
+SHA1: cf5dc343c17a06a7c52a9f80c6ac03a57acbce87
+SHA256: cf6528a758ba12c691945c8df4428c1da4f24fe62c6f20bb3e1136e3e0f29d3d
 Installed-Size: 4608
 
 Package: com.novenazha.hidedoubaopip
 Name: HideDoubaoPiP
 Version: 1.0.5
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: ayao
 Maintainer: ayao
 Depends: mobilesubstrate
@@ -2030,10 +2030,10 @@ Icon: https://huayuarc.github.io/icon/doubao.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hidedoubaopip.html?v=1.0.5.1915e8f7
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hidedoubaopip.json?v=1.0.5.e7b1c42a
 Filename: debs/com.novenazha.hidedoubaopip_1.0.5_iphoneos-arm64.deb
-Size: 11720
-MD5sum: 9156e74a4185006c065444a9384ea76d
-SHA1: b92ce605224d4d06e1524e8a19d1239e231a3c74
-SHA256: 29a3982c930ab9e5cb01fdac5d14c46deda7e75b52988b7621ee0d50510e17f8
+Size: 11732
+MD5sum: eb07db21ceba3e99a10efca7473f3ff0
+SHA1: 277cef0f51dde12b85b096190417b94a49dab055
+SHA256: 022b2a227d156d9ab89746ed7ccc91ec820cce7f881a989ca84459677ddf2dfb
 Installed-Size: 172
 
 Package: com.novenazha.hk.batteryhealthenabler
@@ -14180,7 +14180,7 @@ Package: com.novenazha.llld.2playerbj
 Name: 隐藏播放器通知背景2
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 h_h_x_t
 Maintainer: 来了老弟 h_h_x_t
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -14192,17 +14192,17 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.2playerbj.html?v=1.0.804de275
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.2playerbj.json?v=1.0.8509ea1e
 Filename: debs/com.novenazha.llld.2playerbj_1.0_iphoneos-arm64.deb
-Size: 3728
-MD5sum: 905f6245f697e6b6fe605a81b19f2caf
-SHA1: 0c315cb8f6e073c1cd9b59a2fdae9a227564cbb1
-SHA256: 1956093a035f9a383d47df9e741f1be2c73f36e2311a8f5dd032353fde2c5cb1
+Size: 3744
+MD5sum: b148eebd7c657a735c711b9d6b9978e8
+SHA1: e32f80d40277369ede5ebb6f34508752b683a471
+SHA256: 469f91d83dec945c82605a2528ed0a0b20977345c58694a95e7bd30d1b317cbb
 Installed-Size: 168
 
 Package: com.novenazha.llld.adshield
 Name: Safari-Ads
 Version: 0.2.0-2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: laileld 来了老弟
 Maintainer: 来了老弟 33225753@qq.com
 Conflicts: cn.llld.adshield
@@ -14213,16 +14213,16 @@ Icon: https://huayuarc.github.io/icon/Safari.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.adshield.html?v=0.2.0-2.49f69153
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.adshield.json?v=0.2.0-2.fceba05b
 Filename: debs/com.novenazha.llld.adshield_0.2.0-2_iphoneos-arm64.deb
-Size: 42688
-MD5sum: b9cef7be3fa70d51bef97158cb78c929
-SHA1: 92732a0892289cf78b8c134c25ab1ad5e73582c3
-SHA256: 85e426d120bc0c447cacfd740729839ce98f53cb37232eb3ee352bec83e6ad58
+Size: 42804
+MD5sum: f8565bc1c7890fdd5273332f6e1114e0
+SHA1: 3f684aead64b16b994b1ed87988d983946839ed3
+SHA256: 07aa80445d1e0cf918325bba7fd5b6738717cd2dc2bdbc48a6a7ae9533b26340
 
 Package: com.novenazha.llld.appfix
 Name: 应用修改器
 Version: 1.2.21
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 来了老弟
 Depends: firmware (>= 14.0), ellekit | mobilesubstrate
@@ -14235,17 +14235,17 @@ Icon: https://huayuarc.github.io/icon/appfix.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.appfix.html?v=1.2.21.dff3ede1
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.appfix.json?v=1.2.21.fd666526
 Filename: debs/com.novenazha.llld.appfix_1.2.21_iphoneos-arm64.deb
-Size: 575008
-MD5sum: 03e5ec49e2f8df49e8c2a4ab574c5c0f
-SHA1: d4dd0e5ddb6769ba21e56a7628a06e8d546a9ac7
-SHA256: be691a4e01412ddddfcd0ea03a3bdbaf24ae1541a5b27eafa07b27fac0c91813
+Size: 575136
+MD5sum: 2525b2c857f2df0bc395a9254f0f2eeb
+SHA1: 8e6ee4f7ee278f8c98bcd386a4d72c6cb34581f7
+SHA256: e5680b1a39a338a65fb164cfb222ab520ceda41c0cd13bfe45ddbf8f3a43fd6e
 Installed-Size: 1940
 
 Package: com.novenazha.llld.avphotos
 Name: AVPhotos照片视频画中画
 Version: 1.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: MiRO 来了老弟
 Maintainer: 来了老弟
 Depends: firmware (>=14.0), mobilesubstrate
@@ -14256,16 +14256,16 @@ Description: Playing photos and videos in the album can produce picture-in-pictu
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.avphotos.html?v=1.0.1.6b7a3f28
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.avphotos.json?v=1.0.1.05902506
 Filename: debs/com.novenazha.llld.avphotos_1.0.1_iphoneos-arm64.deb
-Size: 7248
-MD5sum: 507de02be4a0c6a7dc53621794812e13
-SHA1: b88af93a19ded0c1f7a62a6de22c1baf69750c1d
-SHA256: 38e849431d0968870b118ebd89baad920730eddd907353d3082589888b309d2c
+Size: 7212
+MD5sum: adc0453188bd9c2ff2472ce4e4193213
+SHA1: baa89011ce0dfeb95dffd7326493680ee49b26bf
+SHA256: 4080819a64428dbbc37a37d0053da39baf59be017094235a834678756d165be3
 
 Package: com.novenazha.llld.bbqzr
 Name: QQ绿化_芭比Q
 Version: 0.6.10
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 来了老弟
 Depends: mobilesubstrate
@@ -14277,17 +14277,17 @@ Icon: https://huayuarc.github.io/icon/qqantirecall.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.bbqzr.html?v=0.6.10.c590d6ff
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.bbqzr.json?v=0.6.10.fa557d95
 Filename: debs/com.novenazha.llld.bbqzr_0.6.10_iphoneos-arm64.deb
-Size: 66768
-MD5sum: 5d89b306a2891309410cd7c031bee0e9
-SHA1: c9109deab93c03872423e0cfc25814e1e957db79
-SHA256: b8c1663c606fd46c116c7c16826fb3722eba3baf5bdc0af15f85732ff5815bdb
+Size: 67096
+MD5sum: ef1634ec0e83d387d511cb088648b40e
+SHA1: 33d1becda99aaf8419cc41607af229476306a5d7
+SHA256: 39a42b2168af218e976ae9cfceb16957ae4a72efed4306ca4642d75887084206
 Installed-Size: 404
 
 Package: com.novenazha.llld.biaoji
 Name: 截图标记
 Version: 2.0-1+debug
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 X: h_h_x_t
 Maintainer: 来了老弟 X: h_h_x_t
 Depends: mobilesubstrate
@@ -14299,17 +14299,17 @@ Icon: https://huayuarc.github.io/icon/snapper.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.biaoji.html?v=2.0-1+debug.8ce97fbe
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.biaoji.json?v=2.0-1+debug.983a5fb2
 Filename: debs/com.novenazha.llld.biaoji_2.0-1+debug_iphoneos-arm64.deb
-Size: 70228
-MD5sum: 23688e53c9b8b3af169c9c2c81d0d35d
-SHA1: 0d46f6d4169a99f8194a97f10fa5285fe764381a
-SHA256: 7cdaceafe7d9302f3fc8e3d154158e70efb600992a47f01c8e96fd75a451a038
+Size: 70500
+MD5sum: 22b073b924fba5e599450831cd1c63a2
+SHA1: 74fd2e551f58f02c0231aac50e7b0fc6b75b6122
+SHA256: 702620ec61c78069a2f7bc582f79ed18b4c8d9dd35ed58d3f8346aa355b45937
 Installed-Size: 328
 
 Package: com.novenazha.llld.fixdh
 Name: phonefix
 Version: 0.0.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 h_h_x_t
 Maintainer: 来了老弟
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -14320,17 +14320,17 @@ Description: Solve the problem of phone keyboard shrinking and shifting after ch
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.fixdh.html?v=0.0.2.42879e9c
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.fixdh.json?v=0.0.2.83db14c8
 Filename: debs/com.novenazha.llld.fixdh_0.0.2_iphoneos-arm64.deb
-Size: 4280
-MD5sum: 369997e08802997b06de8b76e5173306
-SHA1: 26b84db73c274f83696dea412f2f91e549f7c55a
-SHA256: 8bc55ff536d94e2206bbe457b16918576c93521900a3f717866369de09f81c74
+Size: 4292
+MD5sum: b3aeb81e612d14bbd2852510c297e1fd
+SHA1: 982de993a4aa686b3a1e78c0d7e10bb6cf129fb1
+SHA256: a2088aa2fb23e00ef7bd54746d4d174dc7ecc53488ef2207b1271ff60e5ea47d
 Installed-Size: 168
 
 Package: com.novenazha.llld.fixdh1
 Name: phonefix
 Version: 0.0.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 h_h_x_t
 Maintainer: 来了老弟
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -14341,17 +14341,17 @@ Description: Solve the problem of phone keyboard shrinking and shifting after ch
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.fixdh1.html?v=0.0.2.e9a360a6
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.fixdh1.json?v=0.0.2.c7fd0c97
 Filename: debs/com.novenazha.llld.fixdh1_0.0.2_iphoneos-arm64.deb
-Size: 4276
-MD5sum: 2b37ae18da9a92f51c63199581343bcb
-SHA1: ef82bb48de474a12268772119e84aabaecc85da7
-SHA256: 21f0cc00b41d95ad77c0ea20c5c7a721e8ee7c0627b8dad34e5b74c7877edf9d
+Size: 4284
+MD5sum: 57056ff174d03065e832cb47cd58cb3e
+SHA1: 89d7ed62b7216d52e146e32b18dfc9f92ca593fb
+SHA256: c6800a3699b35e9de351f5551ebbb1cb47fbbefaa4712e9ff2ae66eec5fa8fbd
 Installed-Size: 168
 
 Package: com.novenazha.llld.flexcopy
 Name: Flex3Copy
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 来了老弟
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -14363,16 +14363,16 @@ Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.fle
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.flexcopy.json?v=1.0.565cb420
 Filename: debs/com.novenazha.llld.flexcopy_1.0_iphoneos-arm64.deb
 Size: 4748
-MD5sum: 47890aeba32a55c6d8f7fdbf519b3c76
-SHA1: 39743ba394db5bc73ea021ce6a58e29f53a10425
-SHA256: 559c3439ee291a02e4d39b0502f1d1226eb3ea98ee15f6835bd41f581cb33f01
+MD5sum: 34cfc04b3ca99a06858c594f47551446
+SHA1: 921159e44f490616d3f669067e897138f7088c53
+SHA256: 004007daca27b8e0f39573a04c59ead9a85984c1680da83bbb8099f8e9116f17
 Installed-Size: 168
 
 Package: com.novenazha.llld.ftt
 Name: ftt中文版
 Version: 0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: iPadKid358 Randy420
 Maintainer: 来了老弟 h_h_x_t
 Conflicts: cn.llld.ftt
@@ -14383,10 +14383,10 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.ftt.html?v=0.1.fe3c6db8
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.ftt.json?v=0.1.4e563f4f
 Filename: debs/com.novenazha.llld.ftt_0.1_iphoneos-arm64.deb
-Size: 42960
-MD5sum: 689165024af023080e3dcf1a29d126fa
-SHA1: 3cd0b1c58a3dc10f3a1c75290e2226a73e7e4c5d
-SHA256: eba60f763a578a1a2c5ba50b29fcc15986e5ccada6971f5c894173a5dbb9ec5c
+Size: 42952
+MD5sum: 62f1cf92375e4901216740686cff94f9
+SHA1: a27524020defab44e63d25db8d0fe93ef9b6d1ce
+SHA256: f1016593c2cd54ea847337e4e9cb839341e46992af31dfe5b1ed92904c6325dd
 
 Package: com.novenazha.llld.keyboard
 Name: 强制使用第三方键盘-Rootless
@@ -14415,7 +14415,7 @@ Package: com.novenazha.llld.litten.rose
 Name: Rose 振动配置
 Version: 1.0.9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Litten 来了老弟
 Maintainer: 来了老弟 h_h_x_t
 Depends: mobilesubstrate, preferenceloader, ws.hbang.common (>= 1.14), firmware (>= 13.0),cn.llld.hhxt
@@ -14426,16 +14426,16 @@ Description: Global vibration configuration, covering almost any vibration adjus
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.litten.rose.html?v=1.0.9.0760e48e
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.litten.rose.json?v=1.0.9.cf0792aa
 Filename: debs/com.novenazha.llld.litten.rose_1.0.9_iphoneos-arm64.deb
-Size: 449420
-MD5sum: 4e6ab59ffe2a2315c06ffa1c58e97c13
-SHA1: c402539f849228205d62221fe97a5ada914b4a8d
-SHA256: 5e6b239e513f6d083a2c956526ee91463874da4455b4499f41173fdd928afd02
+Size: 450252
+MD5sum: 1806b1bfafc6d7cf5fe4cea294974e17
+SHA1: 3c34418810352ebd9c41bd477686821e11da06fd
+SHA256: c309915b0a9d4a02f03457aaa9ddec5005fb2688ab30e2a57d1fe5a9cb4003cc
 
 Package: com.novenazha.llld.playerbj
 Name: 隐藏播放器通知背景
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 h_h_x_t
 Maintainer: 来了老弟 h_h_x_t
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -14447,17 +14447,17 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.playerbj.html?v=1.0.d115c6c9
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.playerbj.json?v=1.0.42e741d3
 Filename: debs/com.novenazha.llld.playerbj_1.0_iphoneos-arm64.deb
-Size: 3716
-MD5sum: 643385ba5000f6fca39e76ad0072c180
-SHA1: aca75d20d4c0bbc55ae3e4a148b08ea6224c3dca
-SHA256: 984787d137d8a9c7c4f286cf33e4a954b512aa8b096cc089d6b9168046057ec3
+Size: 3724
+MD5sum: 8f3f9aac6fb73c128bf89a432b977c77
+SHA1: 4bd4d91a2fad594a2acc4b09d9ff0d6ad82ec247
+SHA256: 4f89a822fdaf8c94f59e7d088f5ec3bbfc8bb517d26a609e72ac88422acb1324
 Installed-Size: 168
 
 Package: com.novenazha.llld.sjhx
 Name: 双击唤醒
 Version: 1.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 来了老弟
 Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000)
@@ -14469,17 +14469,17 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.sjhx.html?v=1.0.26f1bbfc
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.sjhx.json?v=1.0.9155f5cd
 Filename: debs/com.novenazha.llld.sjhx_1.0_iphoneos-arm64e.deb
-Size: 3184
-MD5sum: c5df06ba268fa1de9c609de66813c746
-SHA1: 9cf47483a31b2e082a930ed9562c4ed04e171049
-SHA256: 9945a42e9190e80ffec25f1603829ce764b9f948f370f1685b2ae15441db98a1
+Size: 3192
+MD5sum: e29e7e171d309df1b194f73c95d61101
+SHA1: 91212b1c8f0c24ae1d558d84ed38c245af7f389f
+SHA256: fc64871ad273df204d0e28d755e0444c6aa3476471339ab293eae4185e1fc962
 Dev: 来了老弟
 
 Package: com.novenazha.llld.sjsp
 Name: 双击锁屏
 Version: 1.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 来了老弟
 Depends: mobilesubstrate
@@ -14491,16 +14491,16 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.sjsp.html?v=1.0.9a22f827
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.sjsp.json?v=1.0.82294cc1
 Filename: debs/com.novenazha.llld.sjsp_1.0_iphoneos-arm64e.deb
-Size: 8672
-MD5sum: 65509746af823d01a74b5d1a99bad2d1
-SHA1: ac8aa7dd4b9df5ff543313ac97836335d467041a
-SHA256: f0b01100c2afde636516b29631261621c5f9dba09eb0b980bc05dad5e49cc877
+Size: 8684
+MD5sum: ec5ee681d73507db312c69cb4464ea08
+SHA1: c8fa6961056cb06030d672eead3f52ca9e0af9e4
+SHA256: ad054939aace0fe6631162234c7e41e5543811ae95aa4d93e2feaf6a2a52b5aa
 
 Package: com.novenazha.llld.smartnotifications2
 Name: SmartNotifications 2
 Version: 1.7.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Elias Sfeir
 Maintainer: 来了老弟 X：h_h_x_t
 Depends: mobilesubstrate, com.spark.libsparkapplist, com.cokepokes.libnotifications, cn.llld.hhxt
@@ -14511,16 +14511,16 @@ Description: The ultimate tweak to customize your notifications such as adding c
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.smartnotifications2.html?v=1.7.1.6c1e3ccf
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.smartnotifications2.json?v=1.7.1.0b376c94
 Filename: debs/com.novenazha.llld.smartnotifications2_1.7.1_iphoneos-arm64.deb
-Size: 2473524
-MD5sum: f046d9f839cad77e9b8694e0d517d65f
-SHA1: 2416f4575aa47cae5789145407444306e6b0bb02
-SHA256: e6e5de106ea9a277a86c090462b3720c73a48a2cd510c662404334380a7e97bb
+Size: 2473604
+MD5sum: c8f755220d3bee12d61924f76e9bce31
+SHA1: 45a12e5f78edc5626d8b2d716cdf6309c1cef92b
+SHA256: c9e7dbe8039f039481e4a0cd59dfeed1d5224307259f7306e9605d1bcdc453f9
 
 Package: com.novenazha.llld.snapshottool
 Name: STTool
 Version: 4.4
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 来了老弟
 Depends: mobilesubstrate
@@ -14532,17 +14532,17 @@ Icon: https://huayuarc.github.io/icon/SnapshotTool.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.snapshottool.html?v=4.4.17c44bcb
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.snapshottool.json?v=4.4.9bd294f2
 Filename: debs/com.novenazha.llld.snapshottool_4.4_iphoneos-arm64.deb
-Size: 465964
-MD5sum: a9b46f6b898d314b91f1fdebf47145d7
-SHA1: b2a5276e79c653e2691a915470868ed53b3a9727
-SHA256: 334959e33eecec540b317309f9f37802720d3187fd28d1fea42290233fd7b65e
+Size: 465868
+MD5sum: 07857b0cf31668914ed175147c99181e
+SHA1: 9684ce8366b85de40e22a3e777b7b5d65dbff718
+SHA256: 3f64f78d647cfbd9b88da0fbf789b920f197bd316cc517679b6b7e318f0cae63
 Installed-Size: 1092
 
 Package: com.novenazha.llld.tmts
 Name: 全局透明 Max
 Version: 1.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 X：h_h_x_t
 Maintainer: 来了老弟 X：h_h_x_t
 Depends: mobilesubstrate, preferenceloader
@@ -14553,17 +14553,17 @@ Description: Customize notifications, player，control center, multitasking back
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.tmts.html?v=1.2.76843869
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.tmts.json?v=1.2.ef9eb2f0
 Filename: debs/com.novenazha.llld.tmts_1.2_iphoneos-arm64.deb
-Size: 125372
-MD5sum: 0526931b77595df2a7bdbe455da6884f
-SHA1: 31e1bca615dfd3e168d70e38fb607918df7841d5
-SHA256: d051e34529c3d78691e2625d899f70f0992199ea8dbbbc01d304925f0aafa8d7
+Size: 125384
+MD5sum: 120f31081c57acc45672ba5cc1af0039
+SHA1: c03c689aa7001c38f2870bd1dbe330a74798b5ce
+SHA256: 705af37e2809e4e7cb04d453752a279b287e256db0d53bfb6bfbdb3d4ade8111
 Installed-Size: 480
 
 Package: com.novenazha.llld.urljg
 Name: URL管家
 Version: 1.1.0
 Architecture: iphoneos-arm64
-Section: System
+Section: 系统组件
 Author: 来了老弟
 Maintainer: 来了老弟
 Depends: firmware (>= 14.0), ellekit | mobilesubstrate
@@ -14576,17 +14576,17 @@ Icon: https://huayuarc.github.io/icon/urljg.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.urljg.html?v=1.1.0.b2ddf241
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.urljg.json?v=1.1.0.7dcbddd6
 Filename: debs/com.novenazha.llld.urljg_1.1.0_iphoneos-arm64.deb
-Size: 668620
-MD5sum: c6ae568e70fb427e6a0c48ea155ae65d
-SHA1: 2e4a576e0149f4601b6f94f66ccdaa336f76149a
-SHA256: eed9680c6869fc9e51734d78c6fb6e2cc07ec78bd6f3b9821d72f73ab3b57f0a
+Size: 668628
+MD5sum: 478e39784cbb9ab7d57f352ca4fc96c8
+SHA1: 9a7342c98e4f423e54c7c3a2b9807303a77fb741
+SHA256: 04be9b04d9e6fee0b9f96f90d14644ee3af4aec90b7ce92f889d28382cb168d3
 Installed-Size: 1072
 
 Package: com.novenazha.llld.urljg.roothide
 Name: URL管家
 Version: 1.1.0
 Architecture: iphoneos-arm64e
-Section: System
+Section: 系统组件
 Author: 来了老弟
 Maintainer: 来了老弟
 Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate
@@ -14599,17 +14599,17 @@ Icon: https://huayuarc.github.io/icon/urljg.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.urljg.roothide.html?v=1.1.0.b2ddf241
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.urljg.roothide.json?v=1.1.0.7dcbddd6
 Filename: debs/com.novenazha.llld.urljg.roothide_1.1.0_iphoneos-arm64e.deb
-Size: 672920
-MD5sum: 47afba69ef63c8b1237135257770572f
-SHA1: ad2b14ccd84c91aac762a9e7159f30cc2546155b
-SHA256: 63b68f6a9738d95e12ad2e77ac9adbbfe71e7ad2853488f7b7cc6e6b5de48445
+Size: 672952
+MD5sum: 7de736f852d1752078b6f2a393af2a7f
+SHA1: b7a6e4fb46f7e2835436cc6713f3759c8eed9398
+SHA256: daa7d3ef20cabc33c7dfc79491605235b0c0f8db8d33a32661eb2215465d0a24
 Installed-Size: 1104
 
 Package: com.novenazha.llld.vibrato
 Name: Vibrato全局自定义震动
 Version: 2.12
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SynnyG 来了老弟
 Maintainer: 来了老弟 h_h_x_t
 Depends: mobilesubstrate, firmware (>= 9.0), ws.hbang.common (>= 1.11), preferenceloader
@@ -14620,16 +14620,16 @@ Description: Global custom vibration feedback全局自定义震动反馈，设�
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.vibrato.html?v=2.12.eb13216a
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.vibrato.json?v=2.12.d7e40eac
 Filename: debs/com.novenazha.llld.vibrato_2.12_iphoneos-arm64.deb
-Size: 195796
-MD5sum: 357dd5eec15adbcc4f650db9c0eef784
-SHA1: a9e0c41663ed510e203c0c54ed32839cb6909855
-SHA256: c2cc59d108ad4eb12f5785a6c41d64c41e49be6ba7f6d91d472d3ae11ea20ef0
+Size: 195864
+MD5sum: 749d2d90921911dde7ebb8d070ccb4ff
+SHA1: e8c20d23d07e36d4895fb812c87c0a3644ad5c58
+SHA256: dbd04871b7f5276f6840cc52d18b6dca83635f7fccd4a777f580c6fcebba2d92
 
 Package: com.novenazha.llld.ycvpn
 Name: 隐藏项
 Version: 0.0.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 来了老弟
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -14641,17 +14641,17 @@ Icon: https://huayuarc.github.io/icon/ycvpn.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.ycvpn.html?v=0.0.2.deb25858
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.ycvpn.json?v=0.0.2.928a2eb0
 Filename: debs/com.novenazha.llld.ycvpn_0.0.2_iphoneos-arm64.deb
-Size: 162492
-MD5sum: c5bad36f93fcc1eab11e3f044a5874de
-SHA1: 036b895d80e409a75ef0dce6324859555843831e
-SHA256: 32b4855f384741b5f8d67a6ecd1f1cd69f952b4b1d39738fdd3662cc78364691
+Size: 162496
+MD5sum: b31f39063ea4c17522d29437704141bc
+SHA1: 3f372cf4aab6715ff770bfd01b1cf3b9a395887a
+SHA256: 8549cd947b0eac7938771f120c4a58c7727c778c103f41ec7b84e17ba7e3829b
 Installed-Size: 436
 
 Package: com.novenazha.llld.zfbb
 Name: 支付宝步数XD
 Version: 1.5
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 X：h_h_x_t
 Maintainer: 来了老弟 X：h_h_x_t
 Depends: mobilesubstrate
@@ -14663,10 +14663,10 @@ Icon: https://huayuarc.github.io/icon/zfb.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.zfbb.html?v=1.5.11b7aa24
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.llld.zfbb.json?v=1.5.783da844
 Filename: debs/com.novenazha.llld.zfbb_1.5_iphoneos-arm64.deb
-Size: 20836
-MD5sum: c56b52c147c93865c51f7274f73df988
-SHA1: 7823eec2ab0aedb7cd81a36e2bf9018e35257522
-SHA256: 9b814fa69fadffc966044dedb85bdfe77a18834cae107f2c1aa1ecd74ec82be6
+Size: 20620
+MD5sum: a454cde73ca25c39195fc0d81f52af9d
+SHA1: b55dea63933872eeb5169030ab6ba047e23b6a2c
+SHA256: 373f5946b01b3525a099b46b2d30b37793d36d82e29a475a46ef8ae250659c89
 Installed-Size: 204
 
 Package: com.novenazha.lookinside.tweak
@@ -14674,7 +14674,7 @@ Name: LookInsideTweak
 Version: 0.1.2
 Architecture: iphoneos-arm64
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: LookInside <https://github.com/LookInsideApp/LookInside-Tweak>
 Maintainer: LookInside
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
@@ -14686,17 +14686,17 @@ Icon: https://lookinsideapp.github.io/LookInside-Tweak/icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lookinside.tweak.html?v=0.1.2.98fe8f71
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lookinside.tweak.json?v=0.1.2.cfd7c6c0
 Filename: debs/com.novenazha.lookinside.tweak_0.1.2_iphoneos-arm64.deb
-Size: 904620
-MD5sum: ccbe65c006f34d717058b64f0ea5b71f
-SHA1: c8d7334802a81b89516ae21add68415b3ed9e1f9
-SHA256: bdf44179c750259dfab2b74fdb3d45f6cb44c29b19dc3561d3cf572d6ee2879b
+Size: 905256
+MD5sum: 510c7cb4aeb2e88ae2df70993553c7a9
+SHA1: 31770349851620d3212e7b7049ac5d09a531b330
+SHA256: 28750862668a975afda8b9d6c5d27761c6db0b0db9834bb913e0a7c4996f97dd
 Installed-Size: 4336
 
 Package: com.novenazha.lynxtwo.localizations
 Name: 系统优化完整汉化
 Version: 2.6.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: byg.iosios.net.lynxtwo
@@ -14708,10 +14708,10 @@ Icon: https://nuozena.github.io/zena-repo/lynx-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.html?v=2.6.0.12b74841
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lynxtwo.localizations.json?v=2.6.0.b849c257
 Filename: debs/com.novenazha.lynxtwo.localizations_2.6.0_iphoneos-arm64.deb
-Size: 115324
-MD5sum: 0f9d34cb8e0dcfc54449863b53c2877f
-SHA1: 17bbe3974da1db72a8f27c839bbfeddac4bf71fc
-SHA256: 1303c70d9005f54befdf8e2e5f4632f3109c764198c155d22ae737c17f4a2de1
+Size: 115124
+MD5sum: 29cca40546c01a89445183029f85eded
+SHA1: 335cbd54243263bf129acce7886301a8c3f1b1b0
+SHA256: bb4db931ea7a8b05d92a09c9eaf9a595137b8adad7821b46a9d166e176e3c6f3
 Installed-Size: 984
 
 Package: com.novenazha.modulous
@@ -14905,7 +14905,7 @@ Package: com.novenazha.nzn
 Name: 泽娜整合
 Version: 5.2.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.libsandy, com.opa334.ccsupport
@@ -14917,10 +14917,10 @@ Icon: https://nuozena.github.io/zena-repo/nzn-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html?v=5.2.1.c213c3f0
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json?v=5.2.1.21f5c45b
 Filename: debs/com.novenazha.nzn_5.2.1_iphoneos-arm64.deb
-Size: 14768444
-MD5sum: 1abf43d6f8033157f9bf211b9e931923
-SHA1: ff5741353d5a8030ec08aef06a9fa30c77166dfe
-SHA256: 5a8eaf46410df15d01d83b5116e2c70ae81d7c06a7deb4d46ac57649fe182e15
+Size: 14767968
+MD5sum: c438766d4000e633896940e894547afa
+SHA1: e5ec53b1270c146bf205c169036b5b973dce05c5
+SHA256: 8986bdd3145c71426ae3b85f29582bce7ac38085ebb1337fecc38079fb70a314
 
 Package: com.novenazha.pingfan.wechat
 Name: 微信虚拟视频-Rootless
@@ -14947,7 +14947,7 @@ Package: com.novenazha.qwq.wxrelay
 Name: WxRelay
 Version: 1.4.0
 Architecture: iphoneos-arm
-Section: Tweaks
+Section: 常用插件
 Author: 777qwq
 Maintainer: 777qwq
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -14959,10 +14959,10 @@ Icon: https://huayuarc.github.io/icon/wxrelay.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.qwq.wxrelay.html?v=1.4.0.92492b26
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.qwq.wxrelay.json?v=1.4.0.8541cf55
 Filename: debs/com.novenazha.qwq.wxrelay_1.4.0_iphoneos-arm.deb
-Size: 169072
-MD5sum: c1285aea76589c62a016d634978b5e73
-SHA1: 9b6b30b839413575d94d6e58f9373f09597ccac1
-SHA256: ae36ed5c75345d98e0636fc4d76fa6df5156683077f0e4c7d2a8aa822e4b43a9
+Size: 169188
+MD5sum: 0aeef6415f5ede8207e3228265e96215
+SHA1: 30d29f040fd3f0da49a64d81096aac85bc5ab0b8
+SHA256: 70577dd341418d940bb7003d265c8d5e427b8a0bae89e96ce42bd6e2ac1f8d00
 Installed-Size: 1116
 
 Package: com.novenazha.rootbridge
@@ -15304,7 +15304,7 @@ Package: com.novenazha.statusbarspeed
 Name: 状态栏网速显示
 Version: 4.8
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -15313,10 +15313,10 @@ Icon: https://nuozena.github.io/zena-repo/netspeed-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.statusbarspeed.html?v=4.8.c23e688b
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.statusbarspeed.json?v=4.8.03c029ab
 Filename: debs/com.novenazha.statusbarspeed_4.8_iphoneos-arm64.deb
-Size: 14248
-MD5sum: 6d86fd90791713c3e6ef6a25f746fcd8
-SHA1: afcbacc3122750412c73c6f1d77dec3311d3aa4c
-SHA256: 0c7608994c4d8dbe4cf33f1a1ed2dfca6f8b06a79e8b6fe97d82e9e40c5bdba7
+Size: 14240
+MD5sum: 6b3b143e93378caa6efd91aaa908883f
+SHA1: 277668bed8b9cf07315fb94a7aa3792e91dbb43c
+SHA256: 6ecddd8991660daa9386eeb55e157407901d36774a278a92df6acfde8fed04ec
 Installed-Size: 96
 
 Package: com.novenazha.tigisoftware.filza64bit
@@ -15345,7 +15345,7 @@ Package: com.novenazha.tinyapps.antitracker
 Name: AntiTracker(查岗报警器)-Alerts you when tracked by others in real time
 Version: 2.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Tinyapps.cn
 Maintainer: BigBoss
 Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -15358,10 +15358,10 @@ Icon: https://huayuarc.github.io/icon/AntiTracker.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.tinyapps.antitracker.html?v=2.2.77df158a
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.tinyapps.antitracker.json?v=2.2.15ceb2f4
 Filename: debs/com.novenazha.tinyapps.antitracker_2.2_iphoneos-arm64.deb
-Size: 1045472
-MD5sum: a69e12bd27de80233d1ec3d5005221cf
-SHA1: 8829715353fd6a2e129ab6080f0764af75778c3a
-SHA256: 76b9dc9498bfe7d44ac3f8020f9c0955c80523928ea28a5b6d91e9c601b8959d
+Size: 1045124
+MD5sum: 1e78b2bfdf7bd2732cddb38cf8ecdfea
+SHA1: 64f95178a9cb135e66edb78606185fb7acdc9323
+SHA256: 3e823dc5678a18f79e79b1bd73206c64875b5ea0ba49084f5de60fca52dd8c99
 Installed-Size: 4020
 Dev: tinyapps
 Sponsor: thebigboss.org
@@ -15370,7 +15370,7 @@ Package: com.novenazha.wingchan.ve-enhanced
 Name: VE Enhanced
 Version: 2.1-1+debug
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Wing CHAN (Original: Alexandra Aurora Göttlicher, 74k1_)
 Maintainer: Wing CHAN
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
@@ -15381,17 +15381,17 @@ Description: Enhanced notification logger with notification forwarding capabilit
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wingchan.ve-enhanced.html?v=2.1-1+debug.c1020c2f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wingchan.ve-enhanced.json?v=2.1-1+debug.33c64ba4
 Filename: debs/com.novenazha.wingchan.ve-enhanced_2.1-1+debug_iphoneos-arm64.deb
-Size: 134312
-MD5sum: b61c2a7979e3ae677ecc34936b857559
-SHA1: 90a8dbcb357eb55eade283f1e9897c8addcb90dc
-SHA256: 9d1db988aa6e463f1a423423bee11e9a9965fd326bd5969f4f63dcf9b0a3e0e9
+Size: 133736
+MD5sum: f2b8fb61b680a555b35431f961b0e4f2
+SHA1: 7beae45daa751d63eff4b9d06ac10ae5df4e1e07
+SHA256: 324464fa9f10cb4628740b4cf794babea2e655dff70df94fa737c9e8821fe141
 Installed-Size: 1304
 
 Package: com.novenazha.x
 Name: 抖音图层
 Version: 2.3.9-6
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 𝙓
 Maintainer: 𝙓
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -15402,17 +15402,17 @@ Description: 自用
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.x.html?v=2.3.9-6.e7024715
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.x.json?v=2.3.9-6.ab55a0c7
 Filename: debs/com.novenazha.x_2.3.9-6_iphoneos-arm64.deb
-Size: 3329748
-MD5sum: abb9369fc1e7033a06f165cacfa91ffb
-SHA1: b4a0d5a130282e7aa230e6175c041fe8db74f81f
-SHA256: 6df49847a3e7918f884be93234fc8fa8da280c60548876f5206d20c4aeb9427a
+Size: 3326588
+MD5sum: 72ea2d5b7b9edccd06be6da931ce7383
+SHA1: 5ac596b5fb9f41ea0a0c6621211a55f8f6d06828
+SHA256: 9bca2803b89d4e83b217e1d4dd19e62425f4d63d6eb86b85df1e23bfd8308d18
 Installed-Size: 10472
 
 Package: com.novenazha.xgesture
 Name: X手势
 Version: 1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -15421,10 +15421,10 @@ Icon: https://nuozena.github.io/zena-repo/xgesture-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xgesture.html?v=1.1.f611f10f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xgesture.json?v=1.1.0c23b987
 Filename: debs/com.novenazha.xgesture_1.1_iphoneos-arm64.deb
-Size: 3236
-MD5sum: b22835db50d3f2f58a6dadc1a06f3258
-SHA1: e45f3bc51644a4e96351ebeb791bb805bfa29c30
-SHA256: 0cdb0de43d7e1c06eb75696e69ce2dca68a4722f6355e423c26c4e979143a737
+Size: 3244
+MD5sum: 28ff6b87da03008cc583c7191c32c8b4
+SHA1: 5989b5d5f1b60cfe1f57a212781e51c6079bdeca
+SHA256: 967d6b10f5b43cbade1b4c4a33cf9476e0991c44139a58b570c5c3955e139553
 
 Package: com.novenazha.xyaman.libkuro
 Name: libKuro插件依赖-Rootless
@@ -15596,7 +15596,7 @@ Package: com.novenazha.zena
 Name: 源主
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Description: 这个越狱源本来是泽娜自己用的，但是有很多小伙伴想要越狱设备的插件，所以就公开了；有时间的话就会搬运一些插件，或者是自己写一些；泽娜也只是个普通人，平日里还要上班呢，所以可能没时间上架新的插件；请大家不要责怪泽娜～︎♥︎
@@ -15605,10 +15605,10 @@ Icon: https://nuozena.github.io/zena-repo/CydiaIcon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.html?v=1.0.5a8cfb04
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.json?v=1.0.a4c4cd5a
 Filename: debs/com.novenazha.zena_1.0_iphoneos-arm64.deb
-Size: 996
-MD5sum: cffa84b937653a9d84289d1e20681c50
-SHA1: d7f44dc161bcd09d585f611e5b86242e87cfbc14
-SHA256: da6cae8f074bbc3fb7d376e6fcb17f30c91802ceb99f2951278bb2bec755b67d
+Size: 1000
+MD5sum: e138d3b492176164c2c00a043372e9af
+SHA1: ae0a1d695fbd838a85a4bc3a053850aaf1b75eeb
+SHA256: 982e8c24e461375242cd7eaf7cc7e281308969103aadc59b5174828ac1a137b1
 
 Package: com.novenazha.zhuti.iosios.net.visionos
 Name: VisioniOS26主题
@@ -15636,7 +15636,7 @@ Package: com.novenazha.zqbb.ccatop
 Name: CocoaTop
 Version: 2.3
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Domo, SXX
 Maintainer: SXX, Domo
 Conflicts: ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject, cn.zqbb.ccatop
@@ -15646,17 +15646,17 @@ Description: Process Viewer for iOS GUI, updated for iOS 13 by SXX.
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.ccatop.html?v=2.3.101fc15a
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.ccatop.json?v=2.3.e8f75755
 Filename: debs/com.novenazha.zqbb.ccatop_2.3_iphoneos-arm64e.deb
-Size: 183556
-MD5sum: 32509e39e021a695141f4a3eb2a59d5a
-SHA1: 77f3eca89d6fa71361160acf919d6767204f12d5
-SHA256: 8c09e4c681388a83aaca1d1652b3c676a088558611c2e478d87c7bbe1a08ffe5
+Size: 183220
+MD5sum: 673abc615c9a7cc99f858533089d4767
+SHA1: 6a47fea55abdd358a6904ed39b9da70eaa19dd0f
+SHA256: 9ebb31b7a12f1c7e4d1a3d1953269893574e4ff134f71ec754ccde606c971def
 Installed-Size: 840
 
 Package: com.novenazha.zqbb.hello.gradientsound
 Name: Hello GradientSound
 Version: 0.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: zqbb
 Maintainer: zqbb
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -15668,17 +15668,17 @@ Icon: https://huayuarc.github.io/icon/gradientsound.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.hello.gradientsound.html?v=0.0.1.b4fb74f8
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.hello.gradientsound.json?v=0.0.1.e2b791fc
 Filename: debs/com.novenazha.zqbb.hello.gradientsound_0.0.1_iphoneos-arm64.deb
-Size: 6004
-MD5sum: 875d5f7265f43db797f59b86f86bbbf0
-SHA1: 487599bd7a83ec1e31d6aa8a3a9d1412ab01d151
-SHA256: d8aeba69d06c9030d3a6eb29eebedd9cb67770398ddb5e4b071614a6b448a00b
+Size: 6008
+MD5sum: c3845c4fcd589f82b65f2e825c24819a
+SHA1: 2969975c3a072800057c308267d0ff348f19a284
+SHA256: 49e3da3d45e8b8ece1dee59575ccaf375fb99eae99d558b9cd5d2f083913995c
 Installed-Size: 76
 
 Package: com.novenazha.zqbb.hello.keyboardport
 Name: HelloKeyboardPort
 Version: 1.1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: zqbb
 Maintainer: zqbb
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
@@ -15689,17 +15689,17 @@ Description: 独立下载可编辑雾凇词表，再与本机系统基础词库�
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.hello.keyboardport.html?v=1.1.0.879bd00f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.hello.keyboardport.json?v=1.1.0.ce069c38
 Filename: debs/com.novenazha.zqbb.hello.keyboardport_1.1.0_iphoneos-arm64.deb
-Size: 237780
-MD5sum: 90d76507e1cbab1c9d3ec1da8964ae0c
-SHA1: 56a414aed46c9ab25453f13c914afa66f37993e1
-SHA256: eda4b5312e9718864a49552e49d3d149a9ef0898e324928ac224bd6f61aa7161
+Size: 238384
+MD5sum: 9477d2cbd335b949287ffcb4f6ceda74
+SHA1: 99dcb8866c403ef780193533c0ad82e3269fd31d
+SHA256: 775fea9095b9394af15d1be030adab9739c2172b861f0f2a22ed52b7ed9d1926
 Installed-Size: 868
 
 Package: com.novenazha.zqbb.hello.varjb
 Name: Hello VarJB snapper3
 Version: 1.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: zqbb
 Maintainer: zqbb
 Depends: mobilesubstrate
@@ -15711,17 +15711,17 @@ Icon: https://huayuarc.github.io/icon/snapper.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.hello.varjb.html?v=1.0.a0187dda
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.hello.varjb.json?v=1.0.6e51ee2e
 Filename: debs/com.novenazha.zqbb.hello.varjb_1.0_iphoneos-arm64e.deb
-Size: 2624
-MD5sum: eb57b96d19f984d77babc0360f217177
-SHA1: 179726b8533212d1751bab5b88183e60d294b462
-SHA256: 047462e2298f651c8d34f45773d3d1af9efee007bd10b0ff95304c07a020fa56
+Size: 2632
+MD5sum: d72e87dc986b5e3f39e6dcd83a7fce38
+SHA1: d255f1c7ef82ad9d28f227b1c7dfdc32ccb10f97
+SHA256: dab20d8f3f661a3e0de660a05b0b219d3604324a61c7c971ba11c0c05292a267
 Installed-Size: 72
 
 Package: com.novenazha.zqbb.holdcpu
 Name: Hello CPU
 Version: 2.0.0-6
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: zqbb
 Maintainer: zqbb
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.altlist, com.opa334.ccsupport
@@ -15732,17 +15732,17 @@ Description: (解除温控) (锁定低电量CPU频率)
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.holdcpu.html?v=2.0.0-6.cffca8a3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.holdcpu.json?v=2.0.0-6.0afdb56d
 Filename: debs/com.novenazha.zqbb.holdcpu_2.0.0-6_iphoneos-arm64.deb
-Size: 547672
-MD5sum: f51fa62a7eed3650641f429015653bcd
-SHA1: d144ead5b95b8191953ff184b23cad3fe5bee288
-SHA256: dfee06fafdcadfb68233615f3784657c0b3e676affd93cb8ee2db5db960f5e5a
+Size: 547800
+MD5sum: 422b8eccad7a06b837c978cf0e620978
+SHA1: 02c73724e08824ea6b2b2ae912b91bf76a392c51
+SHA256: 3f1e1d951f7be2cffae29c12c6e9bf910e21cb171f754d0752b9adf3d9687adb
 Installed-Size: 2208
 
 Package: com.novenazha.zqbb.jailfools
 Name: JailFools 越狱版 TrollFools
 Version: 5.2.3
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: zqbb <zqbbzz@gmail.com>
 Maintainer: zqbb <zqbbzz@gmail.com>
 Depends: firmware (>= 15.0)
@@ -15755,10 +15755,10 @@ Icon: https://huayuarc.github.io/icon/JailFools.jpg
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.jailfools.html?v=5.2.3.1cded980
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.jailfools.json?v=5.2.3.cfb0d6a2
 Filename: debs/com.novenazha.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
-Size: 5288520
-MD5sum: 3b7102e794048c5d922d8f7416e9bb55
-SHA1: b44379ad1101639b5773594fe40baa3086c14791
-SHA256: 5996aa0014bbc410be4463b8933c72db51e2e5ebcdfae9d2511651c295d59b1b
+Size: 5288528
+MD5sum: ebd9367bf391c4401d9a611aae1119a6
+SHA1: 86c75cf5cf92902bad4a143da87a73f592669263
+SHA256: 2af0ed3f0d4f1835efc2aa5fc11bd5b629dbb3c782657d4aa3f04b5820e42c6f
 Installed-Size: 17696
 
 Package: com.novenazha.zx02.frame.rootless
@@ -15809,7 +15809,7 @@ Package: dev.theos.orion14
 Name: Orion Runtime (iOS 14 – 17)
 Version: 1.0.2
 Architecture: iphoneos-arm64
-Section: System
+Section: 系统组件
 Author: Theos Team
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000)
@@ -15820,18 +15820,18 @@ Icon: https://nuozena.github.io/zena-repo/orion-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.html?v=1.0.2.1da44c48
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.json?v=1.0.2.7a921563
 Filename: debs/dev.theos.orion14_1.0.2_iphoneos-arm64.deb
-Size: 93528
-MD5sum: 6f4eeae12c10fa301569ae83e5406264
-SHA1: 6bb15e00579f2765366ccc3249e433914a53e396
-SHA256: 5d53b4401f0c44e7d9ce7a3706f964462425b5384d7d3ae888435e31ab8074f3
+Size: 93524
+MD5sum: 64a1999e3a2a5a83154577b2e2ebef2d
+SHA1: c83728e2ff204fca96f92cbc22a495fd12b1750f
+SHA256: fabc8f5a81a49880dfe0cea1360823d59f9d574dccaa9dd48ac1e1df5f088fcd
 Installed-Size: 514
 
 Package: ellekit
 Name: ElleKit
 Version: 1.2
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Priority: optional
-Section: Tweak Injection
+Section: 注入框架
 Author: ElleKit Team
 Maintainer: Dhinak G <dhinak@dhinak.net>
 Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
@@ -15841,17 +15841,17 @@ Description: ElleKit tweak injection libraries and loader
 Icon: https://ellekit.space/logos/logo.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/ellekit.html?v=1.2.20be27e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/ellekit.json?v=1.2.87126964
-Filename: debs/ellekit_1.2_iphoneos-arm64.deb
-Size: 331444
-MD5sum: 08cc1616ce6387b573c7c9fd21ed5cf9
-SHA1: bd232da8335cd9e2dc5d4911d99bd99d0331b279
-SHA256: e21dc91bdc1be193dc915daecfff45256239b4fe583a36861e662ab1f43906dc
+Filename: debs/ellekit_1.2_iphoneos-arm.deb
+Size: 331260
+MD5sum: 228e4f496130999cc3dca28b471bc909
+SHA1: 42abbe5483da29c9dad4062eda666b40c77b48d5
+SHA256: 6694b61ccf3a7dacd1de53fb5cd8c4e2f45c4336c9edd5df38479a24d80c1bad
 
 Package: gsc.novenazha.zena
 Name: 源主
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Description: 这个越狱源本来是泽娜自己用的，但是有很多小伙伴想要越狱设备的插件，所以就公开了；有时间的话就会搬运一些插件，或者是自己写一些；泽娜也只是个普通人，平日里还要上班呢，所以可能没时间上架新的插件；请大家不要责怪泽娜～︎♥︎
@@ -15861,24 +15861,24 @@ Depiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.htm
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.json?v=1.0.a4c4cd5a
 Filename: debs/gsc.novenazha.zena_1.0_iphoneos-arm64.deb.unavailable
 Size: 988
-MD5sum: 35c241ec83535ae3792dce7c8197c1a7
-SHA1: 0291e0c371a1d31925e019a879677ea15e722527
-SHA256: 3fd2d393ec43df0a6a8dbfabe80de830ae1738e4d76150d8a8ae5a9367249177
+MD5sum: 92c37b7e48f2df2d922a806f2933cf32
+SHA1: 56888f28debe2d5123c9379552803a481ac26666
+SHA256: 937a9ff488a31658e65a3caeaac3c3cc2a32977c3b8ae9bf00da872a7530a201
 
 Package: oldabi
 Name: Legacy arm64e Support
 Version: 2.0.1
-Architecture: iphoneos-arm64
-Section: Tweaks
+Architecture: iphoneos-arm
+Section: 常用插件
 Author: Nightwind
 Maintainer: Nightwind
 Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
 Description: Support for legacy arm64e ABI in iOS 15.0+
 Depiction: https://nuozena.github.io/zena-repo/depictions/oldabi.html?v=2.0.1.8ca857b2
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/oldabi.json?v=2.0.1.566978f1
-Filename: debs/oldabi_2.0.1_iphoneos-arm64.deb
-Size: 3420
-MD5sum: 7e88b7f873f58b63391aaff1f123d16d
-SHA1: 4b2e8027b1a696c7aa97510cad96ffe34300abdd
-SHA256: 82ad764e1bcb7e8edc5f66512fad19400769fc54e494a1fd6212279e14553b87
+Filename: debs/oldabi_2.0.1_iphoneos-arm.deb
+Size: 3488
+MD5sum: 57554900abcb4754d6e2ad0689f101f7
+SHA1: 5871f8a7bad0474472f99dfd77287ec961f8327d
+SHA256: e575534eba594eba7390ed7b07ff4ae6f9b93d6ac608645600155bd4616fa455
 Installed-Size: 68
