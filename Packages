@@ -14945,23 +14945,23 @@ SHA256: 6c73bb9cc856e7bffd21572673c9982f4fc7595b29166598c757a8b270c88b35
 
 Package: com.novenazha.postbox
 Name: PostBox 插件邮库
-Version: 2.0.4
+Version: 2.0.5
 Architecture: iphoneos-arm64
 Section: Apps
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Conflicts: com.huayuarc.repomgr, com.simplycode.PostBox, com.yourepo.arm64-debs.postboxrootless
 Replaces: com.huayuarc.repomgr, com.simplycode.PostBox, com.yourepo.arm64-debs.postboxrootless
-Provides: com.huayuarc.repomgr (= 2.0.4)
+Provides: com.huayuarc.repomgr (= 2.0.5)
 Description: 越狱源浏览 / deb 下载 / dylib 提取工具。原 iOS 16 IPA 修改最低系统版本为 15.0 后转换为 rootless (多巴胺无根) 版本，可在 iOS 15 设备安装。不构成包管理器，仅用于浏览与下载。感谢二改作者Ntonia的分享。该插件适配处理器 A9～A16 以及系统版本 iOS15～16 的设备。
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.html?v=2.0.4.5becd547
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.json?v=2.0.4.a5c71522
-Filename: debs/com.novenazha.postbox_2.0.4_iphoneos-arm64.deb
-Size: 3575748
-MD5sum: 0fdf4cffe8efb68036b76a0cccb7b90d
-SHA1: dd1c46a7aaf7502b1366b5b65aa97b77b7359b1b
-SHA256: 6ed987d1057cac53ee029757c2bbc3ea98cd6e17cd1ef6ce1a29421a5c673579
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.html?v=2.0.5.009a77ce
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.json?v=2.0.5.009b0a33
+Filename: debs/com.novenazha.postbox_2.0.5_iphoneos-arm64.deb
+Size: 3576164
+MD5sum: 1abc67bacb1b38b99e3b1ca8a3f2efb5
+SHA1: c839719d8aa24eb2cff2bbb31d16101b9029d217
+SHA256: 91cc5774feaf0934baa7139ca98ccf281d10d66760e12542a49c9b1124906742
 
 Package: com.novenazha.qwq.wxrelay
 Name: WxRelay
