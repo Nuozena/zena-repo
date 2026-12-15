@@ -2,7 +2,7 @@
 
 - 修复「改个应用」点进任意应用详情一片空白的问题（根因：内嵌方式缺少 PreferenceLoader 入口配置，subcontrollerClass 未注入导致详情控制器无法创建）
 - NZNPrefs 跳转「改个应用」时按原版 AFSet.plist 手动注入 subcontrollerClass / 搜索栏配置，不新增设置入口、不改 AFSet 二进制
-- 补回原版 AFSet.plist，并补上 AltList 依赖（com.novenazha.altlist）
+- 补回原版 AFSet.plist；AltList 为你源内公共依赖库，由其他插件按需带入，整合包不额外声明，避免与其他插件的共存关系受影响
 - 已装用户直接覆盖安装本版本，注销桌面后生效
 
 ### 5.2.0
