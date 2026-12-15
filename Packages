@@ -4259,28 +4259,6 @@ SHA1: 7567db1a3d44e7053536b394394c64e582078497
 SHA256: 49be7f4c1bab7211539ad43f8c58ff443762a6ee699e1381eaf209a98949213a
 Installed-Size: 204
 
-Package: com.novenazha.iosios.net.calculatorhistory
-Name: 计算器添加历史
-Version: 1.2
-Architecture: iphoneos-arm64
-Section: 系统优化
-Author: Donato Fiore
-Maintainer: Zena
-Depends: mobilesubstrate
-Conflicts: byg.iosios.net.calculatorhistory
-Replaces: byg.iosios.net.calculatorhistory
-Provides: byg.iosios.net.calculatorhistory
-Description: 让自带计算器可以查看历史计算过程和结果，非常不错的一款插件，大家可以试试！越狱必加！
-Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.calculatorhistory.html?v=1.2.79954390
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.calculatorhistory.json?v=1.2.c674cc51
-Filename: debs/com.novenazha.iosios.net.calculatorhistory_1.2_iphoneos-arm64.deb
-Size: 24296
-MD5sum: 78a62ae00462f282cc6b21930c3b3c77
-SHA1: e60a55d1b707fc447e10e7c10a1f912c89e45381
-SHA256: 01695bbfd7f1d9c4a49c884b8911539b369cf75fe95cb2eee7df1d8c31497b9a
-Installed-Size: 240
-
 Package: com.novenazha.iosios.net.callfavorites
 Name: CallFavorites3dTouch快速拨打电话-Rootless
 Version: 1.0
@@ -15428,6 +15406,27 @@ Size: 126172
 MD5sum: f474c426a3067d2d277b2ec983ae70d8
 SHA1: 6bda6a6d4103a768d90263f011d38d02e7886a35
 SHA256: a7264972f8c7c612c55d34b1e879dbf954531d02b2c8fecd744f9214c977dd0e
+
+Package: com.novenazha.wacljcr.calculatoroptimizer
+Name: 计算器优化
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: 诺泽娜
+Maintainer: 诺泽娜
+Depends: mobilesubstrate
+Conflicts: com.fiore.calculatorhistory, com.wacljcr.livecalcpreview, com.wacljcr.calcpreviewhistory, alias20.calclog, com.wacljcr.calculatoroptimizer
+Replaces: com.fiore.calculatorhistory, com.wacljcr.livecalcpreview, com.wacljcr.calcpreviewhistory, alias20.calclog, com.wacljcr.calculatoroptimizer
+Provides: com.wacljcr.calculatoroptimizer (= 1.0.0)
+Description: 一个计算器的优化插件，提供计算器历史浏览以及实时显示计算结果。该插件仅适配处理器 A9～A16以及系统版本iOS15～16的设备
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.calculatoroptimizer.html?v=1.0.0.255ec229
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.wacljcr.calculatoroptimizer.json?v=1.0.0.eed6ce09
+Filename: debs/com.novenazha.wacljcr.calculatoroptimizer_1.0.0_iphoneos-arm64.deb
+Size: 52696
+MD5sum: d602922a6d5b69837c885b536674dd04
+SHA1: 4e8d48265e46bf456c482f6cf4faf6eac396e0c9
+SHA256: 17e37f29e71c4d99b6b85d8217b643ef950ad5fd89420fb4c06c9825a40cb5e8
 
 Package: com.novenazha.wacljcr.desktoporganizer
 Name: 桌面整理
