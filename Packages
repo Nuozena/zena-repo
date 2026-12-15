@@ -14903,24 +14903,24 @@ SHA256: 3cad9305ffc051f7b172464bd1a9414f80c774de26edb684e0bb26f8fc3f715a
 
 Package: com.novenazha.nzn
 Name: 泽娜整合
-Version: 5.2.1
+Version: 5.2.0
 Architecture: iphoneos-arm64
 Section: 常用插件
 Author: 诺泽娜
 Maintainer: 诺泽娜
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.libsandy, com.opa334.ccsupport
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.libsandy, com.opa334.ccsupport, com.novenazha.altlist
 Conflicts: com.novenazha.homegesture15, com.novenazha.facedownlockpocket, com.customeventsound.tweak, com.clearapplibrary.killallapps, com.novenazha.smartdownlock, com.clearapplibrary.tweak, com.cydia.love.lowpowersleep-rootlss, com.cydia.love.lowpowerbannertips-rootless, com.cydia.love.minilsp-rootless, byg.iosios.net.camera.rootless, byg.iosios.net.recordpause, com.cydia.love.swipedownscreenshot-rootless, com.cydia.love.pullclearnc-rootless, com.ps.amber, com.ps.ambercctoggle, com.wacljcr.nomutebanner, com.wxhbts.doubletaptolock.rootless, com.mlgm.actra, com.zege.sileobackground, com.ntm.notifymanager, com.cydia.love.tmts-rootless, com.iosdump.appdata, byg.iosios.net.lsilllooklater, com.wxhbts.vivostyle.rootless, byg.iosios.net.marie, com.cydia.love.noredirects-rootless, byg.iosios.net.arizona, com.cydia.love.settingsrevamp-rootless, com.mrgcgamer.libgcuniversal, byg.iosios.net.ampere, com.taikulayyds.rotatefree, byg.iosios.net.smartlight, byg.iosios.net.picobanner, byg.iosios.net.rootless.cc, byg.iosios.net.downloadbar.rootless, byg.iosios.net.hideserialnumber, com.cydia.love.speedster-rootless, me.afhook.app, byg.iosios.net.huebatterybar, org.thebigboss.libcolorpicker, byg.iosios.net.lynxtwo, ws.hbang.common, com.sini.pancake, com.cydia.love.miuminuipro-rootless, com.cydia.love.velvet2-rootless, com.cydia.love.notisound-rootless, byg.iosios.net.sugarcane, com.cydia.love.zhuxiao-rootless, byg.iosios.net.floatingdockxvi, byg.iosios.net.goodwifi16, byg.iosios.net.singlemutes, byg.iosios.net.griddy, com.ryannair05.cask3, byg.iosios.net.pinanim, net.sourceloc.pinanim, dev.theos.orion, com.ginsu.comet, com.cydia.love.folderx.rootless, com.twickd.sirius24.folderplus, xyz.burritoz.thomz.folded, com.yourepo.i0s-tweak3r-betas.foldercontroller14, ca.ndoizo.bolders, com.4nni3.coolfolder, com.lizynz.foldercolor, com.ginsu.4ders, com.iadam1n.statusfolder, gsc.ipad, com.ichitaso.iconorder, me.nepeta.iconstate, com.chpwn.iconsupport, com.muirey03.iconsupportfix, com.ryannair05.gridiculousfix, com.ichitaso.iconanus, com.cleankit.tool, com.novenazha.batterysaverlongpress, com.novenazha.statusbarspeed
 Replaces: com.novenazha.homegesture15, com.novenazha.facedownlockpocket, com.customeventsound.tweak, com.clearapplibrary.killallapps, com.novenazha.smartdownlock, com.clearapplibrary.tweak, com.cydia.love.lowpowersleep-rootlss, com.cydia.love.lowpowerbannertips-rootless, com.cydia.love.minilsp-rootless, byg.iosios.net.camera.rootless, byg.iosios.net.recordpause, com.cydia.love.swipedownscreenshot-rootless, com.cydia.love.pullclearnc-rootless, com.ps.amber, com.ps.ambercctoggle, com.wacljcr.nomutebanner, com.wxhbts.doubletaptolock.rootless, com.mlgm.actra, com.zege.sileobackground, com.ntm.notifymanager, com.cydia.love.tmts-rootless, com.iosdump.appdata, byg.iosios.net.lsilllooklater, com.wxhbts.vivostyle.rootless, byg.iosios.net.marie, com.cydia.love.noredirects-rootless, byg.iosios.net.arizona, com.cydia.love.settingsrevamp-rootless, com.mrgcgamer.libgcuniversal, byg.iosios.net.ampere, com.taikulayyds.rotatefree, byg.iosios.net.smartlight, byg.iosios.net.picobanner, byg.iosios.net.rootless.cc, byg.iosios.net.downloadbar.rootless, byg.iosios.net.hideserialnumber, com.cydia.love.speedster-rootless, me.afhook.app, byg.iosios.net.huebatterybar, org.thebigboss.libcolorpicker, byg.iosios.net.lynxtwo, ws.hbang.common, com.sini.pancake, com.cydia.love.miuminuipro-rootless, com.cydia.love.velvet2-rootless, com.cydia.love.notisound-rootless, byg.iosios.net.sugarcane, com.cydia.love.zhuxiao-rootless, byg.iosios.net.floatingdockxvi, byg.iosios.net.goodwifi16, byg.iosios.net.singlemutes, byg.iosios.net.griddy, com.ryannair05.cask3, byg.iosios.net.pinanim, net.sourceloc.pinanim, dev.theos.orion, com.ginsu.comet, com.cydia.love.folderx.rootless, com.twickd.sirius24.folderplus, xyz.burritoz.thomz.folded, com.yourepo.i0s-tweak3r-betas.foldercontroller14, ca.ndoizo.bolders, com.4nni3.coolfolder, com.lizynz.foldercolor, com.ginsu.4ders, com.iadam1n.statusfolder, gsc.ipad, com.ichitaso.iconorder, me.nepeta.iconstate, com.chpwn.iconsupport, com.muirey03.iconsupportfix, com.ryannair05.gridiculousfix, com.ichitaso.iconanus, com.cleankit.tool, com.novenazha.batterysaverlongpress, com.novenazha.statusbarspeed
 Provides: com.spark.snowboard (= 1.5.36)
 Description: 三十五合一：原生X手势（由内置系统优化开关控制）、智能朝下锁屏、锁屏自动低电量、隐藏静音弹窗、双击锁屏、自定义音效、清理后台按钮、资源库背景透明、Actra手势与事件自动化、通知管理、全局透明、应用数据、锁屏通知不亮屏、锁屏光栅壁纸、电池美化、旋转随心、SmartLight快捷手电、PicoBanner多彩横幅、CCLess控制中心多模块(32合一)、DownloadBar13下载进度、隐藏序列号、系统动画加速、改个应用、改状态栏、系统优化、智能返回、控制美化、多彩通知、声音定义、控制中心百分比、注销免密、悬浮底栏、更懂WiFi、静音图标(默认全开)、图标随意摆、密码动画、滚动特效、目录定义、清理垃圾、主题工坊、网络速度。一个泽娜整合入口，开关即时生效；Actra 入口读取其原有偏好。
 Icon: https://nuozena.github.io/zena-repo/nzn-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html?v=5.2.1.c213c3f0
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json?v=5.2.1.21f5c45b
-Filename: debs/com.novenazha.nzn_5.2.1_iphoneos-arm64.deb
-Size: 14768948
-MD5sum: 32e043a93f8d38c385121bee6705c16c
-SHA1: 7d2c7d400935dcd4ee9693353e41ace17b9b0473
-SHA256: 73719f374ec4784be22e4b7a6587b0baa0688c43a2540b7ed4f10c651d6e7304
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html?v=5.2.0.8f3714fa
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json?v=5.2.0.e3fb2f33
+Filename: debs/com.novenazha.nzn_5.2.0_iphoneos-arm64.deb
+Size: 14768052
+MD5sum: 478325531661a3aadc1969e1452beade
+SHA1: 752b126b17c59e15b27f0c66f1f18a5b6fb21608
+SHA256: 6f77387990ca338147e83ecde672d2079ddae105e55d4de468a61f6ca253f91a
 
 Package: com.novenazha.pingfan.wechat
 Name: 微信虚拟视频-Rootless
