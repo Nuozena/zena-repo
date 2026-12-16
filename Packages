@@ -14947,7 +14947,7 @@ Package: com.novenazha.postbox
 Name: PostBox 插件邮库
 Version: 2.0.5
 Architecture: iphoneos-arm64
-Section: Apps
+Section: 应用软件
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Conflicts: com.huayuarc.repomgr, com.simplycode.PostBox, com.yourepo.arm64-debs.postboxrootless
@@ -14958,10 +14958,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.html?v=2.0.5.009a77ce
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.postbox.json?v=2.0.5.009b0a33
 Filename: debs/com.novenazha.postbox_2.0.5_iphoneos-arm64.deb
-Size: 3576164
-MD5sum: 1abc67bacb1b38b99e3b1ca8a3f2efb5
-SHA1: c839719d8aa24eb2cff2bbb31d16101b9029d217
-SHA256: 91cc5774feaf0934baa7139ca98ccf281d10d66760e12542a49c9b1124906742
+Size: 3575168
+MD5sum: e82fff04949e37403ddb2ce3e0e7d039
+SHA1: c1618f2d23fcbc1676eb1c3ca4f49f1da46fe13d
+SHA256: 20dde324df6ed895fac8743929bc6884723d77a59b038c9b970fbc593b5acc2f
 
 Package: com.novenazha.qwq.wxrelay
 Name: WxRelay
