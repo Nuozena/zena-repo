@@ -58,25 +58,6 @@ SHA1: 03aa16b61dd57f706595f7d08b6766a9d4b77bbe
 SHA256: 25923f88a45bacfa70f51b54181ce907bcb5922d541128db413b986bccb8cf16
 Installed-Size: 120
 
-Package: com.cydia.love.settingsrevamp-rootless
-Name: 设置归类
-Version: 3.0.1-1
-Architecture: iphoneos-arm64
-Section: 常用插件
-Author: SOPPPra
-Maintainer: 诺泽娜
-Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
-Conflicts: com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, xyz.cypwn.settingswidgets, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.shepgoba.settingswidgets, com.sop.settingsrevamp
-Description: 设置自定义与归类插件，把系统设置、越狱插件、App Store 应用分门别类归纳，让杂乱的设置页面变得清爽有序。可将同类插件合并到一个分组并自定义标题，分组可置于顶部或底部；支持自定义分组图标（从相册选图）、顶部横幅图片与高度、隐藏搜索栏/箭头/图标/分割线、图标圆形化、标签居中。还能自定义文字与表格背景颜色、透明/图片背景与模糊度，并在设置里直接显示本地 IP、剩余磁盘空间与电池健康。偏好面板已完整中文汉化，无需另装汉化包；安装后请用包管理器重启桌面生效。
-Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.settingsrevamp-rootless.html?v=3.0.1-1.d94a076e
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.cydia.love.settingsrevamp-rootless.json?v=3.0.1-1.52a3198d
-Filename: debs/com.cydia.love.settingsrevamp-rootless_3.0.1-1_iphoneos-arm64.deb
-Size: 355544
-MD5sum: 726232c236ed64b446a2e876dd1d079f
-SHA1: 42765922cb151d87277042d473eae629b3ab9140
-SHA256: 2aea524b1e96440a8de650bf9d63987b237e94de63d5cfadf33a1cc0129449dc
-
 Package: com.cydia.love.speedster-rootless
 Name: 全局加速
 Version: 2.1.3
