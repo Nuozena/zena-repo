@@ -763,6 +763,27 @@ SHA1: e1e37bcede5772fce7c142ef661145f9cfcdf5f2
 SHA256: 9af223106b3d18d0838ea4af6f8a477b63f454956bbd5235e32e7f9927735910
 Installed-Size: 700
 
+Package: com.novenazha.actra
+Name: 手势事件自动化
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: mlgm
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.novenazha.altlist, uikittools, launchctl
+Conflicts: com.mlgm.actra
+Replaces: com.mlgm.actra
+Provides: com.mlgm.actra
+Description: 手势与事件自动化插件，可把双击、长按、滑动、侧键、音量键、状态栏、Home 指示条等操作映射为自定义动作，支持快捷指令与自动化流程，并提供电池/蓝牙/WiFi 等系统开关。偏好面板已内置简体中文，安装后请在设置中重启桌面生效。本包由诺泽娜源整理，已去除外部来源链接。
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.actra.html?v=2.0.0.b1bf1943
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.actra.json?v=2.0.0.ffc20244
+Filename: debs/com.novenazha.actra_2.0.0_iphoneos-arm64.deb
+Size: 931016
+MD5sum: fb7da32f54bf49264fa6a7218bf0ac55
+SHA1: eda15a2cb257b9b66897365773a109c9546861d4
+SHA256: aa94bdec19085f344acdac134f83928fa4ca62c4c5b5dc78ddee004519b37452
+
 Package: com.novenazha.altlist
 Name: AltList
 Version: 1.0.11

@@ -1,0 +1,45 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "手势事件自动化（Actra）是一款把 iOS 的各类手势与实体按键映射为自定义动作的插件，让你的设备操作更顺手、更高效。\n\n主要功能：\n• 双击、长按、轻扫等手势自定义，触发你想要的动作\n• 侧边按钮、音量键、Home 指示条、状态栏等实体/虚拟按键可重新映射\n• 支持快捷指令与自动化流程，联动复杂的操作场景\n• 内置电池、蓝牙、WiFi 等系统开关，快速控制面板触手可及\n• 偏好面板内置简体中文，开箱即用，无需额外汉化包\n\n本包为原作者 mlgm 插件的原版搬运，已改为诺泽娜源独立包名，清理外部来源链接并统一头像。泽娜整合包已内置本插件，两者互斥，按需选择其一安装即可。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.0.0**\n- 开发者：mlgm"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 2.0.0\n- 手势与事件自动化 Actra，原作者 mlgm 的插件，原版搬运\n- 可把双击、长按、滑动、侧键、音量键、状态栏、Home 指示条等操作映射为自定义动作\n- 支持快捷指令与自动化流程，内置电池/蓝牙/WiFi 等系统开关\n- 偏好面板已内置简体中文，开箱即用，无需额外汉化包\n- 改为诺泽娜源独立包名 com.novenazha.actra，顶替原包 com.mlgm.actra\n- 已清理外部来源链接，头像统一为源头像；与泽娜整合包互斥（整合包已内置）"
+    }
+   ]
+  }
+ ]
+}
