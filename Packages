@@ -14055,6 +14055,27 @@ SHA1: fb22608e1a2c5e3d2d9fc443eaa36e8143913b80
 SHA256: 5a2489be289c82c2da03ce74b2ae677b9fbbbe9d02622577921fa80dfe4d1c15
 Installed-Size: 560
 
+Package: com.novenazha.icleanerpro
+Name: 小扫把清理工具
+Version: 7.10.0
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: Ivano Bilenchi
+Maintainer: 诺泽娜
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Conflicts: org.altervista.exilecom.icleaner, byg.iosios.net.icleanerpro
+Replaces: org.altervista.exilecom.icleaner, byg.iosios.net.icleanerpro
+Provides: org.altervista.exilecom.icleaner, byg.iosios.net.icleanerpro
+Description: iOS 最强的系统垃圾清理与管理工具，深度扫描缓存、日志、临时文件与无用文件，一键释放存储空间；支持自定义清理项、应用数据管理与系统优化。偏好面板已内置简体中文。本包由诺泽娜源整理，已去除外部来源链接。
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.icleanerpro.html?v=7.10.0.6efeffb4
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.icleanerpro.json?v=7.10.0.b24f5a7a
+Filename: debs/com.novenazha.icleanerpro_7.10.0_iphoneos-arm64.deb
+Size: 983180
+MD5sum: 988d2343da41df0708933a341c769d88
+SHA1: 13e1e55297c1f6c0d50601facfaf8ae54415e511
+SHA256: 8914911fadcf8d67b5b6883ecd6b76fd5fd8af28abdafa5f3f49957fb50c6183
+
 Package: com.novenazha.keyboard
 Name: 强制使用第三方键盘
 Version: 2.0
