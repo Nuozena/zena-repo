@@ -14980,10 +14980,10 @@ Icon: https://nuozena.github.io/zena-repo/nzn-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html?v=5.2.0.65b39021
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json?v=5.2.0.bae90e84
 Filename: debs/com.novenazha.nzn_5.2.0_iphoneos-arm64.deb
-Size: 14773136
+Size: 14778536
 MD5sum: 29091f545b41e01a12d8a84128bebea0
-SHA1: 1843d3ea453adcc4db6ab5378c7db06744ee6b81
-SHA256: aa0a839432f21b35b058b4d4af9b2b020d0e1b0ea1bdf05928ebe94da055cdc7
+SHA1: 7a15a69efea851b9d84300f377bd4ad1efd2667d
+SHA256: 88fe092940dfb678c1ab65b4ac1661fea478d276b244d4893dd8c2e0c19866c5
 
 Package: com.novenazha.pingfan.wechat
 Name: 微信虚拟视频-Rootless
