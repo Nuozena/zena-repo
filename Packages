@@ -16038,7 +16038,7 @@ SHA256: 09488f6000c7d58f494a304f258b546940e45c348838b43c858cc1bfaaa05ba2
 Installed-Size: 2020
 
 Package: com.novenazha.zena
-Name: 源主
+Name: 源主
 Version: 1.0
 Architecture: iphoneos-arm64
 Section: 常用插件
@@ -16856,7 +16856,7 @@ SHA1: dfcc05ae7fb9200659d246f1a63ba4b935d3544a
 SHA256: a38f4109dd60c4b01a83a55ec1c98b8936d09b1b08792f8ec84a837fc14c616c
 
 Package: gsc.novenazha.zena
-Name: 源主
+Name: 源主
 Version: 1.0
 Architecture: iphoneos-arm64
 Section: 常用插件
