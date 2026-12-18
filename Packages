@@ -607,6 +607,28 @@ Installed-Size: 1076
 Recommends: preferenceloader, me.jjolano.hkmodule.fishhook
 Suggests: com.ps.injectionfoundation
 
+Package: com.novenazha.actra
+Name: 手势事件自动化
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: mlgm
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.novenazha.altlist, uikittools, launchctl
+Conflicts: com.mlgm.actra
+Replaces: com.mlgm.actra
+Provides: com.mlgm.actra
+Description: 手势与事件自动化插件，可把双击、长按、滑动、侧键、音量键、状态栏、Home 指示条等操作映射为自定义动作，支持快捷指令与自动化流程，并提供电池/蓝牙/WiFi 等系统开关。偏好面板已内置简体中文，安装后请在设置中重启桌面生效。本包由诺泽娜源整理，已去除外部来源链接。
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.actra.html?v=2.0.0.b1bf1943
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.actra.json?v=2.0.0.ffc20244
+Filename: debs/com.novenazha.actra_2.0.0_iphoneos-arm64.deb
+Size: 931016
+MD5sum: fb7da32f54bf49264fa6a7218bf0ac55
+SHA1: eda15a2cb257b9b66897365773a109c9546861d4
+SHA256: aa94bdec19085f344acdac134f83928fa4ca62c4c5b5dc78ddee004519b37452
+Installed-Size: 4360
+
 Package: com.novenazha.adlayer.roothide
 Name: Flex 4 Beta
 Version: 0.1.99+roothide
@@ -762,27 +784,6 @@ MD5sum: 4d9c216e96fe72068203a95382be88b0
 SHA1: e1e37bcede5772fce7c142ef661145f9cfcdf5f2
 SHA256: 9af223106b3d18d0838ea4af6f8a477b63f454956bbd5235e32e7f9927735910
 Installed-Size: 700
-
-Package: com.novenazha.actra
-Name: 手势事件自动化
-Version: 2.0.0
-Architecture: iphoneos-arm64
-Section: 常用插件
-Author: mlgm
-Maintainer: 诺泽娜
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.novenazha.altlist, uikittools, launchctl
-Conflicts: com.mlgm.actra
-Replaces: com.mlgm.actra
-Provides: com.mlgm.actra
-Description: 手势与事件自动化插件，可把双击、长按、滑动、侧键、音量键、状态栏、Home 指示条等操作映射为自定义动作，支持快捷指令与自动化流程，并提供电池/蓝牙/WiFi 等系统开关。偏好面板已内置简体中文，安装后请在设置中重启桌面生效。本包由诺泽娜源整理，已去除外部来源链接。
-Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.actra.html?v=2.0.0.b1bf1943
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.actra.json?v=2.0.0.ffc20244
-Filename: debs/com.novenazha.actra_2.0.0_iphoneos-arm64.deb
-Size: 931016
-MD5sum: fb7da32f54bf49264fa6a7218bf0ac55
-SHA1: eda15a2cb257b9b66897365773a109c9546861d4
-SHA256: aa94bdec19085f344acdac134f83928fa4ca62c4c5b5dc78ddee004519b37452
 
 Package: com.novenazha.altlist
 Name: AltList
@@ -2129,6 +2130,28 @@ MD5sum: bc1b689e744158c871f3fd215a3cc8af
 SHA1: 7aec377e0c5b24b16c540589c55a52f9443e7521
 SHA256: ae486c5318d4222ba668290666e8c2d2bf8404c78151a001bba757a02ffa8557
 Installed-Size: 168
+
+Package: com.novenazha.icleanerpro
+Name: 小扫把清理工具
+Version: 7.10.0
+Architecture: iphoneos-arm64
+Section: 常用插件
+Author: Ivano Bilenchi
+Maintainer: 诺泽娜
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Conflicts: org.altervista.exilecom.icleaner, byg.iosios.net.icleanerpro
+Replaces: org.altervista.exilecom.icleaner, byg.iosios.net.icleanerpro
+Provides: org.altervista.exilecom.icleaner, byg.iosios.net.icleanerpro
+Description: iOS 最强的系统垃圾清理与管理工具，深度扫描缓存、日志、临时文件与无用文件，一键释放存储空间；支持自定义清理项、应用数据管理与系统优化。偏好面板已内置简体中文。本包由诺泽娜源整理，已去除外部来源链接。
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.icleanerpro.html?v=7.10.0.6efeffb4
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.icleanerpro.json?v=7.10.0.b24f5a7a
+Filename: debs/com.novenazha.icleanerpro_7.10.0_iphoneos-arm64.deb
+Size: 983180
+MD5sum: 988d2343da41df0708933a341c769d88
+SHA1: 13e1e55297c1f6c0d50601facfaf8ae54415e511
+SHA256: 8914911fadcf8d67b5b6883ecd6b76fd5fd8af28abdafa5f3f49957fb50c6183
+Installed-Size: 4360
 
 Package: com.novenazha.iosios.net.163music.rootless
 Name: 网易云音乐去广告-Rootless
@@ -14055,27 +14078,6 @@ SHA1: fb22608e1a2c5e3d2d9fc443eaa36e8143913b80
 SHA256: 5a2489be289c82c2da03ce74b2ae677b9fbbbe9d02622577921fa80dfe4d1c15
 Installed-Size: 560
 
-Package: com.novenazha.icleanerpro
-Name: 小扫把清理工具
-Version: 7.10.0
-Architecture: iphoneos-arm64
-Section: 常用插件
-Author: Ivano Bilenchi
-Maintainer: 诺泽娜
-Depends: firmware (>= 4.0), findutils, apt | apt7
-Conflicts: org.altervista.exilecom.icleaner, byg.iosios.net.icleanerpro
-Replaces: org.altervista.exilecom.icleaner, byg.iosios.net.icleanerpro
-Provides: org.altervista.exilecom.icleaner, byg.iosios.net.icleanerpro
-Description: iOS 最强的系统垃圾清理与管理工具，深度扫描缓存、日志、临时文件与无用文件，一键释放存储空间；支持自定义清理项、应用数据管理与系统优化。偏好面板已内置简体中文。本包由诺泽娜源整理，已去除外部来源链接。
-Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.icleanerpro.html?v=7.10.0.6efeffb4
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.icleanerpro.json?v=7.10.0.b24f5a7a
-Filename: debs/com.novenazha.icleanerpro_7.10.0_iphoneos-arm64.deb
-Size: 983180
-MD5sum: 988d2343da41df0708933a341c769d88
-SHA1: 13e1e55297c1f6c0d50601facfaf8ae54415e511
-SHA256: 8914911fadcf8d67b5b6883ecd6b76fd5fd8af28abdafa5f3f49957fb50c6183
-
 Package: com.novenazha.keyboard
 Name: 强制使用第三方键盘
 Version: 2.0
@@ -14975,13 +14977,13 @@ Replaces: com.novenazha.homegesture15, com.novenazha.facedownlockpocket, com.cus
 Provides: com.spark.snowboard (= 1.5.36)
 Description: 三十五合一：原生X手势（由内置系统优化开关控制）、智能朝下锁屏、锁屏自动低电量、隐藏静音弹窗、双击锁屏、自定义音效、清理后台按钮、资源库背景透明、Actra手势与事件自动化、通知管理、全局透明、应用数据、锁屏通知不亮屏、锁屏光栅壁纸、电池美化、旋转随心、SmartLight快捷手电、PicoBanner多彩横幅、CCLess控制中心多模块(32合一)、DownloadBar13下载进度、隐藏序列号、系统动画加速、改个应用、改状态栏、系统优化、智能返回、控制美化、多彩通知、声音定义、控制中心百分比、注销免密、悬浮底栏、更懂WiFi、静音图标(默认全开)、图标随意摆、密码动画、滚动特效、目录定义、清理垃圾、主题工坊、网络速度。一个泽娜整合入口，开关即时生效；Actra 入口读取其原有偏好。
 Icon: https://nuozena.github.io/zena-repo/nzn-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html?v=5.2.0.e9d7280e
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json?v=5.2.0.488f64b6
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.html?v=5.2.0.cc7396f2
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.nzn.json?v=5.2.0.234c44a4
 Filename: debs/com.novenazha.nzn_5.2.0_iphoneos-arm64.deb
-Size: 14776564
-MD5sum: ff782083e735fa5d73cceb152bf89f96
-SHA1: 9e4a857443a79c7588a31ff193647a6d48d71af8
-SHA256: 1b384cc1aaba8a929c8dcf5cdd65a55ebc9eddc4d9dd291ac978eb7bf23c684e
+Size: 14775880
+MD5sum: 709b383e9eed9fb2fd5779599a09eb9f
+SHA1: 35517a0635f017db0bb2da26be2a081052bd7473
+SHA256: ba57676250da01eacfaf9b6cceaacbf3f7f4ab253150a5e3868a085c990a4591
 
 Package: com.novenazha.pingfan.wechat
 Name: 微信虚拟视频-Rootless
@@ -16036,7 +16038,7 @@ SHA256: 09488f6000c7d58f494a304f258b546940e45c348838b43c858cc1bfaaa05ba2
 Installed-Size: 2020
 
 Package: com.novenazha.zena
-Name: 源主
+Name: 源主
 Version: 1.0
 Architecture: iphoneos-arm64
 Section: 常用插件
@@ -16854,7 +16856,7 @@ SHA1: dfcc05ae7fb9200659d246f1a63ba4b935d3544a
 SHA256: a38f4109dd60c4b01a83a55ec1c98b8936d09b1b08792f8ec84a837fc14c616c
 
 Package: gsc.novenazha.zena
-Name: 源主
+Name: 源主
 Version: 1.0
 Architecture: iphoneos-arm64
 Section: 常用插件
