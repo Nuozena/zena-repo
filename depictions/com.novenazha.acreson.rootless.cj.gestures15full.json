@@ -11,7 +11,7 @@
     {
      "class": "DepictionButtonView",
      "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
+     "action": "cydia://package/com.novenazha.zena",
      "tintColor": "#A2E9FC"
     },
     {
