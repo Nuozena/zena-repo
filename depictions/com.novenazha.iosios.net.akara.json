@@ -12,7 +12,6 @@
      "class": "DepictionButtonView",
      "text": "欢迎使用诺泽娜的越狱源",
      "action": "sileo://package/com.novenazha.zena",
-     "backupAction": "zbra://packages/com.novenazha.zena",
      "tintColor": "#A2E9FC"
     },
     {
