@@ -2788,29 +2788,6 @@ SHA1: 06ea33b7ccbdcfa04786d70c8185fb9d95247d92
 SHA256: 17d741cd863ac0302fe9ee1864b16d814a2c6e087d19ba3f7a21e93d102f0b8f
 Installed-Size: 458
 
-Package: com.novenazha.cconoff
-Name: CC On & Off完全关闭WiFi蓝牙
-Version: 1.1.0
-Architecture: iphoneos-arm64
-Section: 系统插件
-Author: PoomSmart
-Maintainer: 诺泽娜
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0)
-Conflicts: com.cydia.love.cconandoff-rootless, com.jakeashacks.realcc
-Replaces: com.cydia.love.cconandoff-rootless, com.jakeashacks.realcc
-Description: 在控制中心完全关闭WiFi和蓝牙，不会再自动打开，非常好用！
-Tag: 1
-Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cconoff.html?v=1.1.0.c63a027a
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cconoff.json?v=1.1.0.73ad863a
-Filename: debs/com.novenazha.cconoff_1.1.0_iphoneos-arm64.deb
-Size: 5716
-MD5sum: 929b857f8fa122f679fc14ba4e55e4f0
-SHA1: fd67fd2e65329155b46b7ef3381339f12f617fca
-SHA256: 8f64c8119770f689c9d73b0441f94edbaf0074c3a77fb11dc1bce26c4d29fe26
-Installed-Size: 152
-Sponsor: 诺泽娜 <https://nuozena.github.io/zena-repo/>
-
 Package: com.novenazha.chargelimiter
 Name: ChargeLimiter 充电限制器
 Version: 1.7
@@ -7428,9 +7405,8 @@ Section: 系统优化
 Author: PoomSmart
 Maintainer: Zena
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0)
-Conflicts: com.jakeashacks.realcc, byg.iosios.net.cconandoff
-Replaces: byg.iosios.net.cconandoff
-Provides: byg.iosios.net.cconandoff
+Conflicts: com.jakeashacks.realcc, byg.iosios.net.cconandoff, com.cydia.love.cconandoff-rootless
+Replaces: byg.iosios.net.cconandoff, com.cydia.love.cconandoff-rootless, com.jakeashacks.realcc
 Description: Toggle Wi-Fi and Bluetooth On/Off from Control Center (iOS 15+).在控制中心完全关闭WiFi和蓝牙，不会再自动打开，非常好用！
  插件形态：注入式插件，无独立设置面板
  作用范围：桌面 SpringBoard
@@ -7439,10 +7415,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cconandoff.html?v=1.1.0.1c28e316
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cconandoff.json?v=1.1.0.8b731969
 Filename: debs/com.novenazha.iosios.net.cconandoff_1.1.0_iphoneos-arm64.deb
-Size: 5748
-MD5sum: 1c5d4a0c859e6ef27812da19f291bdec
-SHA1: 62b4e922ee795863eb9a102dabd2f1f57693772a
-SHA256: f381a4d99e9a3453d7c1acc677e7d3497f1b025228605bf18fc51ad2c8648e13
+Size: 5768
+MD5sum: a7d30a78734f9a6824d716ec8f0eead7
+SHA1: 5ec9c6c01cfa54326cd4b8376a1a281954a68ed5
+SHA256: 93fec4b09345f169f610e7af2fbfff543a87b5b63d500bddfb6426935d2b6304
 Installed-Size: 152
 
 Package: com.novenazha.iosios.net.ccpay
@@ -27689,4 +27665,25 @@ MD5sum: 6e8dfa3ee4418d121a55ed0ef251eea4
 SHA1: 0525fa9b4c957bac4e91cb3f47cc9a2c44591320
 SHA256: 57b4adcc0b4546f25afc972f943e9e48d4fe75f696c73aca91f8a4ab63e5b1f6
 Installed-Size: 5712
+
+Package: com.novenazha.renet
+Name: 连个锤子-越狱联网一键修复-Rootless
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: Tinyapps.cn
+Maintainer: 诺泽娜
+Depends: firmware (>= 5.1.1)
+Conflicts: byg.iosios.net.renet
+Replaces: byg.iosios.net.renet
+Description: 修复国行设备无网络权限联网
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.renet.html?v=1.2.1.40d0179c
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.renet.json?v=1.2.1.045dce25
+Filename: debs/com.novenazha.renet_1.2.1_iphoneos-arm64.deb
+Size: 245800
+MD5sum: 9fcfa355fbe46234d9e0dc08b1875258
+SHA1: 19eb9fbb809a38c7f6c7140f16dd8b434bd7aeeb
+SHA256: 53ad99fbee63f7f47f195a173f8d78dbfece75ffa91bd95a8c9d3112129930c9
+Installed-Size: 799
 
