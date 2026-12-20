@@ -1,0 +1,15 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "title": "详情",
+   "views": [
+    {
+     "markdown": "针对网易云音乐 App 的增强插件，去除各处广告与限制项。",
+     "title": "网易云音乐增强"
+    }
+   ]
+  }
+ ]
+}

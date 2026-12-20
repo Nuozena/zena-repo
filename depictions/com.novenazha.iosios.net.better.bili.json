@@ -1,0 +1,15 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "title": "详情",
+   "views": [
+    {
+     "markdown": "功能更全面的哔哩哔哩增强插件，支持港澳特别版与原版，包含净化精简与 4K 画质等多个注入组件。",
+     "title": "BetterBili 哔哩哔哩增强"
+    }
+   ]
+  }
+ ]
+}

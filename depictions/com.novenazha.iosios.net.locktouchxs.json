@@ -1,0 +1,15 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "title": "详情",
+   "views": [
+    {
+     "markdown": "为应用添加 Touch ID（面容 ID）锁定验证，类似 iOS 18 自带的安全功能。开启后长按 App 图标即可为其单独加锁。",
+     "title": "LockTouchX 应用锁"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "title": "详情",
+   "views": [
+    {
+     "markdown": "在屏幕上显示触摸轨迹的插件，基于开源方案并增加了滑动轨迹效果，便于演示与录制操作过程。",
+     "title": "ShowMyTouches 触摸轨迹"
+    }
+   ]
+  }
+ ]
+}

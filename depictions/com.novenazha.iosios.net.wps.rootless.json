@@ -1,0 +1,15 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "title": "详情",
+   "views": [
+    {
+     "markdown": "让 WPS Office 登录后直接获得超级会员权益，稻壳相关限制已解除。\n\n测试版本为 V11.34.2，若新版本失效，请降级回 11.34.2 使用。",
+     "title": "WPS Office 破解"
+    }
+   ]
+  }
+ ]
+}

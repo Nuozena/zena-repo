@@ -1,0 +1,15 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "title": "详情",
+   "views": [
+    {
+     "markdown": "扩展坞增强插件，让 Dock 栏更好用：可打开应用、应用资料库与 URL Scheme、控制媒体播放、查看电池信息，并能从扩展坞弹出。",
+     "title": "Verxina 拓展 Dock"
+    }
+   ]
+  }
+ ]
+}

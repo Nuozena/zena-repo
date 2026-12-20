@@ -1,0 +1,15 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "title": "详情",
+   "views": [
+    {
+     "markdown": "一款界面美观的定时器与闹钟应用，界面与功能均可个性化自定义，闹钟提醒方式多样。",
+     "title": "BetterAlarm 个性闹钟"
+    }
+   ]
+  }
+ ]
+}

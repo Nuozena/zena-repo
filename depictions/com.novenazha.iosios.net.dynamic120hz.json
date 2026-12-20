@@ -1,0 +1,15 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "title": "详情",
+   "views": [
+    {
+     "markdown": "解锁 iPhone 屏幕原本被限制的动态刷新率，让 ProMotion 机型从 80Hz 提升到 120Hz，滑动与滚动更顺滑。\n\n注意：提高刷新率会增加一点耗电量，介意电量的用户请自行斟酌。",
+     "title": "Dynamic 真皮 120Hz"
+    }
+   ]
+  }
+ ]
+}

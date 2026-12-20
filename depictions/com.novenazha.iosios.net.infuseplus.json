@@ -1,0 +1,15 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "title": "详情",
+   "views": [
+    {
+     "markdown": "Infuse 播放器增强插件，开放原本需要付费的专业功能，并可自定义播放与通知中心表现。",
+     "title": "Infuse Plus 播放器增强"
+    }
+   ]
+  }
+ ]
+}

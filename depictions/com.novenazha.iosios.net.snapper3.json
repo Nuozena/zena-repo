@@ -1,0 +1,15 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "title": "详情",
+   "views": [
+    {
+     "markdown": "功能完整的智能截图工具，支持长截图、标注编辑、OCR 文字识别等，并修复了 OCR 识图问题。插件自带中文界面。\n\n与 Snapper 2 等旧版截图插件互相冲突，请二选一安装。",
+     "title": "Snapper 3 智能截图"
+    }
+   ]
+  }
+ ]
+}
