@@ -1,4 +1,1 @@
-### 1.0-4+debug
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- 半越狱用这个！Paired your Apple Watch on new watchOS with older iOS。配对神器。无需升级系统，低版本系统设备也可以配对高版本系统的手表

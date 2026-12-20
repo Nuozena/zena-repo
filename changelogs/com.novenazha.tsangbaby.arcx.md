@@ -1,1 +1,1 @@
-- Independent Arc-X fullscreen app launcher.
+- Independent Arc-X fullscreen app launcher

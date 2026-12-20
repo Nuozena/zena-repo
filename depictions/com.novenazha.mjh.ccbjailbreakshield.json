@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入"
+     "markdown": "基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"

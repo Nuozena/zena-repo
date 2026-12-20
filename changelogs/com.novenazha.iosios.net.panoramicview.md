@@ -1,4 +1,1 @@
-### 1.2.1k
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Two apps,full size,one swipe apart. (Cracked by spy_g)我们把 OnePlus 开创的 “全景虚拟屏”带到了iOS 上。此插件支持 iOS 15-26 无根或隐根越狱。有能力的请支持正版，没能力的自行决断

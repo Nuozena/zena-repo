@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools,menu or horizontal scrolling,compatible third-party bottom toolbars,and number/symbol flicks on supported Apple layouts (iOS 15-17)."
+     "markdown": "保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools,menu or horizontal scrolling,compatible third-party bottom toolbars,and number/symbol flicks on supported Apple layouts (iOS 15-17)。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **0.1.4 · iOS 15–17**：Editing toolbar、Key flicks\n- **Toolbar layout**：Toolbar position、顶部按钮、Overflow style、Button appearance、Button order\n- **Toolbar buttons**：密码、键盘、Select all、剪贴板、Move cursor left、Move cursor right、Clear input、Common phrases\n- **Common phrases**：Manage common phrases\n- **键盘**：Test text、Restore stock behavior\n- **Banana community**：Copy Banana repository"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Keeps the native iPhone keyboard. First installation starts disabled. Enable FlickBar manually in Settings."
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.1.4\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools,menu or horizontal scrolling,compatible third-party bottom toolbars,and number/symbol flicks on supported Apple layouts (iOS 15-17)"
     }
    ]
   }

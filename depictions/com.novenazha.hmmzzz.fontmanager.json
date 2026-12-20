@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide。\n可在 App 内导入 ZIP、TTF、TTC 和 OTF 字体，创建并切换多套字体方案，\n将字体安全应用到整个系统，也可以随时恢复系统默认字体。\n.\nMarkFont 使用只读字体镜像，不直接修改系统字体文件，并支持重新越狱后\n自动恢复已启用的字体。两种环境需要安装各自对应的软件包，请勿混装。"
+     "markdown": "iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide。\n可在 App 内导入 ZIP、TTF、TTC 和 OTF 字体，创建并切换多套字体方案，\n将字体安全应用到整个系统，也可以随时恢复系统默认字体。\n.\nMarkFont 使用只读字体镜像，不直接修改系统字体文件，并支持重新越狱后\n自动恢复已启用的字体。两种环境需要安装各自对应的软件包，请勿混装。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide。"
+     "markdown": "- iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide"
     }
    ]
   }

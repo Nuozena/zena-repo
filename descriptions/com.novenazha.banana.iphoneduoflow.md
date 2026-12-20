@@ -1,1 +1,13 @@
-随倾斜变化的场景效果、横屏侧边 Dock与可展开状态星环。Tilt-driven scene shade, native landscape Dock, status ring and Control Center controls.
+随倾斜变化的场景效果、横屏侧边 Dock与可展开状态星环。Tilt-driven scene shade, native landscape Dock, status ring and Control Center controls。
+**插件形态**：控制中心模块 + 设置面板开关
+
+**作用范围**：桌面 SpringBoard
+
+**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
+
+---
+
+**功能一览**
+
+- **功能说明**：双境 · 横屏 Dock；双境 · DuoFlow；仅作用于主屏幕。修改允许横屏后需注销；隐藏搜索按钮仍保留下拉搜索功能；使用 iPad 网格切换器；0 为系统安全区；向右拖动增加左侧额外距离。仅作用于横屏桌面；关闭避让会保留滑块值；启用 iPad 浮动程序坞；在程序坞中显示 App 资源库；未能重新启动 SpringBoard，请使用越狱工具中的注销功能
+- **可调项**：显隐：全屏、请先允许主屏幕横屏、横屏 Dock：关、显隐：关、横屏 Dock：开、显隐：半屏、双境 · 显隐、横屏生效、QQ 群号已复制、动画效果、黑色渐变、复制引导式访问诊断、启用左侧避让、交流与支持

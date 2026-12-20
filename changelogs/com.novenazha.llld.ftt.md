@@ -1,3 +1,1 @@
-### 0.1
-
-- 功能与外部插件一致，无额外改动
+- This is just the Chinese version of "ftt",工具作用：把Flex3补丁转换为Theos项目，补丁路径：/var/mobile/Library/Application Support/Flex3/patches.plist或前面加/var/jb

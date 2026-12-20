@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Mute Notifications for Time PeriodsQuietDown 可让用户选择在一定时间内将应用程序静音。该菜单可通过向上轻扫图标或通过 3d touch 快捷键激活。静音通知的类型也可以更改，可以选择横幅、封面页（LS/NC）或两者兼而有之。"
+     "markdown": "Mute Notifications for Time PeriodsQuietDown 可让用户选择在一定时间内将应用程序静音。该菜单可通过向上轻扫图标或通过 3d touch 快捷键激活。静音通知的类型也可以更改，可以选择横幅、封面页（LS/NC）或两者兼而有之。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 开启\n- **配置**：通知类型\n- **激活方法**：3D 触摸快捷键、向上轻扫手势\n- 清除静音应用程序\n- Skitty-搬运工源汉化🇨🇳"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.1.2\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Mute Notifications for Time PeriodsQuietDown 可让用户选择在一定时间内将应用程序静音。该菜单可通过向上轻扫图标或通过 3d touch 快捷键激活。静音通知的类型也可以更改，可以选择横幅、封面页（LS/NC）或两者兼而有之"
     }
    ]
   }

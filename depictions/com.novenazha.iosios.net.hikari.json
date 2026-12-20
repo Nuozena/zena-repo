@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Hikari让您轻松定制和增强设备的音效.这是一款可以更改提示音的插件，还不错，有需要的小伙伴们可以下载试试！"
+     "markdown": "Hikari让您轻松定制和增强设备的音效.这是一款可以更改提示音的插件，还不错，有需要的小伙伴们可以下载试试。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Enable Lock Sound、Lock Sound\n- Enable Unlock Sound、Unlock Sound\n- Enable Passcode Sound、Passcode Sounds\n- Enable Icon Sound、Tap Sound\n- 充电中、充电中\n- Enable Screenshot Sound、Screenshot Sound\n- Enable Volume Up Sound、Volume Up Sound\n- Enable Volume Down Sound、Volume Down Sound\n- Enable Switch On & Off Sound、Switch On Sound、Switch Off Sound\n- Enable Page Scroll Sound、Page Scroll Sound\n- Enable Startup Sound、Startup Sound\n- Enable Disconnect Sound、Disconnect Sound"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Enabling each option requires a respring to take effect.\n- Select a sound for Lock. Applying the changes doesn't require a respring.\n- Select a sound for Unlock. Applying the changes doesn't require a respring.\n- Select a sound for Passcode Buttons. Applying the changes doesn't require a respring.\n- Select a sound for Icon Taps. Applying the changes doesn't require a respring.\n- Select a sound for Charging. Applying the changes doesn't require a respring.\n- Select a sound for Screenshot. Applying the changes doesn't require a respring.\n- Select a sound for Volume Up. Applying the changes doesn't require a respring."
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.8\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Hikari让您轻松定制和增强设备的音效.这是一款可以更改提示音的插件，还不错，有需要的小伙伴们可以下载试试"
     }
    ]
   }

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "CatVNC是iOS平台上的VNC服务器，不需要使用的时候关闭插件；可以使用电脑上的VNC客户端（如UltraVNC）连接到iOS设备，从而远程控制iOS设备。具体怎么用我也不知道，有需要的小伙们自己研究。"
+     "markdown": "CatVNC是iOS平台上的VNC服务器，不需要使用的时候关闭插件；可以使用电脑上的VNC客户端（如UltraVNC）连接到iOS设备，从而远程控制iOS设备。具体怎么用我也不知道，有需要的小伙们自己研究。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.2.0\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- CatVNC是iOS平台上的VNC服务器，不需要使用的时候关闭插件；可以使用电脑上的VNC客户端（如UltraVNC）连接到iOS设备，从而远程控制iOS设备。具体怎么用我也不知道，有需要的小伙们自己研究"
     }
    ]
   }

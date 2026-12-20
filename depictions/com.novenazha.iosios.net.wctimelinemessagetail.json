@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "微信朋友圈消息小尾巴自定义文本，仅在 iOS 客户端可显示！发送朋友圈时可以看到插件选项！"
+     "markdown": "微信朋友圈消息小尾巴自定义文本，仅在 iOS 客户端可显示！发送朋友圈时可以看到插件选项。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.1-1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 微信朋友圈消息小尾巴自定义文本，仅在 iOS 客户端可显示！发送朋友圈时可以看到插件选项"
     }
    ]
   }

@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile."
+     "markdown": "Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- NR Manager\n- **NR Band Management**：Enable NR band management、Transition state\n- **NR Band Selection**：Bands to keep enabled\n- **Current State**：Requested policy、Applied policy、Current serving network、Data line、Refresh serving status\n- **Recovery & Maintenance**：Recovery state、Required action、Restore saved configuration"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- When enabled, NR allows only the selected bands. LTE bands remain unchanged and can be used when 5G is unavailable.\n- Choose which of the NR bands your system already allows should remain enabled. The selection is applied by the switch above; changing it requires turning the switch off first.\n- Requested policy, verified applied policy, and the actual serving network are shown independently.\n- Developed and maintained by the NR Manager project."
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile."
+     "markdown": "- Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile"
     }
    ]
   }

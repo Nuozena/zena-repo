@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "强大的 iOS 终端工具\n\n一款功能强大的 iOS 终端模拟器，支持多标签、主题定制与常用 shell 环境。安装后可在桌面打开，按需配置使用。"
+     "markdown": "强大的 iOS 终端工具。\n一款功能强大的 iOS 终端模拟器，支持多标签、主题定制与常用 shell 环境。安装后可在桌面打开，按需配置使用。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 3.0~beta1\n\n- 终端功能更新与稳定性优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 强大的 iOS 终端工具"
     }
    ]
   }

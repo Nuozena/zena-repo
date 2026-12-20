@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Awesome TV turning off animation for locking！一款非常不错的锁屏动画插件，模仿电视机关闭的动画，看起来很复古！安装注销即可生效！喜欢美化的小伙伴们都惊呆了！"
+     "markdown": "Awesome TV turning off animation for locking！一款非常不错的锁屏动画插件，模仿电视机关闭的动画，看起来很复古！安装注销即可生效！喜欢美化的小伙伴们都惊呆了。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 低电量模式、Glow Effect、Use Smooth Animation、Rotate With Screen\n- Reset all settings"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Respringing is NOT needed for changes to take effect!"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.2.3\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Awesome TV turning off animation for locking！一款非常不错的锁屏动画插件，模仿电视机关闭的动画，看起来很复古！安装注销即可生效！喜欢美化的小伙伴们都惊呆了"
     }
    ]
   }

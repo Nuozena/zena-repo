@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "功能丰富的剪切板管理器，基于 Kayoko (乌龙版本) 进行修改"
+     "markdown": "功能丰富的剪切板管理器，基于 Kayoko (乌龙版本) 进行修改。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 剪贴板\n- Always Scroll to Top\n- **Gesture Recognizer**：Gesture Recognizer\n- **Dangerous Zone**：Restore Tags、Clear Favorites、Clear History\n- Check Data Directory、Reset Thumbnail Cache、Import from CopyLog、Import from CopyVault\n- **Project Origin**：Original Source\n- **OwnGoal Studio Edition**：OwnGoal Studio Source\n- Enable Kayoko\n- 最大数量、保存文本、保存图片\n- **Content Display**：Display Lines\n- **Height (Points)**：Show Kayoko\n- 自动粘贴、Touch Outside to Dismiss\n- Swipe to Select Words\n- 播放音效、触发触感反馈\n- Advanced Options、黑名单\n- OwnGoal Studio Kayoko"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Ignore clipboard events received through iOS Continuity’s Universal Clipboard, so Kayoko does not save content copied from nearby Apple devices.\n- Choose where the Clear button appears. “History Only” shows it only in History, while “Always” also shows it in Favorites.\n- “Simulated” mode sends the hardware Command-V shortcut to trigger paste. “Auto” mode uses “Classic” when the current app is ready, and falls back to “Simulated” when needed.\n- “Classic” uses the original in-app keyboard gesture recognizer. “System” listens from SpringBoard, so one-finger swipe up can still work when app-side hooks are unavailable.\n- Kayoko was originally created by Alexandra Aurora Göttlicher.\n- Direct and indirect daemon assistance: uroboro and absidue. Testing: 0xilis, denial, flower and MrGcGamer.\n- The “Prediction Bar” method displays custom suggestions on the “More Keyboard Keyplane” (123).\n- Choose which list Kayoko opens when it is shown. “Previous” keeps the list you last used."
     },
     {
      "class": "DepictionSeparatorView"

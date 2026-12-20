@@ -1,1 +1,1 @@
-- Independent quick-launch rail and notification capsule for iOS 15.0-17.3.1 RootHide.
+- Independent quick-launch rail and notification capsule for iOS 15.0-17.3.1 RootHide

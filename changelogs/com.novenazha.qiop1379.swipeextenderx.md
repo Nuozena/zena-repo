@@ -1,1 +1,1 @@
-- Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!
+- Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS

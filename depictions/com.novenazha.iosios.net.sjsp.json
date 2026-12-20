@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Double-click the home screen to lock the device安装之后注销，双击主屏幕锁屏！双击状态栏也行，插件有设置项，大家自行设置！"
+     "markdown": "Double-click the home screen to lock the device安装之后注销，双击主屏幕锁屏！双击状态栏也行，插件有设置项，大家自行设置。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **设置项**：双击主屏幕、双击锁屏、双击状态栏、双击完成/添加小部件\n- **额外功能**：三次点击锁定、触觉锁反馈\n- 注销 ✅\n- **重置所有设置**：重置设置（应用RESPRING）！\n- **联系我**：Add My Repo 📦、Cheers a Beer 🍻\n- **Other Tweaks by Me**：My Tweaks on BigBoss Repo 🛠"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 注销生效！搬运工源🇨🇳汉化分享\n- 轻松重置DoubleTapToLock的所有设置/首选项！"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.2\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Double-click the home screen to lock the device安装之后注销，双击主屏幕锁屏！双击状态栏也行，插件有设置项，大家自行设置"
     }
    ]
   }

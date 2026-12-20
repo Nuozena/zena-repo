@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "在锁屏界面上，显示将来几天的节日，效果看截图！"
+     "markdown": "在锁屏界面上，显示将来几天的节日，效果看截图。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **开启**：开启events\n- **Y轴偏移**：顶部偏移\n- **通常的**：在启用Axon插件时关闭、在听音乐时，调整位置、禁用今日视图的滑动、禁用滑动到相机、单元格底部对齐\n- 仅显示今天的活动\n- **外观**：开启背景颜色、开启字体颜色、启用随机指示器颜色"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 非常好插件，爱来自🧡（汉化：lans233🇨🇳）"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 在锁屏界面上，显示将来几天的节日，效果看截图"
     }
    ]
   }

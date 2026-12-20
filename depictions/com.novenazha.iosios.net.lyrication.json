@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "这是一款锁屏歌词插件，看清楚是锁屏，貌似只支持Applemusic和Spotify，其他的国产音乐软件好像不支持，自行测试，不行就卸载！"
+     "markdown": "这是一款锁屏歌词插件，看清楚是锁屏，貌似只支持Applemusic和Spotify，其他的国产音乐软件好像不支持，自行测试，不行就卸载。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 锁屏显示按钮\n- 在Spotify内部显示\n- 显示歌词叠加\n- **扩展视图**：启用文本模糊（磨损）、始终显示关闭按钮、使用居中文本样式、显示歌曲名称、表演歌曲艺术家、显示渐变渐变、同步歌词"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 更改需要重新播放。无论此设置如何，您都可以通过长按艺术视图打开歌词（iOS 16除外）\n- 更改需要重新启动Spotify\n- 更改需要重新注销"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.5.0\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 这是一款锁屏歌词插件，看清楚是锁屏，貌似只支持Applemusic和Spotify，其他的国产音乐软件好像不支持，自行测试，不行就卸载"
     }
    ]
   }

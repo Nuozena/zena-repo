@@ -1,4 +1,1 @@
-### 0.0.4
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Hide the notch on notched iPhones. Choose status bar background color,text color,corner radius,and Y-axis adjustment for newer devices.有些用户觉得刘海屏丑，使用此插件可以进行隐藏

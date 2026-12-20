@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "QuickActions一款快捷操作的插件，内容不多，但是精悍！它允许你选择你希望将每个快捷方式专用于哪些内容。无论你只想访问每个按钮一个应用程序还是多个应用程序，选择完全取决于你。"
+     "markdown": "QuickActions一款快捷操作的插件，内容不多，但是精悍！它允许你选择你希望将每个快捷方式专用于哪些内容。无论你只想访问每个按钮一个应用程序还是多个应用程序，选择完全取决于你。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 左侧按钮、水平偏移、垂直偏移\n- 右侧按钮"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.0-2\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- QuickActions一款快捷操作的插件，内容不多，但是精悍！它允许你选择你希望将每个快捷方式专用于哪些内容。无论你只想访问每个按钮一个应用程序还是多个应用程序，选择完全取决于你"
     }
    ]
   }

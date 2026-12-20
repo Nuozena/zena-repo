@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "替换系统范围内的任何文本！基于开源直接编译适配roothide。"
+     "markdown": "替换系统范围内的任何文本！基于开源直接编译适配roothide。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **插件开关**：启用插件\n- **插件设置**：文本替换"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Ersatz ⓒ️ @Skitty"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 替换系统范围内的任何文本！基于开源直接编译适配roothide。"
+     "markdown": "- 替换系统范围内的任何文本！基于开源直接编译适配roothide"
     }
    ]
   }

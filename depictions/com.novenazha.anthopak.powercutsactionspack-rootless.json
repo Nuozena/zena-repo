@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "这个包提供了几个操作，在越狱的设备上释放快捷指令应用程序的力量！安装后，您将在“应用程序”>“Powercuts”下的“快捷指令编辑器”中找到新操作。您可以在“快捷键”或“个人自动化”中使用这些操作。Pack of actions for Powercuts。"
+     "markdown": "这个包提供了几个操作，在越狱的设备上释放快捷指令应用程序的力量！安装后，您将在“应用程序”>“Powercuts”下的“快捷指令编辑器”中找到新操作。您可以在“快捷键”或“个人自动化”中使用这些操作。Pack of actions for Powercuts。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：桌面 SpringBoard、等 3 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.3.1\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- 这个包提供了几个操作，在越狱的设备上释放快捷指令应用程序的力量！安装后，您将在“应用程序”>“Powercuts”下的“快捷指令编辑器”中找到新操作。您可以在“快捷键”或“个人自动化”中使用这些操作。Pack of actions for Powercuts"
     }
    ]
   }

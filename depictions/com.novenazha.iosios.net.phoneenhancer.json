@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "自带电话应用增强插件，如打开或关闭通话时的振动反馈和彩色通话记录。为每个通话状态分配不同的颜色来区分来电和呼出和未接来电，还不错，算是电话助手吧！"
+     "markdown": "自带电话应用增强插件，如打开或关闭通话时的振动反馈和彩色通话记录。为每个通话状态分配不同的颜色来区分来电和呼出和未接来电，还不错，算是电话助手吧。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 语音信箱\n- 确切时间\n- 第三方电话\n- **有些更改需要注销桌面**：注销"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 此选项将启用/禁用VoiceMail选项卡\n- 此选项将启用/禁用准确通话时间\n- 此选项将启用/禁用在呼叫历史记录中显示第三方应用程序呼叫"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.7.0\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 自带电话应用增强插件，如打开或关闭通话时的振动反馈和彩色通话记录。为每个通话状态分配不同的颜色来区分来电和呼出和未接来电，还不错，算是电话助手吧"
     }
    ]
   }

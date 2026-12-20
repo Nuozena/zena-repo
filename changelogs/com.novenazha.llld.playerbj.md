@@ -1,3 +1,1 @@
-### 1.0
-
-- 功能与外部插件一致，无额外改动
+- Hide player Notification background。全透版本，隐藏播放器通知背景-rootless

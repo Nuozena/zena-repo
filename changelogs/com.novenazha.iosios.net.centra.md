@@ -1,4 +1,1 @@
-### 1.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Customize the size of modules in the Control Center,including Connectivity and other modules.一款可以调整控制中心模块大小的插件，自带中文

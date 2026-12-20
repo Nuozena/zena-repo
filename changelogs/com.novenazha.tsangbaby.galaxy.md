@@ -1,1 +1,1 @@
-- Independent circular app launcher for iOS 15 and later.
+- Independent circular app launcher for iOS 15 and later

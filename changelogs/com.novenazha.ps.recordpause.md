@@ -1,1 +1,1 @@
-- Pauses/resumes video recording in iOS Camera app.
+- Pauses/resumes video recording in iOS Camera app

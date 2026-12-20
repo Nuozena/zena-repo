@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "降低一个版本号以证明我不劫持，但插件已同步更新为最新版！Snowboard theming engine优秀的iOS主题平台，可以换iOS主题，主题可以添加主题源zhuti.iosios.net直接进行更换，非常的简单！"
+     "markdown": "降低一个版本号以证明我不劫持，但插件已同步更新为最新版！Snowboard theming engine优秀的iOS主题平台，可以换iOS主题，主题可以添加主题源zhuti.iosios.net直接进行更换，非常的简单。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：你可以使用较为流行的越狱市场来安装主题,比如你用来安装SnowBoard的越狱市场.；%d 个图标, %d 个扩展；在对Dennis D. Bednarz充满爱的回忆中.；缺少以下主题,需要安装后才能完全应用此预设值:；此预设缺少主题.缺少的主题是:；你确定要删除这个预设值吗 \"%@\"；关注 @SparkDev_；关注 @DennisBednarz\n- **可调项**：自定义图标大小、强制兼容旧版、强制刷新、清除自定义图标、隐藏新应用左侧微标、不显示应用弹出窗口、隐藏图标触摸效果、隐藏图标名称、自定义边角弧度、图标定制、强制3个图标、应用1个更改、应用排序、自定义图标"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.5.36-Beta4-rootless\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 降低一个版本号以证明我不劫持，但插件已同步更新为最新版！Snowboard theming engine优秀的iOS主题平台，可以换iOS主题，主题可以添加主题源zhuti.iosios.net直接进行更换，非常的简单"
     }
    ]
   }

@@ -1,3 +1,1 @@
-### 1.0.0
-
-- 功能与外部插件一致，无额外改动
+- 向下滑动可关闭键盘，向上滑动可切换键盘。Swipe down to dismiss keyboard,swipe up to switch keyboards

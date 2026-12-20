@@ -1,4 +1,1 @@
-### 1.1.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Toggle Wi-Fi and Bluetooth On/Off from Control Center (iOS 15+).在控制中心完全关闭WiFi和蓝牙，不会再自动打开，非常好用

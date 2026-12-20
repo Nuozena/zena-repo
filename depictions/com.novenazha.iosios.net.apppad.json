@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "在ipad上任意应用强制全屏/强制竖横屏，iPhone应该无效，请自己测试，无效就缷载！永远免费！"
+     "markdown": "在ipad上任意应用强制全屏/强制竖横屏，iPhone应该无效，请自己测试，无效就缷载！永远免费。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI、桌面 SpringBoard\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.1.3\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 在ipad上任意应用强制全屏/强制竖横屏，iPhone应该无效，请自己测试，无效就缷载！永远免费"
     }
    ]
   }

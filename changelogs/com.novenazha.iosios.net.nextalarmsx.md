@@ -1,4 +1,1 @@
-### 1.0.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- An add-on to SleeperX that will display the next alarm on the lock screen and the time until an alarm will fire within the Clock application.一款闹钟优化插件，需要配合sleeper插件使用！可以耐心等待更新

@@ -1,4 +1,1 @@
-### 3.0.2
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- An intuitive way to unlock your device个性化锁屏按钮，自定义图标

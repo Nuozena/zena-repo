@@ -1,4 +1,1 @@
-### 1.1.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Colorful signal bars. Now with Wi-Fi support！The default colors are the first four rainbow colors,which coincidentally line up from red to green,as in from the weakest signal to the strongest.个性状态栏，花哩胡哨

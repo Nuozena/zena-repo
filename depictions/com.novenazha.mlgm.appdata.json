@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "AppData\n上滑或长按桌面图标，即可查看和管理应用数据，清理缓存并自定义图标与名称。"
+     "markdown": "AppData。\n上滑或长按桌面图标，即可查看和管理应用数据，清理缓存并自定义图标与名称。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：更新或清除应用的角标数字；请安装 %@ 以打开所选目录；账号不匹配。\n购买者：%@\n当前登录：%@；拖动右侧手柄调整顺序。列表从上到下对应面板从左到右，调整后自动保存，重新打开面板即可生效；这个应用没有可用的版本号；URL 方案 (%td)；将清空应用数据容器内 Library、Documents 和 tmp 的内容，并重置应用权限。不会更改应用群组；应用数据已清理，但权限未能重置。\n%@\n- **可调项**：源代码、清理缓存、图标名称、选择版本、切换 Apple ID、保留数据、卸载应用、非应用程序、恢复默认图标、当前维护、从相册选择、查询方案 (%td)、拷贝标识符、重命名"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.4.0\n\n- AppData"
+     "markdown": "- AppData"
     }
    ]
   }

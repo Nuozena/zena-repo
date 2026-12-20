@@ -1,4 +1,1 @@
-### 1.5.36-Beta4-rootless
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- 降低一个版本号以证明我不劫持，但插件已同步更新为最新版！Snowboard theming engine优秀的iOS主题平台，可以换iOS主题，主题可以添加主题源zhuti.iosios.net直接进行更换，非常的简单

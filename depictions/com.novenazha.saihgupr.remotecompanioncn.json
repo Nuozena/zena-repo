@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。"
+     "markdown": "RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：桌面 SpringBoard、系统 UI、设置、等 2 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。"
+     "markdown": "- RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件"
     }
    ]
   }

@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "克隆万千分身，掌控每一个身份。(鄙人仅测试了App Store，其他场景需自测！数据无价，操作需谨慎，丢失风险自负)"
+     "markdown": "克隆万千分身，掌控每一个身份。(鄙人仅测试了App Store，其他场景需自测！数据无价，操作需谨慎，丢失风险自负)。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：将指定的 Clone 容器设为应用的默认容器；有 ${count} 个选项与“${container}”匹配；将 ${app} 切换到下一个容器；为指定应用创建新的 Clone 容器；切换到指定应用的下一个 Clone 容器；将 ${app} 切换到 ${container}；有 ${count} 个选项与“${app}”匹配；切换到下一个 Clone 容器\n- **可调项**：切换 Clone 容器、创建 Clone 容器、新建容器、清空 Clone 容器、容器名称、容器大小、启动时询问容器、容器ID、修正沙盒路径、加密备份、已为默认容器、配置 Choicy、重命名、清空数据"
     },
     {
      "class": "DepictionSeparatorView"

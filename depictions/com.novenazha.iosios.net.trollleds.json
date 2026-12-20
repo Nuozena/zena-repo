@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Controls flashlight LEDs with eases.手机背面的手电筒有四个 LED，TrollLEDs 可以单独控制每一个 LED,开启，或关闭，或调节亮度。插件安装之后在桌面上有个图标，没什么卵用的插件！"
+     "markdown": "Controls flashlight LEDs with eases.手机背面的手电筒有四个 LED，TrollLEDs 可以单独控制每一个 LED,开启，或关闭，或调节亮度。插件安装之后在桌面上有个图标，没什么卵用的插件。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.9.0\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Controls flashlight LEDs with eases.手机背面的手电筒有四个 LED，TrollLEDs 可以单独控制每一个 LED,开启，或关闭，或调节亮度。插件安装之后在桌面上有个图标，没什么卵用的插件"
     }
    ]
   }

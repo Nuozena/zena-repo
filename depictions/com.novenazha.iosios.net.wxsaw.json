@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "这是一个专门调整微信底部高度的插件，作用是控制微信底部距离！"
+     "markdown": "这是一个专门调整微信底部高度的插件，作用是控制微信底部距离。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：微信\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.0\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 这是一个专门调整微信底部高度的插件，作用是控制微信底部距离"
     }
    ]
   }

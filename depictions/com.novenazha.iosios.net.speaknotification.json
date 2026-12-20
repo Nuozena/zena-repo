@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "朗读任何通知消息_________仅测试，有问题请卸载，由来了老弟修复支持多巴胺越狱！关闭自动语言检测，就是说中文了，开车不方便看消息神器！"
+     "markdown": "朗读任何通知消息_________仅测试，有问题请卸载，由来了老弟修复支持多巴胺越狱！关闭自动语言检测，就是说中文了，开车不方便看消息神器。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Speak time\n- 电量、Speak when fully charged、充电中\n- Speak incoming call、Speak missed call、持续时长\n- Speak playing song\n- Speak TouchID successful、Speak TouchID failed\n- Variables Overview\n- 通知\n- Filter Type\n- Block when app open\n- Speak at\n- All conditions must be met\n- 充电中\n- Music not playing\n- 蓝牙\n- WiFi connected\n- Earphones connected\n- Only at specific time、Start time、End time\n- Only at specific weekdays\n- 通知\n- Queue speaking\n- Cancel button\n- Speak when DND、Speak when muted\n- Force speaker\n- 蓝牙\n- Pause music\n- Repeat same messages\n- No contact behavior\n- 自动\n- Use system volume\n- Speak Options、Speak Conditions、Custom Messages、Voice Settings"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Speak time at the specified time interval. Speaks only when the speak conditions are met. Auto language disabled, default language will be used.\n- Announce incoming caller name,missed calls or last call duration. Speaks only when the speak conditions are met. Auto language disabled, default language will be used.\n- Speak out the currently playing song. Speaks only when the speak conditions are met. Auto language enabled.\n- Speak out a custom message on TouchID successful or failed authentication. Speaks only when the speak conditions are met. Auto language enabled.\n- List of variables that can be used to get data into your custom messages.\n- Message for the notification speak out.\n- Message for the time speak out.\n- Message for the battery speak out."
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.8.19\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 朗读任何通知消息_________仅测试，有问题请卸载，由来了老弟修复支持多巴胺越狱！关闭自动语言检测，就是说中文了，开车不方便看消息神器"
     }
    ]
   }

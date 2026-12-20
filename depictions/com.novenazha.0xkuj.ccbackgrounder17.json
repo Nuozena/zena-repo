@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Add \"Toggle Background Mode\" action to Control Center,with an optional auto-toggle for chosen apps."
+     "markdown": "Add \"Toggle Background Mode\" action to Control Center,with an optional auto-toggle for chosen apps。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **Tweak State**：Auto-Toggle Enabled"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Choose which applications automatically get the Background Mode toggle enabled when opened.\n- Made by: 0xkuj"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.0\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- Add \"Toggle Background Mode\" action to Control Center,with an optional auto-toggle for chosen apps"
     }
    ]
   }

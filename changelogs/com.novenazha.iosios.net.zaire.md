@@ -1,4 +1,1 @@
-### 0.9.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Displays the number of installed apps in the storage page显示存储页面中已安装的应用程序的数量

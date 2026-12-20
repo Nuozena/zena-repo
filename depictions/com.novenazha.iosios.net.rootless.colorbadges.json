@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "ColorBadges彩色角标，已带汉化包。安装前确保使用的Fugu15和ElleKit是最新版。可能会出现闪退、卡注销、卡用户空间重启等bug，若出现风险，自行承担！"
+     "markdown": "ColorBadges彩色角标，已带汉化包。安装前确保使用的Fugu15和ElleKit是最新版。可能会出现闪退、卡注销、卡用户空间重启等bug，若出现风险，自行承担。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Apex & Zenith Folder Support\n- **Color Analysis**：Use unthemed icons to fetch colors\n- Borders Enabled、Use Legacy Borders\n- **Color Options**：Always White Text/Borders"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Changes require a respring.\n- Enable to treat Apex and Zenith folders as normal folders.\n- Useful for glyph themes. Requires Snowboard.\n- Enable legacy borders to have pre 1.0.5 borders. Use this if you're having trouble with transparency.\n- Enable this if you want borders/text to always be white."
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.5.0\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- ColorBadges彩色角标，已带汉化包。安装前确保使用的Fugu15和ElleKit是最新版。可能会出现闪退、卡注销、卡用户空间重启等bug，若出现风险，自行承担"
     }
    ]
   }

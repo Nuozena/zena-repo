@@ -1,4 +1,1 @@
-### 1.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Tap the time systemwide to reveal the date！Tappy is a convenient tweak that allows you to view the date with a simple tap on the time in the status bar.这是一款让你点击状态栏上的时间就能显示日历的小插件，适合不用电话助手或者nicebar插件的用户，如果你使用了这两款插件，可能会导致不生效！插件非常的不错，不喜欢就别用，sileo还舍不得删，别让萌萌瞧不起你

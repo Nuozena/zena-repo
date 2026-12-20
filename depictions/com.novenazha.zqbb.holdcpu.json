@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "(解除温控) (锁定低电量CPU频率)。"
+     "markdown": "(解除温控) (锁定低电量CPU频率)。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **可调项**：频率字体大小、字体大小、模块图标、代码生效开关、解除温控开关"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.0.0-6\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- (解除温控) (锁定低电量CPU频率)"
     }
    ]
   }

@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "控制中心注销模块"
+     "markdown": "控制中心注销模块。\n**插件形态**：控制中心模块\n\n**使用方式**：安装后进入「设置」→ 控制中心，编辑控制中心项目即可找到本插件新增的开关"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **可调项**：安全模式、软重启设备、重启用户空间"
     },
     {
      "class": "DepictionSeparatorView"

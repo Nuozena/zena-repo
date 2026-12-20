@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "本插件仅适配Relaxin越狱，iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。"
+     "markdown": "本插件仅适配Relaxin越狱，iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **总开关**：启用悬浮窗\n- **快捷URI**：管理快捷URI\n- **布局与风格**：布局调节 / 风格选择\n- **悬浮球外观**：自定义悬浮球\n- **开关**：截图/录屏时隐藏悬浮球、悬浮球优先防冲突\n- **备份 / 恢复**：一键备份（设置 + URI）、一键导入（自动选最新备份）\n- **更多**：隐藏悬浮窗的 App（黑名单）、使用说明（点击展开）"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 点球展开，长按图标可编辑，删光后点球不弹网页。\n- 扇形 / 横排 / 九宫格 / 圆环，吸附与角度距离均可调，实时预览。\n- 备份保存到「文件」App 的 Documents 目录，文件名 = 时间+URL插件；导入自动选最新一份。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.4.3-1+debug\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 本插件仅适配Relaxin越狱，iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载"
     }
    ]
   }

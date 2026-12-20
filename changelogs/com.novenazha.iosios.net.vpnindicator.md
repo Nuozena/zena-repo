@@ -1,4 +1,1 @@
-### 1.1.6
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Indicates VPN state in status bar. 在状态栏的Wifi或蜂窝数据图标显示VPN状态。修复支持rootless

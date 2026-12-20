@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "非常的不错！这是一款更改桌面布局的插件，可以把你的桌面布局变成和Apple Watch 一样，胡里花哨，喜欢的小伙们可以体验一下！"
+     "markdown": "非常的不错！这是一款更改桌面布局的插件，可以把你的桌面布局变成和Apple Watch 一样，胡里花哨，喜欢的小伙们可以体验一下。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.1.1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 非常的不错！这是一款更改桌面布局的插件，可以把你的桌面布局变成和Apple Watch 一样，胡里花哨，喜欢的小伙们可以体验一下"
     }
    ]
   }

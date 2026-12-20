@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Floating Dock on iOS 16 让你的Dock栏和iPad一样悬浮起来，并且桌面底板加好几个图标，超过官方限制的4个！无需再单独安装汉化包，毕竟能省一个插件是一个嘛！"
+     "markdown": "Floating Dock on iOS 16 让你的Dock栏和iPad一样悬浮起来，并且桌面底板加好几个图标，超过官方限制的4个！无需再单独安装汉化包，毕竟能省一个插件是一个嘛。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Hide Dock BG、Hide Dock Separator"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- FloatingDockXVI 2.3"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.3\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Floating Dock on iOS 16 让你的Dock栏和iPad一样悬浮起来，并且桌面底板加好几个图标，超过官方限制的4个！无需再单独安装汉化包，毕竟能省一个插件是一个嘛"
     }
    ]
   }

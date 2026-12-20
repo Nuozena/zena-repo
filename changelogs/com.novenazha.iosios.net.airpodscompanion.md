@@ -1,4 +1,1 @@
-### 1.5
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Floating Noise Cancellation control next to volume slider插件作用是美化耳机音量，感觉有点鸡肋哈

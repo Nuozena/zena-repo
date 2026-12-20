@@ -1,4 +1,1 @@
-### 1.1-9
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- For dual-SIM cards,you can quickly enable or disable one of the SIM cards through the Control Center对于双SIM卡，您可以通过控制中心快速启用或禁用其中一个SIM卡

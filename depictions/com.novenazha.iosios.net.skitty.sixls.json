@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "iOS 6 Style Lock Screen！仿iOS16复古锁屏声音及样式，老苹果用户爱的吧。"
+     "markdown": "iOS 6 Style Lock Screen！仿iOS16复古锁屏声音及样式，老苹果用户爱的吧。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 开启\n- **功能**：24小时制、禁用主页按钮、禁用时间条、禁用滑动条\n- **声音**：锁屏声音、解锁声音、充电声音\n- **外观**：幻灯片文本、壁纸阴影、充电视图、经典通知\n- **实验性**：禁用图标飞入\n- 搬运工源🇨🇳汉化iosios.net"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.1-1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- iOS 6 Style Lock Screen！仿iOS16复古锁屏声音及样式，老苹果用户爱的吧"
     }
    ]
   }

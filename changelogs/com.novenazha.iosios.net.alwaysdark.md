@@ -1,4 +1,1 @@
-### 1.2.3
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Run specific apps always in Dark/Light Mode始终在暗/亮模式下运行特定应用程序

@@ -1,4 +1,1 @@
-### 1.4
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Make keyboard color adaptive to app color.键盘颜色根据APP颜色自行调整，个人觉得，呃呃呃 不好看 哈哈哈哈

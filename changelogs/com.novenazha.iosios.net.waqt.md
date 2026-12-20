@@ -1,4 +1,1 @@
-### 1.4
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Know more than just the current time！没有购买电话助手和nicebar的用户可以使用此款免费插件进行时间日期自定义，又get一项新技能

@@ -1,4 +1,1 @@
-### 116.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Enables the ability to install unsigned/fakesigned iOS applications.使用本插件可以直接在Filza（巨魔filza不行）中安装IPA软件，无需通过巨魔，有巨魔了何必这么麻烦

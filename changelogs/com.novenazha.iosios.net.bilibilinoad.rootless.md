@@ -1,4 +1,1 @@
-### 1.0.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- 去掉哔哩哔哩首页广告。Remove the home ad of BiliBili这是rootless版本，不要安装错

@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!"
+     "markdown": "Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS。\n**插件形态**：设置面板开关\n\n**作用范围**：设置、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Action name\n- Edit action、No options\n- Move action up、Move action down\n- Only modify labeled keys、Menu always above key\n- **键盘**：键盘\n- Swipe up action\n- Swipe down action\n- Swipe left action\n- Swipe right action\n- **长按**：长按\n- 键盘\n- Delete on touch up\n- Smart Insert\n- Override SwipeSelection\n- 键盘\n- Mirror case sensitive keys\n- **Glide type**：Glide type delay\n- Perform action、Key press、Menu changed\n- Legacy Haptics (use for 6s)\n- Show key labels\n- Auto generate labels\n- Direction preference\n- Add new action\n- **User saves**：Create/Import save\n- Edit keys"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Requires \"Change keyboard color\" to be enabled.\n- Keep in mind that uppercase and lowercase keys are different. Due to the way that the keyboard works, you may not be able to swipe some keys (ex: 123, shift).\n- Deletes characters when you remove your finger instead of when you place it down. Turning on allows safely assigning actions to the delete key.\n- Enables integration with autocorrect and smart punctuation. Disable if you are experiencing autocorrect issues.\n- Overrides the SwipeSelection gesture on keys that have a left/right swipe action bound.\n- Skip over the emoji keyboard when switching keyboard language.\n- Automatically mirror title and actions from uppercase to blank lowercase keys and vice versa.\n- Lower threshold = keys will be more sensitive to swiping."
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!"
+     "markdown": "- Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS"
     }
    ]
   }

@@ -1,4 +1,1 @@
-### 1.1-8
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Notifications page quick drop down to clean up all notifications通知栏快速下拉即可清理通知，并显示清理成功几条

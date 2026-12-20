@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Change your volume UI colors and more！更改音量UI颜色等！"
+     "markdown": "Change your volume UI colors and more！更改音量UI颜色等。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **背景颜色**：背景颜色、Shadow Color Selector\n- **圆角半径**：圆角半径\n- **Ringer Slider Colors**：Slider Active Color Selector、背景颜色、Ringer Slider Shadow Color Selector\n- **(Real) Volume Options**：Volume Color Selector、Volume Shadow Color Selector\n- **UILabel Options**：文字颜色"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.0\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Change your volume UI colors and more！更改音量UI颜色等"
     }
    ]
   }

@@ -1,1 +1,23 @@
-Now Playing info in Reachability Window！一个好看的音乐窗口，可能有偶尔失效的bug！
+Now Playing info in Reachability Window！一个好看的音乐窗口，可能有偶尔失效的bug。
+**插件形态**：设置面板开关
+
+**作用范围**：桌面 SpringBoard
+
+**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
+
+---
+
+**功能一览**
+
+- **模糊背景**：启用模糊背景
+- 开启
+- 动作
+- 布局
+- 背景
+- 杂项
+
+---
+
+**补充说明**
+
+- ReachPlayer 2.6

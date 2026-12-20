@@ -1,4 +1,1 @@
-### 1.0.6
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Count those notifications inside Apple notifications grouping！众所周知苹果的APP通知达到一定的数量就会被归纳到一个分组里，这个插件的作用就是统计这个分组里有几条消息，效果如截图所示！机车主感觉有点鸡肋！大爱无疆，有你真好

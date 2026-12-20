@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Adjustable split-screen, floating windows and Stage multitasking for iOS 15 - 26."
+     "markdown": "Adjustable split-screen, floating windows and Stage multitasking for iOS 15 - 26。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：系统 UI、桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **Edit floating style**：自定义\n- **Window scheduling**：Single ordinary window、Ordinary window limit\n- **Window opening animation**：Window opening animation\n- **Window closing animation**：Window closing animation\n- **Window resizing**：Window resizing\n- Stage resizing、Control bar position\n- **Window 2**：Show full interface、Proportional fit\n- 背景\n- **Move settings**：Range of movement\n- **Toolbar buttons**：Window 1 bottom controls、Borderline display、Kill App\n- **Window 1**：键盘\n- **Window 2**：键盘\n- 键盘\n- **Top / Bottom**：键盘\n- **Left / Right**：键盘\n- **键盘**：键盘\n- **通知**：Tap behavior\n- **通知**：通知\n- 通知\n- **Application scope**：Application scope、Selected apps\n- **Content scale**：Window 1 scale ratio、Stage scale ratio\n- **Window 1**：Scaling Mode\n- Camera Access\n- **黑名单**：Hide sidebar\n- **Icon startup**：Startup gesture\n- **Double-tap timing**：间隔\n- **Startup mode**：Startup category、Split layout、Floating style\n- **Full-screen shortcut**：状态栏\n- Floating customization、Split settings、Per-App Settings、键盘、通知\n- How to use、Export diagnostics\n- Banana repository (tap to copy)\n- Close all windows、Reset settings\n- **Top / Bottom**：Stretch to fill\n- **Split direction**：Swap split axes in landscape\n- **Waiting for second app**：Open another app\n- Favorite Apps\n- **Handle interaction**：Open sidebar\n- **后台切换器**：Startup Actions、Open card directly\n- **While Taking Screenshot**：Hide menu bar"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- Adjustable split-screen, floating windows and Stage multitasking for iOS 15 - 26."
+     "markdown": "- Adjustable split-screen, floating windows and Stage multitasking for iOS 15 - 26"
     }
    ]
   }

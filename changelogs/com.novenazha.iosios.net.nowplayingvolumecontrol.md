@@ -1,4 +1,1 @@
-### 1.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Always show volume control on the media controls！始终在媒体控件上显示音量控制

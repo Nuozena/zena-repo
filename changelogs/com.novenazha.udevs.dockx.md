@@ -1,1 +1,1 @@
-- Pasteboard shortcuts on your keyboard dock!
+- Pasteboard shortcuts on your keyboard dock

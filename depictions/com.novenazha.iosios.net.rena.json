@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "在 ios15系统的锁屏中，显示您最喜爱的应用程序（汉化：lans233）一款还不错的插件，喜欢的朋友们可以试试！通知用的是彩色通知插件！"
+     "markdown": "在 ios15系统的锁屏中，显示您最喜爱的应用程序（汉化：lans233）一款还不错的插件，喜欢的朋友们可以试试！通知用的是彩色通知插件。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 应用 1、应用 2、应用 3、应用 4、应用 5\n- **基础**：选择最喜欢的app、隐藏背景模糊\n- **定制**：宽度调整、高度调整、边距调整"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 在 ios15系统的锁屏中，显示您最喜爱的应用程序（汉化：lans233）一款还不错的插件，喜欢的朋友们可以试试！通知用的是彩色通知插件"
     }
    ]
   }

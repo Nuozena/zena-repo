@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "App Store搜索墨迹天气，本插件精简去除广告，无任何弹窗，世界那么浑浊，精简去除广告！"
+     "markdown": "App Store搜索墨迹天气，本插件精简去除广告，无任何弹窗，世界那么浑浊，精简去除广告。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.0.3\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- App Store搜索墨迹天气，本插件精简去除广告，无任何弹窗，世界那么浑浊，精简去除广告"
     }
    ]
   }

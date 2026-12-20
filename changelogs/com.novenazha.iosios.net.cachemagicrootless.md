@@ -1,4 +1,1 @@
-### 1.1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Add a button to your Control Center to clear the cache for the entire system. Simply tap the button and confirm the action to remove all cache files and see how much space you have freed up.控制中心添加快捷小扫把清理垃圾

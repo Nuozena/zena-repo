@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "watchOS widgets on your lock screen锁屏界面仿iWatch手表，非常的不错。"
+     "markdown": "watchOS widgets on your lock screen锁屏界面仿iWatch手表，非常的不错。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 启用\n- **位置调整**：水平偏移量 (像素)、垂直偏移量 (像素)\n- 通知偏移量 (像素)\n- 小组件间距 (像素)\n- **行数设置**：行数\n- **列数设置**：列数\n- **小组件尺寸**：尺寸样式\n- **背景样式与圆角**：背景样式、背景圆角弧度\n- 增加对比度\n- **文字颜色**：文字颜色\n- **应用小组件样式**：图标样式、显示应用角标"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 自动背景样式可根据浅色/深色模式自适应切换\n- 为单个小组件显示黑色背景，提升在复杂壁纸上的辨识度"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 4.1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- watchOS widgets on your lock screen锁屏界面仿iWatch手表，非常的不错"
     }
    ]
   }

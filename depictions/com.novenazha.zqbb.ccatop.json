@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Process Viewer for iOS GUI,updated for iOS 13 by SXX."
+     "markdown": "Process Viewer for iOS GUI,updated for iOS 13 by SXX。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.3\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- Process Viewer for iOS GUI,updated for iOS 13 by SXX"
     }
    ]
   }

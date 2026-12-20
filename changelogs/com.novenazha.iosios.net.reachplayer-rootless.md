@@ -1,4 +1,1 @@
-### 2.6
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Now Playing info in Reachability Window！一个好看的音乐窗口，可能有偶尔失效的bug

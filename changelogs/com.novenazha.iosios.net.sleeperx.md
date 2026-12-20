@@ -1,4 +1,1 @@
-### 4.0.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Set custom snooze times,skip alarms,and more with SleeperX.闹钟优化调整，已汉化！插件功能还不错

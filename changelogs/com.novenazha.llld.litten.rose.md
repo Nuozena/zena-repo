@@ -1,3 +1,1 @@
-### 1.0.9
-
-- 功能与外部插件一致，无额外改动
+- Global vibration configuration,covering almost any vibration adjustment that can be touched，全局震动配置，几乎覆盖能触摸的任意震感调节

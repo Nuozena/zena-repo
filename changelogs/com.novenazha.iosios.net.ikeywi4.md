@@ -1,4 +1,1 @@
-### 4.2.1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Adding a customizable row of keyboard键盘拓展，详情见插件截图

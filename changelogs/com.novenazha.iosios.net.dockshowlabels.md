@@ -1,4 +1,1 @@
-### 1.0.5
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Add the Labels Below the Dock as before iOS 11！Added to Marina too.在Dock栏下面显示软件名称，一个小插件，M哥发现的，也上传一下！插件无设置项，安装注销完成即可生效

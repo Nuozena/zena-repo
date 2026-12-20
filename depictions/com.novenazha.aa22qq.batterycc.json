@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "一个可以在 iOS 控制中心以独立模块形式实时显示电池百分比的越狱插件。"
+     "markdown": "一个可以在 iOS 控制中心以独立模块形式实时显示电池百分比的越狱插件。\n**插件形态**：控制中心模块\n\n**使用方式**：安装后进入「设置」→ 控制中心，编辑控制中心项目即可找到本插件新增的开关"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 3.0.0\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- 一个可以在 iOS 控制中心以独立模块形式实时显示电池百分比的越狱插件"
     }
    ]
   }

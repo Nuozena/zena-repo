@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。"
+     "markdown": "UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。"
+     "markdown": "- UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关"
     }
    ]
   }

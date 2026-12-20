@@ -1,1 +1,32 @@
-Enhance the stock CC or Prysm on the fly(修改控制中心背景图，有没有bug自行测试！
+Enhance the stock CC or Prysm on the fly(修改控制中心背景图，有没有bug自行测试。
+**插件形态**：设置面板开关
+
+**作用范围**：桌面 SpringBoard
+
+**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
+
+---
+
+**功能一览**
+
+- Support Development
+- 启用
+- Prysm 深色风格图像、Prysm浅色风格图像
+- 渐变
+- 渐变动画
+- 第一种颜色、第二种颜色
+- 渐变方向
+- 深色模式背景图、浅色模式背景图
+- 重置设置
+- 贡献者
+- 看一看
+
+---
+
+**补充说明**
+
+- 搬运工源🇨🇳
+
+汉化发布:@laileld
+
+来了老弟

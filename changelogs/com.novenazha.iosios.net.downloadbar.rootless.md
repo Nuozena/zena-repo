@@ -1,4 +1,1 @@
-### 1.0.2
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Hiện thanh tiến trình khi tải xuống,cập nhật ứng dụng！App Store下载、更新APP软件显示进度条，安装即生效，无设置项！更新修复bug

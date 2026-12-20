@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "KeyboardCat —— 一款实用越狱插件，安装后可在设置中按需启用。"
+     "markdown": "KeyboardCat —— 一款实用越狱插件，安装后可在设置中按需启用。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、等 2 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 启用小猫、动画样式、样式选择\n- **高级设置**：启用原生输入法、启用微信输入法"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 5.2.0-2\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- KeyboardCat —— 一款实用越狱插件，安装后可在设置中按需启用"
     }
    ]
   }

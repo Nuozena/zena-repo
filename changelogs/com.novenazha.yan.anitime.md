@@ -1,4 +1,1 @@
-### 1.2
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Animated anime characters as your clock digits.一款让你的锁屏时间变成动漫人物的插件，非常的可爱，喜欢异次元的用户的最爱了

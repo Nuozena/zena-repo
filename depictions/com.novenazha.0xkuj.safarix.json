@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Safari浏览器增强。"
+     "markdown": "Safari浏览器增强。\n**插件形态**：设置面板开关\n\n**作用范围**：Safari 浏览器、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 普通模式、隐私模式\n- **TAB BAR COLOR**：Static Color Tab Bar、Tab Bar Color\n- **地址栏**：地址栏、地址栏\n- **底部栏**：底部栏、底部栏\n- **ADDRESS CAPSULE COLOR**：Static Address Capsule Color、Address Capsule Color\n- **文字颜色**：文字颜色、文字颜色\n- **进度条**：进度条、进度条\n- **底部栏**：Custom Buttons Color\n- 启用标签页\n- 下载\n- **触感反馈**：触感反馈\n- **键盘**：键盘\n- Full Screen Scroll、Lock Bars Scrolling\n- **URL OPTIONS**：Show Full URL、Remove Prefixes from URL\n- Remove Suggested App Links、Bookmarks Last Visit\n- **TWEAK STATUS**：启用插件\n- Main Features\n- **底部栏**：底部栏\n- **JavaScript**：JavaScript\n- **HANDLE NEW TABS FROM DOMAINS**：New Tab Domain Policy\n- **User Agent**：User Agent\n- Restore to default settings"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Enable Tabs, just like on iPad - 15.1 AND ABOVE ONLY!\n- Share your downloads with any app you want\n- Get haptic feedback when new tab opens\n- Choose if you want the keyboard to automatically show when you press a new tab\n- Full screen scroll - will bring full screen experience scrolling when browing\n\t\t\tLock Bars while scrolling - will lock your upper and down tab when browsing and scrolling\n- Enable or disable the tweak\n- Different cool features\n- Colorize different elements in your safari"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.9.9.1\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- Safari浏览器增强"
     }
    ]
   }

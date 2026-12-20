@@ -1,4 +1,1 @@
-### 1.6.8
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Clear your badges from the Force Touch / 3D Touch Menu！Only appears on apps that have badges.一款快速清理角标的插件，安装之后注销生效，长按APP图标选择清理

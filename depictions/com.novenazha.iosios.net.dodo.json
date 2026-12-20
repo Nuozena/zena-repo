@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "The perfect Lock Screen redesign.锁屏美化，效果看截图！非常的安卓化，狂拽酷帅屌炸天！"
+     "markdown": "The perfect Lock Screen redesign.锁屏美化，效果看截图！非常的安卓化，狂拽酷帅屌炸天。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：（高: %@，低: %@）；在时钟和播放器之间显示分隔线；根据最近在听什么APP的音乐，就会建议那些APP；显示Dodo时间和播放器；选一些你常用的APP来显示在锁屏上；充电时，打开锁屏会显示绿闪光灯；在锁屏上显示你常用的APP；在收藏APP底部显示渐变\n- **可调项**：为你推荐、点击听音乐、时间与播放器外观、单元块、显示推荐的APP、移动字幕、移动长文字、时间与播放器、选择一个整体外观、时钟与播放器、只显示Dodo时间、只显示Dodo播放器"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 4.2.2\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- The perfect Lock Screen redesign.锁屏美化，效果看截图！非常的安卓化，狂拽酷帅屌炸天"
     }
    ]
   }

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "This is just the Chinese version of \"ftt\",工具作用：把Flex3补丁转换为Theos项目，补丁路径：/var/mobile/Library/Application Support/Flex3/patches.plist或前面加/var/jb。"
+     "markdown": "This is just the Chinese version of \"ftt\",工具作用：把Flex3补丁转换为Theos项目，补丁路径：/var/mobile/Library/Application Support/Flex3/patches.plist或前面加/var/jb。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.1\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- This is just the Chinese version of \"ftt\",工具作用：把Flex3补丁转换为Theos项目，补丁路径：/var/mobile/Library/Application Support/Flex3/patches.plist或前面加/var/jb"
     }
    ]
   }

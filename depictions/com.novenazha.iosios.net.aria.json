@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Enhance the stock CC or Prysm on the fly(修改控制中心背景图，有没有bug自行测试！"
+     "markdown": "Enhance the stock CC or Prysm on the fly(修改控制中心背景图，有没有bug自行测试。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Support Development\n- 启用\n- Prysm 深色风格图像、Prysm浅色风格图像\n- 渐变\n- 渐变动画\n- 第一种颜色、第二种颜色\n- 渐变方向\n- 深色模式背景图、浅色模式背景图\n- 重置设置\n- 贡献者\n- 看一看"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 搬运工源🇨🇳\n\n汉化发布:@laileld\n\n来了老弟"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.9.8.1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Enhance the stock CC or Prysm on the fly(修改控制中心背景图，有没有bug自行测试"
     }
    ]
   }

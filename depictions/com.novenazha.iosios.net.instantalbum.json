@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Your documents in one place这是一块图片便签插件，在桌面任何地方你都可以定住你选择的地方，然后复制粘贴，最多40张！用户可以在小部件中存储多达40个图像，这些图像可以从任何地方访问。从那里，您可以点击想要访问的文档图像，并在全屏视图中查看。在全屏观看图像时，您可以执行移动、调整大小和旋转等操作。"
+     "markdown": "Your documents in one place这是一块图片便签插件，在桌面任何地方你都可以定住你选择的地方，然后复制粘贴，最多40张！用户可以在小部件中存储多达40个图像，这些图像可以从任何地方访问。从那里，您可以点击想要访问的文档图像，并在全屏视图中查看。在全屏观看图像时，您可以执行移动、调整大小和旋转等操作。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **SELECTED PHOTOS**：Add Images\n- Show Grabber、Grabber Side、Grabber Position、Grabber Frame Color、Grabber General Color、Always Display Grabber、Dim Grabber\n- **TWEAK STATUS**：启用插件\n- Edit Your Album\n- Grabber Settings\n- **ACTIVATOR GESTURE**：Assign Activator To Show Docbox\n- Use Animations、Passcode When Locked\n- Restore to default settings"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- These are the photos for your instant album\n***PRESS RETURN KEY TO SAVE IMAGE DESCRIPTION!!***\n- Passcode When Locked - this will require you to input your passcode to view your album in lockscreen\n- Restore to default settings - will restore your tweak preferences back to first-time configuration\n- Made by: 0xkuj | v1.5"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.5\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Your documents in one place这是一块图片便签插件，在桌面任何地方你都可以定住你选择的地方，然后复制粘贴，最多40张！用户可以在小部件中存储多达40个图像，这些图像可以从任何地方访问。从那里，您可以点击想要访问的文档图像，并在全屏视图中查看。在全屏观看图像时，您可以执行移动、调整大小和旋转等操作"
     }
    ]
   }

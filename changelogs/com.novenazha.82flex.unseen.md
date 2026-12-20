@@ -1,3 +1,1 @@
-### 0.0.5
-
-- 功能与外部插件一致，无额外改动
+- Neutralizes CALayer disableUpdateMask in the render server 是一个iOS调整，它降低了普通应用程序检测或干扰屏幕截图、屏幕录制和隐藏图层标志的能力

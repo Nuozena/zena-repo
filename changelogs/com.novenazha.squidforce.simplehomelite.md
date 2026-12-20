@@ -1,1 +1,1 @@
-- Remove App Library View.
+- Remove App Library View

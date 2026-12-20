@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "适用于现代 iOS 越狱环境的模块化主题引擎与管理器。\nMarkTheme 0.3.3 支持导入 SnowBoard / IconBundles 风格主题，可主题化应用图标、\n文件夹、角标、状态栏、拨号盘、设置与分享界面。\n.\n支持跨主题混搭和功能独立开关；切换主题或混搭后，按提示 Respring 即可应用新外观。\n.\n提供 conventional rootless 与 RootHide 独立软件包，支持 iOS 17.0 至 18.x。\n请安装与你的越狱环境匹配的软件包，两个版本不可混装。"
+     "markdown": "适用于现代 iOS 越狱环境的模块化主题引擎与管理器。\nMarkTheme 0.3.3 支持导入 SnowBoard / IconBundles 风格主题，可主题化应用图标、\n文件夹、角标、状态栏、拨号盘、设置与分享界面。\n.\n支持跨主题混搭和功能独立开关；切换主题或混搭后，按提示 Respring 即可应用新外观。\n.\n提供 conventional rootless 与 RootHide 独立软件包，支持 iOS 17.0 至 18.x。\n请安装与你的越狱环境匹配的软件包，两个版本不可混装。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：设置、电话、桌面 SpringBoard、等 4 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：读取主题 Metadata；正在保存到 Library；已保存到 Library；导入已取消，相关私有临时数据已经移除；该主题包或目录未通过输入检查；跳过未通过严格结构或像素验证的图片后，没有剩余可用主题资源；已审阅主题未能覆盖 Library 当前快照，可以重试；当前导入状态不允许这个操作\n- **可调项**：导入主题、选择主题包或目录、建立安全私有副本、检查主题来源、暂存已验证资产、验证每张图片、可以审阅、正在安全取消、导入未能完成、主题预览、当前范围、明确确认、常见主题包格式已可用"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 适用于现代 iOS 越狱环境的模块化主题引擎与管理器。"
+     "markdown": "- 适用于现代 iOS 越狱环境的模块化主题引擎与管理器"
     }
    ]
   }

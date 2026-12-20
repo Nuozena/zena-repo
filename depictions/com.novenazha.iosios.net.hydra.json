@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Easy app shortcuts这是一款应用快捷方式的插件，效果如截图所示，又一款鸡肋插件，虽然没啥用的插件，不然小编要扣工资的！"
+     "markdown": "Easy app shortcuts这是一款应用快捷方式的插件，效果如截图所示，又一款鸡肋插件，虽然没啥用的插件，不然小编要扣工资的。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Menu Direction、Menu Blur、背景、Use Icon Limit\n- **App Selection**：黑名单\n- **Icon Badges**：Use Badges、图标颜色\n- Reset All Settings\n- **菜单外观**：隐藏背景\n- **应用程序图标**：显示通知点\n- **黑名单**：选择列入黑名单的应用程序"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Selecting down as activation direction will also disable the homescreen Spotlight gesture"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Easy app shortcuts这是一款应用快捷方式的插件，效果如截图所示，又一款鸡肋插件，虽然没啥用的插件，不然小编要扣工资的"
     }
    ]
   }

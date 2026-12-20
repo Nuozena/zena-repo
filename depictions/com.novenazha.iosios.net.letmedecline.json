@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "This tweak will show the Accept/Decline buttons when the phone is locked！此插件将在手机锁定时，增加来电话显示“接受/拒绝”按钮！"
+     "markdown": "This tweak will show the Accept/Decline buttons when the phone is locked！此插件将在手机锁定时，增加来电话显示“接受/拒绝”按钮。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- This tweak will show the Accept/Decline buttons when the phone is locked！此插件将在手机锁定时，增加来电话显示“接受/拒绝”按钮"
     }
    ]
   }

@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Flex 用于 iOS 开发调试工具"
+     "markdown": "Flex 用于 iOS 开发调试工具。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **开关**：功能启用、快捷菜单\n- **应用**：应用程序\n- **工具**：注销设备、重置配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 快捷菜单: 3D Touch或长按应用程序图标\n关闭后再次唤出方式\n应用程序: 切到后台再切回\nSpringBoard: 长按状态栏\n无需注销与重启App\n- 选择您需要启用的应用"
     },
     {
      "class": "DepictionSeparatorView"

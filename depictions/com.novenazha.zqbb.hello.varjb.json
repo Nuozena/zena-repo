@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "可以修复 relaxin 中的 snapper3 问题！"
+     "markdown": "可以修复 relaxin 中的 snapper3 问题。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：桌面 SpringBoard、设置\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- 可以修复 relaxin 中的 snapper3 问题"
     }
    ]
   }

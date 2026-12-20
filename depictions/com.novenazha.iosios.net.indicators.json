@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "修复支持iOS15+无根。"
+     "markdown": "修复支持iOS15+无根。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 排序列表\n- 手电筒指示器、设置浅色模式颜色、设置深色模式颜色\n- 显示录音指示器\n- 显示 VPN 指示器\n- 显示静音指示器\n- **Vertical locking**：显示锁定指示器\n- **低电量**：低电量\n- 显示勿扰指示器"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.2-22\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 修复支持iOS15+无根"
     }
    ]
   }

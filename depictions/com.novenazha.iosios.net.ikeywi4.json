@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Adding a customizable row of keyboard键盘拓展，详情见插件截图。"
+     "markdown": "Adding a customizable row of keyboard键盘拓展，详情见插件截图。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：Key 11 与 12 仅在某些语言的键盘生效；对不区分大小写的键盘显示设置；“键盘显示字符”是在键盘上所显示的字符。\n如未设置键盘显示字符，则预设为显示键盘输出字符；“键盘输出字符”是当您按下键盘后，在输入框中所显示的候选词条；我正在使用 #iKeywi4 來增加我 iPhone 键盘的自定义按键！；键盘显示字符 (可选设置)\n- **可调项**：←键盘输出字符、键盘模式、符号键盘、数字键盘、大写键盘、在特定应用内禁用、禁用 iKeywi、重新注销主屏幕、← 键盘显示字符、延伸模式、紧密模式、显示为大写键盘、重置所有设置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 4.2.1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Adding a customizable row of keyboard键盘拓展，详情见插件截图"
     }
    ]
   }

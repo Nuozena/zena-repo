@@ -1,3 +1,1 @@
-### 1.5-6+debug
-
-- 功能与外部插件一致，无额外改动
+- A little tweak to make your LockScreen rounder！下拉通知圆角

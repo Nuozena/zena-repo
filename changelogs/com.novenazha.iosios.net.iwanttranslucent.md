@@ -1,4 +1,1 @@
-### 0.9.4
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- An awesome MobileSubstrate tweak indeed这是一款让你的3Dtouch透明的插件，看起来还不错，安装注销生效

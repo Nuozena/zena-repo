@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Enhancer for the system Phone app一款电话拨号增强插件，长按底部最近通话或者通讯录出来插件设置，暂时无汉化，请按本小编的截图翻译，功能不是很多。"
+     "markdown": "Enhancer for the system Phone app一款电话拨号增强插件，长按底部最近通话或者通讯录出来插件设置，暂时无汉化，请按本小编的截图翻译，功能不是很多。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：电话\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Enhancer for the system Phone app一款电话拨号增强插件，长按底部最近通话或者通讯录出来插件设置，暂时无汉化，请按本小编的截图翻译，功能不是很多"
     }
    ]
   }

@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "更换搜狗输入法 Logo，自定义动作快捷呼出剪贴板。"
+     "markdown": "更换搜狗输入法 Logo，自定义动作快捷呼出剪贴板。\n**插件形态**：设置面板开关\n\n**作用范围**：等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **键盘**：从相册选择、恢复默认图标\n- 点击图标、长按图标"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 更换搜狗输入法 Logo，自定义动作快捷呼出剪贴板。"
+     "markdown": "- 更换搜狗输入法 Logo，自定义动作快捷呼出剪贴板"
     }
    ]
   }

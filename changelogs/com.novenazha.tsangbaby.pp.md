@@ -1,1 +1,1 @@
-- Beautiful battery but pp.
+- Beautiful battery but pp

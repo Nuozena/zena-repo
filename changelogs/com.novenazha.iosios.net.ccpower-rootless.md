@@ -1,4 +1,1 @@
-### 1.9-4
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Control Center Quick Power Tool,Supports iOS11-iOS15Control Center快速电源工具，支持iOS11-iOS15

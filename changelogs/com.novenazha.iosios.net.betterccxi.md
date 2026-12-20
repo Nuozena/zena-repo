@@ -1,4 +1,1 @@
-### 1.6.1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Enhance your control center on iOS 11 and iOS 15控制中心美化，此为转插，需要legacy插件支持，可能有注销重启风险，请大家自行考虑

@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "阻止指定的应用重定向到 App Store、Safari 或其他应用。意思就是防止打开这个软件弹出了广告突然让你去下载另一个应用，或者打开浏览器链接，一款还不错的小插件，需要的用户可以试试！"
+     "markdown": "阻止指定的应用重定向到 App Store、Safari 或其他应用。意思就是防止打开这个软件弹出了广告突然让你去下载另一个应用，或者打开浏览器链接，一款还不错的小插件，需要的用户可以试试。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Block from Launching Others、Block from Being Launched\n- Delayed Cancellation\n- Simulate Handled Request\n- **Common Blocks**：App Store\n- **Custom Blocks**：Add Custom Block…\n- **Custom Bypasses**：Add Custom Bypass…\n- Show Denied Banner、Application Settings\n- Allow Recording、Redirect History\n- Reset All…"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Pause all blocks automatically in 10 seconds each time when application become active.\n- This tweak is designed to prevent redirections from Safari, Chrome, and other apps to the App Store, Safari, and other apps.\n- These records will be cleared each time you reboot your device."
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 阻止指定的应用重定向到 App Store、Safari 或其他应用。意思就是防止打开这个软件弹出了广告突然让你去下载另一个应用，或者打开浏览器链接，一款还不错的小插件，需要的用户可以试试"
     }
    ]
   }

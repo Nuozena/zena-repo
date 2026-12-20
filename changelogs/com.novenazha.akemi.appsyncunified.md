@@ -1,3 +1,1 @@
-### 116.0
-
-- 功能与外部插件一致，无额外改动
+- Enables the ability to install unsigned/fakesigned iOS applications

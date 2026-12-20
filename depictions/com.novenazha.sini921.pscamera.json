@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "系统相机App简单优化，使用了一些PoomSmart的开源代码"
+     "markdown": "系统相机App简单优化，使用了一些PoomSmart的开源代码。\n**插件形态**：设置面板开关\n\n**作用范围**：等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **相机界面设置**：相机全屏模式\n- **便捷切换镜头**：双击切换镜头\n- **拍照快门声音**：禁用快门声音\n- **录制暂停恢复**：暂停恢复按钮\n- **视频录制配置**：快速更改配置\n- **快速启用手电**：快速开关手电\n- **视频录制时间**：录制显示毫秒、时间格式设置\n- **相机模式设置**：自定相机模式、相机模式设置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**版本演进**\n\n**0.0.1-5**\n- 新增取景框全屏功能\n- 新增双击取景框切换前后摄像头功能\n- 新增禁用拍照快门声功能"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 系统相机App简单优化，使用了一些PoomSmart的开源代码"
+     "markdown": "- **0.0.1-5**：新增取景框全屏功能\n- **0.0.1-5**：新增双击取景框切换前后摄像头功能\n- **0.0.1-5**：新增禁用拍照快门声功能"
     }
    ]
   }

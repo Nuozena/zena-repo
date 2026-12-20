@@ -1,4 +1,1 @@
-### 1.1-2
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Undo,redo,select all,copy,cut and paste actions on bottom of keyboard. ActionBar Free Reborn Edition键盘增强，增加复制、粘贴、撤销按钮，详情请看截图

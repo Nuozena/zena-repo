@@ -1,3 +1,1 @@
-### 0.0.1
-
-- 功能与外部插件一致，无额外改动
+- Repairs Crane PKDServer discovery on iOS 17.在 iOS 17 上修复 Crane PKDServer 发现

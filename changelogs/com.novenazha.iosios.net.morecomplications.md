@@ -1,4 +1,1 @@
-### 1.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Add more complications to your Lock Screen.仅支持iOS16系统，锁屏挂件插件，效果看截图

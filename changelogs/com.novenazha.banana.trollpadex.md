@@ -1,3 +1,1 @@
-### 2.0.8
-
-- 功能与外部插件一致，无额外改动
+- 为 iPhone 带来更灵活的多任务、窗口与外接显示体验。Enhanced iPhone multitasking and Stage Manager controls based on TrollPad

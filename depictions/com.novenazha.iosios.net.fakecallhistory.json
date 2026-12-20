@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Add fake calls to your call history！这是一款伪造通话记录的插件，具体怎么操作插件里有写，设置之后多打开几次系统自带的电话APP，一个抵一万个，无需那么多乱七八糟的源！越狱必加！"
+     "markdown": "Add fake calls to your call history！这是一款伪造通话记录的插件，具体怎么操作插件里有写，设置之后多打开几次系统自带的电话APP，一个抵一万个，无需那么多乱七八糟的源！越狱必加。\n**插件形态**：设置面板开关\n\n**作用范围**：电话\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 拔出、拔入\n- 添加呼叫"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 如何使用：\n1.输入电话号码。\n2.添加虚假呼叫的持续时间（0=未接）。\n3.添加从现在开始的小时数和分钟数。\n4.为过去或未来设定时间。\n5.设置呼叫拨出或拨入。\n6.切换添加呼叫开关并关闭手机应用程序（可能需要多次才能显示呼叫）。\n- 搬运工源🇨🇳汉化分享"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.4.2\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Add fake calls to your call history！这是一款伪造通话记录的插件，具体怎么操作插件里有写，设置之后多打开几次系统自带的电话APP，一个抵一万个，无需那么多乱七八糟的源！越狱必加"
     }
    ]
   }

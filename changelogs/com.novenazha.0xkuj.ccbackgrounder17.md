@@ -1,3 +1,1 @@
-### 1.0.0
-
-- 功能与外部插件一致，无额外改动
+- Add "Toggle Background Mode" action to Control Center,with an optional auto-toggle for chosen apps

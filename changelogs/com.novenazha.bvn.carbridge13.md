@@ -1,3 +1,1 @@
-### 2.0.18k
-
-- 功能与外部插件一致，无额外改动
+- Open any app in CarPlay

@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Magical iOS App Switcher机车主个人认为这是一款很糟糕的插件，改变了后台切换模式，但是太容易误触了吧。"
+     "markdown": "Magical iOS App Switcher机车主个人认为这是一款很糟糕的插件，改变了后台切换模式，但是太容易误触了吧。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **WitcherPreferences First Page**：Awesome Switch 1"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.0.1~alpha\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Magical iOS App Switcher机车主个人认为这是一款很糟糕的插件，改变了后台切换模式，但是太容易误触了吧"
     }
    ]
   }

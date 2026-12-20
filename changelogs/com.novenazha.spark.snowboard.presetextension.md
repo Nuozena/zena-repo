@@ -1,4 +1,1 @@
-### 1.1.0~Beta4-rootless
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- SnowBoard Presets Extension快速切换保存的滑雪板主题

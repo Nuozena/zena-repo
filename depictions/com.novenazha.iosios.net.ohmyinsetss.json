@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "控制中心模块五列显示，一款还不错的插件，效果如截图介绍所示！个人觉得betterCC也更好看。"
+     "markdown": "控制中心模块五列显示，一款还不错的插件，效果如截图介绍所示！个人觉得betterCC也更好看。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：启用 Oh My Insets；请支持我们的其他付费作品，谢谢！\n- **可调项**：启用五列布局、重置为默认值、扩展尾端缩进、扩展首端缩进、紧凑首端缩进、紧凑尾端缩进、「乌龙工作室」倾情献制、妙手回春"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.2\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 控制中心模块五列显示，一款还不错的插件，效果如截图介绍所示！个人觉得betterCC也更好看"
     }
    ]
   }

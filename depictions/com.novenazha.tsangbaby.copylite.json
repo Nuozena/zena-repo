@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "CopyLite clipboard history manager for iOS with text, image, search, and paste support."
+     "markdown": "CopyLite clipboard history manager for iOS with text, image, search, and paste support。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI、等 2 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **剪贴板**：Enable CopyLite\n- **Open CopyLite**：键盘、键盘、Replace Dictation Key\n- Max History Items、Record Images、Image Text Search、Record URLs、Auto-Cleanup Days\n- Vertical List Layout、Auto-Close After Copy、触感反馈\n- Text Compatibility Paste Mode\n- **Data Management**：全部清除、Build Image Text Index、Reset Settings\n- Tsangbaby Personal Repo"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- A modern clipboard history manager for iOS."
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- CopyLite clipboard history manager for iOS with text, image, search, and paste support."
+     "markdown": "- CopyLite clipboard history manager for iOS with text, image, search, and paste support"
     }
    ]
   }

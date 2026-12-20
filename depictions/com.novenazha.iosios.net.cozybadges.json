@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "A cozy place for your badges彩色角标通知，显示在APP下面，非常的好看呀，好秀！经典插件！效果看截图介绍。"
+     "markdown": "A cozy place for your badges彩色角标通知，显示在APP下面，非常的好看呀，好秀！经典插件！效果看截图介绍。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **Color Settings**：自动、Manual Color\n- **Text Replacement**：Per-App Settings\n- **Regular Labels**：Hide Labels、Hide Dock Labels、Raise Dock Icons\n- **Tweak Switch**：Enabled in Dock\n- **Main Options**：Regular Labels、通知\n- **Label Offset**：Vertical position of desktop label、Vertical position of Dock bar label"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Use @ as a placeholder for the number of notifications.\n- Developed with ♥ by NoisyFlake"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.2-4\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- A cozy place for your badges彩色角标通知，显示在APP下面，非常的好看呀，好秀！经典插件！效果看截图介绍"
     }
    ]
   }

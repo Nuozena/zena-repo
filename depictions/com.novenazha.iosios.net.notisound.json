@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "自定义每个APP的消息通知音，未汉化，请参考截图使用！"
+     "markdown": "自定义每个APP的消息通知音，未汉化，请参考截图使用。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 启用\n- 启用锁定屏幕（通过）\n- 拍照\n- 发送定位信息\n- 额外选项\n- 闹钟声音\n- 照片画质\n- **自定义固定**：自定义固定、输入密码\n- **电话号码**：发送短信、电话号码\n- **远程命令**：发信息、发邮件、短语\n- **收件人电子邮件地址**：邮箱、邮箱\n- 面临的问题\n- 应用改变\n- **联系我**：在推特上关注我、捐赠"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 当充电器断开连接时，按配置启动报警器\n- 当警报器响起时拍摄正面照片\n- 报警时通过电子邮件或短信发送位置\n- Extra options when alarm fires\n- Configure custom alarm sounds\n- Select captured photo quality\n- Set number of attempts before alarm firing.\n- Enter the countdown time in seconds!"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.4\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 自定义每个APP的消息通知音，未汉化，请参考截图使用"
     }
    ]
   }

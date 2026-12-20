@@ -1,4 +1,1 @@
-### 1.0.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Change your volume UI colors and more！更改音量UI颜色等

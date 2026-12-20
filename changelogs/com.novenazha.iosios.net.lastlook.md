@@ -1,4 +1,1 @@
-### 4.2.2
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- An AOD tweak that feels stock,with endless possibilities！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新

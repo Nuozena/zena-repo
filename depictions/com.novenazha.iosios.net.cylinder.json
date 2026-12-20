@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Make your icons dance为桌面图标翻转提供特效。具体效果请查看插件截图介绍，非常的nice好用，目前已支持新版本越狱。"
+     "markdown": "Make your icons dance为桌面图标翻转提供特效。具体效果请查看插件截图介绍，非常的nice好用，目前已支持新版本越狱。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.2.0-1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Make your icons dance为桌面图标翻转提供特效。具体效果请查看插件截图介绍，非常的nice好用，目前已支持新版本越狱"
     }
    ]
   }

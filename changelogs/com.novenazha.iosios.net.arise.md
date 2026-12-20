@@ -1,4 +1,1 @@
-### 1.2.3
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Customize and automate your lock screen.锁屏增强，界面显示通知视图等等

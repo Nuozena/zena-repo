@@ -1,3 +1,1 @@
-### 1.0
-
-- 功能与外部插件一致，无额外改动
+- Double-click the home screen to lock the device双击锁屏---roothide

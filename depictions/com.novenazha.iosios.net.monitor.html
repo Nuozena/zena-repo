@@ -16,6 +16,14 @@ hr{border:0;border-top:1px solid rgba(120,120,128,.25);margin:18px 0}
 </style></head><body>
 <h1>CPU去温控</h1><div class="sub">v1.6.2-105</div>
 <div class="welcome">欢迎使用诺泽娜的越狱源</div>
-<p>温控插件 — 注入 thermalmonitord 阻止高温降频/降亮度。双防护层：IOKit 层拦截传感器读写 + Darwin 通知广播；ObjC 层钩住 ThermalManager/ThermalControl 决策树、控制力度计算、热压力升级。所有钩子有独立开关，75°C 安全阀自动放行紧急保护。支持软化模式（减半不归零）和热配置表修改（+5°C 阈值）。</p><hr><ul><li>当前版本：<b>1.6.2-105</b></li><li>开发者：Huayuarc</li></ul><hr><h2>抽取记录</h2><h3>1.6.2-105</h3>
-<ul><li>常规功能更新与体验优化</li><li>已适配本源版本，可正常安装使用</li></ul>
+<p>温控插件 — 注入 thermalmonitord 阻止高温降频/降亮度。双防护层：IOKit 层拦截传感器读写 + Darwin 通知广播；ObjC 层钩住 ThermalManager/ThermalControl 决策树、控制力度计算、热压力升级。所有钩子有独立开关，75°C 安全阀自动放行紧急保护。支持软化模式（减半不归零）和热配置表修改（+5°C 阈值）。</p>
+<p><b>插件形态</b>：控制中心模块 + 设置面板开关</p>
+<p><b>作用范围</b>：桌面 SpringBoard、设置、系统 UI、等 3 个应用/进程</p>
+<p><b>使用方式</b>：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数</p>
+<hr>
+<p><b>功能一览</b></p>
+<ul><li><b>温度保护</b>：温度保护总开关、运行方式、过热自动保护、温度正常后自动恢复</li><li>屏蔽高温温度计警告</li><li>防温控暗屏</li><li>设备朝下自动锁屏</li><li><b>阳光暴晒</b>：锁定阳光暴晒模式</li><li>屏蔽部件与维修记录</li><li><b>SmartBatteryAPI 智能停充</b>：使用 SmartBatteryAPI、智能停充、停充时自动禁流、停充电量</li><li><b>ProMotion 刷新率</b>：强制 120Hz</li><li>重启用户空间</li></ul>
+<hr>
+<p><b>补充说明</b></p>
+<ul><li>开启后按所选运行方式管理性能：低功耗降低功耗与发热，稳定高性能保持原生调频并拦截热降频，极限满频强制满功率预算。过热时自动降功耗，温度正常约 5 秒后自动恢复。</li><li>开启后阻止全屏「iPhone 需要冷却」警告及其高温强制锁屏行为；关闭后恢复系统原生提示与保护。</li><li>温控不再压低屏幕亮度：上限始终锁定在本机最高值（13 Pro 为 1060 nits），自动亮度与手动滑块仍按你的设置生效。注销、重启用户空间或重新越狱后会自动恢复。</li><li>开启后，SpringBoard 检测到设备屏幕朝下时模拟按下锁屏键。仅注入 SpringBoard，默认关闭。</li><li>强制锁定阳光暴晒 (Sunlight) 模式：屏幕亮度上限与对比度按强光环境提升，不再等待环境光判断；关闭即恢复系统自动检测。</li><li>开启后隐藏设置首页及“通用 → 关于本机”中的部件与服务历史，覆盖电池、屏幕、相机等未知/更换部件记录，并保留电池健康页面显示。关闭后恢复系统原生记录。</li><li>移植 ChargeLimiter 电量阈值核心：可优先使用 AppleSmartBattery，达到阈值后通过 PredictiveChargingInhibit 停充；可选同时将 ExternalConnected 置为 false 禁流。电量下降 5% 后先恢复输入再恢复充电。</li><li>强制 120Hz 仅作用于支持 ProMotion 的设备。开启后对 CADisplayLink、CAFrameRateRange、CAContext 与显示偏好统一提升到 120Hz，不包含温度回落保护。</li></ul><hr><ul><li>当前版本：<b>1.6.2-105</b></li><li>开发者：Huayuarc</li></ul><hr><h2>抽取记录</h2><ul><li>温控插件 — 注入 thermalmonitord 阻止高温降频/降亮度。双防护层：IOKit 层拦截传感器读写 + Darwin 通知广播；ObjC 层钩住 ThermalManager/ThermalControl 决策树、控制力度计算、热压力升级。所有钩子有独立开关，75°C 安全阀自动放行紧急保护。支持软化模式（减半不归零）和热配置表修改（+5°C 阈值）</li></ul>
 </body></html>

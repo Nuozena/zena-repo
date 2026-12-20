@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Change your font！字体更换工具，不是很好用的字体更换插件，滑雪板snowboard比较好用，可以添加主题源，直接下载字体即可！适合小白使用，简单！是傻子都会用的换字体工具！"
+     "markdown": "Change your font！字体更换工具，不是很好用的字体更换插件，滑雪板snowboard比较好用，可以添加主题源，直接下载字体即可！适合小白使用，简单！是傻子都会用的换字体工具。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：更改字体后，轻松清除缓存。只需两次点击；您可以在谷歌字体中探索新字体并将其下载到您的设备上；字体大小功能可能会导致意外问题。\n如果不需要，请保留1.0；开发信息(🇨🇳搬运工源分享)；启用UILabel Hook；如果启用了此选项，A-Font会将CSS注入WebKit。某些字体在 Safari 浏览器中不可用\n- **可调项**：A-Font 设置、许可证、打开字体目录、清除字体缓存、黑名单、在线浏览字体、A-Font 很方便、WebKit中启用、粗体字体、A-Font 很快速、更改你的字体！、使用非重要标签、A-Font 很简单"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.10.1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Change your font！字体更换工具，不是很好用的字体更换插件，滑雪板snowboard比较好用，可以添加主题源，直接下载字体即可！适合小白使用，简单！是傻子都会用的换字体工具"
     }
    ]
   }

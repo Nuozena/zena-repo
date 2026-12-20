@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "据说这是一款模仿iOS26样式的控制中心插件，安装之后注销生效，无效也不用反馈，卸载即可！"
+     "markdown": "据说这是一款模仿iOS26样式的控制中心插件，安装之后注销生效，无效也不用反馈，卸载即可。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 顶部按钮\n- Add Button Color、Power Button Color\n- Enable Liquid Glass\n- Render Rate\n- Capture Rate、Adaptive Capture\n- Capture Quality\n- Glass Tint、Backdrop Blur、Chromatic Dispersion、Specular Highlights\n- **GLASS SHAPE**：Bezel Width、Glass Thickness\n- Refraction Scale、Refractive Index\n- Specular Intensity、Light Angle\n- 模糊半径\n- Enable Material Overrides\n- 顶部按钮、Media Player\n- **Liquid Glass Add-On**：Liquid Glass、Material Settings\n- Enable Tinted Slider Glyphs\n- **Brightness Slider**：图标颜色\n- **Volume Slider**：图标颜色"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Render Rate controls how often the glass shader draws. Higher = smoother but more GPU usage.\n- Capture Rate controls how often the wallpaper behind modules is re-captured. This is the main CPU cost — lower values reduce scroll stutter. Each capture takes ~30ms on A-series chips.\n- Capture Quality sets the resolution of the backdrop texture. 15% = fastest/blurriest, 35% = balanced (default), 100% = pixel-perfect but heavy on CPU/GPU.\n- Glass Tint (0–80%): darkens the backdrop behind modules for better readability. 0 = fully clear, 15% = subtle tint, 50%+ = very dark. Default 15%. Disabling other effects reduces GPU workload.\n- Bezel Width (2–40): thickness of the refractive edge ring. Default 14. Glass Thickness (10–200): depth of the virtual lens. Higher values increase refraction distortion. Default 80.\n- Blur Radius (0.5–20): Gaussian sigma applied to the captured backdrop. 0.5 = nearly clear, 4 = frosted, 20 = heavily blurred. Default 4. Higher values slightly increase GPU load.\n- Controls the material for auxiliary elements such as expanded module overlays and secondary panels. Blur Radius adjusts the background blur intensity behind these elements.\n- Set to -1 to use default values."
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.6\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 据说这是一款模仿iOS26样式的控制中心插件，安装之后注销生效，无效也不用反馈，卸载即可"
     }
    ]
   }

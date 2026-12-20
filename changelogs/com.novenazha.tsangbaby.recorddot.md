@@ -1,1 +1,1 @@
-- Make your screen recording pill a dot.
+- Make your screen recording pill a dot

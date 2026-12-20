@@ -1,4 +1,1 @@
-### 2.4.0-rootless
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Shows album artwork behind the music module in the iOS 11-13 control center控制中心音乐模块显示音乐专辑背景

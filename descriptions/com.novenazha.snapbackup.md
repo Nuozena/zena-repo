@@ -1,4 +1,4 @@
-越狱插件与配置备份恢复工具（rootless + RootHide 隐根适配）
+越狱插件与配置备份恢复工具（rootless + RootHide 隐根适配）。
 轻量、现代 UI 的越狱备份工具，专为解决重装、重越狱、迁移插件与配置的痛点而设计。
 .
 【核心功能】
@@ -29,3 +29,24 @@
 .
 RootHide 隐根专门适配：正确读取隐根容器 apt 数据库、动态解析真实 jbroot、不受 .jbroot-xxxx 隔离目录干扰。
 备份目录：/var/mobile/Documents/SnapBackup/；后台不常驻，打开才执行，不耗电。
+**插件形态**：设置面板开关
+
+**作用范围**：桌面 SpringBoard
+
+**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
+
+---
+
+**功能一览**
+
+- 打开 SnapBackup
+- **备份目录**：查看环境信息
+- **关于**：版本
+
+---
+
+**补充说明**
+
+- 所有备份文件保存在 /var/mobile/Documents/SnapBackup/。可通过文件 App 或 Filza 访问。
+- SnapBackup 轻量备份工具 —— 专为 rootless + RootHide 隐根环境适配。
+备份逻辑仅在打开工具时执行，后台不常驻、不耗电。

@@ -1,4 +1,1 @@
-### 1.2-6
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Quickly clean up all red badge on desktop via Control Center,Support iOS15-16通过控制中心快速清理桌面上的所有红色标记，支持iOS15-16

@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "A modern (and safe) Upscale alternative！不是特别需要的人，请谨慎使用该插件！Description: 现代（且安全）的高档替代品！状态栏、分辨率修改神器！唯一个可以完美实现X状态栏的插件！选择828像素即可实现！"
+     "markdown": "A modern (and safe) Upscale alternative！不是特别需要的人，请谨慎使用该插件！Description: 现代（且安全）的高档替代品！状态栏、分辨率修改神器！唯一个可以完美实现X状态栏的插件！选择828像素即可实现。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Nezuko in Haxi0 Server"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.0\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- A modern (and safe) Upscale alternative！不是特别需要的人，请谨慎使用该插件！Description: 现代（且安全）的高档替代品！状态栏、分辨率修改神器！唯一个可以完美实现X状态栏的插件！选择828像素即可实现"
     }
    ]
   }

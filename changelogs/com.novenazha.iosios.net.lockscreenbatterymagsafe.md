@@ -1,4 +1,1 @@
-### 1.0.4
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- 将设备连接到电源时，在锁定屏幕上启用原生MagSafe充电动画。Enable new native MagSafe charging view on lockscreen when connecting device to power source

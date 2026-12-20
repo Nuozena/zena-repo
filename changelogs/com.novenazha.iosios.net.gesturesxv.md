@@ -1,4 +1,1 @@
-### 1.6.1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- iPhone X gestures brought to older iPhones compatible with iOS 15为旧设备提供全面屏手势

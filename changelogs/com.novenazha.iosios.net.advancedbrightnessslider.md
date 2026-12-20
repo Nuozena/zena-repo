@@ -1,4 +1,1 @@
-### 1.2.1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Tweak to dim the screen even further with the brightness slider in Control Center使用Control Center中的亮度滑块进行调整以进一步调暗屏幕

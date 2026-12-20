@@ -1,3 +1,1 @@
-### 4.2
-
-- 功能与外部插件一致，无额外改动
+- 越狱插件，最优雅的触摸轨迹。Display your touch interactions

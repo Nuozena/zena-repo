@@ -1,4 +1,1 @@
-### 1.0.3
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Custom Colors/Options for Statusbar on System Wide！系统状态栏多样化自定义，详情看截图，已安装同类型插件huestatusbar可以不用安装，功能基本差不多

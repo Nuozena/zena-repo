@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "控制中心锁屏模块"
+     "markdown": "控制中心锁屏模块。\n**插件形态**：控制中心模块\n\n**使用方式**：安装后进入「设置」→ 控制中心，编辑控制中心项目即可找到本插件新增的开关"
     },
     {
      "class": "DepictionSeparatorView"

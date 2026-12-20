@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Organize your settings插件归类，功能与Settingrevamp类似，大家不要两个一起装，有冲突。感觉这个不太好用。"
+     "markdown": "Organize your settings插件归类，功能与Settingrevamp类似，大家不要两个一起装，有冲突。感觉这个不太好用。\n**插件形态**：设置面板开关\n\n**作用范围**：设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Use Banner Image、Add To iCloud Group、Add To Shuffle Group、Banner Height、Banner Image\n- Enable 3DTouch、Inset Tables、Shuffle Group Radius、Shuffle Group Index\n- Section Titles\n- Support, Creator, & Donations、Backup & Restore\n- **Shuffle Section Titles**：Tweaks Title、AppStore Title、System Apps Title\n- **Advanced Section Titles**：Bundles Title、Dylibs Title、Packages Title、Sources Title、Advanced Title\n- Make a Donation\n- Submit an Issue\n- Email Support\n- Copy Tweak List"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.6.2\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Organize your settings插件归类，功能与Settingrevamp类似，大家不要两个一起装，有冲突。感觉这个不太好用"
     }
    ]
   }

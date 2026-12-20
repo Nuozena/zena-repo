@@ -1,4 +1,1 @@
-### 0.0.1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Hide these anyoing quick action buttons on the Lockscreen.本插件主要功能去除锁屏界面手电筒和相机按钮，安装注销后生效，无设置选项

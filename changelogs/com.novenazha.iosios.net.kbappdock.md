@@ -1,4 +1,1 @@
-### 1.8.5
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- You can arrange apps on the dock of keyboard ⌨️.键盘上增加APP跳转，看截图介绍，第三方键盘也可以！请大家多多支持

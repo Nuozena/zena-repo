@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Control your text or translate as you wish."
+     "markdown": "Control your text or translate as you wish。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：竖屏时X轴位置(左<-->右)；球不被Snapper截图界面遮挡；横屏时X轴位置(左<-->右)；QQ 支持 8.9.58 及以下版本；跳转链接和搜索时复制选词；Things 3.17.2 测试可用；HammerIt 模式选择；怎么获取百度appid和appkey，点我\n- **可调项**：推特联系反馈、启用搜索按钮、搜索按钮自定义文本、移除浏览量按钮、总开关、切换翻译服务、启用分词按钮、长按项目触发、启用翻译按钮、使用说明、谷歌API、保留全部、搜索按钮使用图标、Base64解码"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- Control your text or translate as you wish."
+     "markdown": "- Control your text or translate as you wish"
     }
    ]
   }

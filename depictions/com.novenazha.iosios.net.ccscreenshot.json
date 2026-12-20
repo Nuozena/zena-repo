@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "控制中心截图模块，如果有冲突安装不了，请卸载相关插件！"
+     "markdown": "控制中心截图模块，如果有冲突安装不了，请卸载相关插件。\n**插件形态**：控制中心模块\n\n**使用方式**：安装后进入「设置」→ 控制中心，编辑控制中心项目即可找到本插件新增的开关"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.0-1\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 控制中心截图模块，如果有冲突安装不了，请卸载相关插件"
     }
    ]
   }

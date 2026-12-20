@@ -1,1 +1,1 @@
-- Remove Today View and App Library View.
+- Remove Today View and App Library View

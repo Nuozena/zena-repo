@@ -1,4 +1,1 @@
-### 2.0.0k
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Minimal design without compromise一款控制中心美化插件，尽情享受吧

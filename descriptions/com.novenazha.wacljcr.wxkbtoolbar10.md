@@ -27,3 +27,8 @@
 - 安装 v4.0 会自动移除旧的 NativeKB，原有设置继续沿用
 - 设置入口：设置 → 输入法自定义优化；.
 支持 iOS 15 – 16 的 rootless 越狱（Relaxin / Dopamine / RootHide），依赖 mobilesubstrate 或 ellekit、preferenceloader。
+**插件形态**：设置面板开关
+
+**作用范围**：系统 UI
+
+**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数

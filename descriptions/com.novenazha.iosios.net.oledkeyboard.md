@@ -1,1 +1,6 @@
-OLED Dark Mode for iOS System Keyboard深色模式下键盘背景显示为纯黑，效果看截图，一款小插件，喜欢的小伙伴们可以试试！
+OLED Dark Mode for iOS System Keyboard深色模式下键盘背景显示为纯黑，效果看截图，一款小插件，喜欢的小伙伴们可以试试。
+**插件形态**：注入式插件，无独立设置面板
+
+**作用范围**：系统 UI
+
+**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置

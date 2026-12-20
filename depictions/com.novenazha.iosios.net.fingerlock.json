@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "An intuitive way to unlock your device个性化锁屏按钮，自定义图标。"
+     "markdown": "An intuitive way to unlock your device个性化锁屏按钮，自定义图标。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Bug报告、功能请求\n- 仓库\n- **主题**：选定主题\n- **色彩着色**：使用色彩着色\n- **高亮显示**：禁用高亮显示\n- **触觉**：反馈级别\n- **编辑器**：使用锁屏编辑器、打开编辑器\n- **锁屏元素**：隐藏解锁信息、隐藏页面点\n- **操作**：自动解锁、解锁时隐藏、禁用滑动手势\n- **按钮**：自定义按钮\n- **锁屏**：配置锁屏\n- **更多信息**：关于"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 3.0.2\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- An intuitive way to unlock your device个性化锁屏按钮，自定义图标"
     }
    ]
   }

@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "在录屏的时候显示您触摸屏幕的位置，方便用户知道你干了啥，非常使用的一款插件！"
+     "markdown": "在录屏的时候显示您触摸屏幕的位置，方便用户知道你干了啥，非常使用的一款插件。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.4-3\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 在录屏的时候显示您触摸屏幕的位置，方便用户知道你干了啥，非常使用的一款插件"
     }
    ]
   }

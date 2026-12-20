@@ -1,1 +1,1 @@
-- Control your text or translate as you wish.
+- Control your text or translate as you wish

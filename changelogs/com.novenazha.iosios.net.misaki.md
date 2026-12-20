@@ -1,4 +1,1 @@
-### 2.0.3
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Customize your iOS 15 & 16 experience with Misaki. customization options to make your iPhone truly yours.一款系统调整插件，主要对锁屏、主屏幕、文件夹、系统设置等多地方进行优化

@@ -1,4 +1,1 @@
-### 1.1-1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Quickly switch the type of cellular data 2/3/4/5G currently in use via the Control Center,only the types supported in the current device settings will be displayed控制中心快速开启2/3/4/5G

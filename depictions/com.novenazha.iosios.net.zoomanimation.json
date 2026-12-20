@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "桌面缩放动画，灵感来自SpringAnimations插件，但是不喜欢他的转圈，不支持隐根转换安装！"
+     "markdown": "桌面缩放动画，灵感来自SpringAnimations插件，但是不喜欢他的转圈，不支持隐根转换安装。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **代码生效开关**：插件所有功能的总开关\n- **桌面图标动画**：启用桌面图标动画调整、在应用时图标缩放大小、在后台时图标缩放大小\n- **桌面壁纸动画**：启用桌面壁纸动画调整、在应用时壁纸缩放大小、在后台时壁纸缩放大小"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- ZoomAnimation 2025 ⓒ️ by思念变成海"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.0.1-9\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 桌面缩放动画，灵感来自SpringAnimations插件，但是不喜欢他的转圈，不支持隐根转换安装"
     }
    ]
   }

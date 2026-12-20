@@ -1,4 +1,1 @@
-### 1.1-5
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Disable paste tips,Support iOS14-iOS15禁用粘贴提示，支持iOS14-iOS15

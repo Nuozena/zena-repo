@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Let it snow on your device每天一个耗电小技巧，桌面及锁屏増加落雪特效，而且可以自己自定义图标！想下妹纸都可以！具体看效果图！非常的不错，狂拽酷炸帅！全是中文设置了！分享才能使越狱更加快乐，你的手机你做主！"
+     "markdown": "Let it snow on your device每天一个耗电小技巧，桌面及锁屏増加落雪特效，而且可以自己自定义图标！想下妹纸都可以！具体看效果图！非常的不错，狂拽酷炸帅！全是中文设置了！分享才能使越狱更加快乐，你的手机你做主。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.1.5\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Let it snow on your device每天一个耗电小技巧，桌面及锁屏増加落雪特效，而且可以自己自定义图标！想下妹纸都可以！具体看效果图！非常的不错，狂拽酷炸帅！全是中文设置了！分享才能使越狱更加快乐，你的手机你做主"
     }
    ]
   }

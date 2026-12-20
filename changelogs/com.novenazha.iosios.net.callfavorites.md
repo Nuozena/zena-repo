@@ -1,4 +1,1 @@
-### 1.0
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Favorites in the 3D Touch menu for the Phone app iOS 14 completely removed the Phone widget,making it harder to access your favorite contacts. This tweak brings your favorite contacts back to the 3D touch menu. . Requires iOS 14.0 or later. This feature is built into older versions of iOS. 3Dtouch快速拨打电话

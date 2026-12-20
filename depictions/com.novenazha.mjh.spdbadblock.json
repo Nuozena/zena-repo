@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "浦大喜奔去开屏广告\n浦大喜奔 App 屏蔽越狱检测，移除开屏广告。"
+     "markdown": "浦大喜奔去开屏广告。\n浦大喜奔 App 屏蔽越狱检测，移除开屏广告。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.2.0\n\n- 浦大喜奔去开屏广告"
+     "markdown": "- 浦大喜奔去开屏广告"
     }
    ]
   }

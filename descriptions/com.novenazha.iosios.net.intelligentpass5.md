@@ -1,1 +1,6 @@
-Disable passcode when not necessary在某些特地环境可以让手机不需要密码直接解锁，比如连接固定的WiFi，蓝牙等等，已汉化，看起来还不错的插件！
+Disable passcode when not necessary在某些特地环境可以让手机不需要密码直接解锁，比如连接固定的WiFi，蓝牙等等，已汉化，看起来还不错的插件。
+**插件形态**：设置面板开关
+
+**作用范围**：桌面 SpringBoard
+
+**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数

@@ -1,4 +1,1 @@
-### 2.0.1-1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- This tweak makes ControlCenter cool！Compatible with iOS15、iOS16/rootless.控制中心透明插件

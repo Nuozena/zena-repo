@@ -1,4 +1,1 @@
-### 1.3-1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Display Notification Avatars for WeChat App using iOS15 APIs微信来消息通知显示好友头像，仅越狱Rootless可用！可以说是非常的骚气的！效果看截图

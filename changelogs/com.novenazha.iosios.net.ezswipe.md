@@ -1,4 +1,1 @@
-### 1.1.1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Give your hand a rest by using gestures instead！EZSwipe 是一款主屏幕向下滑动手势插件，可以自定义下滑的动作

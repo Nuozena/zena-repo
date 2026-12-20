@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "为选定的 App 加上面容 ID 锁。"
+     "markdown": "为选定的 App 加上面容 ID 锁。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **面容锁**：启用保护\n- **锁定时机**：设备锁屏时锁定"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.2.3\n\n- 功能与外部插件一致，无额外改动"
+     "markdown": "- 为选定的 App 加上面容 ID 锁"
     }
    ]
   }

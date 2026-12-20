@@ -1,3 +1,1 @@
-### 2.1-1+debug
-
-- 功能与外部插件一致，无额外改动
+- Enhanced notification logger with notification forwarding capabilities. Fork of Ve with added Bark integration.具有通知转发功能的增强通知记录器。可以转发任意app的通知和短信到另一台手机的bark，类似iOS版sms #短信转发器#Bark api key里只需要填写bark url的api.day.app/后面的部分，不需要加/符号

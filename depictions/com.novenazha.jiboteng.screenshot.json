@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义。"
+     "markdown": "支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 启用季伯截图\n- **长按**：长按截图、长按手指数、长按时长（秒）\n- **长按触发区域**：自定义触发区域\n- **双击**：双指双击截图\n- **支持与交流**：赞助一下（喝杯饮料）、加入 QQ 群"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 解锁后使用。长按和双指双击可以同时开启。\n- 默认开启左右底角，每侧宽 32%、高 20%。多指需按在同一侧，移出蓝色区域会取消。\n- 两根手指一起轻点屏幕，抬起后再快速轻点一次。双击不受长按区域限制。\n- 季伯截图  1.0.7"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义。"
+     "markdown": "- 支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义"
     }
    ]
   }

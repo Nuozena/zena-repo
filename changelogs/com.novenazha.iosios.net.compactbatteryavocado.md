@@ -1,4 +1,1 @@
-### 2.0.6
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- 在2x2的小组件上显示电量百分比。Show battery percentage on 2x2 battery widget

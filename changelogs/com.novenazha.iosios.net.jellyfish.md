@@ -1,4 +1,1 @@
-### 1.6.5
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- Natural,Simple,Beautiful. Redesign your Lock screen with Jellyfish.锁屏美化插件，锁屏显示天气，字体修改等等

@@ -1,4 +1,1 @@
-### 5.4.1.1
-
-- 常规功能更新与体验优化
-- 已适配本源版本，可正常安装使用
+- OCD will let the option to color icon lables & badges background based on app color！一款彩色角标插件，适配多巴胺，本插件也很好看，大家自行选择

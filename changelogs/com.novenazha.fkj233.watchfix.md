@@ -1,3 +1,1 @@
-### 2.0.1
-
-- 功能与外部插件一致，无额外改动
+- Fix Apple watch connection issues

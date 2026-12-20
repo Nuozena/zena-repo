@@ -16,7 +16,14 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Troll your speed,but jailbroken.一款网速显示插件，功能不是很多，但是够用！由国内大神开发，非常的不错，没有购买电话助手或者nicebar插件的小伙们可以用这个啦！"
+     "markdown": "Troll your speed,but jailbroken.一款网速显示插件，功能不是很多，但是够用！由国内大神开发，非常的不错，没有购买电话助手或者nicebar插件的小伙们可以用这个啦。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：你现在可以退出这个应用了，\n悬浮窗将会一直显示在你的屏幕上；多次轻按位于中间的布局按钮，\n可以在“灵动岛”上方或下方切换布局\n- **可调项**：使用自定义字体大小、自定义字体大小、自定义偏移位置、使用自定义偏移位置、打开/关闭悬浮窗、重启以应用更改、触摸穿透、打开/关闭网速悬浮窗。、打开网速悬浮窗。、横屏支持、锁定位置、重置设置、仅显示下载、关闭悬浮窗"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +44,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.12.0\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Troll your speed,but jailbroken.一款网速显示插件，功能不是很多，但是够用！由国内大神开发，非常的不错，没有购买电话助手或者nicebar插件的小伙们可以用这个啦"
     }
    ]
   }

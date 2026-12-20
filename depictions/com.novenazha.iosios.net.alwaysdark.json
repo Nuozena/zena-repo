@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Run specific apps always in Dark/Light Mode始终在暗/亮模式下运行特定应用程序。"
+     "markdown": "Run specific apps always in Dark/Light Mode始终在暗/亮模式下运行特定应用程序。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Select apps for Dark Mode...\n- Select apps for Light Mode...\n- **3D Touch**：Dark Mode、Light Mode\n- Show some Love❤️"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Select apps that will always be launched in Dark Mode\n- Select apps that will always be launched in Light Mode\n- Show options in 3D Touch menu"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.2.3\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- Run specific apps always in Dark/Light Mode始终在暗/亮模式下运行特定应用程序"
     }
    ]
   }

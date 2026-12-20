@@ -16,7 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "微生物！不知道有什么用，可能是一种新的生物！达尔文发现的！"
+     "markdown": "微生物！不知道有什么用，可能是一种新的生物！达尔文发现的。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：微信、等 3 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.01\n\n- 常规功能更新与体验优化\n- 已适配本源版本，可正常安装使用"
+     "markdown": "- 微生物！不知道有什么用，可能是一种新的生物！达尔文发现的"
     }
    ]
   }

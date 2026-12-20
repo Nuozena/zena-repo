@@ -1,3 +1,1 @@
-### 1.0.0
-
-- 功能与外部插件一致，无额外改动
+- Prevent Weather Module with BetterCC crash your idevice 使用BetterCC防止天气模块崩溃您的idevice

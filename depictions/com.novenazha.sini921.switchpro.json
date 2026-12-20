@@ -16,7 +16,21 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "开关简单美化, 旨在为需要SnowBoard的开关美化功能但不需要SnowBoard的其他功能的情况下使用"
+     "markdown": "开关简单美化, 旨在为需要SnowBoard的开关美化功能但不需要SnowBoard的其他功能的情况下使用。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **插件启用开关**：插件启用开关、系统桌面启用、生效名单模式、应用程序列表\n- **开关按钮设置**：开关按钮美化、自定按钮图片\n- **关闭背景设置**：自定关闭颜色、关闭背景颜色、关闭背景美化、自定关闭背景、关闭背景图片\n- **打开背景设置**：自定打开颜色、打开背景颜色、打开背景美化、自定打开背景、打开背景图片\n- **图片素材路径**：前往素材路径"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**版本演进**\n\n**0.0.1-8**\n- 新增生效名单模式"
     },
     {
      "class": "DepictionSeparatorView"
@@ -37,7 +51,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 开关简单美化, 旨在为需要SnowBoard的开关美化功能但不需要SnowBoard的其他功能的情况下使用"
+     "markdown": "- **0.0.1-8**：新增生效名单模式"
     }
    ]
   }

@@ -1,1 +1,1 @@
-- iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide。
+- iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide
