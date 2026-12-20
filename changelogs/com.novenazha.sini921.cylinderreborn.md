@@ -1,6 +1,1 @@
-### 1.2.0-1
-
-- 搬运自 Huayuarc 源，原包名 `com.sini921.cylinderreborn`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.sini921.cylinderreborn`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。

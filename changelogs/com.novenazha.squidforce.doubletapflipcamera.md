@@ -1,6 +1,1 @@
-### 1.1
-
-- 搬运自 Huayuarc 源，原包名 `com.squidforce.doubletapflipcamera`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.squidforce.doubletapflipcamera`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 双击取景框翻转相机前置和后置镜头，无设置项。目前支持系统相机拍照和录像，微信拍照和视频，QQ拍照。理论上调用系统相机拍照的应用都可以，在DoubleTapFlipCamera.plist中加入应用的BundleId即可。

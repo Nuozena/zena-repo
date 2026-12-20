@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "UU远控切屏\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：UU远控切屏\n- 原包名：`im.mjh.uuscreenswitch`\n- 本源包名：`com.novenazha.mjh.uuscreenswitch`\n- 适用架构：Rootless（iphoneos-arm64）\n- 当前版本：1.0.3"
+     "markdown": "把默认控制菜单里的展开全部窗口和显示桌面替换为直接切换显示器，适合双显示器用户。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.0.3\n\n- 搬运自 Huayuarc 源，原包名 `im.mjh.uuscreenswitch`\n- 架构：Rootless（iphoneos-arm64）\n- 已改为独立包名 `com.novenazha.mjh.uuscreenswitch`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- 把默认控制菜单里的展开全部窗口和显示桌面替换为直接切换显示器，适合双显示器用户。"
     }
    ]
   }

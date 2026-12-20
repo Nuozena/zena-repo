@@ -1,11 +1,2 @@
-控制中心透明
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：控制中心透明
-- 原包名：`cn.llld.kztm`
-- 本源包名：`com.novenazha.llld.kztm`
-- 适用架构：RootHide（iphoneos-arm64e）
-- 当前版本：0.0.1
+Only the background of the control center is transparent to the desktop (a single module is not transparent), and it is better to use it with coolcc.仅控制中心背景透明到桌面（单个模块没透明），和coolcc一起使用效果更好
+modify the upper and lower offset, left and right offset of the smart island，You need to install Dynamic or bring up Dynamic to match this tweak。设置在手机系统设置中，***调节灵动岛上下的偏移，左右的偏移，大小值***,这是辅助工具，自备灵动岛(DynamicCow之类的)

@@ -1,6 +1,1 @@
-### 1.5.7
-
-- 搬运自 Huayuarc 源，原包名 `com.zhuifeng.dateinfo`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.zhuifeng.dateinfo`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。

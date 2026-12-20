@@ -1,6 +1,1 @@
-### 1.6.2
-
-- 搬运自 Huayuarc 源，原包名 `com.qiop1379.swipeextenderx`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.qiop1379.swipeextenderx`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!

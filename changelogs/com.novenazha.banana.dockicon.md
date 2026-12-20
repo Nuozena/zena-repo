@@ -1,6 +1,1 @@
-### 0.9.9
-
-- 搬运自 Huayuarc 源，原包名 `iya.banana.dockicon`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.banana.dockicon`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 自适应图标样式、图标包与图片壁纸暗化。Dark icons on iOS 15-17 and photo wallpaper dimming on iOS 16-18.

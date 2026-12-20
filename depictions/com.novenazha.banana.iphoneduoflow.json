@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "DuoFlow\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：DuoFlow\n- 原包名：`iya.banana.iphoneduoflow`\n- 本源包名：`com.novenazha.banana.iphoneduoflow`\n- 适用架构：Rootless（iphoneos-arm64）\n- 当前版本：0.1.5"
+     "markdown": "随倾斜变化的场景效果、横屏侧边 Dock与可展开状态星环。Tilt-driven scene shade, native landscape Dock, status ring and Control Center controls."
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.1.5\n\n- 搬运自 Huayuarc 源，原包名 `iya.banana.iphoneduoflow`\n- 架构：Rootless（iphoneos-arm64）\n- 已改为独立包名 `com.novenazha.banana.iphoneduoflow`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- 随倾斜变化的场景效果、横屏侧边 Dock与可展开状态星环。Tilt-driven scene shade, native landscape Dock, status ring and Control Center controls."
     }
    ]
   }

@@ -1,6 +1,1 @@
-### 1.0.0
-
-- 搬运自 Huayuarc 源，原包名 `iya.banana.springboardaction`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.banana.springboardaction`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 自定义锁屏左右快捷动作，支持扇形与无背景圆弧菜单。Custom lock screen quick actions, apps, and shortcuts for iOS 16-18.

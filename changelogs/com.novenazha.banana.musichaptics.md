@@ -1,6 +1,1 @@
-### 0.2.0
-
-- 搬运自 Huayuarc 源，原包名 `iya.banana.musichaptics`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.banana.musichaptics`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 原生音乐触感与四种通用模式，让音乐化作触感。Native music haptics and four universal haptic modes for iOS 15 and later.

@@ -1,6 +1,1 @@
-### 0.1.1
-
-- 搬运自 Huayuarc 源，原包名 `im.mjh.xiaoyingclean`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.mjh.xiaoyingclean`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 小鹰看看去广告：关闭开屏、插屏、激励视频、横幅和原生广告，拦截广告跳转

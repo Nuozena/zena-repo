@@ -1,6 +1,1 @@
-### 5.2.0-28
-
-- 搬运自 Huayuarc 源，原包名 `com.axs.yincamera`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.axs.yincamera`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 摄隐 - 高端后台/锁屏静默录像插件，支持ios15.0~17.3.1系统。

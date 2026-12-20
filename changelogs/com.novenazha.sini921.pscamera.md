@@ -1,6 +1,1 @@
-### 0.0.1-5
-
-- 搬运自 Huayuarc 源，原包名 `com.sini921.pscamera`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.sini921.pscamera`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 系统相机App简单优化，使用了一些PoomSmart的开源代码

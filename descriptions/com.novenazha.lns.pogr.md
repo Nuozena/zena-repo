@@ -1,11 +1,1 @@
-PodsGrant
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：PodsGrant
-- 原包名：`com.lns.pogr`
-- 本源包名：`com.novenazha.lns.pogr`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：0.5.5~prerelease3
+让老设备更好地兼容 AirPods（roothide 版，全汉化含预设页）

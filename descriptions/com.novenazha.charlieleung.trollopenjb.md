@@ -1,11 +1,1 @@
-TrollOpen 分屏
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：TrollOpen 分屏
-- 原包名：`com.charlieleung.trollopenjb`
-- 本源包名：`com.novenazha.charlieleung.trollopenjb`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.3.7
+TrollOpen 的越狱版本，支持 ios16 及以上，免费公开版，无后续更新，不需要反馈 bug。QQ 群：1094778353，后续付费更新联系群主或群管理。小黑子闭嘴吧，看看什么是最强分屏！

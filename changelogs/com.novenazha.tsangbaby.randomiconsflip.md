@@ -1,6 +1,1 @@
-### 0.1.1
-
-- 搬运自 Huayuarc 源，原包名 `com.tsangbaby.randomiconsflip`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.tsangbaby.randomiconsflip`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Randomly animates one to three visible Home Screen icons per batch, including Rocket Launch and Slingshot. Swift-core rewrite for iOS 15 and later.

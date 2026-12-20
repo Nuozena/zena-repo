@@ -1,11 +1,1 @@
-Lunora
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：Lunora
-- 原包名：`iya.banana.iphoneduoicon`
-- 本源包名：`com.novenazha.banana.iphoneduoicon`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.1.9
+自由组合玻璃信息胶囊、Duo 状态环与mini Dock，打造完整状态栏体验。Customizable glass status bar capsules with weather, media, notifications and mini Dock.

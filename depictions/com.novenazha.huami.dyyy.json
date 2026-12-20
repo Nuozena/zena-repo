@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "DYYY\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：DYYY\n- 原包名：`com.huami.dyyy`\n- 本源包名：`com.novenazha.huami.dyyy`\n- 适用架构：Rootless（iphoneos-arm64）\n- 当前版本：2.3-0"
+     "markdown": "仅供学习交流，请在 24 小时内自觉删除。VexCove目前在维护持续更新的版本，抖音插件"
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.3-0\n\n- 搬运自 Huayuarc 源，原包名 `com.huami.dyyy`\n- 架构：Rootless（iphoneos-arm64）\n- 已改为独立包名 `com.novenazha.huami.dyyy`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- 仅供学习交流，请在 24 小时内自觉删除。VexCove目前在维护持续更新的版本，抖音插件"
     }
    ]
   }

@@ -1,6 +1,1 @@
-### 0.0.2
-
-- 搬运自 Huayuarc 源，原包名 `iya.banana.springboardgame`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.banana.springboardgame`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Play Snake, Tetris, Basketball, Breakout, Soccer, and Tank with installed app icons directly on the Home Screen. / 直接在主屏幕上使用已安装 App 图标游玩贪吃蛇、俄罗斯方块、篮球、打砖块、足球和坦克。

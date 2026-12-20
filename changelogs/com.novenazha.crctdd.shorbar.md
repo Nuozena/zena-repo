@@ -1,6 +1,1 @@
-### 1.0.8
-
-- 搬运自 Huayuarc 源，原包名 `com.crctdd.shorbar`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.crctdd.shorbar`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 让小白条缩短的轻量插件 (支持iOS 15-17)

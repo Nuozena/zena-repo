@@ -1,11 +1,1 @@
-iSgkb
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：iSgkb
-- 原包名：`com.mlgm.isgkb`
-- 本源包名：`com.novenazha.mlgm.isgkb`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.1.1
+更换搜狗输入法 Logo，自定义动作快捷呼出剪贴板。

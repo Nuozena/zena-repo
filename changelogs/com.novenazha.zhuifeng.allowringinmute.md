@@ -1,6 +1,1 @@
-### 1.0.0
-
-- 搬运自 Huayuarc 源，原包名 `com.zhuifeng.allowringinmute`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.zhuifeng.allowringinmute`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 静音模式下接到电话依然正常响铃，其他通知与系统提示音保持静音

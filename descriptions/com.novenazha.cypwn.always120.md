@@ -1,11 +1,1 @@
-Always120
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：Always120
-- 原包名：`xyz.cypwn.always120`
-- 本源包名：`com.novenazha.cypwn.always120`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.2.0k
+iOS 15/16 / 120HZ 让 iOS 15/16 ProMotion 设备自动适应/达到 120Hz。iOS 15/16 / 120HZ Make iOS 15/16 ProMotion Devices auto-adpat/reach to 120Hz.

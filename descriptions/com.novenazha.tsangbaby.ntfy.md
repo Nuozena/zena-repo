@@ -1,11 +1,1 @@
-Ntfy
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：Ntfy
-- 原包名：`com.tsangbaby.ntfy`
-- 本源包名：`com.novenazha.tsangbaby.ntfy`
-- 适用架构：RootHide（iphoneos-arm64e）
-- 当前版本：1.0.5
+Rewritten through reverse engineering, with bug fixes, detail refinements, RootHide support, and Chinese localization. Minimal, customisable notification dots for Home Screen icons and folders.

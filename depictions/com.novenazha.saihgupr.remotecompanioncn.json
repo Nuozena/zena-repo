@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "RemoteCompanion CN (Externalized)\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：RemoteCompanion CN (Externalized)\n- 原包名：`com.saihgupr.remotecompanioncn`\n- 本源包名：`com.novenazha.saihgupr.remotecompanioncn`\n- 适用架构：RootHide（iphoneos-arm64e）\n- 当前版本：470"
+     "markdown": "RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 470\n\n- 搬运自 Huayuarc 源，原包名 `com.saihgupr.remotecompanioncn`\n- 架构：RootHide（iphoneos-arm64e）\n- 已改为独立包名 `com.novenazha.saihgupr.remotecompanioncn`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。"
     }
    ]
   }

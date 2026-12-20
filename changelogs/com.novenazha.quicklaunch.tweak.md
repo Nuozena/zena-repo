@@ -1,6 +1,1 @@
-### 0.1.94
-
-- 搬运自 Huayuarc 源，原包名 `com.quicklaunch.tweak`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.quicklaunch.tweak`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Independent quick-launch rail and notification capsule for iOS 15.0-17.3.1 RootHide.

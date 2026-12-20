@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "27Home\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：27Home\n- 原包名：`com.zegeyoudaoli.home27`\n- 本源包名：`com.novenazha.zegeyoudaoli.home27`\n- 适用架构：Rootless（iphoneos-arm64）\n- 当前版本：2.1.63"
+     "markdown": "27Home\n主屏幕图标美化工具\n基于 ngkhoi 的 26Home 汉化维护版。\n内部标识全面统一为 27Home：类名 / 源文件名 / 资源目录 / 日志文件名 / 偏好包名。\n偏好存储沿用原有域名，升级不会丢设置（也不影响从上游包换装时的设置继承）。\n液态玻璃图标\n接 LiquidAss 引擎真折射\n图标折射跟随 LiquidAss 总开关：关了退回普通玻璃（9002 模糊 + 9003 底色），\n并监听 LiquidAss 的偏好重载通知，开关变化当场生效、不用注销。\n未装 LiquidAss 时走零依赖普通玻璃\n所有效果参数可调\n支持相册自定义图标和例外应用\n图标包管理器，直连 SnowBoard 本地主题（实时生效）\n本地图标包的作者显示包内 Info.plist 的 PackageName 字段，没有该文件显示「未知」\n新增本地压缩包一键导入\n性能：调试日志关闭时诊断代码零开销；修掉打开日志时的大体积日志卡顿"
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.1.63\n\n- 搬运自 Huayuarc 源，原包名 `com.zegeyoudaoli.home27`\n- 架构：Rootless（iphoneos-arm64）\n- 已改为独立包名 `com.novenazha.zegeyoudaoli.home27`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- 27Home"
     }
    ]
   }

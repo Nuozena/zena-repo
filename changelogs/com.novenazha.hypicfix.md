@@ -1,6 +1,1 @@
-### 1.0.0
-
-- 搬运自 Huayuarc 源，原包名 `hypicfix`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.hypicfix`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 修复醒图国际版 Hypic 越狱环境下的弹窗问题，不再提示非官方版，修复模板无法拉取的问题。

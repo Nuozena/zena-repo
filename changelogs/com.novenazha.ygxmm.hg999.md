@@ -1,6 +1,1 @@
-### 5.2.0-96
-
-- 搬运自 Huayuarc 源，原包名 `com.ygxmm.hg999`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.ygxmm.hg999`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- HG999 是红果短剧的 iOS 越狱插件，可调整首页视频画幅、清理推广横条和自定义导航栏。项目由 ygxmm 维护，插件代码由 AI 编写，采用 MIT 许可证。

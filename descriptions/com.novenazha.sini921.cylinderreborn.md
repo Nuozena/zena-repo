@@ -1,11 +1,1 @@
-CylinderReborn
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：CylinderReborn
-- 原包名：`com.sini921.cylinderreborn`
-- 本源包名：`com.novenazha.sini921.cylinderreborn`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.2.0-1
+有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。

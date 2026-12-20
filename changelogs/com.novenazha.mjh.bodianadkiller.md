@@ -1,6 +1,1 @@
-### 1.0.1
-
-- 搬运自 Huayuarc 源，原包名 `im.mjh.bodianadkiller`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.mjh.bodianadkiller`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 波点音乐开屏广告和首页横幅广告拦截。

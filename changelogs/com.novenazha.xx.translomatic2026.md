@@ -1,6 +1,1 @@
-### 1.6.6
-
-- 搬运自 Huayuarc 源，原包名 `com.xx.translomatic2026`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.xx.translomatic2026`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 本插件主要用于弥补 Translomatic 对新版 APP 支持的不足，仅供个人使用。已适配 Discord、Facebook、Mastodon、Sileo、Swiftgram、Telegram、X、SHELLX 和 Snapper 3/4 截图翻译；支持 Darwin 通知与控制中心全屏 OCR 翻译入口。

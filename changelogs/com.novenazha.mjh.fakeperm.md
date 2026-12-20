@@ -1,6 +1,1 @@
-### 9.0.4
-
-- 搬运自 Huayuarc 源，原包名 `im.mjh.fakeperm`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.mjh.fakeperm`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。

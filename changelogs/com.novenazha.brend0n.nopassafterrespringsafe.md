@@ -1,3 +1,3 @@
-### 0.0.3
+### 0.0.2
 
-- 功能与外部插件一致，无额外改动
+- NoPassAfterRespring (Safe)

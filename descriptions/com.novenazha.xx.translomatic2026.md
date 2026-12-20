@@ -1,11 +1,1 @@
-xx翻译服务
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：xx翻译服务
-- 原包名：`com.xx.translomatic2026`
-- 本源包名：`com.novenazha.xx.translomatic2026`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.6.6
+本插件主要用于弥补 Translomatic 对新版 APP 支持的不足，仅供个人使用。已适配 Discord、Facebook、Mastodon、Sileo、Swiftgram、Telegram、X、SHELLX 和 Snapper 3/4 截图翻译；支持 Darwin 通知与控制中心全屏 OCR 翻译入口。

@@ -1,6 +1,1 @@
-### 1.2-1
-
-- 搬运自 Huayuarc 源，原包名 `cn.llld.ldd`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.llld.ldd`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- modify the upper and lower offset, left and right offset of the smart island，You need to install Dynamic or bring up Dynamic to match this tweak。设置在手机系统设置中，***调节灵动岛上下的偏移，左右的偏移，大小值***,这是辅助工具，自备灵动岛(DynamicCow之类的)

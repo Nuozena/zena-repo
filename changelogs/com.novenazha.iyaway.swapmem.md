@@ -1,6 +1,1 @@
-### 1.2.1
-
-- 搬运自 Huayuarc 源，原包名 `com.iyaway.swapmem`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.iyaway.swapmem`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 可选 SWAP 回收策路，查看实际用量，并维护 App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.

@@ -1,6 +1,1 @@
-### 0.0.1
-
-- 搬运自 Huayuarc 源，原包名 `cn.llld.kztm`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.llld.kztm`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Only the background of the control center is transparent to the desktop (a single module is not transparent), and it is better to use it with coolcc.仅控制中心背景透明到桌面（单个模块没透明），和coolcc一起使用效果更好

@@ -1,6 +1,1 @@
-### 5.01
-
-- 搬运自 Huayuarc 源，原包名 `com.netskao.batterycycletime`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.netskao.batterycycletime`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。

@@ -1,6 +1,1 @@
-### 1.0.3k
-
-- 搬运自 Huayuarc 源，原包名 `com.snail.airdrop16`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.snail.airdrop16`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible. Cracked by CBZ!

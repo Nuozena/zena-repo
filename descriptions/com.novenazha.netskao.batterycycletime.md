@@ -1,11 +1,1 @@
-电池周期
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：电池周期
-- 原包名：`com.netskao.batterycycletime`
-- 本源包名：`com.novenazha.netskao.batterycycletime`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：5.01
+此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。

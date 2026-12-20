@@ -1,11 +1,1 @@
-HideAVControls
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：HideAVControls
-- 原包名：`com.yaowell.hideavcontrols`
-- 本源包名：`com.novenazha.yaowell.hideavcontrols`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.1
+隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center

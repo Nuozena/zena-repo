@@ -1,6 +1,1 @@
-### 0.1.9
-
-- 搬运自 Huayuarc 源，原包名 `iya.banana.multitask`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.banana.multitask`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Adjustable split-screen, floating windows and Stage multitasking for iOS 15 - 26.

@@ -1,11 +1,1 @@
-ThreadsPulse
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：ThreadsPulse
-- 原包名：`com.h4x.threadspulse`
-- 本源包名：`com.novenazha.h4x.threadspulse`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.33.0+2
+Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單

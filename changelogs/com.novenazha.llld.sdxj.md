@@ -1,6 +1,1 @@
-### 0.0.1
-
-- 搬运自 Huayuarc 源，原包名 `cn.llld.sdxj`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.llld.sdxj`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Hide flashlights and cameras，Keep the left sliding negative screen and the right sliding camera.（隐藏手电筒和相机,保留左滑负一屏和右滑相机）

@@ -1,6 +1,1 @@
-### 1.7.5
-
-- 搬运自 Huayuarc 源，原包名 `com.doimty.nrmanager`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.doimty.nrmanager`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.

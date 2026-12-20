@@ -1,6 +1,1 @@
-### 1.4
-
-- 搬运自 Huayuarc 源，原包名 `cn.llld.dyy`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.llld.dyy`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Custom phone image, image path （/var/mobile/llld.jpg）png Format is also acceptable.靓仔定制自定义电话图片，图片路径（/var/mobile/llld.jpg）llld.png也可以，作用：拨打电话或来电都是你指定的背景图。已知问题：上下滑通知会闪一下

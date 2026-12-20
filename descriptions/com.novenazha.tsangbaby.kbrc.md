@@ -1,11 +1,1 @@
-GlassBoard
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：GlassBoard
-- 原包名：`com.tsangbaby.kbrc`
-- 本源包名：`com.novenazha.tsangbaby.kbrc`
-- 适用架构：RootHide（iphoneos-arm64e）
-- 当前版本：1.3.13
+调整系统键盘按键圆角与键盘面板顶部圆角，并为键盘背景加入磨砂玻璃质感。需要 iOS 15 或更高版本。

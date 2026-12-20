@@ -1,6 +1,1 @@
-### 1.0.0
-
-- 搬运自 Huayuarc 源，原包名 `im.mjh.qishuiadkiller`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.mjh.qishuiadkiller`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 汽水音乐开屏广告移除、去硬控启动图与信息流/Banner广告屏蔽，注入即默认生效。

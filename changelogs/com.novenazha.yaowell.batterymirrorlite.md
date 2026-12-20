@@ -1,6 +1,1 @@
-### 1.1
-
-- 搬运自 Huayuarc 源，原包名 `com.yaowell.batterymirrorlite`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.yaowell.batterymirrorlite`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 将控制中心低电量模块图标替换为状态栏电池胶囊图标（适合非全面屏或隐藏了控制中心状态栏、且未开启顶部电量百分比时，方便查看实时电量）。基于 futur3sn0w 开源项目修改，去除设置项 Replaces Low Power Mode toggle icon with statusbar battery pill icon for easier battery viewing in Control Center.

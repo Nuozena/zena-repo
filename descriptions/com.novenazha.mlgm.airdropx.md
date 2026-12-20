@@ -1,11 +1,1 @@
-AirDropX
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：AirDropX
-- 原包名：`com.mlgm.airdropx`
-- 本源包名：`com.novenazha.mlgm.airdropx`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.0.2
+为控制中心「隔空投送」新增「所有人（无限制）」模式，并向 Actra 提供四种接收模式动作。

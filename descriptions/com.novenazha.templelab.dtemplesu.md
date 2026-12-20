@@ -1,11 +1,1 @@
-DTempleSu
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：DTempleSu
-- 原包名：`com.templelab.dtemplesu`
-- 本源包名：`com.novenazha.templelab.dtemplesu`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.0.3+4
+DTempleSu：账号通行 / 团购通行 / 付费通行 三项通行凭证。支持 com.ss.iphone.ugc.Aweme 前缀的任意后缀宿主，零 CydiaSubstrate 依赖。

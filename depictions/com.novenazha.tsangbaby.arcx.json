@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Arc-X\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：Arc-X\n- 原包名：`com.tsangbaby.arcx`\n- 本源包名：`com.novenazha.tsangbaby.arcx`\n- 适用架构：RootHide（iphoneos-arm64e）\n- 当前版本：1.1.3"
+     "markdown": "Independent Arc-X fullscreen app launcher."
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 1.1.3\n\n- 搬运自 Huayuarc 源，原包名 `com.tsangbaby.arcx`\n- 架构：RootHide（iphoneos-arm64e）\n- 已改为独立包名 `com.novenazha.tsangbaby.arcx`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- Independent Arc-X fullscreen app launcher."
     }
    ]
   }

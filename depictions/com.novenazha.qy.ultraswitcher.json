@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Ultra Switcher\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：Ultra Switcher\n- 原包名：`com.qy.ultraswitcher`\n- 本源包名：`com.novenazha.qy.ultraswitcher`\n- 适用架构：Rootless（iphoneos-arm64）\n- 当前版本：4.9.1.1"
+     "markdown": "全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 4.9.1.1\n\n- 搬运自 Huayuarc 源，原包名 `com.qy.ultraswitcher`\n- 架构：Rootless（iphoneos-arm64）\n- 已改为独立包名 `com.novenazha.qy.ultraswitcher`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。"
     }
    ]
   }

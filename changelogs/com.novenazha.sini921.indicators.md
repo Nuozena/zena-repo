@@ -1,6 +1,1 @@
-### 1.2-23
-
-- 搬运自 Huayuarc 源，原包名 `com.sini921.indicators`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.sini921.indicators`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- VPN、勿扰模式、手电筒打开时右上角显示对应的指示灯，基于开源重新编译，修复支持iOS15+无根/隐根越狱。

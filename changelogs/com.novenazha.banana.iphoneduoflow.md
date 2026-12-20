@@ -1,6 +1,1 @@
-### 0.1.5
-
-- 搬运自 Huayuarc 源，原包名 `iya.banana.iphoneduoflow`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.banana.iphoneduoflow`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 随倾斜变化的场景效果、横屏侧边 Dock与可展开状态星环。Tilt-driven scene shade, native landscape Dock, status ring and Control Center controls.

@@ -1,1 +1,2 @@
-在很多时候输入，手机总默认自带键盘，且不能更换第三方，有了这插件，你想用啥键盘用啥键盘(第三方输入法都可以)。
+强制第三方输入法
+The password box can be used with third-party input methods密码框可用第三方输入---roothide

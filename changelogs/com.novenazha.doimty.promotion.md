@@ -1,6 +1,1 @@
-### 1.0.15-1
-
-- 搬运自 Huayuarc 源，原包名 `com.doimty.promotion`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.doimty.promotion`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.

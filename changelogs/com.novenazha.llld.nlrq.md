@@ -1,6 +1,1 @@
-### 0.0.1
-
-- 搬运自 Huayuarc 源，原包名 `cn.llld.nlrq`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.llld.nlrq`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Enlarge the built-in lunar calendar and date (the default is a little small)放大自带的农历和日期（默认的有点小）

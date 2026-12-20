@@ -1,11 +1,1 @@
-TapLink
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：TapLink
-- 原包名：`com.crctdd.taplink`
-- 本源包名：`com.novenazha.crctdd.taplink`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：0.0.9
+通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)

@@ -1,6 +1,1 @@
-### 0.6.0
-
-- 搬运自 Huayuarc 源，原包名 `cn.qwq.pczhexecutor`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.qwq.pczhexecutor`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 扩展原生「快捷指令」实现深度自动化；界面与动作描述已汉化；

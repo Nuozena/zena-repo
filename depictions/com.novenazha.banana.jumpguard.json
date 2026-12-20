@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "JumpGuard\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：JumpGuard\n- 原包名：`iya.banana.jumpguard`\n- 本源包名：`com.novenazha.banana.jumpguard`\n- 适用架构：Rootless（iphoneos-arm64）\n- 当前版本：0.1.2"
+     "markdown": "在ios 17.0-17.3.1 上确认、允许或阻止App 发起的跨应用跳转。Confirm or block cross-app launch requests on RootHide iOS."
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.1.2\n\n- 搬运自 Huayuarc 源，原包名 `iya.banana.jumpguard`\n- 架构：Rootless（iphoneos-arm64）\n- 已改为独立包名 `com.novenazha.banana.jumpguard`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- 在ios 17.0-17.3.1 上确认、允许或阻止App 发起的跨应用跳转。Confirm or block cross-app launch requests on RootHide iOS."
     }
    ]
   }

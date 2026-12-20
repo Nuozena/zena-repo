@@ -1,6 +1,1 @@
-### 1.3.3
-
-- 搬运自 Huayuarc 源，原包名 `com.imkpatil.homebarsizer`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.imkpatil.homebarsizer`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 调节 iOS 底部 HomeBar 的宽度、高度和圆角。iOS 15+ roothide 适配版，设置即时生效。

@@ -1,6 +1,1 @@
-### 0.1.0
-
-- 搬运自 Huayuarc 源，原包名 `iya.banana.replacedefapp`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.banana.replacedefapp`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 为 ioS 17 集中管理默认 App与支持的链接操作。Unified default-app settings, URL routing and selected-text translation for iOS 17.

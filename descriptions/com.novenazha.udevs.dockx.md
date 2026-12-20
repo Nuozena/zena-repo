@@ -1,11 +1,2 @@
-DockX
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：DockX
-- 原包名：`com.udevs.dockx`
-- 本源包名：`com.novenazha.udevs.dockx`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：2.6.2
+Pasteboard shortcuts on your keyboard dock!
+解锁附近 Apple Watch 的 iPhone（iOS 17 roothide 端口，仅限锁定屏幕）Unlock iPhone with Apple Watch nearby (iOS 17 roothide port, lock screen only)

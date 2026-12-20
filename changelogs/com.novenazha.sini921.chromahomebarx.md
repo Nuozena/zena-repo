@@ -1,6 +1,1 @@
-### 1.3-3
-
-- 搬运自 Huayuarc 源，原包名 `com.sini921.chromahomebarx`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.sini921.chromahomebarx`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 底部横条动态颜色，基于开源代码重新编译，修复支持iOS15+无根/隐根越狱，去掉了Alderis Color Picker依赖。

@@ -16,9 +16,20 @@ hr{border:0;border-top:1px solid rgba(120,120,128,.25);margin:18px 0}
 </style></head><body>
 <h1>SnapBackup 备份恢复</h1><div class="sub">v3.8.11</div>
 <div class="welcome">欢迎使用诺泽娜的越狱源</div>
-<p>SnapBackup 备份恢复</p>
-<p>本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。</p>
-<hr>
-<ul><li>显示名称：SnapBackup 备份恢复</li><li>原包名：<code>com.snapbackup</code></li><li>本源包名：<code>com.novenazha.snapbackup</code></li><li>适用架构：Rootless（iphoneos-arm64）</li><li>当前版本：3.8.11</li></ul><hr><ul><li>当前版本：<b>3.8.11</b></li><li>开发者：kanuo</li></ul><hr><h2>抽取记录</h2><h3>3.8.11</h3>
-<ul><li>搬运自 Huayuarc 源，原包名 <code>com.snapbackup</code></li><li>架构：Rootless（iphoneos-arm64）</li><li>已改为独立包名 <code>com.novenazha.snapbackup</code>，与原源包脱钩，安装时自动顶掉原包</li><li>详情与说明已整理为中文</li></ul>
+<p>越狱插件与配置备份恢复工具（rootless + RootHide 隐根适配）</p>
+<p>轻量、现代 UI 的越狱备份工具，专为解决重装、重越狱、迁移插件与配置的痛点而设计。</p>
+<p>.</p>
+<p>【核心功能】</p>
+<ul><li>一键备份全部已安装插件（现场重打包为 .deb）+ 软件源列表 + 插件偏好配置 plist</li><li>两种备份模式：轻量清单备份 / 完整离线备份（含 deb 安装包）</li><li>选择性备份：可勾选要备份的插件与配置，自动标记「设置有界面」的插件</li><li>插件、依赖、偏好与配置目录统一归档，记录 SHA-256、权限和所有者</li></ul>
+<p>.</p>
+<p>【恢复流程】</p>
+<ul><li>独立 root helper 校验备份完整性、包元数据与架构，依赖由 Sileo 处理</li><li>恢复插件后自动打开 Sileo 并加入安装队列，用户手动确认安装</li><li>备份结果支持多选恢复，自动处理 Sileo 获取及本地重新安装入队</li><li>可跳过已安装插件，独立入口批量选择本地 deb 加入 Sileo 队列</li><li>失败插件可单独重试并补入原备份，支持查看与复制工具错误日志</li><li>外观支持浅色、深色及跟随系统，自动记住选择</li><li>root 扫描清理，覆盖隐根 AppGroup 缓存与日志，显示删除字节和可用空间变化</li><li>扫描系统目录占用，逐项批注可清理、需手动确认或仅查看，不明数据库禁止删除</li><li>独立文件扫描：从根目录逐层查看全手机容量，大小倒序，保留 Filza 定位且不提供删除</li><li>Sileo 内仍支持多选 deb、导入文件夹与 SnapBackup 待恢复任务</li><li>使用 Sileo 原生安装队列；恢复插件与恢复配置为独立按钮</li><li>可单独恢复备份配置，也可按 Sileo 任务核验安装结果后恢复对应配置</li><li>保留恢复日志与配置覆盖前的副本</li></ul>
+<p>.</p>
+<p>【操作流程】</p>
+<p>① 备份：主页 →「一键备份」→ 选模式（全部插件 / 勾选的插件+配置 / 仅配置）→ 等待完成，备份存于 /var/mobile/Documents/SnapBackup/</p>
+<p>② 恢复配置：主页 →「恢复配置」→ 选备份包</p>
+<p>③ 恢复插件：主页 →「恢复插件」→ 选备份包 → 自动打开 Sileo 加入队列 → 手动确认安装</p>
+<p>.</p>
+<p>RootHide 隐根专门适配：正确读取隐根容器 apt 数据库、动态解析真实 jbroot、不受 .jbroot-xxxx 隔离目录干扰。</p>
+<p>备份目录：/var/mobile/Documents/SnapBackup/；后台不常驻，打开才执行，不耗电。</p><hr><ul><li>当前版本：<b>3.8.11</b></li><li>开发者：kanuo</li></ul><hr><h2>抽取记录</h2><ul><li>越狱插件与配置备份恢复工具（rootless + RootHide 隐根适配）</li></ul>
 </body></html>

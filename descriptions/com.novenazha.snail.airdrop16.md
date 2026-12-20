@@ -1,11 +1,1 @@
-AirDrop16
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：AirDrop16
-- 原包名：`com.snail.airdrop16`
-- 本源包名：`com.novenazha.snail.airdrop16`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.0.3k
+为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible. Cracked by CBZ!

@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "screencore-窗口调度版\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：screencore-窗口调度版\n- 原包名：`com.susudear.screencore`\n- 本源包名：`com.novenazha.susudear.screencore`\n- 适用架构：Rootless（iphoneos-arm64）\n- 当前版本：2.0.3+windowscheduler.12-79.duo3.148"
+     "markdown": "ScreenCore-窗口调度版：在原版分屏小窗上做窗口调度增强，让每一扇窗口都能随手操作。\n左上角图标点击全屏，再点还原；长按图标唤出侧边收藏栏，上下滑动切换应用；\n长按收藏 App 原地松手另开独立窗口；左右边缘内滑临时放大画面，松手还原；\n底部上滑收起小窗到灵动岛，点击呼回。\n另含橘子七工作台、Duo 横竖分屏、抽屉模式与多种窗口消散动画。\n装好重启 SpringBoard 生效。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.0.3+windowscheduler.12-79.duo3.148\n\n- 搬运自 Huayuarc 源，原包名 `com.susudear.screencore`\n- 架构：Rootless（iphoneos-arm64）\n- 已改为独立包名 `com.novenazha.susudear.screencore`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- ScreenCore-窗口调度版：在原版分屏小窗上做窗口调度增强，让每一扇窗口都能随手操作。"
     }
    ]
   }

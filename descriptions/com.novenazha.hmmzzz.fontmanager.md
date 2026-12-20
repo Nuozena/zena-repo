@@ -1,11 +1,6 @@
-MarkFont
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：MarkFont
-- 原包名：`com.hmmzzz.fontmanager`
-- 本源包名：`com.novenazha.hmmzzz.fontmanager`
-- 适用架构：RootHide（iphoneos-arm64e）
-- 当前版本：0.3.8
+iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide。
+可在 App 内导入 ZIP、TTF、TTC 和 OTF 字体，创建并切换多套字体方案，
+将字体安全应用到整个系统，也可以随时恢复系统默认字体。
+.
+MarkFont 使用只读字体镜像，不直接修改系统字体文件，并支持重新越狱后
+自动恢复已启用的字体。两种环境需要安装各自对应的软件包，请勿混装。

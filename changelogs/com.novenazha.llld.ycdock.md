@@ -1,6 +1,1 @@
-### 1.0
-
-- 搬运自 Huayuarc 源，原包名 `cn.llld.ycdock`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.llld.ycdock`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Hide Dock Bar Background透明Dock栏背景---roothide

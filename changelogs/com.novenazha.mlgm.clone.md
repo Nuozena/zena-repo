@@ -1,6 +1,1 @@
-### 0.9
-
-- 搬运自 Huayuarc 源，原包名 `com.mlgm.clone`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.mlgm.clone`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 克隆万千分身，掌控每一个身份。(鄙人仅测试了App Store，其他场景需自测！数据无价，操作需谨慎，丢失风险自负)

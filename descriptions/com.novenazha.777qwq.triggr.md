@@ -1,11 +1,1 @@
-Triggr CN
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：Triggr CN
-- 原包名：`cn.777qwq.triggr`
-- 本源包名：`com.novenazha.777qwq.triggr`
-- 适用架构：RootHide（iphoneos-arm64e）
-- 当前版本：5.9
+基于 Triggr 1.5.0 汉化修改：给按键、手势和系统事件指派动作。

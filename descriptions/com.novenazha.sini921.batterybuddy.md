@@ -1,11 +1,1 @@
-BatteryBuddy
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：BatteryBuddy
-- 原包名：`com.sini921.batterybuddy`
-- 本源包名：`com.novenazha.sini921.batterybuddy`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.3.5-14
+一个可爱的电池，基于开源修改编译。新增自定义颜色。

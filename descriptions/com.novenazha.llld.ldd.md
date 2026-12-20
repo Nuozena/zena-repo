@@ -1,11 +1,1 @@
-灵动岛偏移
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：灵动岛偏移
-- 原包名：`cn.llld.ldd`
-- 本源包名：`com.novenazha.llld.ldd`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.2-1
+modify the upper and lower offset, left and right offset of the smart island，You need to install Dynamic or bring up Dynamic to match this tweak。设置在手机系统设置中，***调节灵动岛上下的偏移，左右的偏移，大小值***,这是辅助工具，自备灵动岛(DynamicCow之类的)

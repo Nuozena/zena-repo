@@ -1,11 +1,1 @@
-FaceTime Audio Enabler
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：FaceTime Audio Enabler
-- 原包名：`iya.banana.facetimeaudioenabler`
-- 本源包名：`com.novenazha.banana.facetimeaudioenabler`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.0.6
+在ios 15-18 上启用 FaceTime Audio, 并按系统版本采用对应的安全流程。Enables FaceTime Audio with a scoped runtime override on iOS 15-17 and a guarded MobileGestalt workflow on iOS 18+.

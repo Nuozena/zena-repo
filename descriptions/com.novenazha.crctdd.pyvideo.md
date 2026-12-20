@@ -1,11 +1,3 @@
-PyVideo
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：PyVideo
-- 原包名：`com.crctdd.pyvideo`
-- 本源包名：`com.novenazha.crctdd.pyvideo`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：0.0.7
+获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+\
+长按浏览器右下角的标签页按钮，选择“下载视频”。

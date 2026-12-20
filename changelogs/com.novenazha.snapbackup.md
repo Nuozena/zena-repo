@@ -1,6 +1,1 @@
-### 3.8.11
-
-- 搬运自 Huayuarc 源，原包名 `com.snapbackup`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.snapbackup`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 越狱插件与配置备份恢复工具（rootless + RootHide 隐根适配）

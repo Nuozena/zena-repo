@@ -1,6 +1,1 @@
-### 1.0.5
-
-- 搬运自 Huayuarc 源，原包名 `com.tsangbaby.ntfy`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.tsangbaby.ntfy`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Rewritten through reverse engineering, with bug fixes, detail refinements, RootHide support, and Chinese localization. Minimal, customisable notification dots for Home Screen icons and folders.

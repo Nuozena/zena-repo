@@ -1,6 +1,1 @@
-### 1.1.9
-
-- 搬运自 Huayuarc 源，原包名 `iya.banana.iphoneduoicon`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.banana.iphoneduoicon`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 自由组合玻璃信息胶囊、Duo 状态环与mini Dock，打造完整状态栏体验。Customizable glass status bar capsules with weather, media, notifications and mini Dock.

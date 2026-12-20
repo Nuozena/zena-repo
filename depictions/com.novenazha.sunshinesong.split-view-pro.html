@@ -16,9 +16,27 @@ hr{border:0;border-top:1px solid rgba(120,120,128,.25);margin:18px 0}
 </style></head><body>
 <h1>split view pro-ios17优化版</h1><div class="sub">v2.1.0</div>
 <div class="welcome">欢迎使用诺泽娜的越狱源</div>
-<p>split view pro-ios17优化版</p>
-<p>本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。</p>
-<hr>
-<ul><li>显示名称：split view pro-ios17优化版</li><li>原包名：<code>com.sunshinesong.split-view-pro</code></li><li>本源包名：<code>com.novenazha.sunshinesong.split-view-pro</code></li><li>适用架构：RootHide（iphoneos-arm64e）</li><li>当前版本：2.1.0</li></ul><hr><ul><li>当前版本：<b>2.1.0</b></li><li>开发者：kanuo</li></ul><hr><h2>抽取记录</h2><h3>2.1.0</h3>
-<ul><li>搬运自 Huayuarc 源，原包名 <code>com.sunshinesong.split-view-pro</code></li><li>架构：RootHide（iphoneos-arm64e）</li><li>已改为独立包名 <code>com.novenazha.sunshinesong.split-view-pro</code>，与原源包脱钩，安装时自动顶掉原包</li><li>详情与说明已整理为中文</li></ul>
+<p>iOS 17 隐根（RootHide）优化版的真分屏插件，把任意 App 塞进可选大小的浮窗，</p>
+<p>同时开多个窗口、边看视频边聊天、边看文档边回消息。</p>
+<p>.</p>
+<p>【核心功能】</p>
+<ul><li>真浮窗分屏：任意 App 在独立浮窗中运行，可拖动、缩放、圆角可调</li><li>三屏模式：主窗口 + 左右两个小窗同时运行，配合自带 arc 环形菜单呼出</li><li>arc 环形菜单：从屏幕角落滑出，1-&gt;4 层同心环，按钮大小与弧半径可调，</li></ul>
+<p>支持震动反馈、触控音效、松手收回</p>
+<ul><li>控制台：可排序的 App 工具栏，关闭时可选择是否一并关闭小窗应用</li><li>浮窗增强：极简模式、自动钉住、图钉位置（横/竖屏分别设置）、</li></ul>
+<p>竖屏浮窗固定在屏中心、横屏键盘弹起时放大浮窗</p>
+<ul><li>桌面唤起：开启后从桌面图标直接唤起对应 App 的浮窗</li><li>手势快捷：可选择手势快速呼出浮窗，摇晃手机打开分屏</li><li>悬浮图标：图标阴影与悬停透明度可调，已打开 App 可设为浮窗打开</li></ul>
+<p>.</p>
+<p>【iOS 17 隐根适配】</p>
+<ul><li>主插件、键盘窗口、媒体、设置、UI 与兼容库共 7 个组件全部 arm64 + arm64e 双架构</li><li>.roothidepatch 隐根重定向链接完整，适合 RootHide（Dopamine 2 / roothide 越狱）</li><li>键盘弹出时应用画面进入独立整屏窗口，键盘保持原生宽度与触摸区域，</li></ul>
+<p>收回后恢复原窗口几何；输入期间隐藏角落图标</p>
+<ul><li>浮窗尺寸记忆：按模式、横竖屏分别保存，重开浮窗后自动恢复上次大小</li><li>左上角 App 图标：轻点进入全屏，全屏中轻点同一图标返回分屏</li><li>长按左上角图标约 0.5 秒，把画面旋转 90 度移入顶部音乐区域</li><li>保留启动保护与设置刷新保护，覆盖安装不清除已保存配置与浮窗尺寸</li></ul>
+<p>.</p>
+<p>【2.1.0 重点】</p>
+<ul><li>键盘收起还原提速：直接订阅正在输入的 App 回报，优先处理它的 WillHide</li><li>应用回报绝对结束时间，迟到的 Hide 只用剩余时间，不再播放完整缩窗动画</li><li>还原动画改缓出曲线，兜底时长不超过 0.22 秒；完成即清理保护与触摸接管</li><li>漏发 Hide 时编辑结束确认从 100ms 缩到 32ms，避免切换编辑器时误退出</li></ul>
+<p>.</p>
+<p>【安装说明】</p>
+<ul><li>使用 RootHide 包管理器（Sileo / Zebra）覆盖安装，装完按提示注销一次</li><li>注销后请彻底退出并重开要用来分屏的 App，让 App 端组件加载新代码</li><li>设置路径：设置 &gt; split-view-pro；开启开关后部分功能需注销才生效</li><li>需要 rootless-compat（rootless 兼容层），已随越狱环境提供</li></ul>
+<p>.</p>
+<p>【已知限制】</p>
+<ul><li>本版为 iOS 17 适配分支，仅测试到 iOS 17 隐根环境；其他系统版本未验证</li><li>第三方输入法与自绘视频播放器的方向识别可能不准，需真机实测</li><li>与原版 Split View Pro 及第三方改版（cypwn / jtis / tqm-mos / bvn）冲突，需先卸载</li></ul><hr><ul><li>当前版本：<b>2.1.0</b></li><li>开发者：kanuo</li></ul><hr><h2>抽取记录</h2><ul><li>iOS 17 隐根（RootHide）优化版的真分屏插件，把任意 App 塞进可选大小的浮窗，</li></ul>
 </body></html>

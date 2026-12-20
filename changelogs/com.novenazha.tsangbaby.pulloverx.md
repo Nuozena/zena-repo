@@ -1,6 +1,1 @@
-### 2.5.9
-
-- 搬运自 Huayuarc 源，原包名 `com.tsangbaby.pulloverx`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.tsangbaby.pulloverx`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 悬浮多任务窗口工具，基于 Pullover Pro 进行修改

@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "乌贼手势 iOS 17 补丁\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：乌贼手势 iOS 17 补丁\n- 原包名：`com.hang.squidgesturepro-ios17fix`\n- 本源包名：`com.novenazha.hang.squidgesturepro-ios17fix`\n- 适用架构：RootHide（iphoneos-arm64e）\n- 当前版本：2.3"
+     "markdown": "修复SquidGesturePro在iOS17状态栏不生效与启动快捷指令时导致的安全模式。\n不生效就把手势内总开关跟小开关重新开启一下，有问题请卸载。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 2.3\n\n- 搬运自 Huayuarc 源，原包名 `com.hang.squidgesturepro-ios17fix`\n- 架构：RootHide（iphoneos-arm64e）\n- 已改为独立包名 `com.novenazha.hang.squidgesturepro-ios17fix`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- 修复SquidGesturePro在iOS17状态栏不生效与启动快捷指令时导致的安全模式。"
     }
    ]
   }

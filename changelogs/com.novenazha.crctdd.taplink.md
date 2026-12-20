@@ -1,6 +1,1 @@
-### 0.0.9
-
-- 搬运自 Huayuarc 源，原包名 `com.crctdd.taplink`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.crctdd.taplink`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)

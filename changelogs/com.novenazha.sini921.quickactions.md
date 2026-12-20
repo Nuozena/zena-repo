@@ -1,6 +1,1 @@
-### 1.0.1-5
-
-- 搬运自 Huayuarc 源，原包名 `com.sini921.quickactions`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.sini921.quickactions`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 锁屏界面的相机与手电筒按钮自定义，基于开源修改编译，添加一些电源操作。

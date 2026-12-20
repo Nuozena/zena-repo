@@ -1,6 +1,1 @@
-### 0.15
-
-- 搬运自 Huayuarc 源，原包名 `com.root.noicisland`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.root.noicisland`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 富佬装穷专用插件，假装自己是没岛的穷逼15系统。ps：仅供16+富佬用，15的穷逼别用，否则用了穷上加穷。

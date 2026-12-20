@@ -1,11 +1,1 @@
-DND Haptics
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：DND Haptics
-- 原包名：`com.yaowell.dndhaptics`
-- 本源包名：`com.novenazha.yaowell.dndhaptics`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.0
+将勿扰模式、来电震动和静音震动合并为一个 控制中心模块开关，一键在“打开勿扰模式 + 无震动”和“关闭勿扰模式+恢复震动”之间切换Combines Do Not Disturb, ring vibration, and silent-mode vibration into a single Control Center toggle, allowing one-tap switching between “DND + no vibration” and “normal mode + restored vibration.”

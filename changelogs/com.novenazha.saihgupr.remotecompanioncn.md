@@ -1,6 +1,1 @@
-### 470
-
-- 搬运自 Huayuarc 源，原包名 `com.saihgupr.remotecompanioncn`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.saihgupr.remotecompanioncn`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。

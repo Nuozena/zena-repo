@@ -1,11 +1,1 @@
-双击翻转相机镜头 - DoubleTapFlipCamera
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：双击翻转相机镜头 - DoubleTapFlipCamera
-- 原包名：`com.squidforce.doubletapflipcamera`
-- 本源包名：`com.novenazha.squidforce.doubletapflipcamera`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.1
+双击取景框翻转相机前置和后置镜头，无设置项。目前支持系统相机拍照和录像，微信拍照和视频，QQ拍照。理论上调用系统相机拍照的应用都可以，在DoubleTapFlipCamera.plist中加入应用的BundleId即可。

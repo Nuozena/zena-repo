@@ -1,11 +1,3 @@
-Powercuts 汉化补丁
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：Powercuts 汉化补丁
-- 原包名：`cn.qwq.pczhexecutor`
-- 本源包名：`com.novenazha.qwq.pczhexecutor`
-- 适用架构：RootHide（iphoneos-arm64e）
-- 当前版本：0.6.0
+扩展原生「快捷指令」实现深度自动化；界面与动作描述已汉化；
+☑ 修复「关闭 Siri」动作在 iOS 16+ 崩溃进安全模式的问题
+在bilibili应用程序上下载并导出任何视频。

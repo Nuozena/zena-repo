@@ -1,6 +1,1 @@
-### 1.2.0k
-
-- 搬运自 Huayuarc 源，原包名 `xyz.cypwn.always120`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.cypwn.always120`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- iOS 15/16 / 120HZ 让 iOS 15/16 ProMotion 设备自动适应/达到 120Hz。iOS 15/16 / 120HZ Make iOS 15/16 ProMotion Devices auto-adpat/reach to 120Hz.

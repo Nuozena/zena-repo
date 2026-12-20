@@ -1,11 +1,1 @@
-季伯 sileo 翻译
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：季伯 sileo 翻译
-- 原包名：`com.jiboteng.sileotranslate`
-- 本源包名：`com.novenazha.jiboteng.sileotranslate`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：0.1.0-beta3
+Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。

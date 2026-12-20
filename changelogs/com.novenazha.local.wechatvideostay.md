@@ -1,6 +1,1 @@
-### 1.0.1
-
-- 搬运自 Huayuarc 源，原包名 `com.local.wechatvideostay`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.local.wechatvideostay`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 大家可能遇到这种情况：看微信“视频号”的某个视频正起劲时，一不小心手指误触导致视频号回顶了，即使下滑也找不到之前那个视频了，该插件正是解决这个问题。

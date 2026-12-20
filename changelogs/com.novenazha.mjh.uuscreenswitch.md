@@ -1,6 +1,1 @@
-### 1.0.3
-
-- 搬运自 Huayuarc 源，原包名 `im.mjh.uuscreenswitch`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.mjh.uuscreenswitch`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 把默认控制菜单里的展开全部窗口和显示桌面替换为直接切换显示器，适合双显示器用户。

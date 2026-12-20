@@ -1,11 +1,1 @@
-DarkIcon
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：DarkIcon
-- 原包名：`iya.banana.dockicon`
-- 本源包名：`com.novenazha.banana.dockicon`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：0.9.9
+自适应图标样式、图标包与图片壁纸暗化。Dark icons on iOS 15-17 and photo wallpaper dimming on iOS 16-18.

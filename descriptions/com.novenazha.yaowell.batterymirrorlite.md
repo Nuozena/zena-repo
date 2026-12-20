@@ -1,11 +1,1 @@
-BatteryMirror Lite
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：BatteryMirror Lite
-- 原包名：`com.yaowell.batterymirrorlite`
-- 本源包名：`com.novenazha.yaowell.batterymirrorlite`
-- 适用架构：Rootless（iphoneos-arm64）
-- 当前版本：1.1
+将控制中心低电量模块图标替换为状态栏电池胶囊图标（适合非全面屏或隐藏了控制中心状态栏、且未开启顶部电量百分比时，方便查看实时电量）。基于 futur3sn0w 开源项目修改，去除设置项 Replaces Low Power Mode toggle icon with statusbar battery pill icon for easier battery viewing in Control Center.

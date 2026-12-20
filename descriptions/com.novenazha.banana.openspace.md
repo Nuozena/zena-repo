@@ -1,11 +1,1 @@
-OpenSpace
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：OpenSpace
-- 原包名：`iya.banana.openspace`
-- 本源包名：`com.novenazha.banana.openspace`
-- 适用架构：RootHide（iphoneos-arm64e）
-- 当前版本：0.1.3
+在 ios 17.0-17.3.1 上实现主屏幕自由布局与小组件尺寸切换。Bring free Home Screen placement and native widget resizing to iOS 17 while preserving the system layout.

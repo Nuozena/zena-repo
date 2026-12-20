@@ -1,6 +1,1 @@
-### 0.1.2
-
-- 搬运自 Huayuarc 源，原包名 `iya.banana.jumpguard`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.banana.jumpguard`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 在ios 17.0-17.3.1 上确认、允许或阻止App 发起的跨应用跳转。Confirm or block cross-app launch requests on RootHide iOS.

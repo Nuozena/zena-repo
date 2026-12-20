@@ -1,6 +1,1 @@
-### 5.1.2
-
-- 搬运自 Huayuarc 源，原包名 `com.mlgm.kayoko`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.mlgm.kayoko`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 功能丰富的剪切板管理器，基于 Kayoko (乌龙版本) 进行修改

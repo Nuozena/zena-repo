@@ -1,6 +1,1 @@
-### 0.5.5~prerelease3
-
-- 搬运自 Huayuarc 源，原包名 `com.lns.pogr`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.lns.pogr`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 让老设备更好地兼容 AirPods（roothide 版，全汉化含预设页）

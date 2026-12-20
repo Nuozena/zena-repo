@@ -1,6 +1,1 @@
-### 1.0.3+4
-
-- 搬运自 Huayuarc 源，原包名 `com.templelab.dtemplesu`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.templelab.dtemplesu`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- DTempleSu：账号通行 / 团购通行 / 付费通行 三项通行凭证。支持 com.ss.iphone.ugc.Aweme 前缀的任意后缀宿主，零 CydiaSubstrate 依赖。

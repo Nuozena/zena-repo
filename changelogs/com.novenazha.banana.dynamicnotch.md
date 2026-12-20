@@ -1,6 +1,1 @@
-### 0.1.4
-
-- 搬运自 Huayuarc 源，原包名 `iya.banana.dynamicnotch`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.banana.dynamicnotch`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 让刘海承载通知、活动与可调玻璃外观。Notch activities, notifications and adjustable glass for iOS 15–26.

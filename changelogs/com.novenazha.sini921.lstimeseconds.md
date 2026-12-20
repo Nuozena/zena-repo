@@ -1,6 +1,1 @@
-### 0.0.5-1
-
-- 搬运自 Huayuarc 源，原包名 `com.sini921.lstimeseconds`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.sini921.lstimeseconds`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 为锁屏时间增加秒数。基于开源编译适配roothide。

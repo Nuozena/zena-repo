@@ -1,6 +1,1 @@
-### 1.0.5
-
-- 搬运自 Huayuarc 源，原包名 `uuhelper`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.uuhelper`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。

@@ -1,6 +1,1 @@
-### 2.0.9
-
-- 搬运自 Huayuarc 源，原包名 `com.jiboteng.prefsorganizer`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.jiboteng.prefsorganizer`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。

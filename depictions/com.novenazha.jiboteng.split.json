@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "季伯分屏\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：季伯分屏\n- 原包名：`com.jiboteng.split`\n- 本源包名：`com.novenazha.jiboteng.split`\n- 适用架构：Rootless（iphoneos-arm64）\n- 当前版本：0.7.9"
+     "markdown": "季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏、悬浮小窗、全屏打开。\n上下分屏：两个应用各占一半，各自独立操作。拖中间药丸调比例，\n双击回对半，拖到最上或最下即退出那一侧。\n悬浮小窗：任意应用做成可拖动小窗浮在桌面，右下角缩放，\n贴边自动收成半隐藏的方块按钮，点一下还原；窗上横幅可随时换应用。\n全屏打开：面板里选一个应用，跳过窗口直接整屏拉起。\n关窗不杀进程：点「关闭」只收窗口，应用继续在后台跑；\n顶栏「结束」一次收掉所有由插件拉起的进程。\n选应用面板：底部卡片，常用 / 工作 / 生活 / 全部 四页，长按 ★ 换分类；\n支持中文名、全拼、拼音首字母搜索，点一下选中、再点一下取消。\n呼出方式：屏幕边缘短柄向内轻扫或轻点即出面板，长按可左右换边、\n上下拖动调位置；分屏时底部小白条上滑立即退出。\n强校验的应用改走系统原生窗格：由系统正规启动后再缩放其窗口，\n不再把桌面带崩。\n适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）与隐根（roothide）双包可选。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 0.7.9\n\n- 搬运自 Huayuarc 源，原包名 `com.jiboteng.split`\n- 架构：Rootless（iphoneos-arm64）\n- 已改为独立包名 `com.novenazha.jiboteng.split`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏、悬浮小窗、全屏打开。"
     }
    ]
   }

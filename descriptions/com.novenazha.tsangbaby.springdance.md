@@ -1,11 +1,2 @@
-SpringDance
-
-本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。
-
----
-
-- 显示名称：SpringDance
-- 原包名：`com.tsangbaby.springdance`
-- 本源包名：`com.novenazha.tsangbaby.springdance`
-- 适用架构：RootHide（iphoneos-arm64e）
-- 当前版本：2.4.0
+主屏蹦迪：让主屏图标站起来打篮球、跳椅子舞和电臀舞。
+主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。

@@ -1,6 +1,1 @@
-### 3.9.25
-
-- 搬运自 Huayuarc 源，原包名 `com.hius.halfipad`
-- 架构：RootHide（iphoneos-arm64e）
-- 已改为独立包名 `com.novenazha.hius.halfipad`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 让非全面屏 iPhone 获得全面屏手势、状态栏样式、开关应用模糊、Dock/圆角等完整功能。 iOS 15.4.1 / Dopamine rootless (arm64 + arm64e) 适配版。原作者 Hius。

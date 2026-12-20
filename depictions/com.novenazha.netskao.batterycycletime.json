@@ -16,14 +16,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "电池周期\n\n本插件由诺泽娜源搬运收录，已适配相应越狱架构，并改为独立包名，与原源包互不冲突，安装时可自动顶替旧包。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 显示名称：电池周期\n- 原包名：`com.netskao.batterycycletime`\n- 本源包名：`com.novenazha.netskao.batterycycletime`\n- 适用架构：Rootless（iphoneos-arm64）\n- 当前版本：5.01"
+     "markdown": "此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -44,7 +37,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "### 5.01\n\n- 搬运自 Huayuarc 源，原包名 `com.netskao.batterycycletime`\n- 架构：Rootless（iphoneos-arm64）\n- 已改为独立包名 `com.novenazha.netskao.batterycycletime`，与原源包脱钩，安装时自动顶掉原包\n- 详情与说明已整理为中文"
+     "markdown": "- 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。"
     }
    ]
   }

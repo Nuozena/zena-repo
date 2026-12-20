@@ -1,6 +1,1 @@
-### 0.1.0-beta3
-
-- 搬运自 Huayuarc 源，原包名 `com.jiboteng.sileotranslate`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.jiboteng.sileotranslate`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。

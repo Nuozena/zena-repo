@@ -1,6 +1,1 @@
-### 1.5.0
-
-- 搬运自 Huayuarc 源，原包名 `com.mg.pavo`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.mg.pavo`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。

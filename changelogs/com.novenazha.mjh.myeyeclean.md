@@ -1,6 +1,1 @@
-### 0.1.0
-
-- 搬运自 Huayuarc 源，原包名 `im.mjh.myeyeclean`
-- 架构：Rootless（iphoneos-arm64）
-- 已改为独立包名 `com.novenazha.mjh.myeyeclean`，与原源包脱钩，安装时自动顶掉原包
-- 详情与说明已整理为中文
+- 喵眼精灵 / 乔安智联去广告：关闭开屏/插屏/信息流/Banner/激励视频，拦截广告跳转
