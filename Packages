@@ -7411,14 +7411,14 @@ Description: Toggle Wi-Fi and Bluetooth On/Off from Control Center (iOS 15+).在
  插件形态：注入式插件，无独立设置面板
  作用范围：桌面 SpringBoard
  实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
-Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Icon: https://nuozena.github.io/zena-repo/cconoff-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cconandoff.html?v=1.1.0.1c28e316
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cconandoff.json?v=1.1.0.8b731969
 Filename: debs/com.novenazha.iosios.net.cconandoff_1.1.0_iphoneos-arm64.deb
-Size: 5768
-MD5sum: a7d30a78734f9a6824d716ec8f0eead7
-SHA1: 5ec9c6c01cfa54326cd4b8376a1a281954a68ed5
-SHA256: 93fec4b09345f169f610e7af2fbfff543a87b5b63d500bddfb6426935d2b6304
+Size: 5764
+MD5sum: 3f6142e059433a1abf12fda4a42ec1dd
+SHA1: 2efb38700e98d0d115d915496e258584f04e82f9
+SHA256: cc035d4ff59e8048b0499be21fb705159438663e92ccea28f0e2665bd948acdf
 Installed-Size: 152
 
 Package: com.novenazha.iosios.net.ccpay
