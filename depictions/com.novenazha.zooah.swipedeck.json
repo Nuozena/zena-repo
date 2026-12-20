@@ -1,0 +1,45 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "从屏幕右下角上滑呼出的快捷操作面板。\n**插件形态**：设置面板开关\n**作用范围**：桌面 SpringBoard\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数\n---\n**功能一览**\n- 右下角上滑呼出快捷面板\n- 可自定义按钮：注销、微信支付、支付宝、锁屏、计算器等\n- 按钮布局可按需配置\n---\n**实现方式**：通过 Substrate 注入 SpringBoard，提供上滑手势呼出的快捷操作面板"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**0.6.9-12**\n- 开发者：zooah212"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**0.6.9-12**\n- 0.6.9-12 更新\n- 新增右下角上滑快捷面板\n- 支持自定义注销、支付、锁屏、计算器等快捷按钮"
+    }
+   ]
+  }
+ ]
+}

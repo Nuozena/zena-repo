@@ -1,0 +1,45 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "在 bilibili 应用内下载并导出任意视频。\n**插件形态**：注入式插件，无独立设置面板\n**作用范围**：哔哩哔哩\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数\n---\n**功能一览**\n- 在哔哩哔哩 App 内直接下载视频\n- 支持导出到本地文件\n- 无需设置项，安装即用\n---\n**实现方式**：通过 Substrate 注入 bilibili 进程，增加下载导出功能"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.1.1**\n- 开发者：LNSSPsd"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.1.1**\n- 新增：在 bilibili 应用内下载并导出视频"
+    }
+   ]
+  }
+ ]
+}

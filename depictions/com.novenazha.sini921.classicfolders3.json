@@ -1,0 +1,45 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "经典文件夹，基于开源代码优化编译。\n**插件形态**：设置面板开关\n**作用范围**：桌面 SpringBoard\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数\n---\n**功能一览**\n- 图标偏移与图标轮廓调整\n- 经典图标样式与形状\n- 壁纸模糊\n- 动画速度调节\n- 自动关闭文件夹、点击关闭文件夹\n- 保存图标布局\n- 手势模式与经典模式切换\n---\n**实现方式**：基于开源代码优化编译，注入 SpringBoard 修改文件夹样式与行为"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**3.0.6-12**\n- 开发者：CoolStar & Lizynz & SINI"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**3.0.6-12**\n- 3.0.6-12 更新\n- 基于开源代码优化编译经典文件夹\n- 支持图标偏移、壁纸模糊、动画速度、自动关闭等选项"
+    }
+   ]
+  }
+ ]
+}
