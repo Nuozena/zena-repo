@@ -1,4 +1,4 @@
 ### 1.0
 
-- HookKit Framework 1.0.15，作者 jjolano
-- 统一 hook 方法的 iOS 开发框架（Shadow 依赖）
+- HookKit 框架 1.0.15，作者 jjolano
+- 统一 钩子 方法的 iOS 开发框架（阴影 依赖）

@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "类似于安卓的返回按钮功能，只要点击底部小白条逐级返回，到app最顶层就会返回桌面，新增学习返回模式，视觉返回保留。一款不错的小插件，想体验安卓功能的小伙们可以试试。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **Bottom-x**：启用 Bottom-x、生效模式\n- **应用列表**：白名单 App、黑名单 App、视觉返回规则\n- **小白条外观**：截图隐藏小白条、隐藏小白条（保留点击）\n- **震动反馈**：启用震动反馈、震动强度\n- **小白条识别灵敏度**：点击容错\n- **返回学习**：目标 Bundle ID、选择已安装的应用、启动返回学习、管理学习返回\n- **开发者**：调试日志、导出诊断日志、清空诊断日志、重置为默认设置\n- **关于我们**：赞赏作者、加入 QQ 群"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Color Black\n- “隐藏小白条（保留点击）”仅隐藏小白条外观，不改变点击区域、返回功能和系统手势。\n- 此项只控制小白条的识别范围和连续点击间隔：低更精准，中为默认，高更容易点中但重复点击间隔更长。底部防穿透逻辑独立生效，用于避免小白条点击落到 App 底部内容。\n- 启动后会自动打开目标 App，并显示可拖动的学习悬浮窗。请进入较深页面后逐级手动返回，回到首页再保存；新结果默认不会自动启用。"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**0.2.71**\n- 开发者：Color Black"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**0.2.71**\n- 类似于安卓的返回按钮功能，只要点击底部小白条逐级返回，到app最顶层就会返回桌面，新增学习返回模式，视觉返回保留\n- 一款不错的小插件，想体验安卓功能的小伙们可以试试"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "类似于安卓的返回按钮功能，只要点击底部小白条逐级返回，到app最顶层就会返回桌面，新增学习返回模式，视觉返回保留。一款不错的小插件，想体验安卓功能的小伙们可以试试。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **底部-x**：启用 底部-x、生效模式\n- **应用列表**：白名单 App、黑名单 App、视觉返回规则\n- **小白条外观**：截图隐藏小白条、隐藏小白条（保留点击）\n- **震动反馈**：启用震动反馈、震动强度\n- **小白条识别灵敏度**：点击容错\n- **返回学习**：目标 Bundle ID、选择已安装的应用、启动返回学习、管理学习返回\n- **开发者**：调试日志、导出诊断日志、清空诊断日志、重置为默认设置\n- **关于我们**：赞赏作者、加入 QQ 群"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 黑色\n- “隐藏小白条（保留点击）”仅隐藏小白条外观，不改变点击区域、返回功能和系统手势。\n- 此项只控制小白条的识别范围和连续点击间隔：低更精准，中为默认，高更容易点中但重复点击间隔更长。底部防穿透逻辑独立生效，用于避免小白条点击落到 App 底部内容。\n- 启动后会自动打开目标 App，并显示可拖动的学习悬浮窗。请进入较深页面后逐级手动返回，回到首页再保存；新结果默认不会自动启用。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**0.2.71**\n- 开发者：黑色"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**0.2.71**\n- 类似于安卓的返回按钮功能，只要点击底部小白条逐级返回，到app最顶层就会返回桌面，新增学习返回模式，视觉返回保留\n- 一款不错的小插件，想体验安卓功能的小伙们可以试试"
+    }
+   ]
+  }
+ ]
 }

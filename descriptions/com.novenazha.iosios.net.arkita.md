@@ -1,4 +1,4 @@
-Get in the Groove！锁屏播放器美化，主要是改尺寸及变色，具体可以看效果图，有能力的请支持正版。
+进入状态！锁屏播放器美化，主要是改尺寸及变色，具体可以看效果图，有能力的请支持正版。
 **插件形态**：设置面板开关
 
 **使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
@@ -8,12 +8,12 @@ Get in the Groove！锁屏播放器美化，主要是改尺寸及变色，具体
 **功能一览**
 
 - **背景**：透明度
-- **Artwork for Large Player**：Full Width Artwork
+- **大播放器封面**：全宽封面
 
 ---
 
 **补充说明**
 
-- XS - Hides Time and Volume Controls
-  S - Hides Volume Control
-- Use the Slider to adjust Artwork Color alpha when using "Artwork Color" option
+- XS - 隐藏时间和音量控件
+  S - 隐藏音量控件
+- 使用…时用滑块调整封面颜色透明度 "封面颜色" 选项

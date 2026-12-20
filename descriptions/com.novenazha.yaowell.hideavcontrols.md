@@ -1,4 +1,4 @@
-隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center。
+隐藏控制中心顶部的麦克风模式与视频效果模块 / 在控制中心中隐藏麦克风模式和视频效果。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard、等 4 个应用/进程

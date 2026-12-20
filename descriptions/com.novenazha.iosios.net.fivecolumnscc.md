@@ -1,4 +1,4 @@
-Five rows of settings arranged in the control center。控制中心排列五行设定。
+控制中心五排设置。控制中心排列五行设定。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

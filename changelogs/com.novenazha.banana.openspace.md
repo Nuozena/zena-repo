@@ -1,4 +1,4 @@
 ### 0.1.3
 
-- Private Layout：Save Current Layout、Create Backup from System
-- Widget Resizing
+- 私密布局：保存当前布局、从系统创建备份
+- 小组件尺寸调整

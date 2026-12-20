@@ -1,5 +1,5 @@
 ### 1.0.0
 
-- Add "Toggle Background Mode" action to Control Center,with an optional auto-toggle for chosen apps
-- Tweak State：Auto-Toggle Enabled
-- ABOUT ME：Buy me a beer ;)、Follow me on Twitter、Source Code
+- 添加 "切换后台模式" 添加到控制中心的操作,可对指定应用选择自动切换
+- 插件状态：启用自动切换
+- 关于我：请我喝杯啤酒 ;)、在 Twitter 上关注我、源代码

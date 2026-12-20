@@ -9,16 +9,16 @@
 
 **功能一览**
 
-- Enable BatteryBuddy
+- 启用BatteryBuddy
 - 在状态栏显示、在锁屏显示
-- Status Light、Status Dark
-- Jump To Filza
+- 浅色状态、深色状态
+- 跳转到 Filza
 
 ---
 
 **补充说明**
 
-- BatteryBuddy iOS port by Traurige, macOS original by neilsardesai
+- BatteryBuddy iOS 移植版，作者 Traurige, macOS 原版，作者 neilsardesai
 
 ---
 

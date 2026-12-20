@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "A little tweak to make your LockScreen rounder！下拉通知圆角。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **Amazing dev, nicest flower 🌸**：Little Litten\n- **Original idea**：Ayden Panhuyzen\n- Support me"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Respring is required to take effect."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.5-6+debug**\n- 开发者：Azzou"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.5-6+debug**\n- A little tweak to make your LockScreen rounder！下拉通知圆角\n- Amazing dev, nicest flower 🌸：Little Litten\n- Sharing knowledge with a beginner 🤝\n- Original idea：Ayden Panhuyzen"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "让锁屏更圆润的小插件！下拉通知圆角。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **很棒的开发者, 最美的花 🌸**：Little Litten\n- **原始创意**：Ayden Panhuyzen\n- 支持我"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 需要重启桌面才能生效."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.5-6+调试**\n- 开发者：Azzou"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.5-6+调试**\n- 让锁屏更圆润的小插件！下拉通知圆角\n- 很棒的开发者, 最美的花 🌸：Little Litten\n- 与新手分享知识 🤝\n- 原始创意：Ayden Panhuyzen"
+    }
+   ]
+  }
+ ]
 }

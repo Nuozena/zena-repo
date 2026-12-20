@@ -1,5 +1,5 @@
 隐藏底部横条。
-Solve the problem of phone keyboard shrinking and shifting after changing a large resolution.解决更改很大分辨率后电话键盘缩小和移位的问题。（适用于分辨率高度2800-3050）
+解决更改为高分辨率后手机键盘缩小和偏移的问题.解决更改很大分辨率后电话键盘缩小和移位的问题。（适用于分辨率高度2800-3050）
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：电话

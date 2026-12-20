@@ -31,8 +31,8 @@
 - 当充电器断开连接时，按配置启动报警器
 - 当警报器响起时拍摄正面照片
 - 报警时通过电子邮件或短信发送位置
-- Extra options when alarm fires
-- Configure custom alarm sounds
-- Select captured photo quality
-- Set number of attempts before alarm firing.
-- Enter the countdown time in seconds!
+- 闹钟触发时的额外选项
+- 配置自定义闹钟声音
+- 选择抓拍照片质量
+- 设置闹钟触发前的尝试次数.
+- 以秒为单位输入倒计时时间!

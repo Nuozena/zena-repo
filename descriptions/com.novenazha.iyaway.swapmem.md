@@ -1,4 +1,4 @@
-可选 SWAP 回收策路，查看实际用量，并维护 App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection。
+可选 SWAP 回收策路，查看实际用量，并维护 App 后台保护。iOS 15-18 的交换/冻结设置和应用保护, 可选自动启动和紧急保护功能。
 **插件形态**：设置面板开关
 
 **使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数

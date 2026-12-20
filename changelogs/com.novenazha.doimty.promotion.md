@@ -1,13 +1,13 @@
 ### 1.0.15-1
 
-- High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.
+- 针对支持的iPhone Pro机型的高刷新率策略调整, 随应用和系统刷新请求, 持久的桌面保活, 以及自动游戏感知调节.
 
 
 ### 1.0.8
 
-- Force global 120Hz ProMotion, bypass the 80Hz system cap. iPhone 13 Pro and above only.
+- 强制全局 120Hz 高刷, 绕过系统 80Hz 上限. 仅限 iPhone 13 Pro 及以上.
 
 
 ### 1.0.7
 
-- Force global 120Hz ProMotion, bypass the 80Hz system cap. iPhone 13 Pro and above only.
+- 强制全局 120Hz 高刷, 绕过系统 80Hz 上限. 仅限 iPhone 13 Pro 及以上.

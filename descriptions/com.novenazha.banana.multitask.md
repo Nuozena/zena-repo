@@ -1,4 +1,4 @@
-Adjustable split-screen, floating windows and Stage multitasking for iOS 15 - 26。
+可调整分屏, 适用于 iOS 15 的悬浮窗口和舞台多任务 - 26。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：系统 UI、桌面 SpringBoard
@@ -9,42 +9,42 @@ Adjustable split-screen, floating windows and Stage multitasking for iOS 15 - 26
 
 **功能一览**
 
-- **Edit floating style**：自定义
-- **Window scheduling**：Single ordinary window、Ordinary window limit
-- **Window opening animation**：Window opening animation
-- **Window closing animation**：Window closing animation
-- **Window resizing**：Window resizing
-- Stage resizing、Control bar position
-- **Window 2**：Show full interface、Proportional fit
+- **编辑悬浮样式**：自定义
+- **窗口调度**：单个普通窗口、普通窗口数量上限
+- **窗口打开动画**：窗口打开动画
+- **窗口关闭动画**：窗口关闭动画
+- **窗口大小调整**：窗口大小调整
+- 舞台缩放、控制栏位置
+- **窗口 2**：显示完整界面、按比例适配
 - 背景
-- **Move settings**：Range of movement
-- **Toolbar buttons**：Window 1 bottom controls、Borderline display、Kill App
-- **Window 1**：键盘
-- **Window 2**：键盘
+- **移动设置**：移动范围
+- **工具栏按钮**：窗口 1 底部控件、边框显示、结束应用
+- **窗口 1**：键盘
+- **窗口 2**：键盘
 - 键盘
-- **Top / Bottom**：键盘
-- **Left / Right**：键盘
+- **顶部 / 底部**：键盘
+- **左 / 右边**：键盘
 - **键盘**：键盘
-- **通知**：Tap behavior
+- **通知**：轻点行为
 - **通知**：通知
 - 通知
-- **Application scope**：Application scope、Selected apps
-- **Content scale**：Window 1 scale ratio、Stage scale ratio
-- **Window 1**：Scaling Mode
-- Camera Access
-- **黑名单**：Hide sidebar
-- **Icon startup**：Startup gesture
-- **Double-tap timing**：间隔
-- **Startup mode**：Startup category、Split layout、Floating style
-- **Full-screen shortcut**：状态栏
-- Floating customization、Split settings、Per-App Settings、键盘、通知
-- How to use、Export diagnostics
-- Banana repository (tap to copy)
-- Close all windows、Reset settings
-- **Top / Bottom**：Stretch to fill
-- **Split direction**：Swap split axes in landscape
-- **Waiting for second app**：Open another app
-- Favorite Apps
-- **Handle interaction**：Open sidebar
-- **后台切换器**：Startup Actions、Open card directly
-- **While Taking Screenshot**：Hide menu bar
+- **应用范围**：应用范围、选中的应用
+- **内容缩放**：窗口 1 缩放比例、舞台缩放比例
+- **窗口 1**：缩放模式
+- 相机访问权限
+- **黑名单**：隐藏侧边栏
+- **图标启动**：启动手势
+- **双击间隔**：间隔
+- **启动模式**：启动分类、分屏布局、悬浮样式
+- **全屏快捷方式**：状态栏
+- 悬浮自定义、分屏设置、按应用设置、键盘、通知
+- 使用方法、导出诊断信息
+- Banana 源 (轻点复制)
+- 关闭所有窗口、重置设置
+- **顶部 / 底部**：拉伸填充
+- **分屏方向**：横屏时交换分屏轴向
+- **等待第二个应用**：打开另一个应用
+- 收藏应用
+- **把手交互**：打开侧边栏
+- **后台切换器**：启动操作、直接打开卡片
+- **截图时**：隐藏菜单栏

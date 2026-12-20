@@ -1,10 +1,10 @@
 ### 4.2.2
 
-- An AOD tweak that feels stock,with endless possibilities！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新
-- Screen Burn In Protection：Burn in protection enabled、Configure Burn In Protection
-- Custom backlight level (Dim screen)
-- Customize brightness：Min brightness、Max brightness
-- Disable AOD Mode on following conditions：When LPM enabled、When DND enabled、Always show if charging
-- Only enable AOD Mode on following conditions：Only enable if charging、Only enable if media is playing
-- DISABLE AOD MODE WHEN DEVICE IS INACTIVE：Hide after inactivity、Hide after inactivity time (in minutes)
-- PREVENT SCREEN WAKES：Prevent notifs from waking screen、Prevent charger from waking screen
+- 一款感觉像原生的息屏显示插件,拥有无限可能！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新
+- 屏幕烧屏保护：启用烧屏保护、配置烧屏保护
+- 自定义背光亮度 (调暗屏幕)
+- 自定义亮度：最低亮度、最高亮度
+- 在以下情况禁用息屏显示模式：启用低电量模式时、专注模式开启时、充电时始终显示
+- 仅在以下情况启用息屏显示模式：仅充电时启用、仅在播放媒体时启用
+- 设备无操作时禁用息屏显示模式：无操作后隐藏、无操作隐藏时长 (以分钟计)
+- 阻止屏幕点亮：阻止通知点亮屏幕、阻止充电点亮屏幕

@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Switch up your switcher- iPad style,调整你的iPhone后台样式为iPad样式，防止冲突。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- 启用\n- **打开文件夹不透明度**：启用不透明度滑块\n- **打开文件夹着色**：启用纯色、启用渐变混合\n- **渐变样式**：随机渐变样式、文件夹颜色或梯度1、渐变颜色2、渐变颜色3、边框颜色\n- **打开文件夹选项**：文件夹打开时隐藏标题、无背景特效/模糊、深色背景、显示状态栏\n- **自定义背景模糊**：启用自定义模糊颜色、背景模糊颜色\n- **关闭文件夹**：点击关闭、捏住关闭、应用程序打开时自动关闭文件夹、保留空文件夹\n- 关闭文件夹的不透明度\n- **关闭文件夹着色**：着色图标+边框、支持主题图片、隐藏迷你网格、文件夹图标颜色、自定义颜色alpha、边框颜色\n- 自定义圆角半径\n- 自定义文件夹布局\n- 启用自定义插图\n- 多文件夹选择\n- 注销生效\n- 👉添加我的插件源、BigBoss中的免费调整\n- 非常感谢捐赠\n- 更多改进即将推出。\n- 隐藏应用标题、隐藏切换器中的图标\n- **预设选项**：平滑旋转器预设、远离预设\n- 注销\n- 👉 添加我的插件源\n- FolderControllerXV-即将推出、捐赠\n- **Smooth Spinner**：Smooth preset1\n- 启用插件、Hide app titles\n- 👉 Add my repo、Free tweaks in BigBoss\n- More improvements coming soon."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 打开微调功能。关闭以将所有更改重置为原始值。\n- 从选段单元格选择器中选择打开文件夹的大小——普通（默认）、全屏大正方形或近乎全屏。确保“点击关闭”功能已打开，以便轻松关闭全屏文件夹。如果您忘记了，也有足够的空间。\n- 调整打开文件夹背景的不透明度或透明度。零会完全隐藏文件夹背景。\n- 使用纯色和边框、您选择的三种颜色的预设渐变混合或使用以下颜色的各种渐变样式来为打开的文件夹着色。如果边框宽度大于零，边框颜色也会出现。\n- 选择您的三种颜色将被混合的几种不同方式中的一种。如果“变化”按钮打开，每次打开文件夹时它都会随机变化。\n- 只要启用了其中一个颜色开关，任何大于零的值都会启用打开文件夹的有色边框。\n- 有选项可以调整标题和主屏幕模糊/打开文件夹后面的背景外观，无需重新启动设备。同样，无需注销即可更改打开文件夹的颜色。\n- 设置自定义颜色以放置在打开的文件夹背后。使用滑块调整打开文件夹背景模糊的颜色透明度。（新的测试功能）"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**0.0.5**\n- 开发者：i0s_tweak3r"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**0.0.5**\n- Switch up your switcher- iPad style,调整你的iPhone后台样式为iPad样式，防止冲突\n- 自定义文件夹大小\n- 打开文件夹不透明度：启用不透明度滑块:\n- 打开文件夹着色：启用纯色、启用渐变混合\n- 渐变样式:：随机渐变样式、文件夹颜色或梯度1:、渐变颜色2:、渐变颜色3:、边框颜色:\n- 边框粗细:\n- 打开文件夹选项：文件夹打开时隐藏标题、无背景特效/模糊、深色背景、显示状态栏\n- 自定义背景模糊：启用自定义模糊颜色、背景模糊颜色:"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "改造你的应用切换器- iPad style,调整你的iPhone后台样式为iPad样式，防止冲突。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 启用\n- **打开文件夹不透明度**：启用不透明度滑块\n- **打开文件夹着色**：启用纯色、启用渐变混合\n- **渐变样式**：随机渐变样式、文件夹颜色或梯度1、渐变颜色2、渐变颜色3、边框颜色\n- **打开文件夹选项**：文件夹打开时隐藏标题、无背景特效/模糊、深色背景、显示状态栏\n- **自定义背景模糊**：启用自定义模糊颜色、背景模糊颜色\n- **关闭文件夹**：点击关闭、捏住关闭、应用程序打开时自动关闭文件夹、保留空文件夹\n- 关闭文件夹的不透明度\n- **关闭文件夹着色**：着色图标+边框、支持主题图片、隐藏迷你网格、文件夹图标颜色、自定义颜色Alpha、边框颜色\n- 自定义圆角半径\n- 自定义文件夹布局\n- 启用自定义插图\n- 多文件夹选择\n- 注销生效\n- 👉添加我的插件源、BigBoss中的免费调整\n- 非常感谢捐赠\n- 更多改进即将推出。\n- 隐藏应用标题、隐藏切换器中的图标\n- **预设选项**：平滑旋转器预设、远离预设\n- 注销\n- 👉 添加我的插件源\n- FolderControllerXV-即将推出、捐赠\n- **平滑旋转**：平滑预设1\n- 启用插件、隐藏应用标题\n- 👉 添加我的源、BigBoss 中的免费插件\n- 更多改进即将推出."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 打开微调功能。关闭以将所有更改重置为原始值。\n- 从选段单元格选择器中选择打开文件夹的大小——普通（默认）、全屏大正方形或近乎全屏。确保“点击关闭”功能已打开，以便轻松关闭全屏文件夹。如果您忘记了，也有足够的空间。\n- 调整打开文件夹背景的不透明度或透明度。零会完全隐藏文件夹背景。\n- 使用纯色和边框、您选择的三种颜色的预设渐变混合或使用以下颜色的各种渐变样式来为打开的文件夹着色。如果边框宽度大于零，边框颜色也会出现。\n- 选择您的三种颜色将被混合的几种不同方式中的一种。如果“变化”按钮打开，每次打开文件夹时它都会随机变化。\n- 只要启用了其中一个颜色开关，任何大于零的值都会启用打开文件夹的有色边框。\n- 有选项可以调整标题和主屏幕模糊/打开文件夹后面的背景外观，无需重新启动设备。同样，无需注销即可更改打开文件夹的颜色。\n- 设置自定义颜色以放置在打开的文件夹背后。使用滑块调整打开文件夹背景模糊的颜色透明度。（新的测试功能）"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**0.0.5**\n- 开发者：i0s_tweak3r"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**0.0.5**\n- 改造你的应用切换器- iPad style,调整你的iPhone后台样式为iPad样式，防止冲突\n- 自定义文件夹大小\n- 打开文件夹不透明度：启用不透明度滑块:\n- 打开文件夹着色：启用纯色、启用渐变混合\n- 渐变样式:：随机渐变样式、文件夹颜色或梯度1:、渐变颜色2:、渐变颜色3:、边框颜色:\n- 边框粗细:\n- 打开文件夹选项：文件夹打开时隐藏标题、无背景特效/模糊、深色背景、显示状态栏\n- 自定义背景模糊：启用自定义模糊颜色、背景模糊颜色:"
+    }
+   ]
+  }
+ ]
 }

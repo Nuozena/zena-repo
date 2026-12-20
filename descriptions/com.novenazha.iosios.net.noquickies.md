@@ -1,4 +1,4 @@
-Hide these anyoing quick action buttons on the Lockscreen.本插件主要功能去除锁屏界面手电筒和相机按钮，安装注销后生效，无设置选项。
+隐藏锁屏上的这些烦人的快捷操作按钮.本插件主要功能去除锁屏界面手电筒和相机按钮，安装注销后生效，无设置选项。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

@@ -1,4 +1,4 @@
-OCD will let the option to color icon lables & badges background based on app color！一款彩色角标插件，适配多巴胺，本插件也很好看，大家自行选择。
+OCD 将提供为图标标签着色的选项 & 徽章背景基于应用颜色！一款彩色角标插件，适配多巴胺，本插件也很好看，大家自行选择。
 **插件形态**：设置面板开关
 
 **作用范围**：设置
@@ -9,9 +9,9 @@ OCD will let the option to color icon lables & badges background based on app co
 
 **功能一览**
 
-- **Border Options**：背景、边框宽度、圆角半径
+- **边框选项**：背景、边框宽度、圆角半径
 - 模糊样式
-- Enable Dotto (Master Switch)、Use No Fill Dotto、自定义颜色、自定义颜色
+- 启用 Dotto (主开关)、使用无填充 Dotto、自定义颜色、自定义颜色
 - 自定义颜色
-- **Badge Coloring Options**：Enable Badge Coloring、自定义颜色
+- **角标着色选项**：启用角标着色、自定义颜色
 - **图标颜色**：图标颜色

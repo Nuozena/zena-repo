@@ -9,28 +9,28 @@ Hikari让您轻松定制和增强设备的音效.这是一款可以更改提示�
 
 **功能一览**
 
-- Enable Lock Sound、Lock Sound
-- Enable Unlock Sound、Unlock Sound
-- Enable Passcode Sound、Passcode Sounds
-- Enable Icon Sound、Tap Sound
+- 启用锁定声音、锁定声音
+- 启用解锁声音、解锁声音
+- 启用密码声音、密码声音
+- 启用图标声音、轻点声音
 - 充电中、充电中
-- Enable Screenshot Sound、Screenshot Sound
-- Enable Volume Up Sound、Volume Up Sound
-- Enable Volume Down Sound、Volume Down Sound
-- Enable Switch On & Off Sound、Switch On Sound、Switch Off Sound
-- Enable Page Scroll Sound、Page Scroll Sound
-- Enable Startup Sound、Startup Sound
-- Enable Disconnect Sound、Disconnect Sound
+- 启用截图声音、截图声音
+- 启用音量加声音、音量加声音
+- 启用音量减声音、音量减声音
+- 启用开启 & 关闭声音、开启声音、关闭声音
+- 启用翻页声音、翻页声音
+- 启用启动声音、启动声音
+- 启用断开声音、断开声音
 
 ---
 
 **补充说明**
 
-- Enabling each option requires a respring to take effect.
-- Select a sound for Lock. Applying the changes doesn't require a respring.
-- Select a sound for Unlock. Applying the changes doesn't require a respring.
-- Select a sound for Passcode Buttons. Applying the changes doesn't require a respring.
-- Select a sound for Icon Taps. Applying the changes doesn't require a respring.
-- Select a sound for Charging. Applying the changes doesn't require a respring.
-- Select a sound for Screenshot. Applying the changes doesn't require a respring.
-- Select a sound for Volume Up. Applying the changes doesn't require a respring.
+- 启用每个选项都需重启桌面才能生效.
+- 为锁定选择声音. 应用更改无需重启桌面.
+- 为解锁选择声音. 应用更改无需重启桌面.
+- 为密码按钮选择声音. 应用更改无需重启桌面.
+- 为图标轻点选择声音. 应用更改无需重启桌面.
+- 为充电选择声音. 应用更改无需重启桌面.
+- 为截图选择声音. 应用更改无需重启桌面.
+- 为音量加选择声音. 应用更改无需重启桌面.

@@ -1,4 +1,4 @@
 ### 1.0.0
 
 - 自定义锁屏左右快捷动作，支持扇形与无背景圆弧菜单
-- Custom lock screen quick actions, apps, and shortcuts for iOS 16-18
+- 自定义锁屏快捷操作, 应用, 以及适用于 iOS 16-18 的快捷方式

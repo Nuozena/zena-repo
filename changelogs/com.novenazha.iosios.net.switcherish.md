@@ -1,6 +1,6 @@
 ### 0.0.5
 
-- Switch up your switcher- iPad style,调整你的iPhone后台样式为iPad样式，防止冲突
+- 改造你的应用切换器- iPad style,调整你的iPhone后台样式为iPad样式，防止冲突
 - 自定义文件夹大小
 - 打开文件夹不透明度：启用不透明度滑块:
 - 打开文件夹着色：启用纯色、启用渐变混合

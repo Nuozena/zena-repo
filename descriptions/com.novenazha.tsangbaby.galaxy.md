@@ -1,4 +1,4 @@
-Independent circular app launcher for iOS 15 and later。
+适用于 iOS 15 及以上的独立圆形应用启动器。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

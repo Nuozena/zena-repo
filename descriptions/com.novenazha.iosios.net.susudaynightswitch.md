@@ -9,4 +9,4 @@
 
 **功能一览**
 
-- Send a feature request、Send a donation
+- 发送功能请求、进行捐赠

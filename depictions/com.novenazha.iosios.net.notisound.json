@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "自定义每个APP的消息通知音，未汉化，请参考截图使用。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- 启用\n- 启用锁定屏幕（通过）\n- 拍照\n- 发送定位信息\n- 额外选项\n- 闹钟声音\n- 照片画质\n- **自定义固定**：自定义固定、输入密码\n- **电话号码**：发送短信、电话号码\n- **远程命令**：发信息、发邮件、短语\n- **收件人电子邮件地址**：邮箱、邮箱\n- 面临的问题\n- 应用改变\n- **联系我**：在推特上关注我、捐赠"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 当充电器断开连接时，按配置启动报警器\n- 当警报器响起时拍摄正面照片\n- 报警时通过电子邮件或短信发送位置\n- Extra options when alarm fires\n- Configure custom alarm sounds\n- Select captured photo quality\n- Set number of attempts before alarm firing.\n- Enter the countdown time in seconds!"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**2.4**\n- 开发者：EliasSfeir"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**2.4**\n- 自定义每个APP的消息通知音，未汉化，请参考截图使用\n- 自定义每个APP的消息通知音，未汉化，请参考截图使用！搬你所想"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "自定义每个APP的消息通知音，未汉化，请参考截图使用。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 启用\n- 启用锁定屏幕（通过）\n- 拍照\n- 发送定位信息\n- 额外选项\n- 闹钟声音\n- 照片画质\n- **自定义固定**：自定义固定、输入密码\n- **电话号码**：发送短信、电话号码\n- **远程命令**：发信息、发邮件、短语\n- **收件人电子邮件地址**：邮箱、邮箱\n- 面临的问题\n- 应用改变\n- **联系我**：在推特上关注我、捐赠"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 当充电器断开连接时，按配置启动报警器\n- 当警报器响起时拍摄正面照片\n- 报警时通过电子邮件或短信发送位置\n- 闹钟触发时的额外选项\n- 配置自定义闹钟声音\n- 选择抓拍照片质量\n- 设置闹钟触发前的尝试次数.\n- 以秒为单位输入倒计时时间!"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.4**\n- 开发者：EliasSfeir"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**2.4**\n- 自定义每个APP的消息通知音，未汉化，请参考截图使用\n- 自定义每个APP的消息通知音，未汉化，请参考截图使用！搬你所想"
+    }
+   ]
+  }
+ ]
 }

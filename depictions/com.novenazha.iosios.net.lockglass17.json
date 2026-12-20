@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Customize and change your Lock Screen.你就说好不好看，锁屏状态显示液态玻璃，有需要的小伙们可以试试，如果没效果就直接卸载。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：桌面 SpringBoard、设置\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **功能说明**：立即为整条日历栏应用一种颜色；立即更改下方控制中心外框颜色；立即更改真正的外框颜色；立即更改上方内侧模糊边框颜色；选择要在 LockGlass 中显示的日历和提醒事项列表。默认情况下所有来源均保持启用；LockGlass 宽度；左右移动 LockGlass。卡片始终被限制在屏幕安全范围内；上下移动 LockGlass。卡片和控制中心始终保持屏幕安全范围内\n- **可调项**：调整日历颜色、调整时钟颜色、调整时钟大小、调整时钟/日期模糊颜色、调整控制中心模糊颜色、调整控制中心外框颜色、调整控制中心外框粗细、调整内侧模糊边框颜色、调整内侧模糊边框粗细、调整月份和年份大小、调整月份和年份字重、调整外框颜色、调整外框粗细、调整天气文字大小"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.4**\n- 开发者：Jailbreak Tweaker"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.4**\n- Customize and change your Lock Screen.你就说好不好看，锁屏状态显示液态玻璃，有需要的小伙们可以试试，如果没效果就直接卸载\n- 作用范围：springboard、设置"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "自定义并更改锁屏.你就说好不好看，锁屏状态显示液态玻璃，有需要的小伙们可以试试，如果没效果就直接卸载。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：桌面 SpringBoard、设置\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：立即为整条日历栏应用一种颜色；立即更改下方控制中心外框颜色；立即更改真正的外框颜色；立即更改上方内侧模糊边框颜色；选择要在 LockGlass 中显示的日历和提醒事项列表。默认情况下所有来源均保持启用；LockGlass 宽度；左右移动 LockGlass。卡片始终被限制在屏幕安全范围内；上下移动 LockGlass。卡片和控制中心始终保持屏幕安全范围内\n- **可调项**：调整日历颜色、调整时钟颜色、调整时钟大小、调整时钟/日期模糊颜色、调整控制中心模糊颜色、调整控制中心外框颜色、调整控制中心外框粗细、调整内侧模糊边框颜色、调整内侧模糊边框粗细、调整月份和年份大小、调整月份和年份字重、调整外框颜色、调整外框粗细、调整天气文字大小"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.4**\n- 开发者：Jailbreak Tweaker"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.4**\n- 自定义并更改锁屏.你就说好不好看，锁屏状态显示液态玻璃，有需要的小伙们可以试试，如果没效果就直接卸载\n- 作用范围：springboard、设置"
+    }
+   ]
+  }
+ ]
 }

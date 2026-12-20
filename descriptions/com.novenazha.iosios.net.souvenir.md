@@ -1,4 +1,4 @@
-Lockscreen customization tweak！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化。
+锁屏自定义插件！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、设置
@@ -9,31 +9,31 @@ Lockscreen customization tweak！又一款锁屏美化插件，非常的好看�
 
 **功能一览**
 
-- Alignment style
-- **hide elements**：Hide time、Hide date、计时器、Hide alternate calendar、Hide lock icon、hide Focus icon (ios 15)、通知、Hide camera button、手电筒、Hide home bar、Hide footer text、Hide footer indicators、状态栏
-- **自定义颜色**：Time Color、Date Color、Timer Color、Alternate Date Color、图标颜色、Home Bar Color、浅色模式颜色、Camera Color
+- 对齐样式
+- **隐藏元素**：隐藏时间、隐藏日期、计时器、隐藏备用日历、隐藏锁定图标、隐藏专注模式图标 (iOS 15)、通知、隐藏相机按钮、手电筒、隐藏主页栏、隐藏底部文字、隐藏底部指示器、状态栏
+- **自定义颜色**：时间颜色、日期颜色、计时器颜色、备用日期颜色、图标颜色、Home 指示条颜色、浅色模式颜色、相机颜色
 - **透明度**：透明度、透明度、透明度、透明度、透明度、透明度
-- **custom Fonts**：Time font、Date font、Timer font、Alternate Calendar font
-- Selected fonts、Reset Fonts
+- **自定义字体**：时间字体、日期字体、计时器字体、备用日历字体
+- 所选字体、重置字体
 - **语言**：语言
 - 语言
-- Format info
-- **Android time layout**：Android 12 time style、Space between the 2 lines、时间格式、Hour color、Minutes color
-- **大小**：Custom time size、Custom date size、Custom timer size、Custom Alternate Calendar size、Custom lock size
-- **custom x**：Custom time x、Custom date x、Custom timer x、Custom Alternate Calendar x、Custom lock icon x
-- **custom y**：Custom time y、Custom date y、Custom timer y、Custom Alternate Calendar y、Custom lock icon y
-- **Focus icon (ios 15 only)**：Enable custom x
-- **hide elements**：Hide focus icon (ios 15)
-- **Light Setup**：Light Setup
-- **Dark Setup**：Dark Setup
-- **Toggle Light/Dark mode from lockscreen tap**：Number of taps
-- **Falling elements**：Falling elements style
-- Save Backup、Rename Backup、Load Backup、Delete Backup
-- Copy Light mode presets to Dark mode、Copy Dark mode presets to Light mode
-- Reset all preferences
+- 格式信息
+- **安卓时间布局**：安卓 12 时间样式、两行之间的间距、时间格式、小时颜色、分钟颜色
+- **大小**：自定义时间大小、自定义日期大小、自定义计时器大小、自定义备用日历大小、自定义锁定图标大小
+- **自定义水平位置**：时间水平位置、日期水平位置、计时器水平位置、备用日历水平位置、锁定图标水平位置
+- **自定义垂直位置**：时间垂直位置、日期垂直位置、计时器垂直位置、备用日历垂直位置、锁定图标垂直位置
+- **专注模式图标 (仅 iOS 15)**：启用自定义水平位置
+- **隐藏元素**：隐藏专注模式图标 (iOS 15)
+- **浅色设置**：浅色设置
+- **深色设置**：深色设置
+- **轻点锁屏切换浅色/深色模式**：轻点次数
+- **飘落元素**：飘落元素样式
+- 保存备份、重命名备份、载入备份、删除备份
+- 将浅色模式预设复制到深色模式、将深色模式预设复制到浅色模式
+- 重置所有偏好设置
 
 ---
 
 **补充说明**
 
-- respring required
+- 需要重启桌面

@@ -1,4 +1,4 @@
-Favorites in the 3D Touch menu for the Phone app iOS 14 completely removed the Phone widget,making it harder to access your favorite contacts. This tweak brings your favorite contacts back to the 3D touch menu. . Requires iOS 14.0 or later. This feature is built into older versions of iOS. 3Dtouch快速拨打电话。
+“电话”应用3D Touch菜单中的“收藏夹”iOS 14完全移除了“电话”小部件,使访问常用联系人变得更难. 此项调整将您最喜爱的联系人带回3D Touch菜单. . 需要 iOS 14.0 或更高版本. 此功能内置于较旧版本的 iOS. 3Dtouch快速拨打电话。
 **插件形态**：注入式插件，无独立设置面板
 
 **实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置

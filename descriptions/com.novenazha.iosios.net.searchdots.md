@@ -1,4 +1,4 @@
-Search Pill Ported from iOS 16 体验iOS16的搜索小圆点功能，貌似还不错哦。
+从iOS 16移植的搜索胶囊 体验iOS16的搜索小圆点功能，貌似还不错哦。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

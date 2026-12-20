@@ -1,4 +1,4 @@
 ### 1.0
 
-- tweak for Safari
+- Safari 插件
 - 作用范围：mobilesafari

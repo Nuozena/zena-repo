@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Natural,Simple,Beautiful. Redesign your Lock screen with Jellyfish.锁屏美化插件，锁屏显示天气，字体修改等等。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **饱和阈值**：覆盖饱和阈值、自定义饱和阈值、禁用饱和限制\n- **边缘填充**：衬垫-X\n- 使用第三方调整颜色、颜色跟随\n- 不兼容警告、色调天气图标、文本阴影\n- **日期文本覆盖**：日期文本覆盖\n- 隐藏天气（如果不可用）\n- **水母（插件名）开发者**：@JustinAlexP汉化-搬运工源🇨🇳\n- **开关选项**：插件开关\n- 显示天气文本、显示天气图标、显示锁头图标、时间颜色\n- **水平对齐方式**：水平对齐方式\n- **文本粗细**：薄\n- **字体大小**：大小\n- **自定义颜色**：覆盖动态颜色、自定义颜色\n- **日期选项**：使用自定义日期格式、自定义日期格式\n- 补充"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 禁用饱和度限制以获得更生动的颜色。\n- 访问nsdateformatter.com了解自定义日期格式。"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.6.5**\n- 开发者：Justin Proulx and Ayden Panhuyzen"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.6.5**\n- Natural,Simple,Beautiful. Redesign your Lock screen with Jellyfish.锁屏美化插件，锁屏显示天气，字体修改等等\n- 饱和阈值：覆盖饱和阈值、自定义饱和阈值、禁用饱和限制\n- 边缘填充：衬垫-X\n- 透明度系数\n- 日期文本覆盖：日期文本覆盖\n- 水母（插件名）开发者：@JustinAlexP汉化-搬运工源🇨🇳\n- 开关选项：插件开关\n- 水平对齐方式：水平对齐方式"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "Natural,Simple,精美. 用 Jellyfish 重新设计锁屏.锁屏美化插件，锁屏显示天气，字体修改等等。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **饱和阈值**：覆盖饱和阈值、自定义饱和阈值、禁用饱和限制\n- **边缘填充**：衬垫-X\n- 使用第三方调整颜色、颜色跟随\n- 不兼容警告、色调天气图标、文本阴影\n- **日期文本覆盖**：日期文本覆盖\n- 隐藏天气（如果不可用）\n- **水母（插件名）开发者**：@JustinAlexP汉化-搬运工源🇨🇳\n- **开关选项**：插件开关\n- 显示天气文本、显示天气图标、显示锁头图标、时间颜色\n- **水平对齐方式**：水平对齐方式\n- **文本粗细**：薄\n- **字体大小**：大小\n- **自定义颜色**：覆盖动态颜色、自定义颜色\n- **日期选项**：使用自定义日期格式、自定义日期格式\n- 补充"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 禁用饱和度限制以获得更生动的颜色。\n- 访问nsdateformatter.com了解自定义日期格式。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.6.5**\n- 开发者：Justin Proulx and Ayden Panhuyzen"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.6.5**\n- Natural,Simple,精美. 用 Jellyfish 重新设计锁屏.锁屏美化插件，锁屏显示天气，字体修改等等\n- 饱和阈值：覆盖饱和阈值、自定义饱和阈值、禁用饱和限制\n- 边缘填充：衬垫-X\n- 透明度系数\n- 日期文本覆盖：日期文本覆盖\n- 水母（插件名）开发者：@JustinAlexP汉化-搬运工源🇨🇳\n- 开关选项：插件开关\n- 水平对齐方式：水平对齐方式"
+    }
+   ]
+  }
+ ]
 }

@@ -10,22 +10,22 @@
 **功能一览**
 
 - 背景
-- 不透明度、Gradient Direction、颜色 1、颜色 2
+- 不透明度、渐变方向、颜色 1、颜色 2
 - 背景
-- Enable Border、大小
-- Enable Date
-- Enable Line
-- Enable Message
-- Enable Glow
+- 启用边框、大小
+- 启用日期
+- 启用线条
+- 启用信息
+- 启用发光
 - 标题
 - 启用插件
-- Global Settings、Per-App Settings、Reset Settings
-- **App Icon**：Hide App Icon、Round App Icon
+- 全局设置、按应用设置、重置设置
+- **应用图标**：隐藏应用图标、圆形应用图标
 - 圆角半径
-- No Stack Dimming
+- 无堆叠变暗
 
 ---
 
 **补充说明**
 
-- This option disables the Glow feature
+- 此选项禁用发光功能

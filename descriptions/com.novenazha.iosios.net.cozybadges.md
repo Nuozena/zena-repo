@@ -1,4 +1,4 @@
-A cozy place for your badges彩色角标通知，显示在APP下面，非常的好看呀，好秀！经典插件！效果看截图介绍。
+为角标提供一个舒适的位置彩色角标通知，显示在APP下面，非常的好看呀，好秀！经典插件！效果看截图介绍。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,16 +9,16 @@ A cozy place for your badges彩色角标通知，显示在APP下面，非常的�
 
 **功能一览**
 
-- **Color Settings**：自动、Manual Color
-- **Text Replacement**：Per-App Settings
-- **Regular Labels**：Hide Labels、Hide Dock Labels、Raise Dock Icons
-- **Tweak Switch**：Enabled in Dock
-- **Main Options**：Regular Labels、通知
-- **Label Offset**：Vertical position of desktop label、Vertical position of Dock bar label
+- **颜色设置**：自动、手动颜色
+- **文字替换**：按应用设置
+- **常规标签**：隐藏标签、隐藏程序坞标签、抬高程序坞图标
+- **插件开关**：在程序坞中启用
+- **主选项**：常规标签、通知
+- **标签偏移**：桌面标签的垂直位置、程序坞标签的垂直位置
 
 ---
 
 **补充说明**
 
-- Use @ as a placeholder for the number of notifications.
-- Developed with ♥ by NoisyFlake
+- 使用 @ 作为通知数量的占位符.
+- 由…开发 ♥ 作者 NoisyFlake

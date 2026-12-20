@@ -1,4 +1,4 @@
-A Tactile RGB Keyboard for your iPhoneProKeys是iPhone的触觉RGB键盘。iOS键盘自iOS 7以来没有太大变化。这是一个扁平、无聊的键盘。它有两种颜色，深色和浅色。不要了！ProKeys是iOS键盘应该有的样子。你可以真实地感受到每一个按键，你可以自定义键盘和键帽的外观，你可以添加漂亮的动画，这样你键入的每个字母都会以鲜艳的颜色弹出。为了让它变得更好，你可以微调每一个功能，这样你的键盘就非常适合你！真正了解ProKeys所能提供的唯一方法就是实际尝试一下，那么你还在等什么呢！总结一下就是美化自动键盘的插件，小编不用自带键盘所以不是很清楚用法，大家自行测试一下。
+iPhone 触感 RGB 键盘 ProKeys是iPhone的触觉RGB键盘。iOS键盘自iOS 7以来没有太大变化。这是一个扁平、无聊的键盘。它有两种颜色，深色和浅色。不要了！ProKeys是iOS键盘应该有的样子。你可以真实地感受到每一个按键，你可以自定义键盘和键帽的外观，你可以添加漂亮的动画，这样你键入的每个字母都会以鲜艳的颜色弹出。为了让它变得更好，你可以微调每一个功能，这样你的键盘就非常适合你！真正了解ProKeys所能提供的唯一方法就是实际尝试一下，那么你还在等什么呢！总结一下就是美化自动键盘的插件，小编不用自带键盘所以不是很清楚用法，大家自行测试一下。
 **插件形态**：设置面板开关
 
 **作用范围**：系统 UI
@@ -9,31 +9,31 @@ A Tactile RGB Keyboard for your iPhoneProKeys是iPhone的触觉RGB键盘。iOS�
 
 **功能一览**
 
-- **Animation Style**：Animation Style
-- Size (pixels)、Snap to Key
-- **Animation Colors**：Color Style、Manual Color
+- **动画样式**：动画样式
+- 大小 (pixels)、吸附到按键
+- **动画颜色**：颜色样式、手动颜色
 - Justin Proulx
-- **Navigation Icons**：Feather Icons
-- **Enable Haptics**：Physical Clicks
-- **Feedback Strength**：Feedback Strength
-- Blue Switch Style (Key-Release)
-- Android Mode
-- **Kill Switch**：ProKeys Enabled
+- **导航图标**：Feather 图标
+- **启用触感**：实体按键音
+- **反馈强度**：反馈强度
+- 蓝色开关样式 (Key-Release)
+- 安卓模式
+- **终止开关**：启用 ProKeys
 - Colors & Styles
-- Test Your Setup
-- Glass Keys、Flat Keys、Hide Keycaps、Hide Key Popups
-- **Color Mode**：Color Mode
-- **键盘**：Dark Manual Color
-- **Key Letter Colors**：Auto Letter Colors
-- **Dark Mode**：深色模式颜色
-- **App Theme Mode Options**：Normalize Colors
+- 测试你的设置
+- 玻璃按键、平面按键、隐藏键帽、隐藏按键弹窗
+- **颜色模式**：颜色模式
+- **键盘**：深色手动颜色
+- **按键字母颜色**：字母颜色自动
+- **深色模式**：深色模式颜色
+- **应用主题模式选项**：归一化颜色
 
 ---
 
 **补充说明**
 
-- These options are ignored for random animation colors
-- Option only available on iPhone 7 and newer
-- When using Android Mode, Feedback Strength option is not used.
-- When using auto letter colors, colors manually set in this section (or secondary colors in App Theme mode) are ignored and letter colors are automatically determined.
-- With this setting disabled, only light mode colors are used in Manual mode.
+- 随机动画颜色时忽略这些选项
+- 此选项仅在 iPhone 7 及以上可用
+- 使用安卓模式时, 不使用反馈强度选项.
+- 使用字母颜色自动时, 本节手动设置的颜色 (或应用主题模式中的辅助颜色) 将被忽略，字母颜色自动确定.
+- 禁用此设置时, 手动模式下仅使用浅色模式颜色.

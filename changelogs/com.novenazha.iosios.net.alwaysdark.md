@@ -1,4 +1,4 @@
 ### 1.2.3
 
-- Run specific apps always in Dark/Light Mode始终在暗/亮模式下运行特定应用程序
-- 3D Touch：Dark Mode、Light Mode
+- 让指定应用始终以深色/浅色模式运行始终在暗/亮模式下运行特定应用程序
+- 33D Touch：深色模式、浅色模式

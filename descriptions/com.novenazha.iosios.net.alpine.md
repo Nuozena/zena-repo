@@ -1,4 +1,4 @@
-tvOS alerts for iOS替换所有弹窗为精美的TVOS风格，效果请看插件截图！已汉化。
+适用于 iOS 的 tvOS 提醒替换所有弹窗为精美的TVOS风格，效果请看插件截图！已汉化。
 **插件形态**：设置面板开关
 
 **作用范围**：系统 UI
@@ -9,10 +9,10 @@ tvOS alerts for iOS替换所有弹窗为精美的TVOS风格，效果请看插件
 
 **功能一览**
 
-- Report Bug、Feature Request
-- Show Test Alert
-- App Selection
-- 模糊样式、Use Fullscreen Blur、模糊半径
+- 报告错误、功能请求
+- 显示测试提醒
+- 应用选择
+- 模糊样式、使用全屏模糊、模糊半径
 - 弹窗样式
-- Hide Cancel Button、触感反馈、Haptic Strength
-- Dismiss Anywhere
+- 隐藏取消按钮、触感反馈、触感强度
+- 任意处关闭

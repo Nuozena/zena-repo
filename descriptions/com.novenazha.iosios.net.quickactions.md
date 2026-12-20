@@ -16,4 +16,4 @@
 
 **补充说明**
 
-- QuickActions  ⓒ️ by Cameron Katri
+- 快速操作  ⓒ️ 作者 Cameron Katri

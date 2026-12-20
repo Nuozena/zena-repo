@@ -1,4 +1,4 @@
-在 ios 17.0-17.3.1 上实现主屏幕自由布局与小组件尺寸切换。Bring free Home Screen placement and native widget resizing to iOS 17 while preserving the system layout。
+在 iOS 17.0-17.3.1 上实现主屏幕自由布局与小组件尺寸切换。为 iOS 17 带来自由摆放主屏幕和原生小组件缩放，同时保留系统布局。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,13 +9,13 @@
 
 **功能一览**
 
-- Widget Resizing
-- **Private Layout**：Save Current Layout、Create Backup from System
+- 小组件尺寸调整
+- **私密布局**：保存当前布局、从系统创建备份
 
 ---
 
 **补充说明**
 
-- When enabled, SpringBoard uses the OpenSpace private layout and lets icons remain in any Home Screen grid slot. Disable it and Respring to return to the original system layout.
-- Show supported Small, Medium, and Large controls in the widget shortcut menu. Requires the master switch and a Respring.
-- Only IconState_OpenSpace.plist and DesiredIconState_OpenSpace.plist are used. System icon-state files are never written or removed.
+- 启用时, 桌面使用 OpenSpace 私有布局，让图标可停留在主屏幕任意网格位置. 禁用并重启桌面即可恢复原始系统布局.
+- 显示支持的小尺寸, Medium, 及大尺寸控件（在小组件快捷菜单中）. 需要主开关并重启桌面.
+- 仅图标状态_OpenSpace.plist 和 DesiredIconState_OpenSpace.使用 plist. 从不写入或删除系统图标状态文件.

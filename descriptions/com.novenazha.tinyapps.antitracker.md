@@ -1,4 +1,4 @@
-Notifies you immediately when tracked by others via [FindMyiPhone] or [FindMyFriends],and stores all tracking records as well,running in BACKGROUND。support all iOS versions(5.1.1~17.6),and all iOS devices 当被其他人通过[FindMyiPhone]或[FindMyFriends]跟踪时，会立即通知您，并存储所有跟踪记录，在后台运行。支持所有iOS版本（5.1.1‑17.6）和所有iOS设备。
+当被他人通过…追踪时立即通知你 [查找我的iPhone] or [FindMyFriends],并存储所有追踪记录,在后台运行。支持所有 iOS 版本(5.1.1~17.6),以及所有 iOS 设备 当被其他人通过[查找我的iPhone]或[FindMyFriends]跟踪时，会立即通知您，并存储所有跟踪记录，在后台运行。支持所有iOS版本（5.1.1‑17.6）和所有iOS设备。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard、等 8 个应用/进程

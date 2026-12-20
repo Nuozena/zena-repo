@@ -1,4 +1,4 @@
 ### 1.1.0
 
-- Remove Today View and App Library View
+- 移除「今天」视图和 App 资源库视图
 - 作用范围：springboard

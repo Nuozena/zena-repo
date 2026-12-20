@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Troll SpringBoard into thinking it's running on iPadOS.仿iPad后台样式，iPad的dock栏，也可以分屏，插件已汉化，安装注销生效！拖动后台分屏。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **Stage Manager**：Stage Manager、Display Arrangement (doesn't work?)、Use AirPlay as External Display、Hide resize corners\n- 键盘、Force resizable window for games、iPadOS app switching animation、桌面、Show App Library in Dock、Show Recents in Dock"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.3**\n- 开发者：khanhduytran0"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.3**\n- Troll SpringBoard into thinking it's running on iPadOS.仿iPad后台样式，iPad的dock栏，也可以分屏，插件已汉化，安装注销生效！拖动后台分屏\n- Stage Manager：Stage Manager、Display Arrangement (doesn't work?)、Use AirPlay as External Display、Hide resize corners\n- External Display content scale\n- About me"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "让桌面误以为运行在 iPadOS 上.仿iPad后台样式，iPad的dock栏，也可以分屏，插件已汉化，安装注销生效！拖动后台分屏。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **台前调度**：台前调度、显示器布局 (不起作用?)、将AirPlay用作外接显示器、隐藏调整大小的角标\n- 键盘、强制游戏窗口可调整大小、iPadOS app switching animation、桌面、在程序坞显示 App 资源库、在程序坞显示最近应用"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.3**\n- 开发者：khanhduytran0"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.3**\n- 让桌面误以为运行在 iPadOS 上.仿iPad后台样式，iPad的dock栏，也可以分屏，插件已汉化，安装注销生效！拖动后台分屏\n- 台前调度：台前调度、显示器布局 (不起作用?)、将AirPlay用作外接显示器、隐藏调整大小的角标\n- 外接显示内容缩放\n- 关于我"
+    }
+   ]
+  }
+ ]
 }

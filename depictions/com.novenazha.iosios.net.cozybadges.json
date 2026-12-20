@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "A cozy place for your badges彩色角标通知，显示在APP下面，非常的好看呀，好秀！经典插件！效果看截图介绍。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **Color Settings**：自动、Manual Color\n- **Text Replacement**：Per-App Settings\n- **Regular Labels**：Hide Labels、Hide Dock Labels、Raise Dock Icons\n- **Tweak Switch**：Enabled in Dock\n- **Main Options**：Regular Labels、通知\n- **Label Offset**：Vertical position of desktop label、Vertical position of Dock bar label"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Use @ as a placeholder for the number of notifications.\n- Developed with ♥ by NoisyFlake"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**2.2-4**\n- 开发者：NoisyFlake、SINI"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**2.2-4**\n- 修复滑块单元格没有对齐的问题"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "为角标提供一个舒适的位置彩色角标通知，显示在APP下面，非常的好看呀，好秀！经典插件！效果看截图介绍。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **颜色设置**：自动、手动颜色\n- **文字替换**：按应用设置\n- **常规标签**：隐藏标签、隐藏程序坞标签、抬高程序坞图标\n- **插件开关**：在程序坞中启用\n- **主选项**：常规标签、通知\n- **标签偏移**：桌面标签的垂直位置、程序坞标签的垂直位置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 使用 @ 作为通知数量的占位符.\n- 由…开发 ♥ 作者 NoisyFlake"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.2-4**\n- 开发者：NoisyFlake、SINI"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**2.2-4**\n- 修复滑块单元格没有对齐的问题"
+    }
+   ]
+  }
+ ]
 }

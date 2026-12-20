@@ -9,4 +9,4 @@
 
 **功能一览**
 
-- Lower Priority for “Location” Icon
+- 降低优先级 “定位” 图标

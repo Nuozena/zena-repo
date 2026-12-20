@@ -1,4 +1,4 @@
 ### 2.0.7
 
-- Pauses/resumes video recording in iOS Camera app
-- 作用范围：camera
+- 在 iOS 相机应用中暂停/恢复录像
+- 作用范围：摄像头

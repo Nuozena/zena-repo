@@ -1,4 +1,4 @@
-Notch Suction Polish For iOS15+。
+适用于 iOS15 的刘海吸附优化+。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

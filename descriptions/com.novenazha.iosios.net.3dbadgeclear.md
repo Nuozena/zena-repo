@@ -1,4 +1,4 @@
-Clear your badges from the Force Touch / 3D Touch Menu！Only appears on apps that have badges.一款快速清理角标的插件，安装之后注销生效，长按APP图标选择清理。
+通过按压清除角标 / 33D Touch 菜单！仅出现在有角标的应用上.一款快速清理角标的插件，安装之后注销生效，长按APP图标选择清理。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

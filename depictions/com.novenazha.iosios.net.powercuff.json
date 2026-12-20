@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Select from additional low power device states省电插件，请看插件介绍截图，至于有没有效，请自测，我也不敢乱说，怕被打！请多多支持。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **功能说明**：低电节能: 节能仅在低电量模式下生效；电量到达此百分比时降低背光；在充电且电量高于此百分比时允许执行节能；充电禁用: 充电时禁用节能\n- **可调项**：启用功能、节能等级"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.1**\n- 开发者：Ryan Petrich"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.1**\n- Select from additional low power device states省电插件，请看插件介绍截图，至于有没有效，请自测，我也不敢乱说，怕被打！请多多支持\n- 插件形态：注入式插件，无独立设置面板"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "从更多低电量设备状态中选择省电插件，请看插件介绍截图，至于有没有效，请自测，我也不敢乱说，怕被打！请多多支持。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：低电节能: 节能仅在低电量模式下生效；电量到达此百分比时降低背光；在充电且电量高于此百分比时允许执行节能；充电禁用: 充电时禁用节能\n- **可调项**：启用功能、节能等级"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.1**\n- 开发者：Ryan Petrich"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.1**\n- 从更多低电量设备状态中选择省电插件，请看插件介绍截图，至于有没有效，请自测，我也不敢乱说，怕被打！请多多支持\n- 插件形态：注入式插件，无独立设置面板"
+    }
+   ]
+  }
+ ]
 }

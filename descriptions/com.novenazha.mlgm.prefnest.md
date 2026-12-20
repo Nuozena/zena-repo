@@ -9,5 +9,5 @@
 
 **功能一览**
 
-- Tweak Category Icon、Reset Icon
-- **Category Names & Order**：Tweak Name、System App Name、User App Name
+- 插件分类图标、重置图标
+- **分类名称 & 顺序**：插件名称、系统应用名称、用户应用名称

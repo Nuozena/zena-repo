@@ -1,5 +1,5 @@
 ### 1.1.1
 
-- Keyboard Logo：Choose from Photos、Restore Default Logo
-- Logo Tap
-- Logo Long Press
+- 键盘标志：从照片中选择、恢复默认标志
+- 轻点标志
+- 长按标志

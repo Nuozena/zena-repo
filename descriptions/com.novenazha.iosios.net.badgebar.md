@@ -1,4 +1,4 @@
-Replace the stock ugly Badges with a BadgeBar.彩色横条。
+用 BadgeBar 替换原生难看的角标.彩色横条。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -10,14 +10,14 @@ Replace the stock ugly Badges with a BadgeBar.彩色横条。
 **功能一览**
 
 - 启用插件
-- **Badge Color from**：Custom Badge Color
-- Hide Labels、Hide Update & Beta Dots、Hide Folder Badges、Hide Dock Badges
-- **边框颜色**：Custom Bordercolor、Badges as a Bar、X-Offset for Badges、Y-Offset for Badges、Badge Width、Badge Height、Badge Radius、注销桌面
+- **角标颜色来自**：自定义角标颜色
+- 隐藏标签、隐藏更新 & 测试版圆点、隐藏文件夹角标、隐藏程序坞角标
+- **边框颜色**：自定义边框颜色、条形角标、角标水平偏移、角标垂直偏移、角标宽度、角标高度、角标半径、注销桌面
 - Jamie Devvix
 
 ---
 
 **补充说明**
 
-- If you change settings a respring is required.
-- Hide Dock Badges doesn't support iOS 14 yet.
+- 若更改设置则需要重启桌面.
+- 隐藏程序坞角标暂不支持 iOS 14.

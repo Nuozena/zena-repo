@@ -11,7 +11,7 @@
 
 - 即使 iPhone 解锁，也可以把通知转发到 Apple Watch 显示
 - 当 iPhone 锁定时，将通知与手表一起发送到 iPhone
-- 配合 WinterMode 调整使用效果更佳
+- 配合 冬季模式 调整使用效果更佳
 
 ---
 

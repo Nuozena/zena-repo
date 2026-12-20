@@ -7,6 +7,6 @@
 
 **功能一览**
 
-- Looky Enabled
-- **Looky Options**：持续时长、图标大小、标题、字号、Show Message、字号、Snow Animation、Title Color、Title Color、Message Color、Message Color、背景颜色、背景颜色、Show Border、Border Thickness、边框颜色、边框颜色、Border Animation
-- **通知**：Select App…、标题、Custom Message、通知
+- 启用 Looky
+- **Looky 选项**：持续时长、图标大小、标题、字号、显示信息、字号、雪花动画、标题颜色、标题颜色、信息颜色、信息颜色、背景颜色、背景颜色、显示边框、边框粗细、边框颜色、边框颜色、边框动画
+- **通知**：选择应用…、标题、自定义信息、通知

@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Rewritten through reverse engineering, with bug fixes, detail refinements, RootHide support, and Chinese localization. Minimal, customisable notification dots for Home Screen icons and folders。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Adaptive Colour、Pastel Colours\n- **Size & Position**：Dot Size、Ring Thickness、Horizontal Offset、Vertical Offset\n- 恢复默认设置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.0.5**\n- 开发者：Tsangbaby"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.0.5**\n- Size & Position：Dot Size、Ring Thickness、Horizontal Offset、Vertical Offset\n- Adaptive Colour\n- Pastel Colours\n- Restore Defaults"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "通过逆向工程重写, 含错误修复, 细节优化, 支持 RootHide, 以及中文本地化. Minimal, 主屏幕图标和文件夹可自定义通知圆点。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 自适应颜色、柔和色\n- **大小 & 位置**：点大小、环厚度、水平偏移、垂直偏移\n- 恢复默认设置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.5**\n- 开发者：Tsangbaby"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.0.5**\n- 大小 & 位置：点大小、环厚度、水平偏移、垂直偏移\n- 自适应颜色\n- 柔和色\n- 恢复默认"
+    }
+   ]
+  }
+ ]
 }

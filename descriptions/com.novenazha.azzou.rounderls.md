@@ -1,4 +1,4 @@
-A little tweak to make your LockScreen rounder！下拉通知圆角。
+让锁屏更圆润的小插件！下拉通知圆角。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,12 +9,12 @@ A little tweak to make your LockScreen rounder！下拉通知圆角。
 
 **功能一览**
 
-- **Amazing dev, nicest flower 🌸**：Little Litten
-- **Original idea**：Ayden Panhuyzen
-- Support me
+- **很棒的开发者, 最美的花 🌸**：Little Litten
+- **原始创意**：Ayden Panhuyzen
+- 支持我
 
 ---
 
 **补充说明**
 
-- Respring is required to take effect.
+- 需要重启桌面才能生效.

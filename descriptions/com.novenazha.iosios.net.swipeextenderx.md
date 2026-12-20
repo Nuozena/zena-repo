@@ -9,41 +9,41 @@
 
 **功能一览**
 
-- Action name
-- Edit action、No options
-- Move action up、Move action down
-- Only modify labeled keys、Menu always above key
+- 操作名称
+- 编辑操作、无选项
+- 上移操作、下移操作
+- 仅修改带标签的按键、菜单始终在按键上方
 - **键盘**：键盘
-- Swipe up action
-- Swipe down action
-- Swipe left action
-- Swipe right action
+- 上滑操作
+- 下滑操作
+- 左滑操作
+- 右滑操作
 - **长按**：长按
 - 键盘
-- Delete on touch up
-- Smart Insert
-- Override SwipeSelection
+- 抬起手指时删除
+- 智能插入
+- 覆盖 SwipeSelection
 - 键盘
-- Mirror case sensitive keys
-- **Glide type**：Glide type delay
-- Perform action、Key press、Menu changed
-- Legacy Haptics (use for 6s)
-- Show key labels
-- Auto generate labels
-- Direction preference
-- Add new action
-- **User saves**：Create/Import save
-- Edit keys
+- 镜像区分大小写的按键
+- **滑动输入**：滑动输入延迟
+- 执行操作、按键、菜单已更改
+- 旧版触感 (用于 6s)
+- 显示按键标签
+- 自动生成标签
+- 方向偏好
+- 添加新操作
+- **用户保存**：创建/导入存档
+- 编辑按键
 
 ---
 
 **补充说明**
 
-- Requires "Change keyboard color" to be enabled.
-- Keep in mind that uppercase and lowercase keys are different. Due to the way that the keyboard works, you may not be able to swipe some keys (ex: 123, shift).
-- Deletes characters when you remove your finger instead of when you place it down. Turning on allows safely assigning actions to the delete key.
-- Enables integration with autocorrect and smart punctuation. Disable if you are experiencing autocorrect issues.
-- Overrides the SwipeSelection gesture on keys that have a left/right swipe action bound.
-- Skip over the emoji keyboard when switching keyboard language.
-- Automatically mirror title and actions from uppercase to blank lowercase keys and vice versa.
-- Lower threshold = keys will be more sensitive to swiping.
+- Requires "更改键盘颜色" 待启用.
+- 请记住，大写和小写键是不同的. 由于键盘的工作方式, 部分按键可能无法滑动 (ex: 123, shift).
+- 当您抬起手指时删除字符，而不是当您放下手指时删除字符. 开启后，即可安全地将操作分配给 Delete 键.
+- 启用与自动更正和智能标点的集成. 若遇到自动更正问题请禁用.
+- 覆盖具有左右滑动操作绑定的按键上的 SwipeSelection 手势.
+- 切换键盘语言时跳过表情符号键盘.
+- 自动将标题和操作从大写键镜像到空白小写键，反之亦然.
+- 降低阈值 = 按键对滑动更敏感.

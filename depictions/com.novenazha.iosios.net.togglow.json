@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Make the control center your own！控制中心美化，发光，看起来酷酷的。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- 启用\n- 打开设置\n- 关闭设置\n- 启用自定义颜色\n- 按钮/模块自定义\n- 启用按钮边框和发光效果\n- 将颜色应用于预览\n- 背景设置\n- 移除按钮背景\n- 删除选中的背景\n- 启用渐变背景\n- 启用颜色背景\n- 预览背景更改\n- **需要电源按钮！！**：获取电源按钮、注销按钮设置\n- **发光不透明度**：重建图标按钮设置\n- **发光不透明度**：安全模式按钮设置\n- **发光不透明度**：重启按钮设置\n- **发光不透明度**：关机按钮设置\n- **发光不透明度**：锁屏按钮设置\n- **连接模块**：统一设置、飞行模式按钮设置、蜂窝数据按钮设置、Wifi按钮设置、蓝牙按钮设置、隔空投送按钮设置、热点按钮设置、电源模块\n- 其他模块和背景\n- 链接、关注我们的团队！！、想和团队聊聊吗？、喜欢我的作品吗？我喜欢咖啡\n- 启用统一设置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 为 CC 按钮和模块设置圆角半径，iOS 默认为 19\n- 启用边框和发光效果\n- 从按钮/模块中删除背景（未选中的）\n- 从选中/启用的按钮/模块中删除背景（选中的）\n- 这是渐变相对于宽度开始的位置。将其设置为 0.5 将横跨屏幕宽度的一半\n- 这是渐变相对于高度开始的位置。将其设置为 0.5 将纵向跨越屏幕高度的一半\n- 这是渐变相对于宽度结束的位置。将其设置为 1 将横跨屏幕宽度的最右侧\n- 这是渐变相对于高度结束的位置。将其设置为 1 将纵向跨越屏幕高度的底部。"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.0.8**\n- 开发者：smokin1337"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.0.8**\n- Make the control center your own！控制中心美化，发光，看起来酷酷的\n- Make the control center your own！控制中心美化，发光，看起来酷酷的！感谢巨魔商店M哥汉化插件！搬你所想"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "打造专属您的控制中心！控制中心美化，发光，看起来酷酷的。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 启用\n- 打开设置\n- 关闭设置\n- 启用自定义颜色\n- 按钮/模块自定义\n- 启用按钮边框和发光效果\n- 将颜色应用于预览\n- 背景设置\n- 移除按钮背景\n- 删除选中的背景\n- 启用渐变背景\n- 启用颜色背景\n- 预览背景更改\n- **需要电源按钮！！**：获取电源按钮、注销按钮设置\n- **发光不透明度**：重建图标按钮设置\n- **发光不透明度**：安全模式按钮设置\n- **发光不透明度**：重启按钮设置\n- **发光不透明度**：关机按钮设置\n- **发光不透明度**：锁屏按钮设置\n- **连接模块**：统一设置、飞行模式按钮设置、蜂窝数据按钮设置、Wifi按钮设置、蓝牙按钮设置、隔空投送按钮设置、热点按钮设置、电源模块\n- 其他模块和背景\n- 链接、关注我们的团队！！、想和团队聊聊吗？、喜欢我的作品吗？我喜欢咖啡\n- 启用统一设置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 为 CC 按钮和模块设置圆角半径，iOS 默认为 19\n- 启用边框和发光效果\n- 从按钮/模块中删除背景（未选中的）\n- 从选中/启用的按钮/模块中删除背景（选中的）\n- 这是渐变相对于宽度开始的位置。将其设置为 0.5 将横跨屏幕宽度的一半\n- 这是渐变相对于高度开始的位置。将其设置为 0.5 将纵向跨越屏幕高度的一半\n- 这是渐变相对于宽度结束的位置。将其设置为 1 将横跨屏幕宽度的最右侧\n- 这是渐变相对于高度结束的位置。将其设置为 1 将纵向跨越屏幕高度的底部。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.8**\n- 开发者：smokin1337"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.0.8**\n- 打造专属您的控制中心！控制中心美化，发光，看起来酷酷的\n- 打造专属您的控制中心！控制中心美化，发光，看起来酷酷的！感谢巨魔商店M哥汉化插件！搬你所想"
+    }
+   ]
+  }
+ ]
 }

@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "来了老弟新作，欢迎回归！功能：---对于应用软件的图片，（AI编辑图，AI文生图等，无水印拿图，直接分享，复制到剪切板，图片分割，文字水印，涂鸦，截图，保存到相册，圆角处理，直接马赛克等功能，nicegram,swiftgram等应用，禁止截图或私密群组的图片保存到粘贴板和相册）。(商店应用有百万千万级，非100%应用或场景支持。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、桌面 SpringBoard、设置、Safari 浏览器、王者荣耀、微博、网易云音乐、拼多多、信息、YouTube、QQ、电话、微信、备忘录、等 578 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **标题文字颜色**：选择标题颜色\n- **样式背景颜色**：选择样式背景\n- **功能文字图标**：选择图标颜色\n- **文字图标边框**：选择边框颜色\n- 快捷操作"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**4.2-5+debug**\n- 开发者：来了老弟"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**4.2-5+debug**\n- 来了老弟新作，欢迎回归！功能：---对于应用软件的图片，（AI编辑图，AI文生图等，无水印拿图，直接分享，复制到剪切板，图片分割，文字水印，涂鸦，截图，保存到相册，圆角处理，直接马赛克等功能，nicegram,swiftgram等应用，禁止截图或私密群组的图片保存到粘贴板和相册）\n- (商店应用有百万千万级，非100%应用或场景支持\n- 来了老弟新作，欢迎回归！功能：---对于应用软件的图片，（AI编辑图，AI文生图等，无水印拿图，直接分享，复制到剪切板，图片分割，文字水印，涂鸦，截图，保存到相册，圆角处理，直接马赛克等功能，特意支持telegram,nicegram,swiftgram等应用，禁止截图或私密群组的图片保存到粘贴板和相册）"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "来了老弟新作，欢迎回归！功能：---对于应用软件的图片，（AI编辑图，AI文生图等，无水印拿图，直接分享，复制到剪切板，图片分割，文字水印，涂鸦，截图，保存到相册，圆角处理，直接马赛克等功能，nicegram,swiftgram等应用，禁止截图或私密群组的图片保存到粘贴板和相册）。(商店应用有百万千万级，非100%应用或场景支持。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、桌面 SpringBoard、设置、Safari 浏览器、王者荣耀、微博、网易云音乐、拼多多、信息、YouTube、QQ、电话、微信、备忘录、等 578 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **标题文字颜色**：选择标题颜色\n- **样式背景颜色**：选择样式背景\n- **功能文字图标**：选择图标颜色\n- **文字图标边框**：选择边框颜色\n- 快捷操作"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**4.2-5+调试**\n- 开发者：来了老弟"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**4.2-5+调试**\n- 来了老弟新作，欢迎回归！功能：---对于应用软件的图片，（AI编辑图，AI文生图等，无水印拿图，直接分享，复制到剪切板，图片分割，文字水印，涂鸦，截图，保存到相册，圆角处理，直接马赛克等功能，nicegram,swiftgram等应用，禁止截图或私密群组的图片保存到粘贴板和相册）\n- (商店应用有百万千万级，非100%应用或场景支持\n- 来了老弟新作，欢迎回归！功能：---对于应用软件的图片，（AI编辑图，AI文生图等，无水印拿图，直接分享，复制到剪切板，图片分割，文字水印，涂鸦，截图，保存到相册，圆角处理，直接马赛克等功能，特意支持telegram,nicegram,swiftgram等应用，禁止截图或私密群组的图片保存到粘贴板和相册）"
+    }
+   ]
+  }
+ ]
 }

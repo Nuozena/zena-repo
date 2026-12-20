@@ -1,4 +1,4 @@
-Rewritten through reverse engineering, with bug fixes, detail refinements, RootHide support, and Chinese localization. Minimal, customisable notification dots for Home Screen icons and folders。
+通过逆向工程重写, 含错误修复, 细节优化, 支持 RootHide, 以及中文本地化. Minimal, 主屏幕图标和文件夹可自定义通知圆点。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,6 +9,6 @@ Rewritten through reverse engineering, with bug fixes, detail refinements, RootH
 
 **功能一览**
 
-- Adaptive Colour、Pastel Colours
-- **Size & Position**：Dot Size、Ring Thickness、Horizontal Offset、Vertical Offset
+- 自适应颜色、柔和色
+- **大小 & 位置**：点大小、环厚度、水平偏移、垂直偏移
 - 恢复默认设置

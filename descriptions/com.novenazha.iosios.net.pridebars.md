@@ -1,4 +1,4 @@
-Colorful signal bars. Now with Wi-Fi support！The default colors are the first four rainbow colors,which coincidentally line up from red to green,as in from the weakest signal to the strongest.个性状态栏，花哩胡哨。
+彩色信号格. 现支持 Wi-Fi！默认颜色为彩虹的前四种颜色,恰好从红到绿排列,即从最弱信号到最强信号.个性状态栏，花哩胡哨。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -19,5 +19,5 @@ Colorful signal bars. Now with Wi-Fi support！The default colors are the first 
 **补充说明**
 
 - 启用或禁用调整。无需注销即可应用更改。
-- 当启用“Tint非活动条”开关时，非活动条形图条也将用选定的颜色着色（但带有15%的alpha，因此它们仍将变暗）。 这可能会改善更差信号电平的外观，但另一方面会降低信号电平的实际可读性，因此默认情况下是禁用的。
+- 当启用“色调非活动条”开关时，非活动条形图条也将用选定的颜色着色（但带有15%的Alpha，因此它们仍将变暗）。 这可能会改善更差信号电平的外观，但另一方面会降低信号电平的实际可读性，因此默认情况下是禁用的。
 - SpringBoard 中有多个信号栏视图，更改只会即时应用到最后一个视图。如果在这里看不到更改，请查看主屏幕或锁屏。一旦视图自行刷新，更改最终会应用到所有地方。

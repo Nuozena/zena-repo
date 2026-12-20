@@ -1,10 +1,10 @@
 ### 0.1.7
 
-- Battery Percentage：Hide Capsule Battery Outline、Show Battery Percentage
-- Orbit Percentage Position：Orbit Percentage Position
-- Top Percentage Size (%)：Reset Top Percentage Size
-- Top Percentage Size (%)
-- Battery Animation：Show Flow While Charging
-- Gesture Compatibility：Battery Long-Press Compatibility
-- Time and Date：Custom Time Format、Date Format
-- Lunar Format：Lunar Format
+- 电量百分比：隐藏胶囊电池轮廓、显示电量百分比
+- 轨道百分比位置：轨道百分比位置
+- 顶部百分比大小 (%)：重置顶部百分比大小
+- 顶部百分比大小 (%)
+- 电池动画：充电时显示流动效果
+- 手势兼容性：电池长按兼容性
+- 时间和日期：自定义时间格式、日期格式
+- 农历格式：农历格式

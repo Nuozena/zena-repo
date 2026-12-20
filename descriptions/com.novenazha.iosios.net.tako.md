@@ -1,4 +1,4 @@
-Notification priority hub tweak. Organize your lockscreen notification.主要功能：锁屏通知聚合，按照 App 图标归纳在一起，锁屏变得简洁。自定义选项丰富，多种样式。支持 Axon 样式，回归经典。插件免费，简单易用。
+通知优先级中心插件. 整理锁屏通知.主要功能：锁屏通知聚合，按照 App 图标归纳在一起，锁屏变得简洁。自定义选项丰富，多种样式。支持 Axon 样式，回归经典。插件免费，简单易用。
 **插件形态**：设置面板开关
 
 **使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
@@ -7,25 +7,25 @@ Notification priority hub tweak. Organize your lockscreen notification.主要功
 
 **功能一览**
 
-- Cell Style
-- Sort Apps By、At Open Show
-- 背景、Stock Icons Coloring
-- Cells Spacing
-- Enable on LockScreen、Enable on CoverSheet (NC)、Hide When Authenticated
-- Round Icons、Max. %i Icons、Icons Size、Icons Spacing
-- Force Bypass AutoUnlockX
-- Main View、Grouped View
-- **Other options**：触感反馈
+- 单元格样式
+- 应用排序方式、打开时显示
+- 背景、原生图标着色
+- 单元格间距
+- 在锁屏启用、在通知中心启用 (NC)、认证后隐藏
+- 圆形图标、Max. %i 图标、图标大小、图标间距
+- 强制绕过 AutoUnlockX
+- 主视图、分组视图
+- **其他选项**：触感反馈
 
 ---
 
 **补充说明**
 
-- Change Y Axis Position of Main View For Both LS and NC.
-- No respring needed.
-- Only use stock coloring require respring.
-- Will Automatically Hide Grouped View When Autenticated and Will Show Main View.
-- Some settings needs respring.
-- Change Y Axis Grouped View for Both LS and NC.
-- Notification priority hub
-- Some changes needs respring.
+- 为锁屏和通知中心调整主视图的垂直位置.
+- 无需重启桌面.
+- 仅使用原生着色需重启桌面.
+- 认证后自动隐藏分组视图并显示主视图.
+- 部分设置需要重启桌面.
+- 为锁屏和通知中心调整分组视图的垂直位置.
+- 通知优先级中心
+- 部分更改需要重启桌面.

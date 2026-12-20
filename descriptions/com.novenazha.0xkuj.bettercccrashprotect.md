@@ -1,4 +1,4 @@
-Prevent Weather Module with BetterCC crash your idevice 使用BetterCC防止天气模块崩溃您的idevice。
+防止 Weather Module with BetterCC 使您的 iDevice 崩溃 使用BetterCC防止天气模块崩溃您的idevice。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

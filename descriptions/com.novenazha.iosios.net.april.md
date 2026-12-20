@@ -9,16 +9,16 @@
 
 **功能一览**
 
-- Support Development、DaoDao Source 🇨🇳
-- Dark Image、Light Image
-- Animate Gradient
-- First Color、Second Color
-- Gradient Direction
-- Scheduled Images
-- Morning Image、Afternoon Image、Sunset Image、Midnight Image
+- 支持开发、DaoDao 源 🇨🇳
+- 深色图片、浅色图片
+- 渐变动画
+- 第一种颜色、第二种颜色
+- 渐变方向
+- 定时图片
+- 早晨图片、下午图片、日落图片、午夜图片
 
 ---
 
 **补充说明**
 
-- made by Luki with ❤️
+- 由 Luki 制作 ❤️

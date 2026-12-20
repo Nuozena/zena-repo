@@ -1,4 +1,4 @@
-A proper homescreen layout editor for iOS 13-16自定义桌面图标布局，可以修改5x5布局，移除APP名称显示！美化桌面，非常的好看！桌面点三下，快速进入插件设置！非常的好用，效果看截图！推荐使用本版本，国人更新的，很久的版本了。
+适用于 iOS 13-16 的主屏幕布局编辑器自定义桌面图标布局，可以修改5x5布局，移除APP名称显示！美化桌面，非常的好看！桌面点三下，快速进入插件设置！非常的好用，效果看截图！推荐使用本版本，国人更新的，很久的版本了。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,17 +9,17 @@ A proper homescreen layout editor for iOS 13-16自定义桌面图标布局，可
 
 **功能一览**
 
-- **Drop Shadow**：Enable Drop Shadow
+- **阴影**：启用投影
 - **背景**：背景
-- **Blur Tint**：Enable Tint、Blur Tint Style
-- **Activation Settings**：Hide Actions、Disable Tap Gesture
-- Dynamic Widget Sizing、Dock 栏、Scale Icons In Folders
-- **Homescreen Gestures**：Disable Today View、Disable App Library
-- **iPad/Floating Dock**：Force Floating Dock、Disable Dock Gestures、Show App Library、Show Recents、Recent number of apps
-- **Hide Stuff**：Hide Icon Badges、Hide Page Dots、Hide Folder Icon Blur
-- **Icon Labels**：Hide on Homescreen、Hide in App Library、Hide In Folders
-- **Welcome Label**：Show Welcome Message、Show Weather Icon
-- **Page Labels**：Show All Page Labels、Label Shadow
+- **模糊色调**：启用色调、模糊色调样式
+- **激活设置**：隐藏操作、禁用轻点手势
+- 动态小组件尺寸、Dock 栏、缩放文件夹内图标
+- **主屏幕手势**：禁用「今天」视图、禁用 App 资源库
+- **iPad/Floating Dock**：强制悬浮程序坞、禁用程序坞手势、显示 App 资源库、显示最近使用、最近应用数量
+- **隐藏项目**：隐藏图标角标、隐藏页面圆点、隐藏文件夹图标模糊
+- **图标标签**：在主屏幕隐藏、在 App 资源库隐藏、在文件夹中隐藏
+- **欢迎标签**：显示欢迎信息、显示天气图标
+- **页面标签**：显示所有页面标签、标签阴影
 - **文字颜色**：文字颜色
-- Main Toggle、Layout Modifications、Save Icon State
-- General Options、Page Labels、More Customization
+- 主开关、布局修改、保存图标状态
+- 通用选项、页面标签、更多自定义

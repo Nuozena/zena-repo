@@ -1,4 +1,4 @@
-Independent Arc-X fullscreen app launcher。
+独立的 Arc-X 全屏应用启动器。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

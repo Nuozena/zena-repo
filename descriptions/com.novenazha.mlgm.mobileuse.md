@@ -9,4 +9,4 @@
 
 **功能一览**
 
-- mobile-use-skill.md
+- 移动使用技巧.md

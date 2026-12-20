@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "An awesome MobileSubstrate tweak！一款智能VPN插件，可以设置打开某个软件时自动打开VPN，关闭时自动关闭，非常的便利。当然，这个功能快捷指令也可以做到。其它的只能开，不能关。所以想用这个插件的需要缷载已安装的ccless和ccvpn插件，后面想办法修复兼容。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- 使用持久模式-搬运工源🇨🇳汉化分享\n- **已启用的应用程序**：选择软件\n- 如果您有任何问题，请重置VPN状态。"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 启用此选项后，VPN将保持活动状态，直到您从应用程序切换器强制关闭应用程序。如果禁用，VPN将在您退出应用程序后立即停用。\n- 在持续模式和非持续模式之间切换时需要注销。请确保已将CCVPN添加到控制中心。\n- 只有当您面临VPN状态的任何问题时才应使用，要使用：首先确保从控制中心关闭VPN，然后按重置。"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**2.5**\n- 开发者：b4db1r3"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**2.5**\n- An awesome MobileSubstrate tweak！一款智能VPN插件，可以设置打开某个软件时自动打开VPN，关闭时自动关闭，非常的便利\n- 当然，这个功能快捷指令也可以做到\n- 其它的只能开，不能关\n- 所以想用这个插件的需要缷载已安装的ccless和ccvpn插件，后面想办法修复兼容"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "一款很棒的MobileSubstrate插件！一款智能VPN插件，可以设置打开某个软件时自动打开VPN，关闭时自动关闭，非常的便利。当然，这个功能快捷指令也可以做到。其它的只能开，不能关。所以想用这个插件的需要缷载已安装的ccless和ccvpn插件，后面想办法修复兼容。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 使用持久模式-搬运工源🇨🇳汉化分享\n- **已启用的应用程序**：选择软件\n- 如果您有任何问题，请重置VPN状态。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 启用此选项后，VPN将保持活动状态，直到您从应用程序切换器强制关闭应用程序。如果禁用，VPN将在您退出应用程序后立即停用。\n- 在持续模式和非持续模式之间切换时需要注销。请确保已将CCVPN添加到控制中心。\n- 只有当您面临VPN状态的任何问题时才应使用，要使用：首先确保从控制中心关闭VPN，然后按重置。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.5**\n- 开发者：b4db1r3"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**2.5**\n- 一款很棒的MobileSubstrate插件！一款智能VPN插件，可以设置打开某个软件时自动打开VPN，关闭时自动关闭，非常的便利\n- 当然，这个功能快捷指令也可以做到\n- 其它的只能开，不能关\n- 所以想用这个插件的需要缷载已安装的ccless和ccvpn插件，后面想办法修复兼容"
+    }
+   ]
+  }
+ ]
 }

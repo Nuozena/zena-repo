@@ -1,8 +1,8 @@
 ### 1.0.0-2
 
-- QuickActions
-- Left Buttons
-- Offset X
-- Offset Y
-- Right Buttons
-- Source Code
+- 快速操作
+- 左侧按钮
+- X 偏移
+- Y 偏移
+- 右侧按钮
+- 源代码

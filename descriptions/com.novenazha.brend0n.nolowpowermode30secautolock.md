@@ -1,4 +1,4 @@
-Natively allow you to adjust Auto-Lock interval in Low Power Mode. 在低电量模式下也可以调整自动锁屏时间。
+在低电量模式下，您可以原生调整自动锁定间隔. 在低电量模式下也可以调整自动锁屏时间。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard、设置

@@ -1,10 +1,10 @@
 ### 1.32
 
-- Lockscreen customization tweak！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化
-- DARK MODE
-- hide elements：Hide time、Hide date、Hide timer、Hide alternate calendar、Hide lock icon、hide Focus icon (ios 15)
-- custom color：Time Color、Date Color、Timer Color、Alternate Date Color、LockIcon Color、Home Bar Color
-- Custom Transparency：Time transparency、Date transparency、Timer transparency、Alternate Calendar transparency、Lock Icon transparency、Home Bar transparency
-- custom Fonts：Time font、Date font、Timer font、Alternate Calendar font
-- language format：Enable custom language
-- time format
+- 锁屏自定义插件！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化
+- 深色模式
+- 隐藏元素：隐藏时间、隐藏日期、隐藏计时器、隐藏备用日历、隐藏锁定图标、隐藏专注模式图标 (iOS 15)
+- 自定义颜色：时间颜色、日期颜色、计时器颜色、备用日期颜色、锁定图标颜色、Home 指示条颜色
+- 自定义透明度：时间透明度、日期透明度、计时器透明度、备用日历透明度、锁定图标透明度、Home 指示条透明度
+- 自定义字体：时间字体、日期字体、计时器字体、备用日历字体
+- 语言格式：启用自定义语言
+- 时间格式

@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Troll your speed,but jailbroken.一款网速显示插件，功能不是很多，但是够用！由国内大神开发，非常的不错，没有购买电话助手或者nicebar插件的小伙们可以用这个啦。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **功能说明**：你现在可以退出这个应用了，\n悬浮窗将会一直显示在你的屏幕上；多次轻按位于中间的布局按钮，\n可以在“灵动岛”上方或下方切换布局\n- **可调项**：使用自定义字体大小、自定义字体大小、自定义偏移位置、使用自定义偏移位置、打开/关闭悬浮窗、重启以应用更改、触摸穿透、打开/关闭网速悬浮窗。、打开网速悬浮窗。、横屏支持、锁定位置、重置设置、仅显示下载、关闭悬浮窗"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.12.0**\n- 开发者：82flex"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.12.0**\n- Troll your speed,but jailbroken.一款网速显示插件，功能不是很多，但是够用！由国内大神开发，非常的不错，没有购买电话助手或者nicebar插件的小伙们可以用这个啦\n- 插件形态：注入式插件，无独立设置面板"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "调整你的速度,但已越狱.一款网速显示插件，功能不是很多，但是够用！由国内大神开发，非常的不错，没有购买电话助手或者nicebar插件的小伙们可以用这个啦。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：你现在可以退出这个应用了，\n悬浮窗将会一直显示在你的屏幕上；多次轻按位于中间的布局按钮，\n可以在“灵动岛”上方或下方切换布局\n- **可调项**：使用自定义字体大小、自定义字体大小、自定义偏移位置、使用自定义偏移位置、打开/关闭悬浮窗、重启以应用更改、触摸穿透、打开/关闭网速悬浮窗。、打开网速悬浮窗。、横屏支持、锁定位置、重置设置、仅显示下载、关闭悬浮窗"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.12.0**\n- 开发者：82伟创力"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.12.0**\n- 调整你的速度,但已越狱.一款网速显示插件，功能不是很多，但是够用！由国内大神开发，非常的不错，没有购买电话助手或者nicebar插件的小伙们可以用这个啦\n- 插件形态：注入式插件，无独立设置面板"
+    }
+   ]
+  }
+ ]
 }

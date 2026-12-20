@@ -1,4 +1,4 @@
-iOS 6 folders with a modern twist.一款比较经典的文件夹插件，可能有些人会喜欢吧，非常的不错，有需要的小伙们可以试试，觉得不好看可以卸载。
+带现代风格的 iOS 6 文件夹.一款比较经典的文件夹插件，可能有些人会喜欢吧，非常的不错，有需要的小伙们可以试试，觉得不好看可以卸载。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,13 +9,13 @@ iOS 6 folders with a modern twist.一款比较经典的文件夹插件，可能�
 
 **功能一览**
 
-- Icon offset
-- Wallpaper Blur、Animation Speed
-- **Explore Features**：Enable Border、Border Thickness、边框颜色、Five-Column Expand、Reverse Expand、Search Pill Text
-- **Extra Features**：Auto Close Folder、Tap To Close Folder、Save icon layout
+- 图标偏移
+- 壁纸模糊、动画速度
+- **探索功能**：启用边框、边框粗细、边框颜色、五列展开、反向展开、搜索栏文字
+- **额外功能**：自动关闭文件夹、轻点关闭文件夹、保存图标布局
 
 ---
 
 **补充说明**
 
-- folderLabel：The folder label is displayed in the upper left corner of the folder!
+- folderLabel：文件夹名称显示在文件夹左上角!

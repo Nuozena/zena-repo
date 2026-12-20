@@ -1,6 +1,6 @@
 ### 0.0.4
 
-- Hide the notch on notched iPhones. Choose status bar background color,text color,corner radius,and Y-axis adjustment for newer devices.有些用户觉得刘海屏丑，使用此插件可以进行隐藏
-- Color Options：Notch Color、Use Static Color、Status Bar Text Color、Always Show
-- Notch Y adjust
-- Corner Radius：Corner Radius
+- 在刘海屏 iPhone 上隐藏刘海. 选择状态栏背景颜色,文字颜色,圆角半径,以及新设备的垂直轴调整.有些用户觉得刘海屏丑，使用此插件可以进行隐藏
+- 颜色选项：刘海颜色、使用纯色、状态栏文字颜色、始终显示
+- 刘海垂直调整
+- 圆角半径：圆角半径

@@ -10,38 +10,38 @@ Safari浏览器增强。
 **功能一览**
 
 - 普通模式、隐私模式
-- **TAB BAR COLOR**：Static Color Tab Bar、Tab Bar Color
+- **标签栏颜色**：纯色标签栏、标签栏颜色
 - **地址栏**：地址栏、地址栏
 - **底部栏**：底部栏、底部栏
-- **ADDRESS CAPSULE COLOR**：Static Address Capsule Color、Address Capsule Color
+- **地址栏胶囊颜色**：纯色地址栏胶囊、地址栏胶囊颜色
 - **文字颜色**：文字颜色、文字颜色
 - **进度条**：进度条、进度条
-- **底部栏**：Custom Buttons Color
+- **底部栏**：自定义按钮颜色
 - 启用标签页
 - 下载
 - **触感反馈**：触感反馈
 - **键盘**：键盘
-- Full Screen Scroll、Lock Bars Scrolling
-- **URL OPTIONS**：Show Full URL、Remove Prefixes from URL
-- Remove Suggested App Links、Bookmarks Last Visit
-- **TWEAK STATUS**：启用插件
-- Main Features
+- 全屏滚动、锁定栏滚动
+- **URL 选项**：显示完整 URL、移除 URL 前缀
+- 移除推荐应用链接、书签上次访问时间
+- **调整状态**：启用插件
+- 主要功能
 - **底部栏**：底部栏
 - **JavaScript**：JavaScript
-- **HANDLE NEW TABS FROM DOMAINS**：New Tab Domain Policy
+- **处理来自域名的新标签页**：新标签页域名策略
 - **User Agent**：User Agent
-- Restore to default settings
+- 恢复为默认设置
 
 ---
 
 **补充说明**
 
-- Enable Tabs, just like on iPad - 15.1 AND ABOVE ONLY!
-- Share your downloads with any app you want
-- Get haptic feedback when new tab opens
-- Choose if you want the keyboard to automatically show when you press a new tab
-- Full screen scroll - will bring full screen experience scrolling when browing
-			Lock Bars while scrolling - will lock your upper and down tab when browsing and scrolling
-- Enable or disable the tweak
-- Different cool features
-- Colorize different elements in your safari
+- 启用标签页, 就像在 iPad 上一样 - 15.1 仅限及以上!
+- 与你想要的任何应用分享下载内容
+- 打开新标签页时提供触感反馈
+- 选择按新标签页时是否自动显示键盘
+- 全屏滚动 - 浏览时带来全屏滚动体验
+			滚动时锁定栏 - 浏览和滚动时锁定上下标签栏
+- 启用或禁用插件
+- 各种实用功能
+- 为 Safari 的不同元素着色

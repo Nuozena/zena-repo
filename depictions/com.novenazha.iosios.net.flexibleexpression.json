@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "灵动空间，灵动岛不再枯燥！支持实时设置更新，无需注销• 优化动画性能和视觉效果，仅支持有灵动岛的用户，灵动半岛用户不用尝试了。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、微信\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **旋转速度**：旋转速度\n- **螺旋半径**：螺旋半径\n- **粒子密度**：粒子密度\n- **DNA颜色**：颜色方案\n- **emoji数量**：emoji数量\n- **emoji大小**：emoji大小\n- **下落速度**：下落速度\n- **自定义emoji**：emoji字符串\n- **发光颜色**：颜色代码\n- **能量阵颜色**：颜色\n- **播放选项**：循环播放\n- **闪电频率**：闪电频率\n- **闪电强度**：闪电强度\n- **闪电类型**：闪电类型\n- **自定义背景**：启用自定义背景\n- **背景图片**：从相册选择图片、重置为默认黑色背景\n- **代码列数**：代码列数\n- **代码密度**：代码密度\n- **自定义字符集**：字符集\n- **流星频率**：流星频率\n- **流星速度**：流星速度\n- **流星大小**：流星大小\n- **FlexibleExpression 设置**：启用动画、启用原生通知动画、启用原生通知图标旋转、启用锁屏动画\n- **动画设置**：重力粒子设置、流星雨设置、星空设置、下雪设置、emoji雨设置、时空穿梭设置、矩阵代码雨设置、DNA螺旋设置、电流闪电设置\n- **启用锁屏动画**：锁屏动画设置\n- **关于**：关注微信公众号\n- **雪花数量**：雪花数量\n- **雪花大小**：雪花大小\n- **重力粒子数量**：重力粒子数量\n- **重力系数**：重力系数\n- **重力粒子大小**：重力粒子大小\n- **星星数量**：星星数量\n- **星星大小**：星星大小\n- **基本设置**：低电量模式下禁用\n- **变圆动画设置**：变圆动画参数、滑出动画参数、压缩动画参数\n- **射线数量**：射线数量\n- **射线速度**：射线速度\n- **射线长度**：射线长度"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 调整压缩动画的各项参数（发光效果和平滑动画默认开启）\n- 控制压缩线条的厚度，数值越大动画越快\n- 控制最终圆点的大小，数值越小圆点越小\n- 调整动画各阶段的时长\n- 控制屏幕压缩成线条的动画时长\n- 控制压缩完成后的暂停时间\n- 控制线条变圆并缩小的动画时长\n- 控制圆点淡出到黑色的动画时长"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.2.0**\n- 开发者：SHTM"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.2.0**\n- 灵动空间，灵动岛不再枯燥！支持实时设置更新，无需注销\n- 优化动画性能和视觉效果，仅支持有灵动岛的用户，灵动半岛用户不用尝试了"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "灵动空间，灵动岛不再枯燥！支持实时设置更新，无需注销• 优化动画性能和视觉效果，仅支持有灵动岛的用户，灵动半岛用户不用尝试了。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、微信\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **旋转速度**：旋转速度\n- **螺旋半径**：螺旋半径\n- **粒子密度**：粒子密度\n- **DNA颜色**：颜色方案\n- **表情符号数量**：表情符号数量\n- **表情符号大小**：表情符号大小\n- **下落速度**：下落速度\n- **自定义表情符号**：表情符号字符串\n- **发光颜色**：颜色代码\n- **能量阵颜色**：颜色\n- **播放选项**：循环播放\n- **闪电频率**：闪电频率\n- **闪电强度**：闪电强度\n- **闪电类型**：闪电类型\n- **自定义背景**：启用自定义背景\n- **背景图片**：从相册选择图片、重置为默认黑色背景\n- **代码列数**：代码列数\n- **代码密度**：代码密度\n- **自定义字符集**：字符集\n- **流星频率**：流星频率\n- **流星速度**：流星速度\n- **流星大小**：流星大小\n- **FlexibleExpression 设置**：启用动画、启用原生通知动画、启用原生通知图标旋转、启用锁屏动画\n- **动画设置**：重力粒子设置、流星雨设置、星空设置、下雪设置、表情符号雨设置、时空穿梭设置、矩阵代码雨设置、DNA螺旋设置、电流闪电设置\n- **启用锁屏动画**：锁屏动画设置\n- **关于**：关注微信公众号\n- **雪花数量**：雪花数量\n- **雪花大小**：雪花大小\n- **重力粒子数量**：重力粒子数量\n- **重力系数**：重力系数\n- **重力粒子大小**：重力粒子大小\n- **星星数量**：星星数量\n- **星星大小**：星星大小\n- **基本设置**：低电量模式下禁用\n- **变圆动画设置**：变圆动画参数、滑出动画参数、压缩动画参数\n- **射线数量**：射线数量\n- **射线速度**：射线速度\n- **射线长度**：射线长度"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 调整压缩动画的各项参数（发光效果和平滑动画默认开启）\n- 控制压缩线条的厚度，数值越大动画越快\n- 控制最终圆点的大小，数值越小圆点越小\n- 调整动画各阶段的时长\n- 控制屏幕压缩成线条的动画时长\n- 控制压缩完成后的暂停时间\n- 控制线条变圆并缩小的动画时长\n- 控制圆点淡出到黑色的动画时长"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.2.0**\n- 开发者：SHTM"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.2.0**\n- 灵动空间，灵动岛不再枯燥！支持实时设置更新，无需注销\n- 优化动画性能和视觉效果，仅支持有灵动岛的用户，灵动半岛用户不用尝试了"
+    }
+   ]
+  }
+ ]
 }

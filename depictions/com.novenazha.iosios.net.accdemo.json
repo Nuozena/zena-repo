@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Control the speed of your game游戏加速器，会玩的玩，有任何问题请缷载。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **功能说明**：可输入多个速度，点击悬浮按钮在以上速度中切换；自定义速度(0-100)；↑↑↑以上选项重启游戏后生效↑↑↑；使用本插件 ->自行<- 承担风险\n- **可调项**：模式三、切换速度时弹出提示框、增加一个速度、全不选、模式二、控制中心也有开关、全选/全不选、模式一、提示框、选择开启的游戏"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**0.2.5**\n- 开发者：Brend0n"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**0.2.5**\n- Control the speed of your game游戏加速器，会玩的玩，有任何问题请缷载\n- Control the speed of your game游戏加速器，会玩的玩，应群友要求，所以上架！有任何问题请缷载"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "控制您的游戏速度游戏加速器，会玩的玩，有任何问题请缷载。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：可输入多个速度，点击悬浮按钮在以上速度中切换；自定义速度(0-100)；↑↑↑以上选项重启游戏后生效↑↑↑；使用本插件 ->自行<- 承担风险\n- **可调项**：模式三、切换速度时弹出提示框、增加一个速度、全不选、模式二、控制中心也有开关、全选/全不选、模式一、提示框、选择开启的游戏"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**0.2.5**\n- 开发者：Brend0n"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**0.2.5**\n- 控制您的游戏速度游戏加速器，会玩的玩，有任何问题请缷载\n- 控制您的游戏速度游戏加速器，会玩的玩，应群友要求，所以上架！有任何问题请缷载"
+    }
+   ]
+  }
+ ]
 }

@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Enable,fix,and customize the Dynamic Island on older devices.半越狱请安装这个！VisibleIsland 是一款为老设备但是是iOS16系统的开启灵动岛的插件。主要特点：一键开启灵动岛，免费，简单。支持自定义灵动岛位置。支持自定义通知位置。支持自定义灵动岛透明度和颜色。支持自定义灵动岛比例。VisibleIsland 仅仅支持 iOS 16.0 - 16.6.1 系统。iOS 15 及更低版本系统，请勿安装！请勿安装！请勿安装！原生就有灵动岛的设备，请勿安装！享受吧。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **自定义透明度**：使用自定义透明度、蓝色\n- **自定义颜色**：使用自定义颜色\n- **红色**：红色\n- **绿色**：绿色\n- 修复通知定位\n- **自定义通知位置**：使用自定义位置、X 轴、Y 轴、保存\n- 开启灵动岛\n- 修改灵动岛位置\n- **杂项**：当不使用时隐藏、禁用灵动岛轮廊、通知选项、颜色和不透明度、比例\n- 搬运工源🇨🇳汉化，其它源转载请注明！\n- **自定义灵动岛比例**：使用自定义比例"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 将所有收到的通知横幅移至动态岛下方，以提高可视性。\n- Use custom positioning if you use a custom island position.\n- 如果选择使用自定义刻度，建议设置自定义位置以获得最佳效果。"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**2.0**\n- 开发者：ethxnn88"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**2.0**\n- Enable,fix,and customize the Dynamic Island on older devices.半越狱请安装这个！VisibleIsland 是一款为老设备但是是iOS16系统的开启灵动岛的插件\n- 主要特点：一键开启灵动岛，免费，简单\n- 支持自定义灵动岛位置\n- 支持自定义通知位置\n- 支持自定义灵动岛透明度和颜色\n- 支持自定义灵动岛比例"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "启用,fix,并在旧设备上自定义灵动岛.半越狱请安装这个！灵动岛显示 是一款为老设备但是是iOS16系统的开启灵动岛的插件。主要特点：一键开启灵动岛，免费，简单。支持自定义灵动岛位置。支持自定义通知位置。支持自定义灵动岛透明度和颜色。支持自定义灵动岛比例。灵动岛显示 仅仅支持 iOS 16.0 - 16.6.1 系统。iOS 15 及更低版本系统，请勿安装！请勿安装！请勿安装！原生就有灵动岛的设备，请勿安装！享受吧。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **自定义透明度**：使用自定义透明度、蓝色\n- **自定义颜色**：使用自定义颜色\n- **红色**：红色\n- **绿色**：绿色\n- 修复通知定位\n- **自定义通知位置**：使用自定义位置、X 轴、Y 轴、保存\n- 开启灵动岛\n- 修改灵动岛位置\n- **杂项**：当不使用时隐藏、禁用灵动岛轮廊、通知选项、颜色和不透明度、比例\n- 搬运工源🇨🇳汉化，其它源转载请注明！\n- **自定义灵动岛比例**：使用自定义比例"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 将所有收到的通知横幅移至动态岛下方，以提高可视性。\n- 如果您使用自定义岛屿位置，请使用自定义定位.\n- 如果选择使用自定义刻度，建议设置自定义位置以获得最佳效果。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.0**\n- 开发者：ethxnn88"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**2.0**\n- 启用,fix,并在旧设备上自定义灵动岛.半越狱请安装这个！灵动岛显示 是一款为老设备但是是iOS16系统的开启灵动岛的插件\n- 主要特点：一键开启灵动岛，免费，简单\n- 支持自定义灵动岛位置\n- 支持自定义通知位置\n- 支持自定义灵动岛透明度和颜色\n- 支持自定义灵动岛比例"
+    }
+   ]
+  }
+ ]
 }

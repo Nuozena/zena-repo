@@ -1,4 +1,4 @@
-An AOD tweak that feels stock,with endless possibilities！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新。
+一款感觉像原生的息屏显示插件,拥有无限可能！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：桌面 SpringBoard、等 1 个应用/进程
@@ -9,61 +9,61 @@ An AOD tweak that feels stock,with endless possibilities！另一款息屏特效
 
 **功能一览**
 
-- AOD Mode Enabled
-- **Screen Burn In Protection**：Burn in protection enabled、Configure Burn In Protection
-- **Custom backlight level (Dim screen)**：Custom backlight level %
-- **自定义**：Lower brightness level by %、Min brightness、Max brightness
-- **Disable AOD Mode on following conditions**：When under battery percent %、When LPM enabled、When DND enabled、手动、充电中
-- **Only enable AOD Mode on following conditions**：充电中、Only enable if media is playing
-- **DISABLE AOD MODE WHEN DEVICE IS INACTIVE**：Hide after inactivity、Hide after inactivity time (in minutes)
-- **PREVENT SCREEN WAKES**：Prevent notifs from waking screen、Prevent charger from waking screen
-- **Battery Saving Features**：Enable LPM、Lower Refresh Rate
-- **通知**：背景、White text、White media buttons & sliders
-- Force Dark Mode UI、White Date Text
-- **On Lock Message**：Show On Lock Message、Random Mantra
-- **Scale Effect**：Scale Effect enabled
-- Ambient Mode enabled
+- 启用息屏显示模式
+- **屏幕烧屏保护**：启用烧屏保护、配置烧屏保护
+- **自定义背光亮度 (调暗屏幕)**：自定义背光亮度 %
+- **自定义**：降低亮度 %、最低亮度、最高亮度
+- **在以下情况禁用息屏显示模式**：当电量低于百分比时 %、启用低电量模式时、专注模式开启时、手动、充电中
+- **仅在以下情况启用息屏显示模式**：充电中、仅在播放媒体时启用
+- **设备无操作时禁用息屏显示模式**：无操作后隐藏、无操作隐藏时长 (以分钟计)
+- **阻止屏幕点亮**：阻止通知点亮屏幕、阻止充电点亮屏幕
+- **省电功能**：启用 LPM、降低刷新率
+- **通知**：背景、白色文字、白色媒体按钮 & sliders
+- 强制深色模式界面、白色日期文字
+- **锁屏信息**：显示锁屏信息、随机箴言
+- **缩放效果**：启用缩放效果
+- 启用环境模式
 - 显示日期
-- **Exit Mode Behavior**：Exit when receiving notif、Exit on media changes、Exit with Raise to Wake
-- Top offset
-- Battery Indicator enabled
-- **Percent Value**：显示百分比、Show % value inline
-- **Ambient Mode**：Only show in Ambient mode、Don't move in Ambient mode
-- Touch gestures enabled、Setup touch gestures
-- **Forward touches**：Forward touches after wake
-- **Prevent pocket touches**：Prevent touches with prox sensor
-- **Inactivity timer**：Gestures reset inactivity timer
-- Touch gestures
-- Turn off gestures
-- Only show when using Lock button
-- Disable anim when locking from apps or HS
-- Disable anim when awaken by notif
-- NC stock anim when locking from apps or HS
-- Workaround white lines artifacts
-- Short Mode Enabled、持续时长
-- **Disable Short mode on following conditions**：If woke by notif
+- **退出模式行为**：收到通知时退出、媒体变化时退出、抬起唤醒时退出
+- 顶部偏移
+- 启用电量指示器
+- **百分比数值**：显示百分比、显示 % 行内显示数值
+- **环境模式**：仅在环境模式显示、环境模式下不移动
+- 启用触摸手势、设置触摸手势
+- **转发触摸**：唤醒后转发触摸
+- **防止口袋误触**：通过距离传感器防止误触
+- **无操作计时器**：手势重置无操作计时
+- 触摸手势
+- 关闭手势
+- 仅使用锁屏键时显示
+- 从应用或主屏幕锁定时禁用动画
+- 由通知唤醒时禁用动画
+- 从应用或主屏幕锁定时使用原生通知中心动画
+- 规避白线瑕疵
+- 启用短模式、持续时长
+- **在以下情况禁用短模式**：若由通知唤醒
 - 通知
-- Dots Configuration
-- Filter to unread notifs only
-- Pulse animation enabled
-- Alternate color detection algorithm
-- Use unthemed icons for color detection
-- **Stay On Other Tweaks Items**：Xen HTML、LockPlus Pro、Axon / Grupi
-- **Complications Settings**：Update Complications in AOD
-- **Configure the 2 Modes**：Short Mode、AOD Mode
-- **Stay On Items**：Stock Items、Other Tweaks Items
-- **Additional Indicators**：通知、Battery Indicator
-- Ambient Mode
-- UI Adjustments
-- Shortcuts Actions
-- **My other tweaks**：Appaze 3、Sleepizy 2
-- 双击、长按、Swipe Up、Swipe Down、Swipe Left、Swipe Right、Swipe Up From Extreme Bottom、Swipe Down From Extreme Top
-- **Stay On Stock Items**：Date and hour、通知、通知、状态栏、Today / Sleep View、Widgets View
-- **Gestures to turn the screen off**：When phone face down、When phone in pocket、With proximity detector
+- 圆点配置
+- 仅筛选未读通知
+- 启用脉冲动画
+- 备用颜色检测算法
+- 使用无主题图标进行颜色检测
+- **保留其他插件项目**：Xen HTML、LockPlus Pro、Axon / Grupi
+- **复杂功能设置**：在息屏显示中更新复杂功能
+- **配置两种模式**：短模式、息屏显示模式
+- **保留项目**：原生项目、其他插件项目
+- **额外指示器**：通知、电量指示器
+- 环境模式
+- 界面调整
+- 快捷指令操作
+- **我的其他调整**：Appaze 3、Sleepizy 2
+- 双击、长按、上滑、下滑、左滑、右滑、从最底部上滑、从最顶部下滑
+- **保留原生项目**：日期和小时、通知、通知、状态栏、Today / 休眠视图、小组件视图
+- **熄屏手势**：手机朝下时、手机在口袋中时、使用距离检测器
 
 ---
 
 **补充说明**
 
-- All other changes are applied immediately, no need to respring.
-- Check out my other tweaks!
+- 其他所有更改立即生效, 无需重启桌面.
+- 查看我的其他插件!

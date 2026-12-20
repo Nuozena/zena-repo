@@ -1,45 +1,45 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：桌面 SpringBoard、系统 UI、设置、等 2 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**470**\n- 开发者：777qwq yaowell"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**470**\n- RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版\n- 运行时注入翻译，不改动原包文件"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 网页界面 中文版。运行时注入翻译，不改动原包文件。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：桌面 SpringBoard、系统 UI、设置、等 2 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**470**\n- 开发者：777qwq yaowell"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**470**\n- RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 网页界面 中文版\n- 运行时注入翻译，不改动原包文件"
+    }
+   ]
+  }
+ ]
 }

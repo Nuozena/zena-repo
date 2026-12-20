@@ -7,14 +7,14 @@
 
 **功能一览**
 
-- Use Default Setup、Hide Black Pill when not use
-- **Custom Scale (Screen Size Percent)**：Custom Scale by % ScreenSize、Position by ScreenSize
-- **Custom Position**：Custom Position、水平偏移、垂直偏移
-- **Custom Transparent**：Custom Transparent Alpha、Transparent Alpha
+- 使用默认设置、不使用时隐藏黑色胶囊
+- **自定义缩放 (屏幕尺寸百分比)**：自定义缩放 % ScreenSize、Position by ScreenSize
+- **自定义位置**：自定义位置、水平偏移、垂直偏移
+- **自定义透明度**：自定义透明度、透明度
 
 ---
 
 **补充说明**
 
-- Respring to take effect.
-- From Little 34306 with 🥰
+- 重启桌面后生效.
+- 来自 Little 34306 🥰

@@ -12,7 +12,7 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:rgba(120
 hr{border:0;border-top:1px solid rgba(120,120,128,.25);margin:18px 0}
 .sub{color:#8e8e93;font-size:13px}
 .welcome{display:block;text-align:center;font-weight:600;color:#3E9BC4;background:rgba(162,233,252,.22);border:1px solid #A2E9FC;border-radius:10px;padding:10px;margin:12px 0}
-@media (prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}code{background:rgba(120,120,128,.32)}}
+@媒体 (prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}code{background:rgba(120,120,128,.32)}}
 </style></head><body>
 <h1>iOS26控制中心</h1><div class="sub">v1.0.6</div>
 <div class="welcome">欢迎使用诺泽娜的越狱源</div>
@@ -21,10 +21,10 @@ hr{border:0;border-top:1px solid rgba(120,120,128,.25);margin:18px 0}
 <p><b>使用方式</b>：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数</p>
 <hr>
 <p><b>功能一览</b></p>
-<ul><li>顶部按钮</li><li>Add Button Color、Power Button Color</li><li>Enable Liquid Glass</li><li>Render Rate</li><li>Capture Rate、Adaptive Capture</li><li>Capture Quality</li><li>Glass Tint、Backdrop Blur、Chromatic Dispersion、Specular Highlights</li><li><b>GLASS SHAPE</b>：Bezel Width、Glass Thickness</li><li>Refraction Scale、Refractive Index</li><li>Specular Intensity、Light Angle</li><li>模糊半径</li><li>Enable Material Overrides</li><li>顶部按钮、Media Player</li><li><b>Liquid Glass Add-On</b>：Liquid Glass、Material Settings</li><li>Enable Tinted Slider Glyphs</li><li><b>Brightness Slider</b>：图标颜色</li><li><b>Volume Slider</b>：图标颜色</li></ul>
+<ul><li>顶部按钮</li><li>添加按钮颜色、电源按钮颜色</li><li>启用液态玻璃</li><li>渲染频率</li><li>捕获频率、自适应捕获</li><li>捕获质量</li><li>玻璃色调、背景模糊、色散、镜面高光</li><li><b>玻璃形状</b>：边框宽度、玻璃厚度</li><li>折射缩放、折射率</li><li>镜面强度、光线角度</li><li>模糊半径</li><li>启用材质覆盖</li><li>顶部按钮、媒体播放器</li><li><b>液态玻璃附加组件</b>：液态玻璃、材质设置</li><li>启用着色滑块图标</li><li><b>亮度滑块</b>：图标颜色</li><li><b>音量滑块</b>：图标颜色</li></ul>
 <hr>
 <p><b>补充说明</b></p>
-<ul><li>Render Rate controls how often the glass shader draws. Higher = smoother but more GPU usage.</li><li>Capture Rate controls how often the wallpaper behind modules is re-captured. This is the main CPU cost — lower values reduce scroll stutter. Each capture takes ~30ms on A-series chips.</li><li>Capture Quality sets the resolution of the backdrop texture. 15% = fastest/blurriest, 35% = balanced (default), 100% = pixel-perfect but heavy on CPU/GPU.</li><li>Glass Tint (0–80%): darkens the backdrop behind modules for better readability. 0 = fully clear, 15% = subtle tint, 50%+ = very dark. Default 15%. Disabling other effects reduces GPU workload.</li><li>Bezel Width (2–40): thickness of the refractive edge ring. Default 14. Glass Thickness (10–200): depth of the virtual lens. Higher values increase refraction distortion. Default 80.</li><li>Blur Radius (0.5–20): Gaussian sigma applied to the captured backdrop. 0.5 = nearly clear, 4 = frosted, 20 = heavily blurred. Default 4. Higher values slightly increase GPU load.</li><li>Controls the material for auxiliary elements such as expanded module overlays and secondary panels. Blur Radius adjusts the background blur intensity behind these elements.</li><li>Set to -1 to use default values.</li></ul><hr><ul><li>当前版本：<b>1.0.6</b></li><li>开发者：therealhoodboy</li></ul><hr><h2>抽取记录</h2>
+<ul><li>渲染频率控制玻璃着色器绘制频率. 越高 = 越流畅但 GPU 占用越高.</li><li>捕获频率控制模块背后壁纸的重新捕获频率. 这是主要的 CPU 开销 — 较低的值可减少滚动卡顿. 每次捕获耗时 ~30A 系列芯片上以毫秒计.</li><li>捕获质量设置背景纹理分辨率. 15% = fastest/blurriest, 35% = balanced (默认), 100% = 像素级清晰但 CPU/GPU 占用高.</li><li>玻璃色调 (0–80%): 使模块背后的背景变暗以提高可读性. 0 = 完全透明, 15% = 淡色调, 50%+ = 很暗. 默认 15%. 禁用其他效果可降低 GPU 负载.</li><li>边框宽度 (2–40): 折射边缘环的厚度. 默认 14. 玻璃厚度 (10–200): 虚拟镜片的深度. 数值越高折射扭曲越强. 默认 80.</li><li>模糊半径 (0.5–20): 对捕获背景应用的高斯模糊系数. 0.5 = 近乎清晰, 4 = frosted, 20 = 重度模糊. 默认 4. 数值越高 GPU 负载略增.</li><li>控制辅助元素的材质，如展开的模块覆盖层和次级面板. 模糊半径调整这些元素背后的背景模糊强度.</li><li>设为 -1 以使用默认值.</li></ul><hr><ul><li>当前版本：<b>1.0.6</b></li><li>开发者：therealhoodboy</li></ul><hr><h2>抽取记录</h2>
 <p><b>1.0.6</b></p>
-<ul><li>据说这是一款模仿iOS26样式的控制中心插件，安装之后注销生效，无效也不用反馈，卸载即可</li><li>GLASS SHAPE：Bezel Width、Glass Thickness</li><li>MODULES BACKGROUND</li><li>Artwork — X Position</li><li>Artwork — Y Position</li><li>Artwork — Size</li><li>Routing Button — X Position</li><li>Routing Button — Y Position</li></ul>
+<ul><li>据说这是一款模仿iOS26样式的控制中心插件，安装之后注销生效，无效也不用反馈，卸载即可</li><li>玻璃形状：边框宽度、玻璃厚度</li><li>模块背景</li><li>封面图片 — 水平位置</li><li>封面图片 — 垂直位置</li><li>封面图片 — 大小</li><li>路由按钮 — 水平位置</li><li>路由按钮 — 垂直位置</li></ul>
 </body></html>

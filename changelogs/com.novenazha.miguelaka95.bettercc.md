@@ -1,7 +1,7 @@
 ### 0.0.51
 
-- Invisible Modules：Show Modules、Number of Modules:
-- Screen Mirroring：Module Size
-- Weather Widget：Open Weather App、Weather Background View、Weather Background Effects
-- Control Center Background
-- Other Options：Reset Preferences
+- 隐藏模块：显示模块、模块数量:
+- 屏幕镜像：模块尺寸
+- 天气小工具：打开天气应用、天气背景视图、天气背景效果
+- 控制中心背景
+- 其他选项：重置偏好设置

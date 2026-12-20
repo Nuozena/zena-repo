@@ -1,59 +1,59 @@
-Independent quick-launch rail and notification capsule for iOS 15.0-17.3.1 RootHide。
-Adds Drawer Window to System Tools with its original sidebar icon, including circular menu and center actions.
-Hides the Home Screen launcher icon while retaining quicklaunch URL commands and Settings configuration.
-Adds independent ScreenCore drawer URL presets in all menus, with guarded same-process dispatch.
-Adds provider-independent unfinished radial swipe recall, with separate per-mode in-memory App history.
-Adds optional Myrtle 1.5.0 native windows and 37 system/window/plugin actions for every menu.
-Adds radial-only gather/disperse, spiral, wave and fan animations with orbit and original unfold.
-Shows saved choice labels and native checked option lists throughout menu settings.
-Shares bounded prepared icon caches and deduplicated main-thread icon lookups across all menus.
-Preserves excess radial favorites without deleting saved configuration.
-Capsule recent mode keeps the full system App switcher list, including tombstones, and sorts by successful QuickLaunch launch counts.
-Adds five optional Iya split opening modes using its supplied SpringBoard integration API.
-Adds center image connected-background removal with tolerance, smoothing, feathering, undo and non-destructive edit persistence.
-Adds native installed Shortcuts selection and background execution by unique identifier, without opening the Shortcuts app.
-Adds guarded optional SVP 1.4.2 opening and seventeen native toolbar actions in all menus.
-Adds automatic brightness, Night Shift, True Tone and independent region screenshot selection.
-Follow the foreground App interface orientation and independently choose recent background Apps or saved favorites per menu.
-Capsule notification icons retain native notification actions and use a 1-120 second duration slider.
-New notifications reveal the capsule in recent and favorite modes; ordinary and radial menus are unchanged.
-Recent rail and capsule shrink to live App count, retaining viewport limits and overflow scrolling.
-Synchronizes cross-process menu preferences and shows a dedicated recent/favorite selection page.
-Compensates the actual overlay host transform to prevent duplicate landscape rotation.
-Preserves favorite Apps and actions when switching content sources.
-Adds 21 shared tools including acknowledged screen recording, accessibility actions and optional Open window management.
-Shared tool dispatch validates runtime method encodings and uses the same lock-state sources as overlay visibility.
-Separate system tools, URLs and Shortcuts lists for each rail, capsule and radial menu.
-Radial apps, tools, URLs and Shortcuts share consecutive slots across the same concentric rings.
-Consecutive circular app and action slots with adjustable spacing; rail and capsule actions appear inline beside apps.
-Shared custom URL images or name tiles in every menu.
-Host-aware SpringBoard and LaunchServices URL dispatch with ordinary app fallback and failure feedback.
-Customizable center icon with an independent app, tool, URL or Shortcut binding and photo/file artwork.
-Edit center photo/file artwork with circular preview, drag positioning, pinch or slider zoom, reset, cancel and save.
-Transparent center artwork with independent size, slow rotation, silhouette glow and outward light waves.
-Shared square or circular icon frames across all quick menus and radial previews.
-Choose fullscreen, PullOver-X, ScreenCore, Open, FV or SVP split windows independently for all menus.
-Optional TrollOpenJB 1.5.2 bridge with runtime ABI checks, preserving its window limits.
-Optional floatingView 1.6.0-6 bridge using its in-process app-opening notification.
-Optional independent radial menu with progressive swipe reveal, bounce and haptic feedback.
-Circular menu supports 68 combined apps and actions, concentric rings, stronger adjustable bounce and persistent invisible touch regions.
-Choose left or right radial activation with mirrored swipe animation and debug touch regions.
-Group related preferences into module pages, with optional timed hold to open radial apps fullscreen.
-Automatically remove confirmed unavailable apps from all menus, preserving URLs and valid app records.
-Adapt radial menus and debug touch regions to landscape, with independent landscape dimensions and position.
-Optionally show the capsule only in landscape; scroll unlimited capsule apps within four landscape slots and one to ten portrait slots.
-Expose a guarded optional SpringBoard bridge for the floating ball to present one selected menu.
-Long-press a visible floating ball in apps or on Home to explicitly present a menu, with temporary keyboard and capsule portrait overrides.
-Adjust docked capsule artwork opacity from 0 to 100 percent while preserving invisible touch targets.
-Optionally retain one to three empty Home Screen pages after existing pages.
-Keep two overlays with separate apps and settings, adapting to portrait and landscape.
-Select any number of rail apps; scroll within a fixed eight-slot viewport.
-Tap notification apps to open and remove them; long-press for the full list.
-Both overlays share the lock-screen switch and hide for the keyboard unless explicitly presented by a ball long press.
-The border turns green when charging and red below 20 percent battery.
-Dock shapes restore their original safe-area spacing, with touch targets around the artwork.
-Five adaptive dock shapes include a short bar, thermometer, dot and pill.
-Includes battery/temperature border modes, adjustable icons and a Chinese user guide.
+适用于 iOS 15 的独立快捷栏和通知胶囊.0-17.3.1 RootHide。
+为系统工具新增抽屉窗口，沿用原侧边栏图标, 包含圆形菜单与圆心操作.
+隐藏主屏幕启动器图标，同时保留快速启动 URL 指令和设置配置.
+在所有菜单中新增独立的 ScreenCore 抽屉 URL 预设, 带有安全的同进程调度.
+新增与提供方无关的未完成圆形滑动唤出, 每种模式各自维护内存中的应用历史.
+新增可选的 Myrtle 1.5.0 原生窗口，并为每个菜单提供 37 种系统/窗口/插件操作.
+新增圆形菜单专属的聚拢/散开, 螺旋, 波浪与扇形动画，含环绕与原版展开.
+在所有菜单设置中显示已保存的选项标签与原生勾选列表.
+在所有菜单间共享有上限的预置图标缓存，并对主线程图标查询去重.
+保留多余的圆形菜单收藏项，不删除已保存的配置.
+胶囊「最近」模式保留完整的系统应用切换器列表, 包括已关闭的残留项, 并按快速启动成功次数排序.
+借助一芽提供的桌面集成接口新增 5 种可选分屏打开模式.
+新增圆心图片的连通背景移除，支持容差, 平滑, 羽化, 撤销与非破坏性编辑保存.
+新增原生已安装快捷指令的选择，并可按唯一标识在后台执行, 无需打开「快捷指令」应用.
+新增可选的安全 SVP 1.4.2 打开方式，并在所有菜单中提供 17 种原生工具栏操作.
+新增自动亮度, 夜览, 原彩显示以及独立区域截图选择.
+跟随前台应用界面方向，每个菜单可独立选择最近后台应用或已保存收藏.
+胶囊通知图标保留原生通知操作，并使用 1–120 秒时长滑块.
+在「最近」和「收藏」模式下新通知会展开胶囊; 普通菜单与圆形菜单不受影响.
+「最近」快捷栏与胶囊按实际应用数量收缩, 保留可视区域上限与溢出滚动.
+跨进程同步菜单偏好，并显示专门的「最近/收藏」选择页.
+补偿浮层宿主的实际变换，避免横屏时重复旋转.
+切换内容来源时保留收藏的应用与操作.
+新增 21 项共享工具，包括已确认的屏幕录制, 辅助功能操作以及可选的 Open 窗口管理.
+共享工具调度会校验运行时方法编码，并使用与浮层可见性相同的锁屏状态来源.
+独立的系统工具, 每个快捷栏的 URL 和快捷指令列表, 胶囊与圆形菜单.
+圆形菜单应用, tools, URL 和快捷指令在同一组同心圆环上共用连续槽位.
+连续排列的圆形应用与操作槽位，间距可调; 快捷栏与胶囊的操作项显示在应用旁边.
+在所有菜单中共享自定义 URL 图片或名称磁贴.
+由宿主感知的桌面与 LaunchServices 进行 URL 调度，支持普通应用回退和失败反馈.
+可自定义圆心图标并独立绑定应用, 工具, URL 或快捷指令绑定以及图片/文件图案.
+编辑圆心图片/文件图案，支持圆形预览, 拖动定位, 捏合或滑块缩放, 重置, 取消与保存.
+透明圆心图案，尺寸独立, 缓慢旋转, 轮廓光晕和向外扩散的光波.
+在所有快捷菜单与圆形预览中共享方形或圆形图标框.
+选择全屏, PullOver-X, ScreenCore, 打开, FV 或 SVP 分屏窗口，所有菜单独立设置.
+可选的 TrollOpenJB 1.5.2 带运行时 ABI 校验的桥接, 保留其窗口限制.
+可选的 floatingView 1.6.0-6 利用其进程内应用打开通知的桥接.
+可选的独立圆形菜单，支持渐进滑动唤出, 回弹与触感反馈.
+圆形菜单支持最多 68 个应用与操作, 同心圆环, 更强且可调的回弹，以及常驻的隐形触摸区域.
+可选择左侧或右侧唤出圆形菜单，带镜像滑动动画与调试触摸区域.
+将相关偏好分组到模块页, 可选定时长按以全屏打开圆形菜单应用.
+自动从所有菜单移除已确认不可用的应用, 保留 URL 和有效应用记录.
+让圆形菜单和调试触摸区域适配横屏, 横屏尺寸与位置独立设置.
+可选仅在横屏显示胶囊; 横屏在 4 个槽位内滚动无限应用，竖屏为 1–10 个槽位.
+提供可选的安全桌面桥接，让悬浮球展示指定的某个菜单.
+在应用内或主屏幕长按可见悬浮球可显式唤出菜单, 并临时覆盖键盘与胶囊的竖屏设置.
+贴边胶囊图案透明度可在 0–100% 间调整，同时保留隐形触摸区域.
+可选在现有页面之后保留 1–3 个空白主屏幕页面.
+保留两个浮层，各自独立的应用与设置, 适配竖屏与横屏.
+可选择任意数量的快捷栏应用; 在固定 8 槽可视区域内滚动.
+点按通知应用可直接打开并移除; 长按查看完整列表.
+两个浮层共用锁屏开关并随键盘隐藏，除非通过长按悬浮球显式唤出.
+充电时边框变绿，电量低于 20% 时变红.
+程序坞形状恢复原始安全区间距, 触摸区域围绕图案分布.
+5 种自适应程序坞形状包括短条, 温度计, 圆点与胶囊.
+包含电量/温度边框模式, 可调图标和中文使用指南.
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

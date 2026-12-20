@@ -1,4 +1,4 @@
-Beautiful battery but pp。
+漂亮的电池样式。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,11 +9,11 @@ Beautiful battery but pp。
 
 **功能一览**
 
-- Enable PP Battery
-- 在状态栏显示、在锁屏显示、Hide in Screenshots、Hide in Recordings、充电中
+- 启用 PP 电池
+- 在状态栏显示、在锁屏显示、在截图中隐藏、在录屏中隐藏、充电中
 
 ---
 
 **补充说明**
 
-- Icon - @74k1_
+- 图标 - @74k1_

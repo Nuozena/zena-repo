@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "设置归类（SettingsRevamp）是一款把 iOS「设置」里繁多选项按功能重新归类的插件，让你的设置页面更清爽、更好找。\n主要功能：\n• 将系统设置项智能归类到不同分组，一目了然\n• 支持自定义分组、排序，按需整理设置项\n• 内置备份 / 还原功能，随时保存你的设置布局\n• 可自定义颜色、标签，打造个性化设置页面\n• 内置简体中文，开箱即用，无需额外汉化包\n**插件形态**：设置面板开关\n\n**作用范围**：设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **背景**：Transparent Table、Selected desired image\n- **Blur Settings**：模糊半径\n- **Backup and Restore**：Create New Backup、Show Backups、Import Backup\n- **Banner Settings**：Enable custom Banner\n- Text Label\n- Detail Label\n- 背景\n- Show Local IP、Show Disk Space、显示电量\n- **General Settings**：Center Labels、Center icloud and hide details、Circle Icons、Remove Chevrons、Disable Edge To Edge Cells、图标、Hide Search Bar、Hide Cell Separator、Remove Suggestions、通知、Remove Emergency SOS、密码\n- **Custom Label Settings**：Enable Custom Settings Label、Custom Title Label\n- **Custom Icloud Details**：First label、Second label\n- **Organize Settings**：Tweaks Title、System Apps Title、App Store Apps Title\n- Tweaks Icon、Selected desired icon"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Note : To change the background color, the background image must be turned off, and the custom color option must be turned on.\n- For better compatibility , it is preferred to use the size 29x29"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**3.0.1-1**\n- 开发者：SOPPPra"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**3.0.1-1**\n- Background Settings：Transparent Table、Selected desired image\n- Blur Settings：Blur Radius\n- ©️SOPPPra 2024\n- Backup and Restore：Create New Backup、Show Backups、Import Backup\n- Banner Settings：Enable custom Banner\n- Custom Image Height\n- Custom Colors\n- General Settings：Center Labels、Center icloud and hide details、Circle Icons、Remove Chevrons、Disable Edge To Edge Cells、Hide Icons"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "设置归类（SettingsRevamp）是一款把 iOS「设置」里繁多选项按功能重新归类的插件，让你的设置页面更清爽、更好找。\n主要功能：\n• 将系统设置项智能归类到不同分组，一目了然\n• 支持自定义分组、排序，按需整理设置项\n• 内置备份 / 还原功能，随时保存你的设置布局\n• 可自定义颜色、标签，打造个性化设置页面\n• 内置简体中文，开箱即用，无需额外汉化包\n**插件形态**：设置面板开关\n\n**作用范围**：设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **背景**：透明表格、选择所需图片\n- **模糊设置**：模糊半径\n- **备份与还原**：新建备份、查看备份、导入备份\n- **横幅设置**：启用自定义横幅\n- 文字标签\n- 详情标签\n- 背景\n- 显示本地 IP、显示磁盘空间、显示电量\n- **常规设置**：居中标签、居中 iCloud 信息并隐藏详情、圆形图标、移除箭头、禁用单元格边缘留白、图标、隐藏搜索栏、隐藏单元格分隔线、移除建议、通知、移除紧急呼叫 SOS、密码\n- **自定义标签设置**：启用自定义设置标签、自定义标题标签\n- **自定义 iCloud 详情**：第一标签、第二标签\n- **整理设置**：插件标题、系统应用标题、App Store 应用标题\n- 插件图标、选择所需图标"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Note : 要更改背景颜色, 必须关闭背景图片, 并开启自定义颜色选项.\n- 为获得更好的兼容性 , 建议使用 29×29 尺寸"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**3.0.1-1**\n- 开发者：SOPPPra"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**3.0.1-1**\n- 背景设置：透明表格、选择所需图片\n- 模糊设置：模糊半径\n- ©️SOPPPra 2024\n- 备份与还原：新建备份、查看备份、导入备份\n- 横幅设置：启用自定义横幅\n- 自定义图片高度\n- 自定义颜色\n- 常规设置：居中标签、居中 iCloud 信息并隐藏详情、圆形图标、移除箭头、禁用单元格边缘留白、隐藏图标"
+    }
+   ]
+  }
+ ]
 }

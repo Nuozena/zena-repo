@@ -1,6 +1,6 @@
 ### 1.1.2k
 
-- A Tactile RGB Keyboard for your iPhoneProKeys是iPhone的触觉RGB键盘
+- iPhone 触感 RGB 键盘 ProKeys是iPhone的触觉RGB键盘
 - iOS键盘自iOS 7以来没有太大变化
 - 这是一个扁平、无聊的键盘
 - 它有两种颜色，深色和浅色

@@ -1,4 +1,4 @@
 ### 1.0.9
 
-- Private device-bound package library for iOS 15 and later
+- 适用于 iOS 15 及更高版本的私有设备绑定软件包库
 - 插件形态：注入式插件，无独立设置面板

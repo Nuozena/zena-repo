@@ -10,31 +10,31 @@
 **功能一览**
 
 - 剪贴板
-- Always Scroll to Top
-- **Gesture Recognizer**：Gesture Recognizer
-- **Dangerous Zone**：Restore Tags、Clear Favorites、Clear History
-- Check Data Directory、Reset Thumbnail Cache、Import from CopyLog、Import from CopyVault
-- **Project Origin**：Original Source
-- **OwnGoal Studio Edition**：OwnGoal Studio Source
-- Enable Kayoko
+- 始终滚动到顶部
+- **手势识别器**：手势识别器
+- **危险区域**：还原标签、清除收藏夹、清除历史记录
+- 检查数据目录、重置缩略图缓存、从 CopyLog 导入、从 CopyVault 导入
+- **项目来源**：原始来源
+- **OwnGoal Studio 版**：OwnGoal Studio 源
+- 启用 Kayoko
 - 最大数量、保存文本、保存图片
-- **Content Display**：Display Lines
-- **Height (Points)**：Show Kayoko
-- 自动粘贴、Touch Outside to Dismiss
-- Swipe to Select Words
+- **内容显示**：显示行数
+- **高度 (积分)**：显示 Kayoko
+- 自动粘贴、轻点外部关闭
+- 滑动选词
 - 播放音效、触发触感反馈
-- Advanced Options、黑名单
+- 高级选项、黑名单
 - OwnGoal Studio Kayoko
 
 ---
 
 **补充说明**
 
-- Ignore clipboard events received through iOS Continuity’s Universal Clipboard, so Kayoko does not save content copied from nearby Apple devices.
-- Choose where the Clear button appears. “History Only” shows it only in History, while “Always” also shows it in Favorites.
-- “Simulated” mode sends the hardware Command-V shortcut to trigger paste. “Auto” mode uses “Classic” when the current app is ready, and falls back to “Simulated” when needed.
-- “Classic” uses the original in-app keyboard gesture recognizer. “System” listens from SpringBoard, so one-finger swipe up can still work when app-side hooks are unavailable.
-- Kayoko was originally created by Alexandra Aurora Göttlicher.
-- Direct and indirect daemon assistance: uroboro and absidue. Testing: 0xilis, denial, flower and MrGcGamer.
-- The “Prediction Bar” method displays custom suggestions on the “More Keyboard Keyplane” (123).
-- Choose which list Kayoko opens when it is shown. “Previous” keeps the list you last used.
+- 忽略通过 iOS 接力收到的剪贴板事件’的通用剪贴板, 以免 Kayoko 保存从附近 Apple 设备复制的内容.
+- 选择「清除」按钮显示位置. “仅历史记录” 仅在历史记录中显示, while “Always” 也在「收藏」中显示.
+- “模拟” 模式发送硬件 Command-V 快捷键以触发粘贴操作. “自动” 模式使用 “经典” 当当前应用就绪时, 并回退到 “模拟” 需要时.
+- “经典” 使用应用内原生键盘手势识别器. “系统” 从桌面监听, 因此，当应用端挂钩不可用时，单指向上滑动仍可正常工作。.
+- Kayoko 最初由 Alexandra Aurora G 创建öttlicher.
+- 直接和间接守护进程协助: uroboro 和 absidue. 测试中: 0xilis, 拒绝, flower 和 MrGcGamer.
+- The “预测栏” 方法在以下位置显示自定义建议： “更多键盘键位布局” (123).
+- 选择显示 Kayoko 时打开哪个列表. “Previous” 保留上次使用的列表.

@@ -1,4 +1,4 @@
 ### 2.0
 
-- 以智能方式在Wi-Fi和蜂窝网络之间切换！Switch between Wi-Fi and Cellular the Smart Way
+- 以智能方式在Wi-Fi和蜂窝网络之间切换！智能切换 Wi-Fi 与蜂窝网络
 - 启用插件

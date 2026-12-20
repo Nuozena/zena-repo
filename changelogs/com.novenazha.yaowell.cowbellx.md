@@ -1,4 +1,4 @@
 ### 1.0.0
 
-- 低电量模块电池显示百分比图标 填充条随电量实时变化 Battery percent in Low Power Module Icons and fill bars adjust dynamically with battery leve
+- 低电量模块电池显示百分比图标 填充条随电量实时变化 低功耗模块图标中的电池电量百分比和填充条会随电池电量动态调整
 - 作用范围：springboard

@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "iOS 16 style lock screen music player！呃，反正又不贵，具体看截图介绍，源内有中文汉化包。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- 背景\n- 旋转\n- Enable Quick Action Buttons\n- 面容 ID\n- Enable Lockscreen Clock\n- 状态栏\n- Enable Volume Slider\n- Optional Customization\n- Landscape Customization\n- Portrait Customization"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- SixteenMusic 1.6"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.6**\n- 开发者：Ethan Whited"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.6**\n- iOS 16 style lock screen music player！呃，反正又不贵，具体看截图介绍，源内有中文汉化包\n- Player Y Offset Landscape\n- Artwork Size Landscape\n- Artwork Position X Landscape\n- Artwork Position Y Landscape\n- Player Y Offset Portrait\n- Artwork Size Portrait\n- Artwork Position Y Portrait"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "iOS 16 风格锁屏音乐播放器！呃，反正又不贵，具体看截图介绍，源内有中文汉化包。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 背景\n- 旋转\n- 启用快捷操作按钮\n- 面容 ID\n- 启用锁屏时钟\n- 状态栏\n- 启用音量滑块\n- 可选自定义\n- 横屏自定义\n- 竖屏自定义"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- SixteenMusic 1.6"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.6**\n- 开发者：Ethan Whited"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.6**\n- iOS 16 风格锁屏音乐播放器！呃，反正又不贵，具体看截图介绍，源内有中文汉化包\n- 播放器横屏垂直偏移\n- 封面横屏大小\n- 封面横屏水平位置\n- 封面横屏垂直位置\n- 播放器竖屏垂直偏移\n- 封面竖屏大小\n- 封面竖屏垂直位置"
+    }
+   ]
+  }
+ ]
 }

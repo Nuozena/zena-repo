@@ -1,4 +1,4 @@
-iPhone X gestures brought to older iPhones compatible with iOS 15为旧设备提供全面屏手势。
+iPhone X 手势引入到与 iOS 15 兼容的旧款 iPhone 中为旧设备提供全面屏手势。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、系统 UI
@@ -12,7 +12,7 @@ iPhone X gestures brought to older iPhones compatible with iOS 15为旧设备提
 - 开启
 - 主要的手势
 - 隐藏Dock背景、启用最近应用（iPad）、移除APP图书馆（iPad）
-- **Quick Actions**：启用快速操作
+- **快捷操作**：启用快速操作
 - **主页**：启用5行布局
 - **键盘**：强制遗留键盘
 

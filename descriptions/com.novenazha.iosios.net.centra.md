@@ -1,4 +1,4 @@
-Customize the size of modules in the Control Center,including Connectivity and other modules.一款可以调整控制中心模块大小的插件，自带中文。
+自定义控制中心模块大小,包括连接及其他模块.一款可以调整控制中心模块大小的插件，自带中文。
 **插件形态**：设置面板开关
 
 **作用范围**：系统 UI
@@ -9,13 +9,13 @@ Customize the size of modules in the Control Center,including Connectivity and o
 
 **功能一览**
 
-- Connectivity Module Size
-- Apple Modules Size
-- Brightness Modules Size
-- Volume Modules Size
+- 连接模块大小
+- Apple 模块大小
+- 亮度模块大小
+- 音量模块大小
 
 ---
 
 **补充说明**
 
-- Enabling each option requires a respring to take effect.
+- 启用每个选项都需重启桌面才能生效.

@@ -1,4 +1,4 @@
 ### 1.1-2
 
-- Disable shutter sound禁用拍照声音
+- 禁用快门声音禁用拍照声音
 - 作用范围：audio

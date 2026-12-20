@@ -1,4 +1,4 @@
 ### 0.0.1
 
-- Displays only the Browse tab and hides the tab bar
+- 仅显示「浏览」标签并隐藏标签栏
 - 作用范围：DocumentsApp

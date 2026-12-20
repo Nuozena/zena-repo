@@ -1,10 +1,10 @@
 ### 1.9.9.1
 
 - Safari浏览器增强
-- TAB BAR COLOR：Static Color Tab Bar、Tab Bar Color
-- ADDRESS BAR COLOR：Static Color Address Bar、Address Bar Color
-- BOTTOM BAR COLOR：Static Color Bottom Bar、Bottom Bar Color
-- ADDRESS CAPSULE COLOR：Static Address Capsule Color、Address Capsule Color
-- ADDRESS URL TEXT COLOR：Static Address URL Text Color、Address URL Text Color
-- PROGRESS BAR COLOR：Custom Progress Bar Color、Progress Bar Color
-- BOTTOM BAR BUTTONS COLORS：Custom Buttons Color
+- 标签栏颜色：纯色标签栏、标签栏颜色
+- 地址栏颜色：纯色地址栏、地址栏颜色
+- 底栏颜色：纯色底栏、底栏颜色
+- 地址栏胶囊颜色：纯色地址栏胶囊、地址栏胶囊颜色
+- 地址 URL 文字颜色：纯色地址 URL 文字颜色、地址 URL 文字颜色
+- 进度条颜色：自定义进度条颜色、进度条颜色
+- 底栏按钮颜色：自定义按钮颜色

@@ -1,4 +1,4 @@
-已适配系统自带小组件和 Top Widgets⁺ 小组件，移除小组件背景，让桌面更干净。一款很不错的小插件，喜欢折腾的用户可以下载试试。
+已适配系统自带小组件和 顶部小组件⁺ 小组件，移除小组件背景，让桌面更干净。一款很不错的小插件，喜欢折腾的用户可以下载试试。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、等 1 个应用/进程
@@ -9,6 +9,6 @@
 
 **功能一览**
 
-- Enabled with Material View、Enabled with System Widgets
-- Enabled Applications
-- **Advanced Options**：Force Dark Mode
+- 随材质视图启用、随系统小组件启用
+- 已启用的应用
+- **高级选项**：强制深色模式

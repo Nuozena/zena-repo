@@ -1,4 +1,4 @@
-在2x2的小组件上显示电量百分比。Show battery percentage on 2x2 battery widget。
+在2x2的小组件上显示电量百分比。在 2×2 电池小组件上显示电量百分比。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

@@ -1,4 +1,4 @@
-在手机上将受支持的 RootHide 插件和 App包转换为 Rootless 安装包。Convert supported RootHide tweak and app packages to Rootless on device。
+在手机上将受支持的 RootHide 插件和 App包转换为 Rootless 安装包。将支持的RootHide越狱插件和应用程序包转换为设备上的Rootless。
 **插件形态**：注入式插件，无独立设置面板
 
 **实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置

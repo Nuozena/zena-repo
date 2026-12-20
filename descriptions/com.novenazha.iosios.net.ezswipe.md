@@ -1,4 +1,4 @@
-Give your hand a rest by using gestures instead！EZSwipe 是一款主屏幕向下滑动手势插件，可以自定义下滑的动作。
+改用手势，让手休息一下！EZSwipe 是一款主屏幕向下滑动手势插件，可以自定义下滑的动作。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,15 +9,15 @@ Give your hand a rest by using gestures instead！EZSwipe 是一款主屏幕向�
 
 **功能一览**
 
-- Gestures Enabled
-- **Swipe Down on Left Side**：Swipe Down On Left
-- **Swipe Down on Center**：Center Swipe Action
-- **Swipe Down on Right**：Right Swipe Action
+- 启用手势
+- **左侧下滑**：左侧下滑
+- **中间下滑**：中间轻扫动作
+- **右侧下滑**：右侧轻扫动作
 
 ---
 
 **补充说明**
 
-- This will replace the swipe down gesture of the spotlight on the left side of the screen. Use the slider to adjust as per your preference.
-- This will replace the swipe down gesture of the spotlight on the center of the screen.
-- This will replace the swipe down gesture of the spotlight on the right side of the screen. Use the slider to adjust as per your preference.
+- 这将替换屏幕左侧聚焦搜索的下滑手势. 使用滑块按偏好调整.
+- 这将替换屏幕中间聚焦搜索的下滑手势.
+- 这将替换屏幕右侧聚焦搜索的下滑手势. 使用滑块按偏好调整.

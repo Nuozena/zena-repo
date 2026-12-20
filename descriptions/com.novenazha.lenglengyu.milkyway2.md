@@ -9,10 +9,10 @@ MilkyWay2 分屏 —— 一款实用越狱插件，安装后可在设置中按�
 
 **功能一览**
 
-- Dark Mode、Enable Scaling Mode
+- 深色模式、启用缩放模式
 
 ---
 
 **补充说明**
 
-- It is experimental features. little bit buggy.
+- 这是实验性功能. 可能有少量 bug.

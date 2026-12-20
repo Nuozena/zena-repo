@@ -9,13 +9,13 @@
 
 **功能一览**
 
-- **DYNAMIC COLOR**：Use alternate color
-- **My other tweaks**：Appaze 2、Sleepizy 2
+- **动态颜色**：使用备用颜色
+- **我的其他调整**：Appaze 2、Sleepizy 2
 
 ---
 
 **补充说明**
 
-- All other changes are applied immediately, no need to respring.
-- Adjust the background transparency percentage.
-- Check out my other tweaks!
+- 其他所有更改立即生效, 无需重启桌面.
+- 调整背景透明度百分比.
+- 查看我的其他插件!

@@ -1,4 +1,4 @@
-Now playing banner with integrated media controls。
+集成媒体控件的正在播放横幅。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

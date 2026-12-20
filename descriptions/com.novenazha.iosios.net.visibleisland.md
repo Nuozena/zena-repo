@@ -1,4 +1,4 @@
-Enable,fix,and customize the Dynamic Island on older devices.VisibleIsland 是一款为老设备但是是iOS16系统的开启灵动岛的插件。主要特点：一键开启灵动岛，免费，简单。支持自定义灵动岛位置。支持自定义通知位置。支持自定义灵动岛透明度和颜色。支持自定义灵动岛比例。VisibleIsland 仅仅支持 iOS 16.0 - 16.6.1 系统。iOS 15 及更低版本系统，请勿安装！请勿安装！请勿安装！原生就有灵动岛的设备，请勿安装！享受吧。
+启用,fix,并在旧设备上自定义灵动岛.灵动岛显示 是一款为老设备但是是iOS16系统的开启灵动岛的插件。主要特点：一键开启灵动岛，免费，简单。支持自定义灵动岛位置。支持自定义通知位置。支持自定义灵动岛透明度和颜色。支持自定义灵动岛比例。灵动岛显示 仅仅支持 iOS 16.0 - 16.6.1 系统。iOS 15 及更低版本系统，请勿安装！请勿安装！请勿安装！原生就有灵动岛的设备，请勿安装！享受吧。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、系统 UI
@@ -26,5 +26,5 @@ Enable,fix,and customize the Dynamic Island on older devices.VisibleIsland 是�
 **补充说明**
 
 - 将所有收到的通知横幅移至动态岛下方，以提高可视性。
-- Use custom positioning if you use a custom island position.
+- 如果您使用自定义岛屿位置，请使用自定义定位.
 - 如果选择使用自定义刻度，建议设置自定义位置以获得最佳效果。

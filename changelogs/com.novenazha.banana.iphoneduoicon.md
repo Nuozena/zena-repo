@@ -1,10 +1,10 @@
 ### 1.1.9
 
-- Banana Repository：Copy Banana Repository Address
-- Configuration Backup：Export Configuration、Import Configuration
-- Reset Configuration：Completely Reset Configuration
-- CPU Diagnostics：Record CPU for 60 Seconds、Export CPU Diagnostics
-- Date Style：Show This Element、Font Family、Bold Text、Text Direction
-- Element Placement：Horizontal Offset (pt)、Vertical Offset (pt)
-- Gregorian Date Format：Date Format
-- Lunar Date Layout
+- Banana 存储库：复制 Banana 源地址
+- 配置备份：导出配置、导入配置
+- 重置配置：完全重置配置
+- CPU 诊断：录制 CPU 60 秒、导出 CPU 诊断信息
+- 日期样式：显示此元素、字体族、粗体文字、文字方向
+- 元素位置：水平偏移 (pt)、垂直偏移 (pt)
+- 公历日期格式：日期格式
+- 农历日期布局

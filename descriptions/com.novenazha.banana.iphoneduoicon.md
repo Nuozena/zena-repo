@@ -1,4 +1,4 @@
-自由组合玻璃信息胶囊、Duo 状态环与mini Dock，打造完整状态栏体验。Customizable glass status bar capsules with weather, media, notifications and mini Dock。
+自由组合玻璃信息胶囊、Duo 状态环与mini Dock，打造完整状态栏体验。可自定义的玻璃质感状态栏胶囊，含天气, 媒体, 通知和 mini Dock。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,142 +9,142 @@
 
 **功能一览**
 
-- Original Project
-- **Banana Repository**：Copy Banana Repository Address
-- What’s New and Placement Guide、Reload SpringBoard
-- **Configuration Backup**：Export Configuration、Import Configuration
-- **Reset Configuration**：Completely Reset Configuration
-- Record Layout for 30 Seconds、Export Diagnostics
-- **CPU Diagnostics**：Record CPU for 60 Seconds、Export CPU Diagnostics
-- **Date Style**：Show This Element、Font Family、Bold Text、字号、Text Direction
-- **Element Placement**：Horizontal Offset (pt)、Vertical Offset (pt)
+- 原项目
+- **Banana 存储库**：复制 Banana 源地址
+- What’新功能与摆放指南、重启桌面
+- **配置备份**：导出配置、导入配置
+- **重置配置**：完全重置配置
+- 录制布局 30 秒、导出诊断信息
+- **CPU 诊断**：录制 CPU 60 秒、导出 CPU 诊断信息
+- **日期样式**：显示此元素、字体族、粗体文字、字号、文字方向
+- **元素位置**：水平偏移 (pt)、垂直偏移 (pt)
 - **日期格式**：日期格式
 - 日期格式
-- **Icon Style**：Icon Style
-- **Style Settings**：Show Content Beside Orbit、Content and Text Style、Size and Position
-- **Status Content**：电池百分比、Network Icon and Text
-- **Panel Interaction**：Panel Pointer、触感反馈
-- **Capsule Animation**：Water-Drop Spring Animation、Animation Amplitude (%)
-- **Capsule Appearance**：Capsule Style、Glass Layout
-- **Liquid Glass**：Liquid Glass、Full Edge Highlight、Glass Material Opacity (%)
-- **背景**：Shared Capsule Fill
-- **Glass Outline**：Soften Outline Colors
+- **图标样式**：图标样式
+- **样式设置**：在轨道旁显示内容、内容和文字样式、大小和位置
+- **状态内容**：电池百分比、网络图标与文字
+- **面板交互**：面板指针、触感反馈
+- **胶囊动画**：水滴弹簧动画、动画幅度 (%)
+- **胶囊外观**：胶囊样式、玻璃布局
+- **液态玻璃**：液态玻璃、全边缘高光、玻璃材质不透明度 (%)
+- **背景**：共享胶囊填充
+- **玻璃轮廓**：柔化轮廓颜色
 - 背景
-- 电池百分比、充电中、Device Low Battery Alerts、充电中
-- **Battery Milestones**：阈值、持续时长
-- **Module Icons**：电池图标、电池图标、图标颜色、图标颜色
-- Enable Left Capsule
-- **Content and Modules**：Resting Module、Module Menu、Module Settings
-- **Return to Previous App**：Show Return to Previous App
-- **Appearance and Layout**：Appearance and Glass、Status Icons and Border
-- **Display and Interaction**：Display and Interaction
-- **Native System Text**：Native Carrier (Left Capsule Off)、Native Time and Date
-- Show Both SIM Carriers、Two-Row Carriers、Primary Carrier Text、次要
-- **Module Icons**：Show Carrier Icon、图标颜色
-- **Text Style**：Carrier Font Family、文字颜色、字号
-- **Text Position**：Carrier Text X (pt)、Carrier Text Y (pt)
-- **Time / Date**：Two-Line Time + Date、Clock Format
-- 时间格式、Hide AM/PM、AM/PM Position
-- **Text Style**：Clock Font Family、文字颜色、字号
-- **Text Position**：CapsuleDate Text X (pt)、CapsuleDate Text Y (pt)
-- **Calendar Display**：Date Calendar、Lunar Calendar、Lunar Date Display
-- **Independent Text Styles**：Arrange Date, Time, Lunar and Weekday、Drag to Arrange、Time Style、Date Style、Lunar Date Layout、Weekday Style
-- **Device Connections**：Connection Alerts、持续时长
-- **Module Icons**：Show Module Icon
-- Calendar Outlook
-- Reminder Outlook
-- **Module Icons**：Show Calendar Icon、Show Reminders Icon、图标颜色、图标颜色
-- **Reminder Range**：Use Calendar Days
-- **Reminder Completion**：触感反馈
-- **Status Frame**：Battery Border、Wi-Fi / Network Indicator、蜂窝网络
-- **Outline Width**：Outline Width (%)
-- **Capsule Border**：Show Border、边框颜色、边框颜色
-- **Content Icons**：System Icon Visibility、System Icons Below Capsule、Below-Capsule Icon Alignment、图标大小、Below-Capsule Icon Vertical Offset (pt)
-- Merge Icon Display、图标大小
-- Do Not Display Icons、When Icons Are Not Displayed
-- **Wi-Fi Bottom Marks**：Wi-Fi Strength on Bottom Edge
-- **Screen Placement**：Distance from Left Edge (pt)、Distance from Top Edge (pt)、Width Before Scaling (pt)、Height Before Scaling (pt)、Overall Scale (%)
-- **Screen Placement**：Screen Placement
-- **Music Visualization**：Music Visualization
-- **Audio Sampling**：Reload Audio Services、Get Audio Service
-- 自动、Include Artist in Capsule
-- **After Pausing**：Pause Hold (s)
-- **Module Settings**：Time / Date、Device Connections、Network Speed、Calendar and Reminders
-- **Network Speed**：Traffic Direction、Speed Units
-- **Capsule Display**：通知
-- **Incoming Alerts**：通知、通知、持续时长
+- 电池百分比、充电中、设备低电量提醒、充电中
+- **电量节点**：阈值、持续时长
+- **模块图标**：电池图标、电池图标、图标颜色、图标颜色
+- 启用左侧胶囊
+- **内容与模块**：静置模块、模块菜单、模块设置
+- **返回上一个应用**：显示「返回上一个应用」
+- **外观与布局**：外观与玻璃、状态图标与边框
+- **显示与交互**：显示与交互
+- **原生系统文字**：原生运营商 (关闭左侧胶囊)、原生时间和日期
+- 显示双卡运营商、双行运营商、主运营商文字、次要
+- **模块图标**：显示运营商图标、图标颜色
+- **文本样式**：运营商字体族、文字颜色、字号
+- **文字位置**：运营商文字水平位置 (pt)、运营商文字垂直位置 (pt)
+- **时间 / 日期**：双行时间 + 日期、时钟格式
+- 时间格式、隐藏上午/下午、上午/下午位置
+- **文本样式**：时钟字体族、文字颜色、字号
+- **文字位置**：胶囊日期文字水平位置 (pt)、胶囊日期文字垂直位置 (pt)
+- **日历显示**：日期日历、农历、农历日期显示
+- **独立文字样式**：排列日期, 时间, 农历和星期、拖动排列、时间样式、日期样式、农历日期布局、星期样式
+- **设备连接**：连接提醒、持续时长
+- **模块图标**：显示模块图标
+- 日历预览
+- 提醒事项预览
+- **模块图标**：显示日历图标、显示提醒事项图标、图标颜色、图标颜色
+- **提醒范围**：使用日历天数
+- **提醒完成**：触感反馈
+- **状态边框**：电池边框、Wi-Fi / 网络指示器、蜂窝网络
+- **轮廓宽度**：轮廓宽度 (%)
+- **胶囊边框**：显示边框、边框颜色、边框颜色
+- **内容图标**：系统图标可见性、胶囊下方的系统图标、胶囊下方图标对齐、图标大小、胶囊下方图标垂直偏移 (pt)
+- 合并图标显示、图标大小
+- 不显示图标、不显示图标时
+- **Wi-Fi 底部标记**：底边的 Wi-Fi 强度
+- **屏幕位置**：距左边缘距离 (pt)、距顶部距离 (pt)、缩放前宽度 (pt)、缩放前高度 (pt)、整体缩放 (%)
+- **屏幕位置**：屏幕位置
+- **音乐可视化**：音乐可视化
+- **音频采样**：重新加载音频服务、获取音频服务
+- 自动、在胶囊中显示艺术家
+- **暂停后**：暂停保持 (s)
+- **模块设置**：时间 / 日期、设备连接、网络速度、日历和提醒事项
+- **网络速度**：流量方向、速度单位
+- **胶囊显示**：通知
+- **来电提醒**：通知、通知、持续时长
 - **通知**：通知、通知
 - **通知**：通知
-- **自动**：Dynamic Capsules
-- **Display Range**：在锁屏显示、通知
-- 横屏时隐藏、App Exclusions
-- Dim Behind Panels
-- **Activity Marks**：Activity Mark Style
-- **Normally Visible System Icons**：静音模式、Show Focus Icon、Show Location Icon、Show Alarm Icon、方向锁定、Show Other Captured Icons
-- **Temporary Icon Row**：Show All System Icons on Tap、Show Electronic Toll Collection Icon
-- 自动、百分比、Return Delay (s)
-- **System Volume HUD**：Hide System Volume HUD、Restore System Volume HUD in Landscape
-- **Volume Border**：Volume on Capsule Border
-- Temperature Units
-- **Native Carrier (Left Capsule Off)**：自定义、Scroll Carrier Text、Carrier Text Width (pt)、Carrier Horizontal Offset (pt)、Carrier Vertical Offset (pt)
-- **Capsule Date**：显示日期、Independent Date Rendering
-- **System Banner**：Hide Stock Banner
-- **Dynamic Island**：通知、通知
-- **电池百分比**：Hide Capsule Battery Outline
-- **百分比**：百分比、Orbit Battery Placement、Capsule Battery Alignment、电池百分比、电池百分比、Show % at Top
+- **自动**：动态胶囊
+- **显示范围**：在锁屏显示、通知
+- 横屏时隐藏、应用排除
+- 面板背后变暗
+- **活动标记**：活动标记样式
+- **通常可见的系统图标**：静音模式、显示专注模式图标、显示定位图标、显示闹钟图标、方向锁定、显示其他捕获的图标
+- **临时图标行**：轻点时显示所有系统图标、显示 ETC 图标
+- 自动、百分比、返回延迟 (s)
+- **系统音量 HUD**：隐藏系统音量 HUD、在横屏恢复系统音量 HUD
+- **音量边框**：胶囊边框上的音量
+- 温度单位
+- **原生运营商 (关闭左侧胶囊)**：自定义、滚动运营商文字、运营商文字宽度 (pt)、运营商水平偏移 (pt)、运营商垂直偏移 (pt)
+- **胶囊日期**：显示日期、独立日期渲染
+- **系统横幅**：隐藏原生横幅
+- **灵动岛**：通知、通知
+- **电池百分比**：隐藏胶囊电池轮廓
+- **百分比**：百分比、轨道电量位置、胶囊电量对齐、电池百分比、电池百分比、显示 % 位于顶部
 - **百分比**：百分比、百分比
-- **Battery Animation**：充电中
-- 显示电量、Always-On Flow Color
-- **Battery Details**：Long-Press Battery Details
-- **Gesture Compatibility**：Battery Long-Press Compatibility
-- **Left System Time**：Do Not Hide Left Time
-- **Text Style**：Right Clock Font、Font Weight (%)
-- **Display Content**：Content Preset、Edit Content and Line Breaks
-- **Text Layout**：Maximum Lines、When Text Does Not Fit
-- Text Alignment
-- **Network Speed**：Direction Symbols
-- **透明度**：Transparent Used Battery、蜂窝网络、Transparent Inactive Wi-Fi
-- **Outline Width**：Capsule / Orbit Outline Width (%)
+- **电池动画**：充电中
+- 显示电量、常亮流动颜色
+- **电量详情**：长按电量详情
+- **手势兼容性**：电池长按兼容性
+- **左侧系统时间**：不隐藏左侧时间
+- **文本样式**：右侧时钟字体、字重 (%)
+- **显示内容**：内容预设、编辑内容和换行
+- **文字布局**：最大行数、文字放不下时
+- 文字对齐
+- **网络速度**：方向符号
+- **透明度**：透明已用电量、蜂窝网络、未连接 Wi-Fi 时透明显示
+- **轮廓宽度**：Capsule / 轨道轮廓宽度 (%)
 - **自定义颜色**：自定义颜色、背景
-- 充电中、Battery Color、充电中
-- Wi-Fi Color、5G / LTE Color、SIM 1 Color、SIM 2 Color、Reset Colors
-- **VPN Coloring**：Use VPN Coloring for Network Icon
-- **Right Mode**：Right Mode
-- **Mode Settings**：Duo Settings、mini Dock Settings
-- **Shared Appearance**：Glass Material、Status Colors and Outline、VPN Indicator
-- **锁屏**：锁屏、Animate Return After Unlocking
-- **Control Center**：Native Icons in Control Center、Animate Return After Control Center
-- **Orbit Reveal Animation**：Orbit Reveal Animation
-- **Incoming Calls**：Incoming Call Only While Ringing
-- **mini Dock**：Dock Content Source、Dock Apps、通知、通知
-- **Companion Orbit**：Show Orbit、Dock Orbit Size (%)、Dock Orbit Horizontal Offset (pt)
-- **Dock Icons**：图标大小、Round Dock Icons、Dock Folders、Show App Badges、Follow AmbientBadge Style
-- 通知、Native App Long-Press Menu、Folder Style、Close Folder After Launch
-- **Iya Split Integration**：Iya Split Gesture
-- **Screen Placement**：Distance from Right Edge (pt)
-- **蜂窝网络**：Displayed Signal SIM
-- **Network Icon and Text**：Hide Capsule Network Icon、Use Custom Network Text、Custom Network Text
-- **Size and Position**：图标大小、Wi-Fi Stroke Thickness (%)、Network Icon Horizontal Offset (pt)、Network Icon Vertical Offset (pt)、文字大小、Custom Text Horizontal Offset (pt)、Custom Text Vertical Offset (pt)
-- **VPN Indicator**：Hide VPN Icon、Color VPN Status、VPN Indicator Color、Reverse Indicator、蜂窝网络
-- **状态栏**：Right Display
-- **Behavior and Compatibility**：Disable Lunora in Landscape
-- Mikkyy Compatibility
-- **Dynamic Island**：Avoid Expanded Island
-- **When Space Is Insufficient**：Overflow Behavior、Left: Narrowing Behavior
-- Left: Allow Moving Left to Preserve Width、Left: Keep Text Area、Right: Narrowing Behavior、Right: Keep Icon Area
-- **Common Settings**：Interaction and Animation、信号强度
-- **Shared Capsule Fill**：Fill Style、Fill Color、Fill Opacity (%)
-- **Display Overrides**：蜂窝网络、Override Wi-Fi Strength、Wi-Fi Strength、蜂窝网络、蜂窝网络
+- 充电中、电池颜色、充电中
+- Wi-Fi 颜色、5G / LTE 颜色、SIM 卡 1 颜色、SIM 卡 2 颜色、重置颜色
+- **VPN 着色**：对网络图标使用 VPN 着色
+- **右侧模式**：右侧模式
+- **模式设置**：Duo 设置、mini Dock 设置
+- **共享外观**：玻璃材质、状态颜色与轮廓、VPN 指示器
+- **锁屏**：锁屏、解锁后返回动画
+- **控制中心**：控制中心原生图标、控制中心返回动画
+- **轨道显示动画**：轨道显示动画
+- **来电**：仅在响铃时显示来电
+- **mini Dock**：程序坞内容来源、程序坞应用、通知、通知
+- **配对轨道**：显示轨道、程序坞轨道大小 (%)、程序坞轨道水平偏移 (pt)
+- **程序坞图标**：图标大小、圆形程序坞图标、程序坞文件夹、显示应用角标、跟随 AmbientBadge 样式
+- 通知、原生应用长按菜单、文件夹样式、启动后关闭文件夹
+- **一芽分屏集成**：一芽分屏手势
+- **屏幕位置**：距右边缘距离 (pt)
+- **蜂窝网络**：显示的信号 SIM
+- **网络图标与文字**：隐藏胶囊网络图标、使用自定义网络文字、自定义网络文字
+- **大小和位置**：图标大小、Wi-Fi 描边粗细 (%)、网络图标水平偏移 (pt)、网络图标垂直偏移 (pt)、文字大小、自定义文字水平偏移 (pt)、自定义文字垂直偏移 (pt)
+- **VPN 指示器**：隐藏 VPN 图标、VPN 状态颜色、VPN 指示器颜色、反向指示器、蜂窝网络
+- **状态栏**：右侧显示
+- **行为与兼容性**：横屏时禁用 Lunora
+- Mikkyy 兼容性
+- **灵动岛**：避开展开的灵动岛
+- **空间不足时**：溢出行为、左: 收窄行为
+- 左: 允许左移以保留宽度、左: 保留文字区域、右边: 收窄行为、右边: 保留图标区域
+- **通用设置**：交互与动画、信号强度
+- **共享胶囊填充**：填充样式、填充颜色、填充不透明度 (%)
+- **显示覆盖**：蜂窝网络、覆盖 Wi-Fi 强度、Wi-Fi 强度、蜂窝网络、蜂窝网络
 
 ---
 
 **补充说明**
 
-- Settings apply immediately. Use this button when you need to reload SpringBoard manually.
-- Export a backup first. Completely resets the preference domain, including saved positions and old settings, and turns Lunora off.
-- Manual 60-second SpringBoard thread CPU recording. Sparse dylib samples are clues, not exact per-plugin CPU attribution. The recorder reports its own sampling cost. Nothing is uploaded automatically.
-- Each element has its own anchor and offsets. Moving one does not move the others. Text keeps its selected size; adjust placement or size if space is limited.
-- Tap to unfold the system's own cellular, Wi-Fi and battery icons. After three seconds they animate back into the combined icon. Changes to settings take effect immediately.
-- A brief damped wobble on appearance and size changes. Text stays steady. Respects Reduce Motion.
-- 100% keeps the current amplitude. Adjust to preview once on visible capsules; rapid changes are combined. Requires Water-Drop Spring Animation and respects Reduce Motion.
-- Illuminate the entire glass edge. Off preserves the existing directional highlights.
+- 设置立即生效. 需要手动重启桌面时使用此按钮.
+- 请先导出备份. 完全重置偏好域, 包括已保存的位置和旧设置, 并关闭 Lunora.
+- 手动录制桌面线程 CPU 60 秒. 稀疏的动态库采样只是线索, 并非精确的逐插件 CPU 归属. 录制器会报告其自身的采样开销. 不会自动上传任何内容.
+- 每个元素都有自己的锚点和偏移. 移动一个不会带动其他. 文字保持所选大小; 空间有限时可调整位置或大小.
+- 轻点展开系统原生蜂窝网络图标, Wi-Fi 和电池图标. 三秒钟后，它们将以动画形式变回组合图标. 设置更改立即生效.
+- 外观和尺寸变化时短暂阻尼摆动. 文字保持稳定. 遵循减弱动态效果.
+- 100% 保持当前幅度. 调整后在可见胶囊上预览一次; 快速更改会合并. 需要水滴弹簧动画，并遵循减弱动态效果.
+- 照亮整个玻璃边缘. 关闭时保留现有的方向高光.

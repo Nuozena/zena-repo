@@ -2,4 +2,4 @@
 
 - 桌面空白处设置手势动作打开已安装插件列表，三种手势：可设置为双指点击，三指点击
 - 双指捏合
-- List all installed tweaks and access their settings directly. With this tweak,you can view a popup that displays all installed tweaks on your system. Quickly access the settings of each tweak with just a tap
+- 列出所有已安装的插件并直接访问其设置. 使用本插件,您可以查看一个弹出窗口，其中显示了系统中所有已安装的调整项. 只需轻触一下，即可快速访问每个调整项的设置

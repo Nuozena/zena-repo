@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "A Tactile RGB Keyboard for your iPhoneProKeys是iPhone的触觉RGB键盘。iOS键盘自iOS 7以来没有太大变化。这是一个扁平、无聊的键盘。它有两种颜色，深色和浅色。不要了！ProKeys是iOS键盘应该有的样子。你可以真实地感受到每一个按键，你可以自定义键盘和键帽的外观，你可以添加漂亮的动画，这样你键入的每个字母都会以鲜艳的颜色弹出。为了让它变得更好，你可以微调每一个功能，这样你的键盘就非常适合你！真正了解ProKeys所能提供的唯一方法就是实际尝试一下，那么你还在等什么呢！总结一下就是美化自动键盘的插件，小编不用自带键盘所以不是很清楚用法，大家自行测试一下。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **Animation Style**：Animation Style\n- Size (pixels)、Snap to Key\n- **Animation Colors**：Color Style、Manual Color\n- Justin Proulx\n- **Navigation Icons**：Feather Icons\n- **Enable Haptics**：Physical Clicks\n- **Feedback Strength**：Feedback Strength\n- Blue Switch Style (Key-Release)\n- Android Mode\n- **Kill Switch**：ProKeys Enabled\n- Colors & Styles\n- Test Your Setup\n- Glass Keys、Flat Keys、Hide Keycaps、Hide Key Popups\n- **Color Mode**：Color Mode\n- **键盘**：Dark Manual Color\n- **Key Letter Colors**：Auto Letter Colors\n- **Dark Mode**：深色模式颜色\n- **App Theme Mode Options**：Normalize Colors"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- These options are ignored for random animation colors\n- Option only available on iPhone 7 and newer\n- When using Android Mode, Feedback Strength option is not used.\n- When using auto letter colors, colors manually set in this section (or secondary colors in App Theme mode) are ignored and letter colors are automatically determined.\n- With this setting disabled, only light mode colors are used in Manual mode."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.1.2k**\n- 开发者：Justin Proulx"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.1.2k**\n- A Tactile RGB Keyboard for your iPhoneProKeys是iPhone的触觉RGB键盘\n- iOS键盘自iOS 7以来没有太大变化\n- 这是一个扁平、无聊的键盘\n- 它有两种颜色，深色和浅色\n- 不要了！ProKeys是iOS键盘应该有的样子\n- 你可以真实地感受到每一个按键，你可以自定义键盘和键帽的外观，你可以添加漂亮的动画，这样你键入的每个字母都会以鲜艳的颜色弹出"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "iPhone 触感 RGB 键盘 ProKeys是iPhone的触觉RGB键盘。iOS键盘自iOS 7以来没有太大变化。这是一个扁平、无聊的键盘。它有两种颜色，深色和浅色。不要了！ProKeys是iOS键盘应该有的样子。你可以真实地感受到每一个按键，你可以自定义键盘和键帽的外观，你可以添加漂亮的动画，这样你键入的每个字母都会以鲜艳的颜色弹出。为了让它变得更好，你可以微调每一个功能，这样你的键盘就非常适合你！真正了解ProKeys所能提供的唯一方法就是实际尝试一下，那么你还在等什么呢！总结一下就是美化自动键盘的插件，小编不用自带键盘所以不是很清楚用法，大家自行测试一下。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **动画样式**：动画样式\n- 大小 (pixels)、吸附到按键\n- **动画颜色**：颜色样式、手动颜色\n- Justin Proulx\n- **导航图标**：Feather 图标\n- **启用触感**：实体按键音\n- **反馈强度**：反馈强度\n- 蓝色开关样式 (Key-Release)\n- 安卓模式\n- **终止开关**：启用 ProKeys\n- Colors & Styles\n- 测试你的设置\n- 玻璃按键、平面按键、隐藏键帽、隐藏按键弹窗\n- **颜色模式**：颜色模式\n- **键盘**：深色手动颜色\n- **按键字母颜色**：字母颜色自动\n- **深色模式**：深色模式颜色\n- **应用主题模式选项**：归一化颜色"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 随机动画颜色时忽略这些选项\n- 此选项仅在 iPhone 7 及以上可用\n- 使用安卓模式时, 不使用反馈强度选项.\n- 使用字母颜色自动时, 本节手动设置的颜色 (或应用主题模式中的辅助颜色) 将被忽略，字母颜色自动确定.\n- 禁用此设置时, 手动模式下仅使用浅色模式颜色."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.1.2k**\n- 开发者：Justin Proulx"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.1.2k**\n- iPhone 触感 RGB 键盘 ProKeys是iPhone的触觉RGB键盘\n- iOS键盘自iOS 7以来没有太大变化\n- 这是一个扁平、无聊的键盘\n- 它有两种颜色，深色和浅色\n- 不要了！ProKeys是iOS键盘应该有的样子\n- 你可以真实地感受到每一个按键，你可以自定义键盘和键帽的外观，你可以添加漂亮的动画，这样你键入的每个字母都会以鲜艳的颜色弹出"
+    }
+   ]
+  }
+ ]
 }

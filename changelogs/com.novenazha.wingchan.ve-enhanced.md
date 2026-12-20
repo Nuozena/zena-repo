@@ -1,10 +1,10 @@
-### 2.1-1+debug
+### 2.1-1+调试
 
-- Bark Forwarding：Enable Bark Forwarding、Bark API Key、Bark Encryption Key、Bark Domain
-- Enable VE Enhanced
-- Log Limit
-- Notifications Without Content
-- Save Local Attachments
-- Save Remote Attachments
-- Blocked Senders
-- Automatically Delete Logs
+- Bark 转发：启用 Bark 转发、Bark API 密钥、Bark 加密密钥、Bark 域名
+- 启用 VE 增强
+- 日志上限
+- 无内容通知
+- 保存本地附件
+- 保存远程附件
+- 拦截的发件人
+- 自动删除日志

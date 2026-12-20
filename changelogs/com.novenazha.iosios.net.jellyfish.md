@@ -1,6 +1,6 @@
 ### 1.6.5
 
-- Natural,Simple,Beautiful. Redesign your Lock screen with Jellyfish.锁屏美化插件，锁屏显示天气，字体修改等等
+- Natural,Simple,精美. 用 Jellyfish 重新设计锁屏.锁屏美化插件，锁屏显示天气，字体修改等等
 - 饱和阈值：覆盖饱和阈值、自定义饱和阈值、禁用饱和限制
 - 边缘填充：衬垫-X
 - 透明度系数

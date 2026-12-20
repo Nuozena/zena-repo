@@ -1,4 +1,4 @@
-Combined battery,Wi-Fi and dual-line cellular status icon.电量、wi-Fi与蜂窝信号一体化，提供星环和胶囊两种状态栏样式。效果看截图，还是非常的不错的。
+合并电量,Wi-Fi 和双行蜂窝网络状态图标.电量、wi-Fi与蜂窝信号一体化，提供星环和胶囊两种状态栏样式。效果看截图，还是非常的不错的。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,26 +9,26 @@ Combined battery,Wi-Fi and dual-line cellular status icon.电量、wi-Fi与蜂�
 
 **功能一览**
 
-- **Icon Style**：Icon Style
-- **Time Display**：Hide AM/PM
+- **图标样式**：图标样式
+- **时间显示**：隐藏上午/下午
 - **电池百分比**：电池百分比、百分比、百分比、百分比
-- **Orbit Layout**：图标大小、Right Offset (pt)、Top Offset (pt)、Reset Orbit Size and Position
-- **Capsule Layout**：Reset Capsule Size and Position
-- **Capsule Spacing**：Right Padding
-- **自定义颜色**：自定义颜色、Battery Color、Wi-Fi Color、5G / LTE Color、SIM 1 Color、SIM 2 Color、Reset Colors
-- **VPN Indicator**：Color VPN Status、Reverse Indicator
-- Original Project
-- Reload SpringBoard
+- **轨道布局**：图标大小、右侧偏移 (pt)、顶部偏移 (pt)、重置轨道大小与位置
+- **胶囊布局**：重置胶囊大小与位置
+- **胶囊间距**：右侧内边距
+- **自定义颜色**：自定义颜色、电池颜色、Wi-Fi 颜色、5G / LTE 颜色、SIM 卡 1 颜色、SIM 卡 2 颜色、重置颜色
+- **VPN 指示器**：VPN 状态颜色、反向指示器
+- 原项目
+- 重启桌面
 
 ---
 
 **补充说明**
 
-- Tap to unfold the system's own cellular, Wi-Fi and battery icons. After three seconds they animate back into the combined icon. Changes to settings take effect immediately.
-- Orbit keeps the circular icon. Capsule combines time, battery percentage and network status on the right, hiding the regular clock while collapsed. Dual SIM uses separate left and right signal tracks.
-- Available only with the system 12-hour clock. The switches are disabled in 24-hour mode. Orbit and Capsule save separate choices, which resume when 12-hour mode returns.
-- Show battery percentage in both styles. Orbit supports Left or Top; Capsule always uses Top. Changes apply immediately.
-- 100% is the original size. Offsets are relative to the default position: positive Right moves left; positive Top moves down. Negative values move in the opposite direction. Changes apply immediately.
-- 100% keeps the original capsule size. Positive Right moves left; positive Top moves down. Negative values move the other way. The cutout may limit enlargement. Reset restores this group only.
-- 0 pt aligns with the system battery's right edge. Increase to move the capsule left. Applies immediately. When space is limited by the cutout, the capsule scales down to remain visible.
-- Custom colors apply to Duo and its animation, overriding battery-state and VPN colors. Native icons keep system colors. Reset restores green without changing this switch.
+- 轻点展开系统原生蜂窝网络图标, Wi-Fi 和电池图标. 三秒钟后，它们将以动画形式变回组合图标. 设置更改立即生效.
+- 轨道保持圆形图标. 胶囊整合时间, 右侧的电量百分比和网络状态, 收起时隐藏常规时钟. 双卡使用独立的左右信号轨道.
+- 仅适用于系统 12 小时制. 24 小时制下开关不可用. 轨道和胶囊分别保存选择, 切回 12 小时制时自动恢复.
+- 在两种样式下均显示电量百分比. 轨道支持左侧或顶部; 胶囊始终使用顶部. 更改立即生效.
+- 100% 为原始大小. 偏移相对于默认位置: 右侧正值向左移动; 顶部正值向下移动. 负值向相反方向移动. 更改立即生效.
+- 100% 保持原始胶囊大小. 右侧正值向左移动; 顶部正值向下移动. 负值向相反方向移动. 挖孔可能限制放大. 重置仅还原此分组.
+- 0 pt 与系统电池右边缘对齐. 增大数值可将胶囊左移. 立即生效. 当空间受挖孔限制时, 胶囊缩小以保持可见.
+- 自定义颜色应用于 Duo 及其动画, 覆盖电池状态和 VPN 颜色. 原生图标保留系统颜色. 重置为绿色，不改变此开关.

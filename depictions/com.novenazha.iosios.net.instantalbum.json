@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Your documents in one place这是一块图片便签插件，在桌面任何地方你都可以定住你选择的地方，然后复制粘贴，最多40张！用户可以在小部件中存储多达40个图像，这些图像可以从任何地方访问。从那里，您可以点击想要访问的文档图像，并在全屏视图中查看。在全屏观看图像时，您可以执行移动、调整大小和旋转等操作。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **SELECTED PHOTOS**：Add Images\n- Show Grabber、Grabber Side、Grabber Position、Grabber Frame Color、Grabber General Color、Always Display Grabber、Dim Grabber\n- **TWEAK STATUS**：启用插件\n- Edit Your Album\n- Grabber Settings\n- **ACTIVATOR GESTURE**：Assign Activator To Show Docbox\n- Use Animations、Passcode When Locked\n- Restore to default settings"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- These are the photos for your instant album\n***PRESS RETURN KEY TO SAVE IMAGE DESCRIPTION!!***\n- Passcode When Locked - this will require you to input your passcode to view your album in lockscreen\n- Restore to default settings - will restore your tweak preferences back to first-time configuration\n- Made by: 0xkuj | v1.5"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.5**\n- 开发者：0xkuj"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.5**\n- Your documents in one place这是一块图片便签插件，在桌面任何地方你都可以定住你选择的地方，然后复制粘贴，最多40张！用户可以在小部件中存储多达40个图像，这些图像可以从任何地方访问\n- 从那里，您可以点击想要访问的文档图像，并在全屏视图中查看\n- 在全屏观看图像时，您可以执行移动、调整大小和旋转等操作"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "文档集中管理这是一块图片便签插件，在桌面任何地方你都可以定住你选择的地方，然后复制粘贴，最多40张！用户可以在小部件中存储多达40个图像，这些图像可以从任何地方访问。从那里，您可以点击想要访问的文档图像，并在全屏视图中查看。在全屏观看图像时，您可以执行移动、调整大小和旋转等操作。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **所选照片**：添加图片\n- 显示把手、把手侧边、把手位置、把手边框颜色、把手常规颜色、始终显示把手、把手变暗\n- **调整状态**：启用插件\n- 编辑你的相册\n- 把手设置\n- **Activator 手势**：指定 Activator 以显示 Docbox\n- 使用动画、锁定时需要密码\n- 恢复为默认设置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 这些是即时相册的照片\n***按回车键保存图片描述!!***\n- 锁定时需要密码 - 这将要求你输入密码才能在锁屏查看相册\n- 恢复为默认设置 - 将您的调整偏好恢复到首次配置时的状态\n- 制作方：: 0xkuj | v1.5"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.5**\n- 开发者：0xkuj"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.5**\n- 文档集中管理这是一块图片便签插件，在桌面任何地方你都可以定住你选择的地方，然后复制粘贴，最多40张！用户可以在小部件中存储多达40个图像，这些图像可以从任何地方访问\n- 从那里，您可以点击想要访问的文档图像，并在全屏视图中查看\n- 在全屏观看图像时，您可以执行移动、调整大小和旋转等操作"
+    }
+   ]
+  }
+ ]
 }

@@ -1,9 +1,9 @@
 ### 0.1-7
 
 - 自定义运营商名称、信号强度、蜂窝连接等等！喜欢装b的小伙伴们可以试试啦！效果看截图
-- cellular network：Customize cellular network text
-- SIM 1：Override Carrier、Carrier Name、Override Label in CC、Label in Control Center、Override Signal Strength、Override Celluar Type
-- SIM 2 (eSIM)：Activate Fake SIM2
+- 蜂窝网络：自定义蜂窝网络文字
+- SIM 卡 1：覆盖运营商、运营商名称、覆盖控制中心标签、控制中心标签、覆盖信号强度、覆盖蜂窝网络类型
+- SIM 卡 2 (eSIM)：激活虚拟 SIM2
 
 
 ### 0.1-6

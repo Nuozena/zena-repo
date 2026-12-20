@@ -1,4 +1,4 @@
-随倾斜变化的场景效果、横屏侧边 Dock与可展开状态星环。Tilt-driven scene shade, native landscape Dock, status ring and Control Center controls。
+随倾斜变化的场景效果、横屏侧边 Dock与可展开状态星环。倾斜驱动的场景阴影, 原生横屏程序坞, 状态环和控制中心控件。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：桌面 SpringBoard

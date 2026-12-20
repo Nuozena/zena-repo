@@ -1,4 +1,4 @@
-Experimental standalone desktop with a SpringBoard scene-hosting companion. Does not replace the native Home screen. Device validation required。
+带有SpringBoard场景托管伴侣的实验性独立桌面. 不会替换原生主屏幕. 需要设备验证。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard、系统 UI

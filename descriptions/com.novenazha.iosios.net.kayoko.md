@@ -1,4 +1,4 @@
-一款剪贴板神器，类似于Copylog和Nicelog，但是这是一块免费插件，非常的好用！支持复制图片到另一个软件，棒！其他开发者编译纯自用。适配多巴胺，此版本修改设置可以生效，自带中文翻译！82flex修复支持iOS16，非常的好用且免费，有问题请等更新修复。
+一款剪贴板神器，类似于Copylog和Nicelog，但是这是一块免费插件，非常的好用！支持复制图片到另一个软件，棒！其他开发者编译纯自用。适配多巴胺，此版本修改设置可以生效，自带中文翻译！82伟创力修复支持iOS16，非常的好用且免费，有问题请等更新修复。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、系统 UI
@@ -10,29 +10,29 @@
 **功能一览**
 
 - 剪贴板
-- **Gesture Recognizer**：Gesture Recognizer
-- **Dangerous Zone**：Clear Favorites、Clear History
-- Check Data Directory
-- **Project Origin**：Original Source
-- Enable Kayoko
-- Activation Methods
+- **手势识别器**：手势识别器
+- **危险区域**：清除收藏夹、清除历史记录
+- 检查数据目录
+- **项目来源**：原始来源
+- 启用 Kayoko
+- 激活方法
 - 最大数量、保存文本、保存图片
-- Preview Lines
-- **Height (Points)**：Show Kayoko
-- 自动粘贴、Touch Outside to Dismiss
-- Swipe to Select Words
+- 预览行数
+- **高度 (积分)**：显示 Kayoko
+- 自动粘贴、轻点外部关闭
+- 滑动选词
 - 播放音效、触发触感反馈
-- Advanced Options
-- Purchase Kayoko
+- 高级选项
+- 购买 Kayoko
 
 ---
 
 **补充说明**
 
-- Ignore clipboard events received through iOS Continuity’s Universal Clipboard, so Kayoko does not save content copied from nearby Apple devices.
-- “Simulated” mode sends the hardware Command-V shortcut to trigger paste. “Auto” mode uses “Classic” when the current app is ready, and falls back to “Simulated” when needed.
-- “Classic” uses the original in-app keyboard gesture recognizer. “System” listens from SpringBoard, so one-finger swipe up can still work when app-side hooks are unavailable.
-- Direct and indirect daemon assistance: uroboro and absidue. Testing: 0xilis, denial, flower and MrGcGamer.
-- The “Prediction Bar” method displays custom suggestions on the “More Keyboard Keyplane” (123).
-- Choose which list Kayoko opens when it is shown. “Previous” keeps the list you last used.
-- When enabled, long-press a text item in History or Favorites to enter word selection mode. Tap a word to select it, then drag across words to extend or reduce the selection.
+- 忽略通过 iOS 接力收到的剪贴板事件’的通用剪贴板, 以免 Kayoko 保存从附近 Apple 设备复制的内容.
+- “模拟” 模式发送硬件 Command-V 快捷键以触发粘贴操作. “自动” 模式使用 “经典” 当当前应用就绪时, 并回退到 “模拟” 需要时.
+- “经典” 使用应用内原生键盘手势识别器. “系统” 从桌面监听, 因此，当应用端挂钩不可用时，单指向上滑动仍可正常工作。.
+- 直接和间接守护进程协助: uroboro 和 absidue. 测试中: 0xilis, 拒绝, flower 和 MrGcGamer.
+- The “预测栏” 方法在以下位置显示自定义建议： “更多键盘键位布局” (123).
+- 选择显示 Kayoko 时打开哪个列表. “Previous” 保留上次使用的列表.
+- 启用时, 长按「历史」或「收藏」中的文字条目进入选词模式. 轻点单词以选中, 然后拖动以扩大或缩小选择范围.

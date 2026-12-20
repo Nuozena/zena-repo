@@ -1,4 +1,4 @@
-An awesome MobileSubstrate tweak indeed这是一款让你的3Dtouch透明的插件，看起来还不错，安装注销生效。
+一款很棒的 MobileSubstrate 插件这是一款让你的3Dtouch透明的插件，看起来还不错，安装注销生效。
 **插件形态**：注入式插件，无独立设置面板
 
 **实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置

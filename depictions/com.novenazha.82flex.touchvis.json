@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "越狱插件，最优雅的触摸轨迹。Display your touch interactions。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **功能说明**：Touch-Viz 已从“控制中心”关闭；Touch-Viz 已从“控制中心”打开；自动旋转图片以匹配路径方向；仅在屏幕录制期间显示触摸指示器；启用 Touch-Viz\n- **可调项**：触摸轨迹、表情符号与人物、食物与饮料、动物与自然、旅行与地点、移除图片、使用透明颜色、更换 Emoji、不透明度、跟踪效果、重置设置、圆角半径、使用建议颜色、笔刷效果"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**4.2**\n- 开发者：Lessica <82flex@gmail.com>"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**4.2**\n- 越狱插件，最优雅的触摸轨迹\n- Display your touch interactions"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "越狱插件，最优雅的触摸轨迹。显示触摸操作反馈。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：Touch-Viz 已从“控制中心”关闭；Touch-Viz 已从“控制中心”打开；自动旋转图片以匹配路径方向；仅在屏幕录制期间显示触摸指示器；启用 Touch-Viz\n- **可调项**：触摸轨迹、表情符号与人物、食物与饮料、动物与自然、旅行与地点、移除图片、使用透明颜色、更换 Emoji、不透明度、跟踪效果、重置设置、圆角半径、使用建议颜色、笔刷效果"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**4.2**\n- 开发者：Lessica <82伟创力@gmail.com>"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**4.2**\n- 越狱插件，最优雅的触摸轨迹\n- 显示触摸操作反馈"
+    }
+   ]
+  }
+ ]
 }

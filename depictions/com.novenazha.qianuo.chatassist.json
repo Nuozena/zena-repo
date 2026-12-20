@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Region OCR and AI reply assistant. Experimental iOS 15+ roothide build。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、微信\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **ChatAssist 0.1.53**：启用聊伴、点击聊天图标立即分析、打开助手窗口、API 与提示词设置\n- **手势 / URL 呼出**：复制呼出地址、复制切换窗口地址、复制设置地址、复制收起地址、复制退出地址、复制呼出 / 完全退出地址、运行诊断\n- **窗口外观**：窗口皮肤、液态玻璃灰度、玻璃灰度、窗口宽度、窗口高度、恢复窗口位置\n- **生成与扫描**：文字识别方式、候选回复数量、粘贴后预览调整、复制截图后自动识别、智能清理界面杂项、复制后自动收起、复制后粘贴到输入框、标记消息归属、左右消息归属"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**0.1.67**\n- 开发者：kanuo"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**0.1.67**\n- ChatAssist 0.1.53：启用聊伴、点击聊天图标立即分析、打开助手窗口、API 与提示词设置\n- 手势 / URL 呼出：复制呼出地址、复制切换窗口地址、复制设置地址、复制收起地址、复制退出地址、复制呼出 / 完全退出地址\n- 窗口外观：窗口皮肤、液态玻璃灰度、玻璃灰度、窗口宽度、窗口高度、恢复窗口位置\n- 生成与扫描：文字识别方式、候选回复数量、粘贴后预览调整、复制截图后自动识别、智能清理界面杂项、复制后自动收起"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "区域 OCR 与 AI 回复助手. 实验性 iOS 15+ roothide 版本。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、微信\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **ChatAssist 0.1.53**：启用聊伴、点击聊天图标立即分析、打开助手窗口、API 与提示词设置\n- **手势 / URL 呼出**：复制呼出地址、复制切换窗口地址、复制设置地址、复制收起地址、复制退出地址、复制呼出 / 完全退出地址、运行诊断\n- **窗口外观**：窗口皮肤、液态玻璃灰度、玻璃灰度、窗口宽度、窗口高度、恢复窗口位置\n- **生成与扫描**：文字识别方式、候选回复数量、粘贴后预览调整、复制截图后自动识别、智能清理界面杂项、复制后自动收起、复制后粘贴到输入框、标记消息归属、左右消息归属"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**0.1.67**\n- 开发者：kanuo"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**0.1.67**\n- ChatAssist 0.1.53：启用聊伴、点击聊天图标立即分析、打开助手窗口、API 与提示词设置\n- 手势 / URL 呼出：复制呼出地址、复制切换窗口地址、复制设置地址、复制收起地址、复制退出地址、复制呼出 / 完全退出地址\n- 窗口外观：窗口皮肤、液态玻璃灰度、玻璃灰度、窗口宽度、窗口高度、恢复窗口位置\n- 生成与扫描：文字识别方式、候选回复数量、粘贴后预览调整、复制截图后自动识别、智能清理界面杂项、复制后自动收起"
+    }
+   ]
+  }
+ ]
 }

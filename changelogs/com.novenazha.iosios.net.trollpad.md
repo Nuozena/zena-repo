@@ -1,6 +1,6 @@
 ### 1.3
 
-- Troll SpringBoard into thinking it's running on iPadOS.仿iPad后台样式，iPad的dock栏，也可以分屏，插件已汉化，安装注销生效！拖动后台分屏
-- Stage Manager：Stage Manager、Display Arrangement (doesn't work?)、Use AirPlay as External Display、Hide resize corners
-- External Display content scale
-- About me
+- 让桌面误以为运行在 iPadOS 上.仿iPad后台样式，iPad的dock栏，也可以分屏，插件已汉化，安装注销生效！拖动后台分屏
+- 台前调度：台前调度、显示器布局 (不起作用?)、将AirPlay用作外接显示器、隐藏调整大小的角标
+- 外接显示内容缩放
+- 关于我

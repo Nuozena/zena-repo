@@ -9,7 +9,7 @@
 
 **功能一览**
 
-- **Tweak Settings**：Using Always On Display、模糊样式
+- **插件设置**：使用常亮显示、模糊样式
 
 ---
 

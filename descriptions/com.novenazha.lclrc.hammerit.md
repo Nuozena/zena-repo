@@ -1,4 +1,4 @@
-Control your text or translate as you wish。
+按需控制文字或翻译。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：系统 UI

@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "真正的应用程序后台管理。True application backgrounding management。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **功能说明**：此列表中的应用将不会受到保护，遵循 iOS 默认规则；Adytum 设置...；Adytum 状态已更新；将安全清理所有未受保护的后台应用程序；记录被阻止的终止事件与生命周期，以供诊断验证；离开前台后立即冻结应用程序以节省电量；后台应用冻结进入低功耗状态前的宽限时间（秒）；在主屏幕应用名称旁显示代表当前状态的彩色圆点\n- **可调项**：高级系统例外列表、ADYTUM 设置、需要 AltList、应用并清理后台、应用并清理、后台应用已清理、配置文件管理、诊断与日志、已在设置中禁用、显示时间、已启用、启用操作日志、请先启用任意状态、启用控制中心菜单"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**3.0**\n- 开发者：Kernelrw <drtramadolmorphine@gmail.com>"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**3.0**\n- 真正的应用程序后台管理\n- True application backgrounding management"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "真正的应用程序后台管理。真正的应用后台管理。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：此列表中的应用将不会受到保护，遵循 iOS 默认规则；Adytum 设置...；Adytum 状态已更新；将安全清理所有未受保护的后台应用程序；记录被阻止的终止事件与生命周期，以供诊断验证；离开前台后立即冻结应用程序以节省电量；后台应用冻结进入低功耗状态前的宽限时间（秒）；在主屏幕应用名称旁显示代表当前状态的彩色圆点\n- **可调项**：高级系统例外列表、ADYTUM 设置、需要 AltList、应用并清理后台、应用并清理、后台应用已清理、配置文件管理、诊断与日志、已在设置中禁用、显示时间、已启用、启用操作日志、请先启用任意状态、启用控制中心菜单"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**3.0**\n- 开发者：Kernelrw <drtramadolmorphine@gmail.com>"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**3.0**\n- 真正的应用程序后台管理\n- 真正的应用后台管理"
+    }
+   ]
+  }
+ ]
 }

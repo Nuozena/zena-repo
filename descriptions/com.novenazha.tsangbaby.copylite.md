@@ -1,4 +1,4 @@
-CopyLite clipboard history manager for iOS with text, image, search, and paste support。
+CopyLite，iOS 剪贴板历史管理器，支持文字, 图片, 搜索, 及粘贴。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、系统 UI、等 2 个应用/进程
@@ -9,16 +9,16 @@ CopyLite clipboard history manager for iOS with text, image, search, and paste s
 
 **功能一览**
 
-- **剪贴板**：Enable CopyLite
-- **Open CopyLite**：键盘、键盘、Replace Dictation Key
-- Max History Items、Record Images、Image Text Search、Record URLs、Auto-Cleanup Days
-- Vertical List Layout、Auto-Close After Copy、触感反馈
-- Text Compatibility Paste Mode
-- **Data Management**：全部清除、Build Image Text Index、Reset Settings
-- Tsangbaby Personal Repo
+- **剪贴板**：启用 CopyLite
+- **打开 CopyLite**：键盘、键盘、替换听写键
+- 历史记录条数上限、记录图片、图片文字搜索、记录 URL、自动清理天数
+- 垂直列表布局、复制后自动关闭、触感反馈
+- 文字兼容粘贴模式
+- **数据管理**：全部清除、构建图片文字索引、重置设置
+- Tsangbaby 个人源
 
 ---
 
 **补充说明**
 
-- A modern clipboard history manager for iOS.
+- 现代化的 iOS 剪贴板历史管理器.

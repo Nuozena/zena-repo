@@ -1,4 +1,4 @@
 ### 1.0.1
 
-- Adds a button to switch account in App Store account page on iOS 11+
+- 在iOS 11的App Store账户页面中添加一个切换账户的按钮+
 - 作用范围：AppStore、springboard、TestFlight

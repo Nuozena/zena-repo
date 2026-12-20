@@ -1,4 +1,4 @@
-Dock 5 icons (Dock5个图标)---roothide。
+程序坞 5 图标 (Dock5个图标)---roothide。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

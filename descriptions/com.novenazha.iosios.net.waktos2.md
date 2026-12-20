@@ -1,4 +1,4 @@
-Android Style Lockscreen. Cracked by ZBC这款插件可以在锁屏或通知中心进行自定义。双击打开 自定义锁屏设置，一款小插件，卖15块钱，有能力的请支持正版，没能力的可以下载测试，不需要就卸载。
+安卓风格锁屏. Cracked by ZBC这款插件可以在锁屏或通知中心进行自定义。双击打开 自定义锁屏设置，一款小插件，卖15块钱，有能力的请支持正版，没能力的可以下载测试，不需要就卸载。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -18,4 +18,4 @@ Android Style Lockscreen. Cracked by ZBC这款插件可以在锁屏或通知中�
 - 阿尔法
 - 隐藏日期、隐藏天气
 - **支持**：阿里·毛拉纳、搬运工源🇨🇳汉化分享
-- **Other Tweak**：AIM Pro、AIM (Free)
+- **其他调整**：AIM Pro、AIM (Free)

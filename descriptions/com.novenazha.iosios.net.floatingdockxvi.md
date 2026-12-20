@@ -1,4 +1,4 @@
-Floating Dock on iOS 16 让你的Dock栏和iPad一样悬浮起来，并且桌面底板加好几个图标，超过官方限制的4个！无需再单独安装汉化包，毕竟能省一个插件是一个嘛。
+iOS 16 上的浮动 Dock 让你的Dock栏和iPad一样悬浮起来，并且桌面底板加好几个图标，超过官方限制的4个！无需再单独安装汉化包，毕竟能省一个插件是一个嘛。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,7 +9,7 @@ Floating Dock on iOS 16 让你的Dock栏和iPad一样悬浮起来，并且桌面
 
 **功能一览**
 
-- Hide Dock BG、Hide Dock Separator
+- 隐藏程序坞背景、隐藏程序坞分隔线
 
 ---
 

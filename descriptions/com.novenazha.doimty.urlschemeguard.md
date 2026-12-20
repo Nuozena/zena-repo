@@ -1,4 +1,4 @@
-Rule-driven URL scheme interception core. Blocks or redirects URL schemes globally or per calling app, enforced in both the calling app and the Launch Services daemon (lsd). Includes a Settings pane with installed-app and URL-scheme discovery。
+基于规则的URL方案拦截核心. 全局或按调用应用阻止或重定向 URL 方案, 在呼叫应用和 Launch Services 后台程序中都强制执行 (lsd). 包含“设置”窗格，可发现已安装的应用和 URL 方案。
 **插件形态**：设置面板开关
 
 **作用范围**：系统 UI

@@ -1,4 +1,4 @@
 ### 1.0
 
-- Hide Dock Bar Background透明Dock栏背景---roothide
+- 隐藏程序坞背景透明Dock栏背景---roothide
 - 作用范围：springboard

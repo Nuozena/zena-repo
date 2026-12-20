@@ -1,10 +1,10 @@
 ### 1.0.9
 
-- Global vibration configuration,covering almost any vibration adjustment that can be touched，全局震动配置，几乎覆盖能触摸的任意震感调节
-- Taptic Feedback Strength：Use Taptic Feedback
-- Haptic Feedback Strength：Use Haptic Feedback
-- Legacy Support：Use Legacy Engine、Custom Legacy Settings
-- Haptic Feedback Options：Hardware Buttons、Control Center、Status Changes、Other Hardware Actions、System Wide
-- Haptic Delay - Seconds：Enable Delay
-- Other Options：Reset Preferences
-- You Might Like:
+- 全局震动配置,涵盖几乎所有可触及的振动调节，全局震动配置，几乎覆盖能触摸的任意震感调节
+- 触感反馈强度：使用触感反馈
+- 触感反馈强度：使用触感反馈
+- 旧版支持：使用旧版引擎、自定义旧版设置
+- 触感反馈选项：硬件按键、控制中心、状态变化、其他硬件操作、全局
+- 触感延迟 - Seconds：启用延迟
+- 其他选项：重置偏好设置
+- 你可能还喜欢:

@@ -9,46 +9,46 @@
 
 **功能一览**
 
-- Speak time
-- 电量、Speak when fully charged、充电中
-- Speak incoming call、Speak missed call、持续时长
-- Speak playing song
-- Speak TouchID successful、Speak TouchID failed
-- Variables Overview
+- 播报时间
+- 电量、充满电时播报、充电中
+- 播报来电、播报未接来电、持续时长
+- 播报正在播放的歌曲
+- 播报触控 ID 成功、播报触控 ID 失败
+- 变量概览
 - 通知
-- Filter Type
-- Block when app open
-- Speak at
-- All conditions must be met
+- 过滤类型
+- 应用打开时拦截
+- 播报时机
+- 必须满足所有条件
 - 充电中
-- Music not playing
+- 未播放音乐时
 - 蓝牙
-- WiFi connected
-- Earphones connected
-- Only at specific time、Start time、End time
-- Only at specific weekdays
+- Wi-Fi 已连接
+- 耳机已连接
+- 仅在特定时间、开始时间、结束时间
+- 仅在特定星期
 - 通知
-- Queue speaking
-- Cancel button
-- Speak when DND、Speak when muted
-- Force speaker
+- 排队播报
+- 取消按钮
+- 专注模式时播报、静音时播报
+- 强制扬声器
 - 蓝牙
-- Pause music
-- Repeat same messages
-- No contact behavior
+- 暂停音乐
+- 重复相同信息
+- 无联系人时行为
 - 自动
-- Use system volume
-- Speak Options、Speak Conditions、Custom Messages、Voice Settings
+- 使用系统音量
+- 播报选项、播报条件、自定义信息、语音设置
 
 ---
 
 **补充说明**
 
-- Speak time at the specified time interval. Speaks only when the speak conditions are met. Auto language disabled, default language will be used.
-- Announce incoming caller name,missed calls or last call duration. Speaks only when the speak conditions are met. Auto language disabled, default language will be used.
-- Speak out the currently playing song. Speaks only when the speak conditions are met. Auto language enabled.
-- Speak out a custom message on TouchID successful or failed authentication. Speaks only when the speak conditions are met. Auto language enabled.
-- List of variables that can be used to get data into your custom messages.
-- Message for the notification speak out.
-- Message for the time speak out.
-- Message for the battery speak out.
+- 按指定时间间隔播报时间. 仅在满足语音条件时才会发声. 自动语言已禁用, 将使用默认语言.
+- 播报来电姓名,未接来电或上次通话时长. 仅在满足语音条件时才会发声. 自动语言已禁用, 将使用默认语言.
+- 播报当前播放的歌曲. 仅在满足语音条件时才会发声. 自动语言已启用.
+- 触控 ID 认证成功或失败时播报自定义信息. 仅在满足语音条件时才会发声. 自动语言已启用.
+- 可用于在自定义信息中获取数据的变量列表.
+- 通知播报内容.
+- 时间播报内容.
+- 电量播报内容.

@@ -1,4 +1,4 @@
-Display and copy Bundle IDs on App Store product pages。
+在 App Store 产品页显示并复制 Bundle ID。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：等 1 个应用/进程

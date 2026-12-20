@@ -1,8 +1,8 @@
 ### 1.6.2
 
-- Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!
+- 使用这款传奇的SwipeExpander插件的全面重制版，让您的键盘焕然一新, 专为在现代iOS上运行而设计!
 
 
 ### 1.6.1~2
 
-- Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!
+- 使用这款传奇的SwipeExpander插件的全面重制版，让您的键盘焕然一新, 专为在现代iOS上运行而设计!

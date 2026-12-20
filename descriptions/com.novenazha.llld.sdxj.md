@@ -1,4 +1,4 @@
-Hide flashlights and cameras，Keep the left sliding negative screen and the right sliding camera.（隐藏手电筒和相机,保留左滑负一屏和右滑相机）。
+隐藏手电筒和相机，保留左滑负屏和右滑相机.（隐藏手电筒和相机,保留左滑负一屏和右滑相机）。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

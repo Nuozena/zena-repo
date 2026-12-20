@@ -1,4 +1,4 @@
-Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install。
+锁屏时保持 Wi-Fi 连接并显示弱网络 (below -80 dBm) 在 Wi-Fi 列表中. 最后一个客户端离开后仍保持个人热点开启 (iOS 15.1.1 仅限 iPhone 13 Pro Max; 其他情况关闭). 无设置项. 安装后立即生效。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

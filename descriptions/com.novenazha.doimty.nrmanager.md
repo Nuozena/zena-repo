@@ -1,4 +1,4 @@
-Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile。
+每张 SIM 的 5G NR / 4LTE 频段限制，带自动安全回滚, 以及实时服务频段控制中心磁贴。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
@@ -8,16 +8,16 @@ Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a li
 **功能一览**
 
 - NR Manager
-- **NR Band Management**：Enable NR band management、Transition state
-- **NR Band Selection**：Bands to keep enabled
-- **Current State**：Requested policy、Applied policy、Current serving network、Data line、Refresh serving status
-- **Recovery & Maintenance**：Recovery state、Required action、Restore saved configuration
+- **NR 频段管理**：启用 NR 频段管理、过渡状态
+- **NR 频段选择**：保持启用的频段
+- **当前状态**：请求的策略、已应用的策略、当前服务网络、数据线路、刷新服务状态
+- **Recovery & Maintenance**：恢复状态、所需操作、还原已保存的配置
 
 ---
 
 **补充说明**
 
-- When enabled, NR allows only the selected bands. LTE bands remain unchanged and can be used when 5G is unavailable.
-- Choose which of the NR bands your system already allows should remain enabled. The selection is applied by the switch above; changing it requires turning the switch off first.
-- Requested policy, verified applied policy, and the actual serving network are shown independently.
-- Developed and maintained by the NR Manager project.
+- 启用时, NR 仅允许所选频段. LTE 频段保持不变，5G 不可用时可使用.
+- 选择系统已允许的 NR 频段中要保持启用的. 选择由上方开关应用; 更改时需先关闭开关.
+- 请求的策略, 已验证应用的策略, 以及实际服务网络均独立显示.
+- 由 NR Manager 项目开发和维护.

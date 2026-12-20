@@ -1,4 +1,4 @@
-The most complete tweak against pranksters,annoying nosy people and thieves这是一款手机保护插件，比如说谁动了你的手机会自动发出报警声音或者自动拍照发到你的邮箱！时刻保护你的手机。
+针对恶作剧者的最全面防范措施,惹人厌烦的爱管闲事的人和小偷这是一款手机保护插件，比如说谁动了你的手机会自动发出报警声音或者自动拍照发到你的邮箱！时刻保护你的手机。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、等 1 个应用/进程
@@ -22,27 +22,27 @@ The most complete tweak against pranksters,annoying nosy people and thieves这�
 - **رمز مخصص**：رمز مخصص、أدخل رمز
 - **أرقام الهواتف**：إرسال رسالة قصيرة、رقم الهاتف
 - **التحكم عن بعد**：إرسال بريد إلكتروني
-- **Email option**：Send Email、إرسال نسخة احتياطية
+- **电子邮件选项**：发送电子邮件、إرسال نسخة احتياطية
 - البريد الإلكتروني
 - لدي مشكلة
 - تطبيق التغييرات
 - **تواصل معي**：تابعني على تويتر
-- Enable (charger)
-- Enable Lockscreen (Pass)
-- Take Photo
-- Send Location Info
-- Extra Options
-- Alarm Sounds
+- 启用 (充电器)
+- 启用锁屏 (Pass)
+- 拍照
+- 发送位置信息
+- 额外选项
+- 闹钟声音
 - 照片画质
 - **自定义固定**：自定义固定、输入密码
-- MP3 Files
-- Custom Sounds
+- MP3 文件
+- 自定义声音
 - تفعيل نمط الطاقة المنخفضة
 - تفعيل البيانات الخلوية
 - تفعيل الموقع
-- Enable LPM
-- Enable Data
-- Enable Location
+- 启用 LPM
+- 启用数据
+- 启用定位
 - أصوات الإنذار
 
 ---

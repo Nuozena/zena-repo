@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "插件作用是为自定义原生键盘添加更多的功能，比如复制粘贴，滑动输入等等，非常的好用，原生键盘用户的福音，尽情享受吧，一款老牌插件，推荐使用。\n**插件形态**：设置面板开关\n\n**作用范围**：设置、系统 UI、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Action name\n- Edit action、No options\n- Move action up、Move action down\n- Only modify labeled keys、Menu always above key\n- **键盘**：键盘\n- Swipe up action\n- Swipe down action\n- Swipe left action\n- Swipe right action\n- **长按**：长按\n- 键盘\n- Delete on touch up\n- Smart Insert\n- Override SwipeSelection\n- 键盘\n- Mirror case sensitive keys\n- **Glide type**：Glide type delay\n- Perform action、Key press、Menu changed\n- Legacy Haptics (use for 6s)\n- Show key labels\n- Auto generate labels\n- Direction preference\n- Add new action\n- **User saves**：Create/Import save\n- Edit keys"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Requires \"Change keyboard color\" to be enabled.\n- Keep in mind that uppercase and lowercase keys are different. Due to the way that the keyboard works, you may not be able to swipe some keys (ex: 123, shift).\n- Deletes characters when you remove your finger instead of when you place it down. Turning on allows safely assigning actions to the delete key.\n- Enables integration with autocorrect and smart punctuation. Disable if you are experiencing autocorrect issues.\n- Overrides the SwipeSelection gesture on keys that have a left/right swipe action bound.\n- Skip over the emoji keyboard when switching keyboard language.\n- Automatically mirror title and actions from uppercase to blank lowercase keys and vice versa.\n- Lower threshold = keys will be more sensitive to swiping."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.6.1~2**\n- 开发者：MiRO"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.6.1~2**\n- 插件作用是为自定义原生键盘添加更多的功能，比如复制粘贴，滑动输入等等，非常的好用，原生键盘用户的福音，尽情享受吧，一款老牌插件，推荐使用\n- Label opacity\n- Font size\n- Label position\n- Character position\n- Keyboard color：Change keyboard color\n- Keyboard Opacity\n- Key label"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "插件作用是为自定义原生键盘添加更多的功能，比如复制粘贴，滑动输入等等，非常的好用，原生键盘用户的福音，尽情享受吧，一款老牌插件，推荐使用。\n**插件形态**：设置面板开关\n\n**作用范围**：设置、系统 UI、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 操作名称\n- 编辑操作、无选项\n- 上移操作、下移操作\n- 仅修改带标签的按键、菜单始终在按键上方\n- **键盘**：键盘\n- 上滑操作\n- 下滑操作\n- 左滑操作\n- 右滑操作\n- **长按**：长按\n- 键盘\n- 抬起手指时删除\n- 智能插入\n- 覆盖 SwipeSelection\n- 键盘\n- 镜像区分大小写的按键\n- **滑动输入**：滑动输入延迟\n- 执行操作、按键、菜单已更改\n- 旧版触感 (用于 6s)\n- 显示按键标签\n- 自动生成标签\n- 方向偏好\n- 添加新操作\n- **用户保存**：创建/导入存档\n- 编辑按键"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Requires \"更改键盘颜色\" 待启用.\n- 请记住，大写和小写键是不同的. 由于键盘的工作方式, 部分按键可能无法滑动 (ex: 123, shift).\n- 当您抬起手指时删除字符，而不是当您放下手指时删除字符. 开启后，即可安全地将操作分配给 Delete 键.\n- 启用与自动更正和智能标点的集成. 若遇到自动更正问题请禁用.\n- 覆盖具有左右滑动操作绑定的按键上的 SwipeSelection 手势.\n- 切换键盘语言时跳过表情符号键盘.\n- 自动将标题和操作从大写键镜像到空白小写键，反之亦然.\n- 降低阈值 = 按键对滑动更敏感."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.6.1~2**\n- 开发者：MiRO"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.6.1~2**\n- 插件作用是为自定义原生键盘添加更多的功能，比如复制粘贴，滑动输入等等，非常的好用，原生键盘用户的福音，尽情享受吧，一款老牌插件，推荐使用\n- 标签不透明度\n- 字号\n- 标签位置\n- 字符位置\n- 键盘颜色：更改键盘颜色\n- 键盘不透明度\n- 按键标签"
+    }
+   ]
+  }
+ ]
 }

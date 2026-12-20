@@ -1,5 +1,5 @@
 ### 1.8.6
 
-- CopyLite — Clipboard Manager：Enable CopyLite
-- Open CopyLite：Keyboard Swipe Up、External Keyboard Shortcut、Replace Dictation Key
-- Data Management：Clear All History、Build Image Text Index、Reset Settings
+- CopyLite — 剪贴板管理器：启用 CopyLite
+- 打开 CopyLite：键盘上滑、外接键盘快捷键、替换听写键
+- 数据管理：清除所有历史记录、构建图片文字索引、重置设置

@@ -1,4 +1,4 @@
-Displays only the Browse tab and hides the tab bar。
+仅显示「浏览」标签并隐藏标签栏。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：等 1 个应用/进程

@@ -1,4 +1,4 @@
-保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools,menu or horizontal scrolling,compatible third-party bottom toolbars,and number/symbol flicks on supported Apple layouts (iOS 15-17)。
+保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。保留原生 iPhone 键盘，并提供可自定义的编辑工具,菜单或横向滚动,兼容第三方底部工具栏,以及在受支持的 Apple 布局上的数字/符号轻扫 (iOS 15-17)。
 **插件形态**：设置面板开关
 
 **作用范围**：系统 UI
@@ -9,15 +9,15 @@
 
 **功能一览**
 
-- **0.1.4 · iOS 15–17**：Editing toolbar、Key flicks
-- **Toolbar layout**：Toolbar position、顶部按钮、Overflow style、Button appearance、Button order
-- **Toolbar buttons**：密码、键盘、Select all、剪贴板、Move cursor left、Move cursor right、Clear input、Common phrases
-- **Common phrases**：Manage common phrases
-- **键盘**：Test text、Restore stock behavior
-- **Banana community**：Copy Banana repository
+- **0.1.4 · iOS 15–17**：编辑工具栏、按键轻扫
+- **工具栏布局**：工具栏位置、顶部按钮、溢出样式、按钮外观、按钮顺序
+- **工具栏按钮**：密码、键盘、全选、剪贴板、光标左移、光标右移、清空输入、常用短语
+- **常用短语**：管理常用短语
+- **键盘**：测试文字、恢复原生行为
+- **Banana 社区**：复制 Banana 源
 
 ---
 
 **补充说明**
 
-- Keeps the native iPhone keyboard. First installation starts disabled. Enable FlickBar manually in Settings.
+- 保留原生 iPhone 键盘. 首次安装默认为关闭. 在「设置」中手动启用 FlickBar.

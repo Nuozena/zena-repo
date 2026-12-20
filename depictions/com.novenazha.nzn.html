@@ -12,7 +12,7 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:rgba(120
 hr{border:0;border-top:1px solid rgba(120,120,128,.25);margin:18px 0}
 .sub{color:#8e8e93;font-size:13px}
 .welcome{display:block;text-align:center;font-weight:600;color:#3E9BC4;background:rgba(162,233,252,.22);border:1px solid #A2E9FC;border-radius:10px;padding:10px;margin:12px 0}
-@media (prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}code{background:rgba(120,120,128,.32)}}
+@媒体 (prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}code{background:rgba(120,120,128,.32)}}
 </style></head><body>
 <h1>泽娜整合</h1><div class="sub">v5.2.0</div>
 <div class="welcome">欢迎使用诺泽娜的越狱源</div>
@@ -24,7 +24,7 @@ hr{border:0;border-top:1px solid rgba(120,120,128,.25);margin:18px 0}
 <p><b>5.2.0（网速稳定版）</b></p>
 <ul><li>移除此前基于几何扫描的图标避让：下拉时不再出现网速先跳到远处再缓慢贴回、位置自动乱移的问题</li><li>旋转锁/开锁/勿扰等图标出现时，系统本就会让信号栏让位，网速挂在信号上自动跟随，不再被当成障碍额外避让，图标切换不再「跳一下」</li><li>控制中心网速与信号的间距加大到 1.5pt，控制中心放大态数值/单位字号加大、行距收紧，主屏数值/单位字号同步加大</li><li>下拉控制中心时主状态栏那套网速直接隐藏、只留控制中心那一套，避免两套并存；控制中心状态栏内正常避让导航箭头/加载转圈</li><li>录屏红胶囊避让保留 0.5s 平滑动画，不受让位态禁动画影响，出现/消失不再闪现</li><li>本次仅替换 StatusBarSpeedCN.dylib，其余功能全部保留；已装用户直接覆盖更新，注销桌面后生效</li></ul>
 <p><b>5.2.0（网速避让平滑版）</b></p>
-<ul><li>网络速度避让逻辑重写：正常状态不再用固定动画时长，而是逐帧读取移动信号栏 presentation 实时位置，系统为竖屏锁/勿扰图标避让信号栏时，网速以完全相同的速度平滑跟随，不再卡顿</li><li>跟随由 CADisplayLink 每帧驱动，息屏自动暂停省电；信号栏每帧只挪几 pt 时直接落位，不引入额外动画</li><li>录屏红胶囊出现/消失时按「实际位移差」判定（超过 6pt 才触发），用 0.5s 自定义动画平滑避开/归位；不再依赖易被吞掉的录屏翻转事件，修复录屏瞬间闪现的问题</li><li>本次仅替换 StatusBarSpeedCN.dylib，其余功能全部保留；已装用户直接覆盖更新，注销桌面后生效</li></ul>
+<ul><li>网络速度避让逻辑重写：正常状态不再用固定动画时长，而是逐帧读取移动信号栏 呈现 实时位置，系统为竖屏锁/勿扰图标避让信号栏时，网速以完全相同的速度平滑跟随，不再卡顿</li><li>跟随由 CADisplayLink 每帧驱动，息屏自动暂停省电；信号栏每帧只挪几 pt 时直接落位，不引入额外动画</li><li>录屏红胶囊出现/消失时按「实际位移差」判定（超过 6pt 才触发），用 0.5s 自定义动画平滑避开/归位；不再依赖易被吞掉的录屏翻转事件，修复录屏瞬间闪现的问题</li><li>本次仅替换 StatusBarSpeedCN.dylib，其余功能全部保留；已装用户直接覆盖更新，注销桌面后生效</li></ul>
 <p><b>5.2.0（录屏胶囊避让版）</b></p>
 <ul><li>网络速度加入录屏红胶囊避让：录屏时网速自动让到红色胶囊左边，不再与胶囊重叠</li><li>实时检测系统录屏状态，避让间距 14pt（往左挪开、留出空隙）；不录屏时保持原来贴信号的位置不变</li><li>状态栏重建（下拉控制中心、锁屏解锁等）后下一帧自动重新避让，不会出现「动一下就不避让」的情况</li><li>自定义事件音效：「满电」事件加入先震动后音效（系统通知同款短震，阈值滑块设多少就多少触发）</li><li>本次仅替换 StatusBarSpeedCN.dylib，进度条修复等其余功能全部保留；已装用户直接覆盖更新，注销桌面后生效</li></ul>
 <p><b>5.2.0（进度条修复版）</b></p>

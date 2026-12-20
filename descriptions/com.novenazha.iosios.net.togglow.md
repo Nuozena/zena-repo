@@ -1,4 +1,4 @@
-Make the control center your own！控制中心美化，发光，看起来酷酷的。
+打造专属您的控制中心！控制中心美化，发光，看起来酷酷的。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

@@ -9,4 +9,4 @@ WiFi和蜂窝数据之间智能切换，控制中心连接WiFi关闭蜂窝，连
 
 **功能一览**
 
-- Action for when disconnected
+- 断开连接时的操作

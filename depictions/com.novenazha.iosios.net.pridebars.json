@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Colorful signal bars. Now with Wi-Fi support！The default colors are the first four rainbow colors,which coincidentally line up from red to green,as in from the weakest signal to the strongest.个性状态栏，花哩胡哨。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- 信号、Wi-Fi\n- **📶信号颜色**：第1格、第2格、第3格、第4格、未连接时\n- **Wi-Fi 颜色**：顶部栏、中间栏、底部栏\n- 🇨🇳简体中文pxx917144686"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 启用或禁用调整。无需注销即可应用更改。\n- 当启用“Tint非活动条”开关时，非活动条形图条也将用选定的颜色着色（但带有15%的alpha，因此它们仍将变暗）。 这可能会改善更差信号电平的外观，但另一方面会降低信号电平的实际可读性，因此默认情况下是禁用的。\n- SpringBoard 中有多个信号栏视图，更改只会即时应用到最后一个视图。如果在这里看不到更改，请查看主屏幕或锁屏。一旦视图自行刷新，更改最终会应用到所有地方。"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.1.0**\n- 开发者：p0358"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.1.0**\n- Colorful signal bars. Now with Wi-Fi support！The default colors are the first four rainbow colors,which coincidentally line up from red to green,as in from the weakest signal to the strongest.个性状态栏，花哩胡哨\n- 📶信号颜色：第1格、第2格、第3格、第4格、未连接时\n- Wi-Fi 颜色：顶部栏、中间栏、底部栏"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "彩色信号格. 现支持 Wi-Fi！默认颜色为彩虹的前四种颜色,恰好从红到绿排列,即从最弱信号到最强信号.个性状态栏，花哩胡哨。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 信号、Wi-Fi\n- **📶信号颜色**：第1格、第2格、第3格、第4格、未连接时\n- **Wi-Fi 颜色**：顶部栏、中间栏、底部栏\n- 🇨🇳简体中文pxx917144686"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 启用或禁用调整。无需注销即可应用更改。\n- 当启用“色调非活动条”开关时，非活动条形图条也将用选定的颜色着色（但带有15%的Alpha，因此它们仍将变暗）。 这可能会改善更差信号电平的外观，但另一方面会降低信号电平的实际可读性，因此默认情况下是禁用的。\n- SpringBoard 中有多个信号栏视图，更改只会即时应用到最后一个视图。如果在这里看不到更改，请查看主屏幕或锁屏。一旦视图自行刷新，更改最终会应用到所有地方。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.1.0**\n- 开发者：p0358"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.1.0**\n- 彩色信号格. 现支持 Wi-Fi！默认颜色为彩虹的前四种颜色,恰好从红到绿排列,即从最弱信号到最强信号.个性状态栏，花哩胡哨\n- 📶信号颜色：第1格、第2格、第3格、第4格、未连接时\n- Wi-Fi 颜色：顶部栏、中间栏、底部栏"
+    }
+   ]
+  }
+ ]
 }

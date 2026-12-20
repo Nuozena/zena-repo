@@ -9,6 +9,6 @@
 
 **功能一览**
 
-- **Screen Off/On**：Screen sleep(←faster|slower→)、Screen wake
-- Icon unlock fly in、Icon edit shaking、Switcher homescreen zoom out、Switcher wallpaper zoom out
-- Add DaoDao Repo
+- **屏幕熄灭/点亮**：屏幕休眠(←更快|更慢→)、屏幕唤醒
+- 解锁图标飞入、图标编辑抖动、切换器主屏幕缩小、切换器壁纸缩小
+- 添加 DaoDao 源

@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Lockscreen customization tweak！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Alignment style\n- **hide elements**：Hide time、Hide date、计时器、Hide alternate calendar、Hide lock icon、hide Focus icon (ios 15)、通知、Hide camera button、手电筒、Hide home bar、Hide footer text、Hide footer indicators、状态栏\n- **自定义颜色**：Time Color、Date Color、Timer Color、Alternate Date Color、图标颜色、Home Bar Color、浅色模式颜色、Camera Color\n- **透明度**：透明度、透明度、透明度、透明度、透明度、透明度\n- **custom Fonts**：Time font、Date font、Timer font、Alternate Calendar font\n- Selected fonts、Reset Fonts\n- **语言**：语言\n- 语言\n- Format info\n- **Android time layout**：Android 12 time style、Space between the 2 lines、时间格式、Hour color、Minutes color\n- **大小**：Custom time size、Custom date size、Custom timer size、Custom Alternate Calendar size、Custom lock size\n- **custom x**：Custom time x、Custom date x、Custom timer x、Custom Alternate Calendar x、Custom lock icon x\n- **custom y**：Custom time y、Custom date y、Custom timer y、Custom Alternate Calendar y、Custom lock icon y\n- **Focus icon (ios 15 only)**：Enable custom x\n- **hide elements**：Hide focus icon (ios 15)\n- **Light Setup**：Light Setup\n- **Dark Setup**：Dark Setup\n- **Toggle Light/Dark mode from lockscreen tap**：Number of taps\n- **Falling elements**：Falling elements style\n- Save Backup、Rename Backup、Load Backup、Delete Backup\n- Copy Light mode presets to Dark mode、Copy Dark mode presets to Light mode\n- Reset all preferences"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- respring required"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.32**\n- 开发者：Elio Feghali"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.32**\n- Lockscreen customization tweak！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化\n- DARK MODE\n- hide elements：Hide time、Hide date、Hide timer、Hide alternate calendar、Hide lock icon、hide Focus icon (ios 15)\n- custom color：Time Color、Date Color、Timer Color、Alternate Date Color、LockIcon Color、Home Bar Color\n- Custom Transparency：Time transparency、Date transparency、Timer transparency、Alternate Calendar transparency、Lock Icon transparency、Home Bar transparency\n- custom Fonts：Time font、Date font、Timer font、Alternate Calendar font\n- language format：Enable custom language\n- time format"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "锁屏自定义插件！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 对齐样式\n- **隐藏元素**：隐藏时间、隐藏日期、计时器、隐藏备用日历、隐藏锁定图标、隐藏专注模式图标 (iOS 15)、通知、隐藏相机按钮、手电筒、隐藏主页栏、隐藏底部文字、隐藏底部指示器、状态栏\n- **自定义颜色**：时间颜色、日期颜色、计时器颜色、备用日期颜色、图标颜色、Home 指示条颜色、浅色模式颜色、相机颜色\n- **透明度**：透明度、透明度、透明度、透明度、透明度、透明度\n- **自定义字体**：时间字体、日期字体、计时器字体、备用日历字体\n- 所选字体、重置字体\n- **语言**：语言\n- 语言\n- 格式信息\n- **安卓时间布局**：安卓 12 时间样式、两行之间的间距、时间格式、小时颜色、分钟颜色\n- **大小**：自定义时间大小、自定义日期大小、自定义计时器大小、自定义备用日历大小、自定义锁定图标大小\n- **自定义水平位置**：时间水平位置、日期水平位置、计时器水平位置、备用日历水平位置、锁定图标水平位置\n- **自定义垂直位置**：时间垂直位置、日期垂直位置、计时器垂直位置、备用日历垂直位置、锁定图标垂直位置\n- **专注模式图标 (仅 iOS 15)**：启用自定义水平位置\n- **隐藏元素**：隐藏专注模式图标 (iOS 15)\n- **浅色设置**：浅色设置\n- **深色设置**：深色设置\n- **轻点锁屏切换浅色/深色模式**：轻点次数\n- **飘落元素**：飘落元素样式\n- 保存备份、重命名备份、载入备份、删除备份\n- 将浅色模式预设复制到深色模式、将深色模式预设复制到浅色模式\n- 重置所有偏好设置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 需要重启桌面"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.32**\n- 开发者：Elio Feghali"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.32**\n- 锁屏自定义插件！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化\n- 深色模式\n- 隐藏元素：隐藏时间、隐藏日期、隐藏计时器、隐藏备用日历、隐藏锁定图标、隐藏专注模式图标 (iOS 15)\n- 自定义颜色：时间颜色、日期颜色、计时器颜色、备用日期颜色、锁定图标颜色、Home 指示条颜色\n- 自定义透明度：时间透明度、日期透明度、计时器透明度、备用日历透明度、锁定图标透明度、Home 指示条透明度\n- 自定义字体：时间字体、日期字体、计时器字体、备用日历字体\n- 语言格式：启用自定义语言\n- 时间格式"
+    }
+   ]
+  }
+ ]
 }

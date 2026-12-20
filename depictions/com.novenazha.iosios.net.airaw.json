@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "An awesome CarPlay tweak.一款Carplay拓展插件，可以改壁纸，让不是全屏显示的软件变成全屏，配合carbrige插件使用，改图标个数比例，有汽车的人会用的到，我没车，无法测试插件是否有效，小组件好像不行。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- 状态栏\n- Airaw API\n- **Your Photos**：Wallpaper Slideshow\n- **通知**：Custom Badge Colors\n- **App Labels**：Hide App Labels、背景、Label Color、字号、Hide Page Dots\n- **Transparent Icons**：Number of icons: %i、Create Blank Icons、CarPlay Settings\n- **Other Functions**：Remove splash screen、Bypass keypad access restriction、Dark mode for stock maps、Remove CarPlay black corners\n- Enable Airaw\n- Icon Layout\n- **分屏**：分屏、分屏、分屏\n- **Host Menu**：Host Menu\n- Widget API、Other Functions\n- Email Support\n- Dcsyhi (Japanese🇯🇵)、Kingme_hu (Chinese🇨🇳)、ᏗɮɖᏬιιαɦ||﮼عبدالله (Arabic🇸🇦)、BVN_VN (Vietnam🇻🇳)、Add or revise translations\n- **状态栏**：显示秒、日期格式、Y Axis\n- **状态栏**：Change Colors\n- **Weather Settings**：Show weather icon、Show temperature\n- **Battery Settings**：Show device icons\n- 电池图标\n- **背景颜色**：背景颜色\n- **Time and Carrier**：Time Color、Carrier Color\n- On Color、Off Color\n- Body Color、Fill Color、Pin Color、Bolt Color\n- **主屏幕按钮**：Tint Color、Custom Images、Home Down、Home Up"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Tap a photo to use it. Tap + to add. Long-press to replace or delete.\n- Defaults — Top 30, Bottom -30, Left/Right 20\n- Create blank icons, then add them to CarPlay with CarBridge.\n- Customize how CarPlay looks.\n- Per-app settings for CarBridge apps.\n- Native and Standard are separate purchases. Shared settings apply to both.\n- Fullscreen button and host menu while an app is open.\n- Enable or disable the entire Status Bar."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.7.1**\n- 开发者：Dcsyhi"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.7.1**\n- An awesome CarPlay tweak.一款Carplay拓展插件，可以改壁纸，让不是全屏显示的软件变成全屏，配合carbrige插件使用，改图标个数比例，有汽车的人会用的到，我没车，无法测试插件是否有效，小组件好像不行\n- API Information：Airaw API\n- Your Photos：Wallpaper Slideshow\n- Icon Size\n- Notification Badge Color：Custom Badge Colors\n- App Labels：Hide App Labels、Hide Label Background、Label Color、Hide Page Dots\n- Transparent Icons：Create Blank Icons、CarPlay Settings\n- Other Functions：Remove splash screen、Bypass keypad access restriction、Dark mode for stock maps、Remove CarPlay black corners"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "一款很棒的 CarPlay 插件.一款Carplay拓展插件，可以改壁纸，让不是全屏显示的软件变成全屏，配合carbrige插件使用，改图标个数比例，有汽车的人会用的到，我没车，无法测试插件是否有效，小组件好像不行。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 状态栏\n- Airaw API\n- **你的照片**：壁纸轮播\n- **通知**：自定义角标颜色\n- **应用标签**：隐藏应用名称、背景、标签颜色、字号、隐藏页面圆点\n- **透明图标**：图标数量: %i、创建空白图标、CarPlay 设置\n- **其他功能**：移除启动画面、绕过键盘访问限制、为系统地图启用深色模式、去除 CarPlay 黑角\n- 启用 Airaw\n- 图标布局\n- **分屏**：分屏、分屏、分屏\n- **主机菜单**：主机菜单\n- 小组件 API、其他功能\n- 电子邮件支持\n- Dcsyhi (Japanese🇯🇵)、Kingme_hu (Chinese🇨🇳)、ᏗɮɖᏬιιαɦ||﮼عبدالله (Arabic🇸🇦)、BVN_VN (Vietnam🇻🇳)、添加或修订翻译\n- **状态栏**：显示秒、日期格式、垂直轴\n- **状态栏**：更改颜色\n- **天气设置**：显示天气图标、显示温度\n- **电池设置**：显示设备图标\n- 电池图标\n- **背景颜色**：背景颜色\n- **时间和运营商**：时间颜色、运营商颜色\n- 开启颜色、关闭颜色\n- 主体颜色、填充颜色、针脚颜色、闪电颜色\n- **主屏幕按钮**：色调颜色、自定义图片、主屏幕下移、主屏幕上移"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 轻点照片以使用. 轻点 + 以添加. 长按可替换或删除.\n- Defaults — 顶部 30, 底部 -30, 左右 20\n- 创建空白图标, 然后用 CarBridge 将它们添加到 CarPlay.\n- 自定义 CarPlay 外观.\n- CarBridge 应用的逐应用设置.\n- 原生版和标准版需分别购买. 共享设置对两者均适用.\n- 应用打开时的全屏按钮和主机菜单.\n- 启用或禁用整个状态栏."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.7.1**\n- 开发者：Dcsyhi"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.7.1**\n- 一款很棒的 CarPlay 插件.一款Carplay拓展插件，可以改壁纸，让不是全屏显示的软件变成全屏，配合carbrige插件使用，改图标个数比例，有汽车的人会用的到，我没车，无法测试插件是否有效，小组件好像不行\n- API 信息：Airaw API\n- 你的照片：壁纸轮播\n- 图标大小\n- 通知角标颜色：自定义角标颜色\n- 应用标签：隐藏应用名称、隐藏标签背景、标签颜色、隐藏页面圆点\n- 透明图标：创建空白图标、CarPlay 设置\n- 其他功能：移除启动画面、绕过键盘访问限制、为系统地图启用深色模式、去除 CarPlay 黑角"
+    }
+   ]
+  }
+ ]
 }

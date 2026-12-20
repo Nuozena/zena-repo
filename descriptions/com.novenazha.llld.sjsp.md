@@ -1,4 +1,4 @@
-Double-click the home screen to lock the device双击锁屏---roothide。
+双击主屏幕以锁定设备双击锁屏---roothide。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

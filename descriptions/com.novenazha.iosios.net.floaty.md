@@ -7,6 +7,6 @@ Floaty：重新构想的你的旗帜。厌倦了杂乱的横幅和错过的警�
 
 **功能一览**
 
-- Enable Floaty
-- **Floaty Options**：图标大小、Icon Shape、Icon Position、背景颜色、背景颜色、文字颜色、文字颜色、Hide Original Banners
-- Test Banner
+- 启用 Floaty
+- **Floaty 选项**：图标大小、图标形状、图标位置、背景颜色、背景颜色、文字颜色、文字颜色、隐藏原生横幅
+- 测试横幅

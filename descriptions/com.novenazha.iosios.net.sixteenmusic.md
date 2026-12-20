@@ -1,4 +1,4 @@
-iOS 16 style lock screen music player！呃，反正又不贵，具体看截图介绍，源内有中文汉化包。
+iOS 16 风格锁屏音乐播放器！呃，反正又不贵，具体看截图介绍，源内有中文汉化包。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -11,14 +11,14 @@ iOS 16 style lock screen music player！呃，反正又不贵，具体看截图�
 
 - 背景
 - 旋转
-- Enable Quick Action Buttons
+- 启用快捷操作按钮
 - 面容 ID
-- Enable Lockscreen Clock
+- 启用锁屏时钟
 - 状态栏
-- Enable Volume Slider
-- Optional Customization
-- Landscape Customization
-- Portrait Customization
+- 启用音量滑块
+- 可选自定义
+- 横屏自定义
+- 竖屏自定义
 
 ---
 

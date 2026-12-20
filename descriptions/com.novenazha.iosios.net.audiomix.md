@@ -1,4 +1,4 @@
-Tweak to play two or more audio sources simultaneously. Doesn't work well with all apps！Sometimes the first audio still gets paused,so you will have to start it again.调整以同时播放两个或多个音频源。不适用于所有应用程序！有时第一个音频仍然会暂停，所以你必须重新启动它。不是什么软件都有用，不用反馈。
+可同时播放两个或更多音频源的插件. 并非对所有应用都有效！有时首个音频仍会暂停,因此你需要重新启动它.调整以同时播放两个或多个音频源。不适用于所有应用程序！有时第一个音频仍然会暂停，所以你必须重新启动它。不是什么软件都有用，不用反馈。
 **插件形态**：设置面板开关
 
 **作用范围**：系统 UI

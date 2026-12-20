@@ -1,6 +1,6 @@
-### 2.0-6+debug
+### 2.0-6+调试
 
 - 配合DynamicCow开启灵动岛，对灵动岛进行调整，如透明度或者位置，灵动半岛估计不行，自行测试
-- Custom Scale (Screen Size Percent)：Position by ScreenSize
-- Custom Position：Custom Position、Offset X:、Offset Y:
-- Custom Transparent：Custom Transparent Alpha、Transparent Alpha:
+- 自定义缩放 (屏幕尺寸百分比)：Position by ScreenSize
+- 自定义位置：自定义位置、X 偏移:、Y 偏移:
+- 自定义透明度：自定义透明度、透明度:

@@ -1,4 +1,4 @@
-Region OCR and AI reply assistant. Experimental iOS 15+ roothide build。
+区域 OCR 与 AI 回复助手. 实验性 iOS 15+ roothide 版本。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、微信

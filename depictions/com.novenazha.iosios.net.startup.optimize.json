@@ -1,45 +1,45 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "越狱后自动优化系统！优化运存，优化杀后台策略，清理内存！最新编写的脚本修复RootHide！因为大幅度修改，有问题降级2.3.3版本！如果越狱后进入系统自动重启桌面，说明已经生效！转换一下应该就能用！如果不能用，你可以拆deb，找到里面的bash.sh，直接运行，也可以达到一样效果！Enjoy！错误日志路径/var/jb/var/log/startup.err 日志路径/var/jb/var/log/startup.log。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**2.3.3-END**\n- 开发者：lf"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**2.3.3-END**\n- 越狱后自动优化系统！优化运存，优化杀后台策略，清理内存！最新编写的脚本修复RootHide！因为大幅度修改，有问题降级2.3.3版本！如果越狱后进入系统自动重启桌面，说明已经生效！转换一下应该就能用！如果不能用，你可以拆deb，找到里面的bash.sh，直接运行，也可以达到一样效果！Enjoy！错误日志路径/var/jb/var/log/startup.err 日志路径/var/jb/var/log/startup.log\n- 越狱后自动优化系统！优化运存，优化杀后台策略，清理内存！最新编写的脚本修复RootHide！因为大幅度修改，有问题降级2.3.3版本！如果越狱后进入系统自动重启桌面，说明已经生效！转换一下应该就能用！如果不能用，你可以拆deb，找到里面的bash.sh，直接运行，也可以达到一样效果！Enjoy！错误日志路径/var/jb/var/log/startup.err 日志路径/var/jb/var/log/startup.log！感谢分享"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "越狱后自动优化系统！优化运存，优化杀后台策略，清理内存！最新编写的脚本修复RootHide！因为大幅度修改，有问题降级2.3.3版本！如果越狱后进入系统自动重启桌面，说明已经生效！转换一下应该就能用！如果不能用，你可以拆deb，找到里面的Bash.sh，直接运行，也可以达到一样效果！享受！错误日志路径/var/jb/var/log/startup.err 日志路径/var/jb/var/log/startup.log。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.3.3-END**\n- 开发者：lf"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**2.3.3-END**\n- 越狱后自动优化系统！优化运存，优化杀后台策略，清理内存！最新编写的脚本修复RootHide！因为大幅度修改，有问题降级2.3.3版本！如果越狱后进入系统自动重启桌面，说明已经生效！转换一下应该就能用！如果不能用，你可以拆deb，找到里面的Bash.sh，直接运行，也可以达到一样效果！享受！错误日志路径/var/jb/var/log/startup.err 日志路径/var/jb/var/log/startup.log\n- 越狱后自动优化系统！优化运存，优化杀后台策略，清理内存！最新编写的脚本修复RootHide！因为大幅度修改，有问题降级2.3.3版本！如果越狱后进入系统自动重启桌面，说明已经生效！转换一下应该就能用！如果不能用，你可以拆deb，找到里面的Bash.sh，直接运行，也可以达到一样效果！享受！错误日志路径/var/jb/var/log/startup.err 日志路径/var/jb/var/log/startup.log！感谢分享"
+    }
+   ]
+  }
+ ]
 }

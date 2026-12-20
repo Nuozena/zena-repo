@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "基于 LockScreenRestore 1.9.7 的定制版：iOS 16 锁屏恢复 iOS 15 风格，并加入中文农历 本次修改（1.9.7+lunar1）： 1. 时钟下方日期改为「12月10日 星期四」。2. 日期下方新增农历行「丙午年冬月初二」；字号与间距参照苹果官方锁屏，农历标签并入系统日期视图，随日期的字体、颜色和动画一起变化。3. 设置页与弹窗全面简体中文，并在设置页顶部写明本次修改。4. 跨零点或切换时区时自动刷新公历与农历（明天会显示星期五），无需重新锁屏。5. 保持 arm64 + arm64e 双架构；其余功能与官方 1.9.7 一致。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- iOS 15 Clock\n- iOS 15 Focus\n- 通知\n- iOS 15 Music Player\n- iOS 15 Unlock Animation\n- iOS 15 Icon Label Shadows\n- iOS 15 Live Wallpaper\n- Fix Positions\n- 注销桌面\n- Reset to Defaults"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Padlock, time and date with iOS 15 sizes and positions, plain white instead of tinted, no depth effect.\n- Clock size relative to the calculated iOS 15 size (1.0). Adjust it if the clock looks too small or too big on your iPhone, then respring.\n- Focus shown as a pill under the date instead of at the bottom of the screen.\n- Notifications listed right under the clock instead of anchored at the bottom, with iOS 15 card shape and spacing.\n- Music player with the iOS 15 layout: large artwork, AirPlay next to the title, time under the progress bar and a volume slider.\n- The iOS 15 unlock animation: the home screen wallpaper follows your swipe with a little parallax, and the lock screen only blurs when lock and home screen have different wallpapers.\n- The lighter iOS 15 shadow under the app names on the home screen. iOS 16 draws it much darker.\n- Sizes and positions are calculated for your screen every time SpringBoard starts. Fix Positions shows what was detected and recalculates."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.9.7+lunar1-1**\n- 开发者：aronsz26"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.9.7+lunar1-1**\n- 基于 LockScreenRestore 1.9.7 的定制版：iOS 16 锁屏恢复 iOS 15 风格，并加入中文农历 本次修改（1.9.7+lunar1）： 1. 时钟下方日期改为「12月10日 星期四」\n- 2. 日期下方新增农历行「丙午年冬月初二」；\n- 字号与间距参照苹果官方锁屏，农历标签并入系统日期视图，随日期的字体、颜色和动画一起变化\n- 3. 设置页与弹窗全面简体中文，并在设置页顶部写明本次修改\n- 4. 跨零点或切换时区时自动刷新公历与农历（明天会显示星期五），无需重新锁屏\n- 5. 保持 arm64 + arm64e 双架构；"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "基于 LockScreenRestore 1.9.7 的定制版：iOS 16 锁屏恢复 iOS 15 风格，并加入中文农历 本次修改（1.9.7+lunar1）： 1. 时钟下方日期改为「12月10日 星期四」。2. 日期下方新增农历行「丙午年冬月初二」；字号与间距参照苹果官方锁屏，农历标签并入系统日期视图，随日期的字体、颜色和动画一起变化。3. 设置页与弹窗全面简体中文，并在设置页顶部写明本次修改。4. 跨零点或切换时区时自动刷新公历与农历（明天会显示星期五），无需重新锁屏。5. 保持 arm64 + arm64e 双架构；其余功能与官方 1.9.7 一致。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- iOS 15 时钟\n- iOS 15 专注模式\n- 通知\n- iOS 15 音乐播放器\n- iOS 15 解锁动画\n- iOS 15 图标标签阴影\n- iOS 15 动态壁纸\n- 修正位置\n- 注销桌面\n- 恢复默认值"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- Padlock, 采用 iOS 15 尺寸和位置的时间与日期, 纯白色而非着色, 无景深效果.\n- 时钟大小相对于计算出的 iOS 15 尺寸 (1.0). 若时钟在你的 iPhone 上显得过小或过大可调整, 然后重启桌面.\n- 专注模式以胶囊形式显示在日期下方，而非屏幕底部.\n- 通知显示在时钟正下方，而非固定在底部, 采用 iOS 15 卡片形状和间距.\n- 采用 iOS 15 布局的音乐播放器: 大封面, 标题旁的 AirPlay 按钮, 进度条下方的时间和音量滑块.\n- iOS 15 解锁动画: 主屏幕壁纸随滑动产生轻微视差, 仅当锁屏与主屏幕壁纸不同时锁屏才模糊.\n- 主屏幕上应用名称下方较轻的 iOS 15 阴影. iOS 16 绘制得更暗.\n- 每次桌面启动时都会为你的屏幕计算尺寸和位置. 「修正位置」显示检测到的值并重新计算."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.9.7+lunar1-1**\n- 开发者：aronsz26"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.9.7+lunar1-1**\n- 基于 LockScreenRestore 1.9.7 的定制版：iOS 16 锁屏恢复 iOS 15 风格，并加入中文农历 本次修改（1.9.7+lunar1）： 1. 时钟下方日期改为「12月10日 星期四」\n- 2. 日期下方新增农历行「丙午年冬月初二」；\n- 字号与间距参照苹果官方锁屏，农历标签并入系统日期视图，随日期的字体、颜色和动画一起变化\n- 3. 设置页与弹窗全面简体中文，并在设置页顶部写明本次修改\n- 4. 跨零点或切换时区时自动刷新公历与农历（明天会显示星期五），无需重新锁屏\n- 5. 保持 arm64 + arm64e 双架构；"
+    }
+   ]
+  }
+ ]
 }

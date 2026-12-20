@@ -1,3 +1,3 @@
 ### 1.7.5
 
-- Select NR bands and view live serving status in Control Center
+- 选择 NR 频段并在控制中心查看实时服务状态

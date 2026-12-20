@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "BigSurCenter replaces the default iOS control center with a new lightweight and elegant one inspired by the control center in MacOS Big Sur. Cracked by CBZ控制中心美化，非常的好看，已汉化，大家先尝尝鲜吧！本插件一直没更新，但是能用，凑合着用吧，好像有点卡顿。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- 蜂窝网络、蓝牙\n- Really turn off Wifi、蓝牙\n- Layout style\n- Slider style\n- Auto Brightness\n- Slider percent label、Continuous module corners\n- Hide AirPlay button、Alternate AirPlay position\n- **Status views**：Hide battery percent、Hide battery view、Hide time\n- 背景、背景\n- 背景、背景\n- **Size offsets**：Power module height\n- Display module height\n- Audio module height\n- Media module height\n- Toggle modules size、Restore to defualt\n- **圆角半径**：圆角半径\n- 圆角半径、圆角半径\n- Global colors、浅色模式颜色、深色模式颜色\n- Slider color、背景颜色、背景颜色、Selected module color\n- Hide rewind button、Hide media module when inactive\n- Run ldrestart instead of rebooting\n- **Confirmation alerts**：Shutdown confirmation、Reboot confirmation、注销桌面、Safemode confirmation、Lock confirmation\n- Favorite modules、Manage modules\n- Presentation style、Present fully expanded\n- Presentation speed"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- If above settings are off, Wifi/Bluetooth aren't fully turned off when pressing on them like stock functionality.\n- *Default corner radius.\n- Tap and hold on a color cell to revert to default settings. Both light and dark colors needs to be set for them to work.\n- Tap and hold on a color cell to revert to default settings.\n- Module specific settings are available in \"Manage modules\""
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.4.5k**\n- 开发者：nicho1asdev"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.4.5k**\n- BigSurCenter replaces the default iOS control center with a new lightweight and elegant one inspired by the control center in MacOS Big Sur. Cracked by CBZ控制中心美化，非常的好看，已汉化，大家先尝尝鲜吧！本插件一直没更新，但是能用，凑合着用吧，好像有点卡顿\n- BigSurCenter replaces the default iOS control center with a new lightweight and elegant one inspired by the control center in MacOS Big Sur. Cracked by CBZ控制中心美化，非常的好看，已汉化，感谢CBZ大神！大家先尝尝鲜吧！本插件一直没更新，但是能用，凑合着用吧，好像有点卡顿"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "BigSurCenter 用一个全新、轻巧且优雅的控制中心取代了 iOS 的默认控制中心，其灵感源自 MacOS Big Sur 的控制中心。. Cracked by CBZ控制中心美化，非常的好看，已汉化，大家先尝尝鲜吧！本插件一直没更新，但是能用，凑合着用吧，好像有点卡顿。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 蜂窝网络、蓝牙\n- 真正关闭 Wi-Fi、蓝牙\n- 布局样式\n- 滑块样式\n- 自动亮度\n- 滑块百分比标签、连续模块圆角\n- 隐藏 AirPlay 按钮、备用 AirPlay 位置\n- **状态视图**：隐藏电池电量百分比、隐藏电池视图、隐藏时间\n- 背景、背景\n- 背景、背景\n- **尺寸偏移**：电源模块高度\n- 显示模块高度\n- 音频模块高度\n- 媒体模块高度\n- 开关模块大小、恢复默认\n- **圆角半径**：圆角半径\n- 圆角半径、圆角半径\n- 全局颜色、浅色模式颜色、深色模式颜色\n- 滑块颜色、背景颜色、背景颜色、选中模块颜色\n- 隐藏快退按钮、未播放时隐藏媒体模块\n- 运行 ldrestart 而非重启\n- **确认提醒**：关机确认、重启确认、注销桌面、安全模式确认、锁定确认\n- 收藏模块、管理模块\n- 呈现样式、完全展开显示\n- 呈现速度"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 若以上设置关闭, 按下时，无线网络/蓝牙不会像原生功能那样完全关闭.\n- *默认圆角半径.\n- 轻触并按住一个颜色单元格，即可恢复为默认设置. 需要同时设置浅色和深色，才能正常工作.\n- 轻触并按住一个颜色单元格，即可恢复为默认设置.\n- 模块专属设置位于 \"管理模块\""
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.4.5k**\n- 开发者：nicho1asdev"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.4.5k**\n- BigSurCenter 用一个全新、轻巧且优雅的控制中心取代了 iOS 的默认控制中心，其灵感源自 MacOS Big Sur 的控制中心。. Cracked by CBZ控制中心美化，非常的好看，已汉化，大家先尝尝鲜吧！本插件一直没更新，但是能用，凑合着用吧，好像有点卡顿\n- BigSurCenter 用一个全新、轻巧且优雅的控制中心取代了 iOS 的默认控制中心，其灵感源自 MacOS Big Sur 的控制中心。. Cracked by CBZ控制中心美化，非常的好看，已汉化，感谢CBZ大神！大家先尝尝鲜吧！本插件一直没更新，但是能用，凑合着用吧，好像有点卡顿"
+    }
+   ]
+  }
+ ]
 }

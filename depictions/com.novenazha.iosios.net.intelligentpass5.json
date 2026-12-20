@@ -1,45 +1,45 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Disable passcode when not necessary在某些特地环境可以让手机不需要密码直接解锁，比如连接固定的WiFi，蓝牙等等，已汉化，看起来还不错的插件。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.0.2**\n- 开发者：Geometric Software"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.0.2**\n- Disable passcode when not necessary在某些特地环境可以让手机不需要密码直接解锁，比如连接固定的WiFi，蓝牙等等，已汉化，看起来还不错的插件\n- 作用范围：springboard\n- 安装后可在「设置」中调整各项参数"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "无需时禁用密码在某些特地环境可以让手机不需要密码直接解锁，比如连接固定的WiFi，蓝牙等等，已汉化，看起来还不错的插件。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.2**\n- 开发者：Geometric Software"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.0.2**\n- 无需时禁用密码在某些特地环境可以让手机不需要密码直接解锁，比如连接固定的WiFi，蓝牙等等，已汉化，看起来还不错的插件\n- 作用范围：springboard\n- 安装后可在「设置」中调整各项参数"
+    }
+   ]
+  }
+ ]
 }

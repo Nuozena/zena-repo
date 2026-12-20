@@ -1,6 +1,6 @@
 ### 1.0.5
 
-- Size & Position：Dot Size、Ring Thickness、Horizontal Offset、Vertical Offset
-- Adaptive Colour
-- Pastel Colours
-- Restore Defaults
+- 大小 & 位置：点大小、环厚度、水平偏移、垂直偏移
+- 自适应颜色
+- 柔和色
+- 恢复默认

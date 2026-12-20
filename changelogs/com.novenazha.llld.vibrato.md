@@ -1,10 +1,10 @@
 ### 2.12
 
-- Global custom vibration feedback全局自定义震动反馈，设置若显示空白，则换PreferenceLoader版本_________仅测试用,有问题卸载
-- Enable feedbacks：Control center appearance、Toggle press、Module expanding
-- Feedback settings
-- Enable feedbacks：Alert appearance、Alert disappearance、Call events、Killing App、Lock / Opening NC / Respring、Power down screen
-- Enable feedbacks：Bluetooth connection、Home button、Power button、Volume down button、Volume up button
-- Enable feedbacks：Folder opening、Folder closing
-- Enable feedbacks：Passcode buttons
-- Special states：Disable when LP is active
+- 全局自定义震动反馈全局自定义震动反馈，设置若显示空白，则换PreferenceLoader版本_________仅测试用,有问题卸载
+- 启用反馈：控制中心外观、按压切换、模块展开
+- 反馈设置
+- 启用反馈：提醒出现、提醒消失、通话事件、正在终止应用、锁定 / 打开通知中心 / 重启桌面、关机界面
+- 启用反馈：蓝牙连接、主屏幕按钮、电源键、音量减键、音量加键
+- 启用反馈：打开文件夹、关闭文件夹
+- 启用反馈：密码按钮
+- 特殊状态：低电量模式开启时禁用

@@ -1,4 +1,4 @@
-Lunora 的精简版本，仅包含右侧星环功能。Right-side Orbit and Capsule status icons with native reveal animations。
+Lunora 的精简版本，仅包含右侧星环功能。右侧轨道和胶囊状态图标，带原生展开动画。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,44 +9,44 @@ Lunora 的精简版本，仅包含右侧星环功能。Right-side Orbit and Caps
 
 **功能一览**
 
-- **电池百分比**：Hide Capsule Battery Outline、电池百分比
+- **电池百分比**：隐藏胶囊电池轮廓、电池百分比
 - **百分比**：百分比
 - **百分比**：百分比、百分比
-- **Battery Animation**：充电中
-- 显示电量、Always-On Flow Color
-- **Gesture Compatibility**：Battery Long-Press Compatibility
-- **Time and Date**：时间格式、日期格式
-- **Lunar Format**：Lunar Format
-- **Content Template**：Edit Content and Line Breaks
-- **Text Style**：Text Alignment、Text Horizontal Offset (pt)、Right Clock Font、Font Weight (%)、字号、自动、背景
-- **透明度**：Transparent Used Battery、蜂窝网络、Transparent Inactive Wi-Fi
-- **Outline Width**：Capsule / Orbit Outline Width (%)
+- **电池动画**：充电中
+- 显示电量、常亮流动颜色
+- **手势兼容性**：电池长按兼容性
+- **时间和日期**：时间格式、日期格式
+- **农历格式**：农历格式
+- **内容模板**：编辑内容和换行
+- **文本样式**：文字对齐、文字水平偏移 (pt)、右侧时钟字体、字重 (%)、字号、自动、背景
+- **透明度**：透明已用电量、蜂窝网络、未连接 Wi-Fi 时透明显示
+- **轮廓宽度**：Capsule / 轨道轮廓宽度 (%)
 - **自定义颜色**：自定义颜色、背景
-- 充电中、Battery Color、充电中
-- Wi-Fi Color、5G / LTE Color、SIM 1 Color、SIM 2 Color、Reset Colors
-- **VPN Coloring**：Use VPN Coloring for Network Icon
-- **蜂窝网络**：Displayed Signal SIM
-- **Network Icon**：Hide Capsule Network Icon
-- **Size and Position**：图标大小、Wi-Fi Stroke Thickness (%)、Network Icon Horizontal Offset (pt)、Network Icon Vertical Offset (pt)
-- **VPN Indicator**：Hide VPN Icon、Color VPN Status、VPN Indicator Color、Reverse Indicator、蜂窝网络
-- Icon Style
-- **自动**：Capsule Overall Scale (%)、Capsule Width Adjustment (pt)、Capsule Height Adjustment (pt)、Capsule Horizontal Offset (pt)、Capsule Vertical Offset (pt)、Orbit Overall Scale (%)、Orbit Horizontal Offset (pt)、Orbit Vertical Offset (pt)
-- Content and Text Style、电池百分比、信号强度、Network Icon、Status Colors and Outline、VPN Indicator
-- **锁屏**：在锁屏显示、Animate Return After Unlocking、Animate Return After Control Center
-- **Orbit Reveal Animation**：Orbit Reveal Animation
-- **Dynamic Island**：Avoid Expanded Island、Overflow Behavior、Keep Icon Area
-- Export Diagnostics
-- **Display Overrides**：Override Wi-Fi Strength、Wi-Fi Strength、蜂窝网络、蜂窝网络、Show 5G-A Marker
+- 充电中、电池颜色、充电中
+- Wi-Fi 颜色、5G / LTE 颜色、SIM 卡 1 颜色、SIM 卡 2 颜色、重置颜色
+- **VPN 着色**：对网络图标使用 VPN 着色
+- **蜂窝网络**：显示的信号 SIM
+- **网络图标**：隐藏胶囊网络图标
+- **大小和位置**：图标大小、Wi-Fi 描边粗细 (%)、网络图标水平偏移 (pt)、网络图标垂直偏移 (pt)
+- **VPN 指示器**：隐藏 VPN 图标、VPN 状态颜色、VPN 指示器颜色、反向指示器、蜂窝网络
+- 图标样式
+- **自动**：胶囊整体缩放 (%)、胶囊宽度调整 (pt)、胶囊高度调整 (pt)、胶囊水平偏移 (pt)、胶囊垂直偏移 (pt)、轨道整体缩放 (%)、轨道水平偏移 (pt)、轨道垂直偏移 (pt)
+- 内容和文字样式、电池百分比、信号强度、网络图标、状态颜色与轮廓、VPN 指示器
+- **锁屏**：在锁屏显示、解锁后返回动画、控制中心返回动画
+- **轨道显示动画**：轨道显示动画
+- **灵动岛**：避开展开的灵动岛、溢出行为、保留图标区域
+- 导出诊断信息
+- **显示覆盖**：覆盖 Wi-Fi 强度、Wi-Fi 强度、蜂窝网络、蜂窝网络、显示 5G-A 标志
 
 ---
 
 **补充说明**
 
-- Choose Left, Top or Right. Side percentages keep a fixed gap beside Orbit.
-- Turn off to disable battery flow while charging. Always-on flow when not charging remains controlled by its own switch. Battery colors and charging status are retained.
-- Forward battery long presses to an existing third-party gesture. Enable long-press battery details in that tweak first. Normal taps still expand Orbit or Capsule.
-- Use {time}, {date} and {lunar}, with up to two lines. HH:mm uses 24-hour time; h:mm a uses 12-hour time with AM/PM. Date names follow the system language.
-- Only affects the {lunar} field. Insert Lunar Date in the content editor to display it; choose lunar month, lunar day, or both here.
-- Automatic shrinking is on by default. Turn it off to use the selected font size; overflow is clipped inside the fixed text area.
-- Only changes the inactive parts of Lunora's right-side battery, cellular and Wi-Fi artwork. Lit portions and actual readings stay unchanged.
-- While charging, use system battery colors for the battery, percentage and animations. Unplugging restores your custom color. Wi-Fi and cellular colors stay unchanged.
+- 选择左侧, 顶部或右侧. 侧边百分比与轨道保持固定间距.
+- 关闭以在充电时禁用电量流动. 未充电时的常亮流动仍由各自的开关控制. 保留电池颜色和充电状态.
+- 将电池长按转交给已有的第三方手势. 请先在该插件中启用长按电量详情. 普通轻点仍会展开轨道或胶囊.
+- 使用 {时间}, {日期} and {lunar}, 最多两行. HH:mm 使用 24 小时制; h:mm a 使用带上午/下午的 12 小时制. 日期名称跟随系统语言.
+- 仅影响 {lunar} field. 在内容编辑器中插入农历日期以显示; 选择农历月, 农历日, 或在此处选择两者.
+- 默认开启自动缩小. 关闭它可使用所选字号; 超出部分在固定文本区域内裁剪.
+- 仅更改 Lunora 右侧电池的非活动部分, 蜂窝网络和 Wi-Fi 图标. 点亮部分和实际读数保持不变.
+- 充电时, 电池使用系统颜色, 百分比和动画. 拔掉后恢复自定义颜色. Wi-Fi 和蜂窝网络颜色保持不变.

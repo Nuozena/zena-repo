@@ -1,4 +1,4 @@
-Run specific apps always in Dark/Light Mode始终在暗/亮模式下运行特定应用程序。
+让指定应用始终以深色/浅色模式运行始终在暗/亮模式下运行特定应用程序。
 **插件形态**：设置面板开关
 
 **作用范围**：系统 UI、桌面 SpringBoard
@@ -9,15 +9,15 @@ Run specific apps always in Dark/Light Mode始终在暗/亮模式下运行特定
 
 **功能一览**
 
-- Select apps for Dark Mode...
-- Select apps for Light Mode...
-- **3D Touch**：Dark Mode、Light Mode
-- Show some Love❤️
+- 为深色模式选择应用...
+- 为浅色模式选择应用...
+- **33D Touch**：深色模式、浅色模式
+- 请支持一下❤️
 
 ---
 
 **补充说明**
 
-- Select apps that will always be launched in Dark Mode
-- Select apps that will always be launched in Light Mode
-- Show options in 3D Touch menu
+- 选择始终以深色模式启动的应用
+- 选择始终以浅色模式启动的应用
+- 在 3D Touch 菜单中显示选项

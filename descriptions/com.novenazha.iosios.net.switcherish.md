@@ -1,4 +1,4 @@
-Switch up your switcher- iPad style,调整你的iPhone后台样式为iPad样式，防止冲突。
+改造你的应用切换器- iPad style,调整你的iPhone后台样式为iPad样式，防止冲突。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -17,7 +17,7 @@ Switch up your switcher- iPad style,调整你的iPhone后台样式为iPad样式�
 - **自定义背景模糊**：启用自定义模糊颜色、背景模糊颜色
 - **关闭文件夹**：点击关闭、捏住关闭、应用程序打开时自动关闭文件夹、保留空文件夹
 - 关闭文件夹的不透明度
-- **关闭文件夹着色**：着色图标+边框、支持主题图片、隐藏迷你网格、文件夹图标颜色、自定义颜色alpha、边框颜色
+- **关闭文件夹着色**：着色图标+边框、支持主题图片、隐藏迷你网格、文件夹图标颜色、自定义颜色Alpha、边框颜色
 - 自定义圆角半径
 - 自定义文件夹布局
 - 启用自定义插图
@@ -31,10 +31,10 @@ Switch up your switcher- iPad style,调整你的iPhone后台样式为iPad样式�
 - 注销
 - 👉 添加我的插件源
 - FolderControllerXV-即将推出、捐赠
-- **Smooth Spinner**：Smooth preset1
-- 启用插件、Hide app titles
-- 👉 Add my repo、Free tweaks in BigBoss
-- More improvements coming soon.
+- **平滑旋转**：平滑预设1
+- 启用插件、隐藏应用标题
+- 👉 添加我的源、BigBoss 中的免费插件
+- 更多改进即将推出.
 
 ---
 

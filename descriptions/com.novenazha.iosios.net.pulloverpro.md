@@ -1,4 +1,4 @@
-A better way to multitask！Fix support for iOS16 堪称最好的分屏神器，且是免费的，非常的好用，又好看，真的很不错，冲吧，兄弟们，必装插件。
+更好的多任务处理方式！修复对 iOS16 的支持 堪称最好的分屏神器，且是免费的，非常的好用，又好看，真的很不错，冲吧，兄弟们，必装插件。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、等 1 个应用/进程
@@ -9,17 +9,17 @@ A better way to multitask！Fix support for iOS16 堪称最好的分屏神器，
 
 **功能一览**
 
-- Enable Camera Access
+- 启用相机访问权限
 - 选择收藏应用
-- 左手模式、Dark Mode、QuickSwitch Scale、Hide QuickSwitch Labels
+- 左手模式、深色模式、快捷切换缩放、隐藏 QuickSwitch 标签
 - 横屏时隐藏、触感反馈、键盘避让
-- **Auto-Nubbing**：闲置时自动显示小圆点、Nuber After
-- **Extra Stuff**：@Netskao (Add iOS 14+ support)
+- **自动触摸**：闲置时自动显示小圆点、Nuber After
+- **额外功能**：@Netskao (添加 iOS 14+ 支持)
 
 ---
 
 **补充说明**
 
-- Requires Respring
-- Hold the grabber when closed to show the quickswitch menu. Slide up and down to select.
-- Landscape rotation is not supported, so the app will just remain in portrait mode
+- 需要重启桌面
+- 在关闭时按住抓取器以显示快速切换菜单. 上下滑动以选择.
+- 不支持横屏旋转, 因此应用将保持竖屏模式

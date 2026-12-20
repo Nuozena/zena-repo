@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "长截图 区域截图OCR 截图仅复制。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **基础开关**：启用\n- **长截图**：完成后操作\n- **URL 触发**：长截图（点击复制）、截图（点击复制）\n- **其他作品**：TrollOpen 越狱版、微信液态玻璃插件、巨魔智能体\n- **交流社区**：QQ 群 1：1094778353、QQ 群 2：1084268830\n- **接口设置**：接口地址、API Key、模型\n- **维护**：恢复默认设置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 启用或关闭 SnapVision。关闭后所有截图入口停止工作。\n- 设置长截图拼接完成后的默认处理方式。“询问”会显示现有的复制或保存弹窗。\n- 在支持 URL 调用的工具中使用上列地址。长截图首次调用开始捕获，再次调用结束并生成长截图。\n长截图：prefs:root=long-screenshot\n截图：prefs:root=screenshot\n- 喜欢 SnapVision？这里也有一些我制作的工具。\n- 欢迎加入频道或群聊交流。\n- 使用 OpenAI 兼容接口时，地址应填写到 /v1；请求会由主插件后续实现。"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**0.0.1**\n- 开发者：Charlie Leung"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**0.0.1**\n- 长截图 区域截图OCR 截图仅复制\n- 基础开关：启用\n- 长截图：完成后操作\n- URL 触发：长截图（点击复制）、截图（点击复制）\n- 其他作品：TrollOpen 越狱版、微信液态玻璃插件、巨魔智能体\n- 交流社区：Telegram 频道：@trollopentrollopen、QQ 群 1：1094778353、QQ 群 2：1084268830\n- 接口设置：接口地址、API Key、模型\n- 维护：恢复默认设置"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "长截图 区域截图OCR 截图仅复制。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **基础开关**：启用\n- **长截图**：完成后操作\n- **URL 触发**：长截图（点击复制）、截图（点击复制）\n- **其他作品**：TrollOpen 越狱版、微信液态玻璃插件、巨魔智能体\n- **交流社区**：QQ 群 1：1094778353、QQ 群 2：1084268830\n- **接口设置**：接口地址、API 密钥、模型\n- **维护**：恢复默认设置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 启用或关闭 SnapVision。关闭后所有截图入口停止工作。\n- 设置长截图拼接完成后的默认处理方式。“询问”会显示现有的复制或保存弹窗。\n- 在支持 URL 调用的工具中使用上列地址。长截图首次调用开始捕获，再次调用结束并生成长截图。\n长截图：首选项:root=长截图\n截图：首选项:root=screenshot\n- 喜欢 SnapVision？这里也有一些我制作的工具。\n- 欢迎加入频道或群聊交流。\n- 使用 OpenAI 兼容接口时，地址应填写到 /v1；请求会由主插件后续实现。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**0.0.1**\n- 开发者：Charlie Leung"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**0.0.1**\n- 长截图 区域截图OCR 截图仅复制\n- 基础开关：启用\n- 长截图：完成后操作\n- URL 触发：长截图（点击复制）、截图（点击复制）\n- 其他作品：TrollOpen 越狱版、微信液态玻璃插件、巨魔智能体\n- 交流社区：Telegram 频道：@trollopentrollopen、QQ 群 1：1094778353、QQ 群 2：1084268830\n- 接口设置：接口地址、API 密钥、模型\n- 维护：恢复默认设置"
+    }
+   ]
+  }
+ ]
 }

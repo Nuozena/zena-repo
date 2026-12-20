@@ -1,4 +1,4 @@
-For blocking updates for apps. Downgrading/upgrading does not work.阻止App Store内的软件提示更新，目前是修复支持iOS15系统，所以这个插件需要的依赖非常的多，不建议安装！有强迫症的直接关闭App Store的角标通知即可！另外这个插件降级APP的功能也无法使用，可以用appdata插件代替。
+用于屏蔽应用更新. 降级/升级不可用.阻止App Store内的软件提示更新，目前是修复支持iOS15系统，所以这个插件需要的依赖非常的多，不建议安装！有强迫症的直接关闭App Store的角标通知即可！另外这个插件降级APP的功能也无法使用，可以用appdata插件代替。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、等 4 个应用/进程
@@ -9,10 +9,10 @@ For blocking updates for apps. Downgrading/upgrading does not work.阻止App Sto
 
 **功能一览**
 
-- Follow @CokePokes
+- 关注 @CokePokes
 
 ---
 
 **补充说明**
 
-- All other settings are located in the AppStore app by long pressing the Account button/icon
+- 其他所有设置位于 App Store 应用中，长按账户按钮/图标即可访问

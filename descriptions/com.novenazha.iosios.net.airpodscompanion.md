@@ -1,4 +1,4 @@
-Floating Noise Cancellation control next to volume slider插件作用是美化耳机音量，感觉有点鸡肋哈。
+音量滑块旁边的浮动降噪控件插件作用是美化耳机音量，感觉有点鸡肋哈。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,8 +9,8 @@ Floating Noise Cancellation control next to volume slider插件作用是美化�
 
 **功能一览**
 
-- Companion Style
-- Custom Dismissal Time
+- 配对样式
+- 自定义关闭时间
 
 ---
 

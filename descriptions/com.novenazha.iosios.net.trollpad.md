@@ -1,4 +1,4 @@
-Troll SpringBoard into thinking it's running on iPadOS.仿iPad后台样式，iPad的dock栏，也可以分屏，插件已汉化，安装注销生效！拖动后台分屏。
+让桌面误以为运行在 iPadOS 上.仿iPad后台样式，iPad的dock栏，也可以分屏，插件已汉化，安装注销生效！拖动后台分屏。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：桌面 SpringBoard、系统 UI
@@ -9,5 +9,5 @@ Troll SpringBoard into thinking it's running on iPadOS.仿iPad后台样式，iPa
 
 **功能一览**
 
-- **Stage Manager**：Stage Manager、Display Arrangement (doesn't work?)、Use AirPlay as External Display、Hide resize corners
-- 键盘、Force resizable window for games、iPadOS app switching animation、桌面、Show App Library in Dock、Show Recents in Dock
+- **台前调度**：台前调度、显示器布局 (不起作用?)、将AirPlay用作外接显示器、隐藏调整大小的角标
+- 键盘、强制游戏窗口可调整大小、iPadOS app switching animation、桌面、在程序坞显示 App 资源库、在程序坞显示最近应用

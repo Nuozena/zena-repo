@@ -1,8 +1,8 @@
 ### 1.3.7
 
-- Replace the stock ugly Badges with a BadgeBar.彩色横条
-- Badge Color from：Custom Badge Color
-- Calculation mode
-- Folderbadge color from
-- Badge border color：Custom Bordercolor、Badges as a Bar、X-Offset for Badges、Y-Offset for Badges、Badge Width、Badge Height
-- Special thanks to：Jamie Devvix
+- 用 BadgeBar 替换原生难看的角标.彩色横条
+- 角标颜色来自：自定义角标颜色
+- 计算模式
+- 文件夹角标颜色来自
+- 角标边框颜色：自定义边框颜色、条形角标、角标水平偏移、角标垂直偏移、角标宽度、角标高度
+- 特别感谢：Jamie Devvix

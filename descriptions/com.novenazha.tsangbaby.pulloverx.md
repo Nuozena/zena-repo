@@ -9,17 +9,17 @@
 
 **功能一览**
 
-- **External App Opening**：Enable External URL Routing、通知、Exclude Apps from External URL Routing、Excluded Web Link Domains
+- **外部应用打开**：启用外部 URL 路由、通知、将应用排除在外部 URL 路由之外、已排除的网页链接域名
 - 选择收藏应用
-- 左手模式、双侧手柄、固定手柄、Handle Activation Guard、截图时隐藏手柄、Hide QuickSwitch Labels、手柄大小、隐藏小圆点、圆角半径、圆角半径
-- 横屏时隐藏、触感反馈、Sound Feedback、键盘避让、横屏放大键盘、Portrait Mini Window
-- **Auto-Nubbing**：闲置时自动显示小圆点、圆点出现时机
-- **Extra Stuff**：mlgm (iOS 14+ Adaptation)、Tsangbaby (Detail Improvements)
-- **Currently Maintained**：Tsangbaby Personal Repo
+- 左手模式、双侧手柄、固定手柄、把手激活保护、截图时隐藏手柄、隐藏 QuickSwitch 标签、手柄大小、隐藏小圆点、圆角半径、圆角半径
+- 横屏时隐藏、触感反馈、声音反馈、键盘避让、横屏放大键盘、竖屏小窗
+- **自动触摸**：闲置时自动显示小圆点、圆点出现时机
+- **额外功能**：mlgm (iOS 14+ 自适应)、Tsangbaby (细节改进)
+- **当前维护**：Tsangbaby 个人源
 
 ---
 
 **补充说明**
 
-- Ordinary custom links and eligible Universal Links open in PullOver. Add an app or web domain below when its links should keep the native iOS behavior. System and sensitive links remain native.
-- Hold the grabber when closed to show the quickswitch menu. Slide up and down to select.
+- 普通自定义链接和符合条件的通用链接在 PullOver 中打开. 若某应用或网页域名的链接应保持 iOS 原生行为，请在下方添加. 系统和敏感链接保持原生.
+- 在关闭时按住抓取器以显示快速切换菜单. 上下滑动以选择.

@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "App badges scale with how many notifications you have！一款非常鸡肋的插件，把你的软件图标变成你的软件通知条数，非常的丑！效果看截图，但是可以调整大小，比较鸡肋的插件就暂时不汉化了。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Limit Badge Size\n- Reset all settings"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- If this is disabled, the badge will continue to grow after it reaches its max notifications.\n- This is the max amount of notifications you expect to have on an app. For example, if you set this to 1,000 and an app has that many notifications, the badge will be centered and at its maximum size.\n- Respringing is needed for changes to take effect!"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.1.0**\n- 开发者：Wes"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.1.0**\n- App badges scale with how many notifications you have！一款非常鸡肋的插件，把你的软件图标变成你的软件通知条数，非常的丑！效果看截图，但是可以调整大小，比较鸡肋的插件就暂时不汉化了\n- Max Notifications"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "应用角标随通知数量变化！一款非常鸡肋的插件，把你的软件图标变成你的软件通知条数，非常的丑！效果看截图，但是可以调整大小，比较鸡肋的插件就暂时不汉化了。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 限制角标大小\n- 重置所有设置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 若禁用此项, 角标达到最大通知数后仍会继续变大.\n- 这是你预期某个应用最多收到的通知数. 例如, 若设为 1,000 且某应用有那么多通知, 角标将居中并以最大尺寸显示.\n- 更改生效需要重启桌面!"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.1.0**\n- 开发者：Wes"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.1.0**\n- 应用角标随通知数量变化！一款非常鸡肋的插件，把你的软件图标变成你的软件通知条数，非常的丑！效果看截图，但是可以调整大小，比较鸡肋的插件就暂时不汉化了\n- 最大通知数"
+    }
+   ]
+  }
+ ]
 }

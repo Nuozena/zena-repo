@@ -1,4 +1,4 @@
-Make your battery colourful！电池电量随着电量变化自动换颜色，但是不能自己选择想要的颜色，还不错的一款插件吧，有需要的小伙伴们可以试试。
+让电池多彩！电池电量随着电量变化自动换颜色，但是不能自己选择想要的颜色，还不错的一款插件吧，有需要的小伙伴们可以试试。
 **插件形态**：设置面板开关
 
 **使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
@@ -7,15 +7,15 @@ Make your battery colourful！电池电量随着电量变化自动换颜色，�
 
 **功能一览**
 
-- Colour Battery Widget
-- Override LPM Colours
+- 彩色电池小组件
+- 覆盖低电量模式颜色
 - 充电中
 
 ---
 
 **补充说明**
 
-- When this is disabled, Eliza will not run and iOS will use the default colours.
-- When this is enabled Eliza will use its colours instead of the default low power mode colours.
-- When this is enabled Eliza will use its colours instead of the default charging colours.
-- Click here to update your settings.
+- 禁用此项时, Eliza 不会运行，iOS 将使用默认颜色.
+- 启用后 Eliza 将使用自身颜色替代默认低电量模式颜色.
+- 启用后 Eliza 将使用自身颜色替代默认充电颜色.
+- 点此更新你的设置.

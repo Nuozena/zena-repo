@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "根据应用程序图标为应用程序切换器添加颜色！滚动时有很好的颜色转换。此调整根据当前所选应用程序的应用程序图标颜色为应用程序切换器背景上色。当你在应用程序之间滚动时，颜色会很好地转换。您可以设置首选项的透明度级别。你可以看到的屏幕截图是以20%的透明度拍摄的，然后是50%。不是所有这些颜色的超级粉丝吗？您可以将着色设置为基于应用程序快照而不是应用程序图标。如果你有很多暗模式的应用程序，它看起来很整洁！设置窗格允许您：根据应用程序图标或应用程序快照选择颜色，使用自然颜色（当使用深色主题时，它可以帮助获得更好的颜色检测）设置透明度级别。它经过了充分优化。即使你快速浏览应用程序，你也不会注意到性能上的任何差异。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **DYNAMIC COLOR**：Use alternate color\n- **My other tweaks**：Appaze 2、Sleepizy 2"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- All other changes are applied immediately, no need to respring.\n- Adjust the background transparency percentage.\n- Check out my other tweaks!"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.2**\n- 开发者：AnthoPak"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.2**\n- 根据应用程序图标为应用程序切换器添加颜色！滚动时有很好的颜色转换\n- 此调整根据当前所选应用程序的应用程序图标颜色为应用程序切换器背景上色\n- 当你在应用程序之间滚动时，颜色会很好地转换\n- 您可以设置首选项的透明度级别\n- 你可以看到的屏幕截图是以20%的透明度拍摄的，然后是50%\n- 不是所有这些颜色的超级粉丝吗？您可以将着色设置为基于应用程序快照而不是应用程序图标"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "根据应用程序图标为应用程序切换器添加颜色！滚动时有很好的颜色转换。此调整根据当前所选应用程序的应用程序图标颜色为应用程序切换器背景上色。当你在应用程序之间滚动时，颜色会很好地转换。您可以设置首选项的透明度级别。你可以看到的屏幕截图是以20%的透明度拍摄的，然后是50%。不是所有这些颜色的超级粉丝吗？您可以将着色设置为基于应用程序快照而不是应用程序图标。如果你有很多暗模式的应用程序，它看起来很整洁！设置窗格允许您：根据应用程序图标或应用程序快照选择颜色，使用自然颜色（当使用深色主题时，它可以帮助获得更好的颜色检测）设置透明度级别。它经过了充分优化。即使你快速浏览应用程序，你也不会注意到性能上的任何差异。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **动态颜色**：使用备用颜色\n- **我的其他调整**：Appaze 2、Sleepizy 2"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 其他所有更改立即生效, 无需重启桌面.\n- 调整背景透明度百分比.\n- 查看我的其他插件!"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.2**\n- 开发者：AnthoPak"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.2**\n- 根据应用程序图标为应用程序切换器添加颜色！滚动时有很好的颜色转换\n- 此调整根据当前所选应用程序的应用程序图标颜色为应用程序切换器背景上色\n- 当你在应用程序之间滚动时，颜色会很好地转换\n- 您可以设置首选项的透明度级别\n- 你可以看到的屏幕截图是以20%的透明度拍摄的，然后是50%\n- 不是所有这些颜色的超级粉丝吗？您可以将着色设置为基于应用程序快照而不是应用程序图标"
+    }
+   ]
+  }
+ ]
 }

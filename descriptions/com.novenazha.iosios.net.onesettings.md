@@ -1,4 +1,4 @@
-OneSettings为设置应用程序带来了全面的个性化界面定制功能，用户可以通过自定义颜色、背景图片和单元格尺寸等来实现独特的设置界面。对于许多iPhone用户而言，设置应用程序是日常使用中不可或缺的一部分，无论是用于调整网络设置、启用/禁用特定功能，还是仅查看设备硬件和软件信息。对于越狱用户来说，设置应用程序更是访问众多插件自定义选项的必经之路。然而，长期以来，设置应用程序的界面设计并未有显著改变，依旧保持着原有的简洁风格。OneSettings，这款由iOS开发人员Nightwind最新推出的越狱插件，旨在为用户提供更加多样化的设置应用程序体验。
+OneSettings为设置应用程序带来了全面的个性化界面定制功能，用户可以通过自定义颜色、背景图片和单元格尺寸等来实现独特的设置界面。对于许多iPhone用户而言，设置应用程序是日常使用中不可或缺的一部分，无论是用于调整网络设置、启用/禁用特定功能，还是仅查看设备硬件和软件信息。对于越狱用户来说，设置应用程序更是访问众多插件自定义选项的必经之路。然而，长期以来，设置应用程序的界面设计并未有显著改变，依旧保持着原有的简洁风格。OneSettings，这款由iOS开发人员夜风最新推出的越狱插件，旨在为用户提供更加多样化的设置应用程序体验。
 **插件形态**：设置面板开关
 
 **作用范围**：设置
@@ -9,51 +9,51 @@ OneSettings为设置应用程序带来了全面的个性化界面定制功能，
 
 **功能一览**
 
-- Stock iCloud Cell、Hide Search Icon、Hide Account Icon、iCloud Profile Picture、Alternative Account Icon、Hide Profile Picture
-- Enable Custom Names
+- 原生 iCloud 条目、隐藏搜索图标、隐藏账户图标、iCloud 头像、备用账户图标、隐藏头像
+- 启用自定义名称
 - 背景颜色
 - 深色模式颜色、浅色模式颜色、文字颜色
-- **Custom Image**：Dark Image、Light Image
+- **自定义图像**：深色图片、浅色图片
 - **边框颜色**：边框颜色
-- **Title Color**：Title Color
-- **Label Colors**：Top Label Color、Bottom Label Color
-- **Switch Colors**：On Color、Off Color
-- Manual Slider Adjustment
-- **Force Landscape Mode**：Force Landscape Mode、Custom Ratio
-- Banner Spacer
-- Center Labels、Center Labels in Submenus
-- Spoof Storage、Amount (GB)
-- **Advanced Storage**：Advanced Storage Details
-- **Search Bar**：Hide Search Bar、背景
-- Show Jailbreak Icon、Clear Jailbreak Icon Cache、Show Device and iOS
-- Default Tweak Icon
-- Hide Scrollbars
-- **Navbar Menu**：Utility Navbar Menu、Menu Confirmation Popup
-- **iOS Update**：Hide Update Badge、Hide Software Update Cell
-- **Uptime Cell**：Uptime Cell
-- **Sensitive Info**：Hide Sensitive Info
-- Model Name、Model Number、Serial Number
-- **Battery Spoofing**：Battery Spoofing
-- **Position of Search Button**：X-offset、Y-offset
-- **General Customization**：Table Cells、Account Cell
-- Import Preset、Export Preset
-- **Apple ID Suggestions, Software Update Notices, etc.**：Follow Up
-- **Add/Remove Table Cells**：飞行模式、Wi-Fi、Personal Hotspot
-- Do Not Disturb、Screen Time
-- Control Center、Display & Brightness、桌面、Siri & Search、Emergency SOS、通知
-- TV Provider、Game Center
-- Third Party Apps、System Apps
-- **Cell Hiding & Grouping**：Group Connectivity、通知、Group General、Table Cell Customization
-- Table Cell Height
+- **标题颜色**：标题颜色
+- **标签颜色**：顶部标签颜色、底部标签颜色
+- **开关颜色**：开启颜色、关闭颜色
+- 手动调整滑块
+- **强制横屏模式**：强制横屏模式、自定义比例
+- 横幅间距
+- 居中标签、子菜单中标签居中
+- 伪装存储、Amount (GB)
+- **高级存储**：高级存储详情
+- **搜索栏**：隐藏搜索栏、背景
+- 显示越狱图标、清除越狱图标缓存、显示设备和 iOS 版本
+- 默认插件图标
+- 隐藏滚动条
+- **导航栏菜单**：实用导航栏菜单、菜单确认弹窗
+- **iOS 更新**：隐藏更新角标、隐藏软件更新条目
+- **运行时间单元**：运行时间单元
+- **敏感信息**：隐藏敏感信息
+- 型号名称、型号编号、序列号
+- **电量伪装**：电量伪装
+- **搜索按钮位置**：水平偏移、垂直偏移
+- **通用自定义**：表格单元格、账户条目
+- 导入预设、导出预设
+- **Apple ID 建议, 软件更新通知, etc.**：后续处理
+- **添加/移除表格单元格**：飞行模式、Wi-Fi、个人热点
+- 勿扰模式、屏幕使用时间
+- 控制中心、显示 & 亮度、桌面、Siri & 搜索、紧急呼叫 SOS、通知
+- 电视服务商、游戏中心
+- 第三方应用、系统应用
+- **隐藏条目 & 分组**：连接分组、通知、通用分组、表格单元格自定义
+- 表格单元格高度
 - 圆角半径
-- 副标题、Remove Separators、Arrow Accessory、Hide Switches、Disable Detail Labels、Highlight Table Cells
-- Show IP for Wi-Fi、Show Amount of Storage
-- Settings Title Visible、Center Settings Title、Bold Settings Title、Small Settings Title
+- 副标题、移除分隔线、箭头附件、隐藏开关、禁用详情标签、高亮表格单元格
+- 显示 Wi-Fi 的 IP、显示存储容量
+- 显示设置标题、设置标题居中、粗体设置标题、小号设置标题
 
 ---
 
 **补充说明**
 
-- - OneUI by Samsung Electronics Co. Ltd. -
-- If enabled, you will be able to double tap on slider cells to manually type in a value for them.
-- If enabled, sensitive info will be hidden during screenshots and screen recordings.
+- - OneUI，三星电子有限公司出品. Ltd. -
+- 如已启用, 双击滑块条目即可手动输入数值.
+- 如已启用, 截图和录屏时将隐藏敏感信息.

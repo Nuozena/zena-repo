@@ -9,15 +9,15 @@
 
 **功能一览**
 
-- **Invisible Modules**：Show Modules、Number of Modules
-- Portrait Size、Landscape Size、Rearrange Toggles
-- Show Artwork
-- **Screen Mirroring**：Module Size
-- **Weather Widget**：Open Weather App、背景、背景
+- **隐藏模块**：显示模块、模块数量
+- 竖屏尺寸、横屏尺寸、重排开关
+- 显示封面
+- **屏幕镜像**：模块尺寸
+- **天气小工具**：打开天气应用、背景、背景
 
 ---
 
 **补充说明**
 
-- To customize your modules navigate to:
-Settings -> Control Center -> Invisible Module #.
+- 要自定义模块请前往:
+设置 -> 控制中心 -> 隐藏模块 #.

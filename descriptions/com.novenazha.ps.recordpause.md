@@ -1,4 +1,4 @@
-Pauses/resumes video recording in iOS Camera app。
+在 iOS 相机应用中暂停/恢复录像。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：等 1 个应用/进程

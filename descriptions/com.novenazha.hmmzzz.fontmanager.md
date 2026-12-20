@@ -1,4 +1,4 @@
-iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide。
+iOS 16+ 全局字体管理器，支持 常规无根 与 RootHide。
 可在 App 内导入 ZIP、TTF、TTC 和 OTF 字体，创建并切换多套字体方案，
 将字体安全应用到整个系统，也可以随时恢复系统默认字体。
 .

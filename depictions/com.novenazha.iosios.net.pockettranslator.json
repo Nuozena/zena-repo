@@ -1,45 +1,45 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Lightweight & convenient translator.Pocket Translator 向控制中心添加了一个 CC 模块，当点击该模块时，会显示您选择的翻译器（即 Google、DeepL 等）。感觉有点鸡肋。\n**插件形态**：控制中心模块\n\n**使用方式**：安装后进入「设置」→ 控制中心，编辑控制中心项目即可找到本插件新增的开关"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**2.1.0**\n- 开发者：Ginsu"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**2.1.0**\n- Lightweight & convenient translator.Pocket Translator 向控制中心添加了一个 CC 模块，当点击该模块时，会显示您选择的翻译器（即 Google、DeepL 等）\n- 感觉有点鸡肋"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "Lightweight & 便捷的翻译器.口袋翻译器 向控制中心添加了一个 CC 模块，当点击该模块时，会显示您选择的翻译器（即 Google、DeepL 等）。感觉有点鸡肋。\n**插件形态**：控制中心模块\n\n**使用方式**：安装后进入「设置」→ 控制中心，编辑控制中心项目即可找到本插件新增的开关"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.1.0**\n- 开发者：Ginsu"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**2.1.0**\n- Lightweight & 便捷的翻译器.口袋翻译器 向控制中心添加了一个 CC 模块，当点击该模块时，会显示您选择的翻译器（即 Google、DeepL 等）\n- 感觉有点鸡肋"
+    }
+   ]
+  }
+ ]
 }

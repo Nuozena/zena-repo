@@ -1,4 +1,4 @@
-Awesome TV turning off animation for locking！一款非常不错的锁屏动画插件，模仿电视机关闭的动画，看起来很复古！安装注销即可生效！喜欢美化的小伙伴们都惊呆了。
+很棒的锁屏电视关机动画！一款非常不错的锁屏动画插件，模仿电视机关闭的动画，看起来很复古！安装注销即可生效！喜欢美化的小伙伴们都惊呆了。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,11 +9,11 @@ Awesome TV turning off animation for locking！一款非常不错的锁屏动画
 
 **功能一览**
 
-- 低电量模式、Glow Effect、Use Smooth Animation、Rotate With Screen
-- Reset all settings
+- 低电量模式、发光效果、使用平滑动画、随屏幕旋转
+- 重置所有设置
 
 ---
 
 **补充说明**
 
-- Respringing is NOT needed for changes to take effect!
+- 更改生效无需重启桌面!

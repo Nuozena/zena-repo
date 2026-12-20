@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "iOS 16 Style Battery Indicator一款模仿iOS16电池的插件，也可以更改电池的填充颜色，还不错，免费插件，需要的小伙伴们可以下载！已经汉化完成。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置、等 2 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Percent Color、文字颜色\n- Fill Color\n- 字号\n- 充电中\n- 低电量\n- **Control Center**：Enable Battery Info"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.4**\n- 开发者：MTAC"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.4**\n- iOS 16 Style Battery Indicator一款模仿iOS16电池的插件，也可以更改电池的填充颜色，还不错，免费插件，需要的小伙伴们可以下载！已经汉化完成\n- Control Center：Enable Battery Info"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "iOS 16 风格电量指示器一款模仿iOS16电池的插件，也可以更改电池的填充颜色，还不错，免费插件，需要的小伙伴们可以下载！已经汉化完成。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置、等 2 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 百分比颜色、文字颜色\n- 填充颜色\n- 字号\n- 充电中\n- 低电量\n- **控制中心**：启用电池信息"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.4**\n- 开发者：MTAC"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.4**\n- iOS 16 风格电量指示器一款模仿iOS16电池的插件，也可以更改电池的填充颜色，还不错，免费插件，需要的小伙伴们可以下载！已经汉化完成\n- 控制中心：启用电池信息"
+    }
+   ]
+  }
+ ]
 }

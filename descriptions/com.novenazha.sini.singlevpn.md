@@ -9,11 +9,11 @@
 
 **功能一览**
 
-- Reverse Indicator
+- 反向指示器
 - 浅色模式颜色、深色模式颜色、将 5G 显示为 5G+、重置外观
 
 ---
 
 **补充说明**
 
-- “Reverse Indicator” will change the appearance of the VPN indicator when the VPN is NOT connected.
+- “反向指示器” 当 VPN 未连接时，VPN 指示器的外观将发生变化.

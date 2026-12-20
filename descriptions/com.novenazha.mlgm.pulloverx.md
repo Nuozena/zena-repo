@@ -9,23 +9,23 @@
 
 **功能一览**
 
-- Recent Apps Count、选择收藏应用
-- Panel Animation、左手模式、QuickSwitch Left Side、双侧手柄、固定手柄、截图时隐藏手柄、Hide QuickSwitch Labels、手柄大小、图标大小、Handle Opacity、Idle Kill After、Card Aspect Ratio、Landscape Card Aspect Ratio、Card Width、Card Height、圆角半径、隐藏小圆点
-- 横屏时隐藏、键盘、Card Ratio Exclusion Apps、触感反馈、键盘避让、横屏放大键盘
-- **Auto-Nubbing**：闲置时自动显示小圆点、圆点出现时机
+- 最近应用数量、选择收藏应用
+- 面板动画、左手模式、快捷切换左侧、双侧手柄、固定手柄、截图时隐藏手柄、隐藏 QuickSwitch 标签、手柄大小、图标大小、把手透明度、闲置后结束进程、卡片宽高比、横屏卡片宽高比、卡片宽度、卡片高度、圆角半径、隐藏小圆点
+- 横屏时隐藏、键盘、卡片比例排除应用、触感反馈、键盘避让、横屏放大键盘
+- **自动触摸**：闲置时自动显示小圆点、圆点出现时机
 - **跳转路由**：跳转到视频框
-- **Extra Stuff**：mlgm (iOS 14+ Adaptation)
-- **Currently Maintained**：mlgm Personal Repo
+- **额外功能**：mlgm (iOS 14+ 自适应)
+- **当前维护**：mlgm 个人源
 
 ---
 
 **补充说明**
 
-- Hold the grabber when closed to show the quickswitch menu. Slide up and down to select.
-- How many recent apps to show when no favorites are selected.
-- Custom card width in pt. Only applies when portrait aspect ratio is set to "Custom".
-- Custom card height in pt. Only applies when portrait aspect ratio is set to "Custom".
-- Keyboard avoiding: adjusts input field occlusion. If an app's input field cannot display properly, check it in Keyboard Avoid Apps.
-- Selected apps always use the original ratio without changing the card size.
+- 在关闭时按住抓取器以显示快速切换菜单. 上下滑动以选择.
+- 未选择收藏时显示多少个最近应用.
+- 自定义卡片宽度（点）. 仅在竖屏比例设为…时生效 "自定义".
+- 自定义卡片高度（点）. 仅在竖屏比例设为…时生效 "自定义".
+- 键盘避让: 调整输入框遮挡. 若某应用的输入框无法正常显示, 在「键盘避让应用」中勾选它.
+- 选中的应用始终使用原始比例，不更改卡片大小.
 - 当从其他应用跳转到某个应用时，把目标应用放到视频框（副窗口）而不是全屏启动。通过 URL 打开的应用同样会被路由。桌面点击图标不受影响。
-- This build was modified by mlgm based on PullOver Pro.
+- 此版本由 mlgm 基于 PullOver Pro 修改.

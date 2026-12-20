@@ -1,4 +1,4 @@
-让刘海承载通知、活动与可调玻璃外观。Notch activities, notifications and adjustable glass for iOS 15–26。
+让刘海承载通知、活动与可调玻璃外观。灵动岛活动, 适用于 iOS 15 的通知和可调玻璃效果–26。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、等 10 个应用/进程

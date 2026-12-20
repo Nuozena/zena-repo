@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Control your text or translate as you wish。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **功能说明**：竖屏时X轴位置(左<-->右)；球不被Snapper截图界面遮挡；横屏时X轴位置(左<-->右)；QQ 支持 8.9.58 及以下版本；跳转链接和搜索时复制选词；Things 3.17.2 测试可用；HammerIt 模式选择；怎么获取百度appid和appkey，点我\n- **可调项**：推特联系反馈、启用搜索按钮、搜索按钮自定义文本、移除浏览量按钮、总开关、切换翻译服务、启用分词按钮、长按项目触发、启用翻译按钮、使用说明、谷歌API、保留全部、搜索按钮使用图标、Base64解码"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.7.1**\n- 开发者：lclrc(SquidForce)"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.7.1**\n- Control your text or translate as you wish\n- 作用范围：系统 UI\n- 安装后可在「设置」中调整各项参数"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "按需控制文字或翻译。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：竖屏时X轴位置(左<-->右)；球不被Snapper截图界面遮挡；横屏时X轴位置(左<-->右)；QQ 支持 8.9.58 及以下版本；跳转链接和搜索时复制选词；Things 3.17.2 测试可用；HammerIt 模式选择；怎么获取百度appid和appkey，点我\n- **可调项**：推特联系反馈、启用搜索按钮、搜索按钮自定义文本、移除浏览量按钮、总开关、切换翻译服务、启用分词按钮、长按项目触发、启用翻译按钮、使用说明、谷歌API、保留全部、搜索按钮使用图标、Base64解码"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.7.1**\n- 开发者：lclrc(SquidForce)"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.7.1**\n- 按需控制文字或翻译\n- 作用范围：系统 UI\n- 安装后可在「设置」中调整各项参数"
+    }
+   ]
+  }
+ ]
 }

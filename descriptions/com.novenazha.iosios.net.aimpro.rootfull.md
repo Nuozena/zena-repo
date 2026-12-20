@@ -1,4 +1,4 @@
-iOS 16 Style Time & Date Lockscreen锁屏美化，iOS16风格。
+iOS 16 风格时间 & 日期锁屏锁屏美化，iOS16风格。
 **插件形态**：设置面板开关
 
 **使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
@@ -9,38 +9,38 @@ iOS 16 Style Time & Date Lockscreen锁屏美化，iOS16风格。
 
 - AIM Pro v1.0.3、自定义
 - Ali Maulana
-- **Other Tweak**：AIM (free)
-- Date Option
-- Enable Date、Format、Save Format、Calendar Alternate
-- 自定义颜色、Icon Weather Color
-- Enable Custom Font、Choose Custom Font、字号
-- Update on LastLook
-- Enable Text Shadow、Shadow Color
-- 通知、垂直偏移、Custom Text No Older、文字
-- Custom Text Swipe Up
-- Disable A-Font
-- 充电中、手电筒、Hide Quick Actions (Camera)
-- Enable Time、24 Hour
-- Enable Widget、Show Widget on LastLook
-- Widget High & Low
-- Widget Sunrise / Sunset / Alarm、24 Hour Format、Event range from %i days
-- Widget Battery
-- Label Color
-- Size & Position
+- **其他调整**：AIM (免费)
+- 日期选项
+- 启用日期、格式、保存格式、备用日历
+- 自定义颜色、图标天气颜色
+- 启用自定义字体、选择自定义字体、字号
+- 在 LastLook 上更新
+- 启用文字阴影、阴影颜色
+- 通知、垂直偏移、自定义文字「无更早」、文字
+- 自定义文字「上滑」
+- 禁用 A-Font
+- 充电中、手电筒、隐藏快捷操作 (Camera)
+- 启用时间、24 小时
+- 启用小组件、在 LastLook 上显示小组件
+- 小组件最高温 & 最低
+- 小组件日出 / Sunset / Alarm、24 小时格式、事件范围来自 %i 天
+- 小组件电量
+- 标签颜色
+- 大小 & 位置
 
 ---
 
 **补充说明**
 
-- E= Day, d= Date, M= Mount, Y = Year
+- E= Day, d= 日期, M= Mount, Y = Year
 
-Example :
-EEEE d, MMM Y = Saturday 15, Oct 2022
-- Disable A-Font requires a respring
-If after respring there is no change, just respring again
-- To enable 24 Hour (HH:mm) time based on the Time & Date on your Device
+示例 :
+EEEE d（星期全称）, MMM Y（月份年份） = 星期六 15, Oct 2022
+- 禁用 A-Font 需要重启桌面
+若重启桌面后无变化, 再重启一次即可
+- 启用 24 小时制 (HH:mm) 基于设备时间 & 设备上的日期
 
-h= Hour, m= Minute
+h= 小时, m= Minute
 
-Example :
+示例 :
 HH:mm = 21:41 / h:mm = 9:41

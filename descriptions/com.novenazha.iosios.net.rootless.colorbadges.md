@@ -7,17 +7,17 @@ ColorBadges彩色角标，已带汉化包。安装前确保使用的Fugu15和Ell
 
 **功能一览**
 
-- Apex & Zenith Folder Support
-- **Color Analysis**：Use unthemed icons to fetch colors
-- Borders Enabled、Use Legacy Borders
-- **Color Options**：Always White Text/Borders
+- Apex & 支持 Zenith 文件夹
+- **颜色分析**：使用无主题图标获取颜色
+- 启用边框、使用旧版边框
+- **颜色选项**：文字/边框始终为白色
 
 ---
 
 **补充说明**
 
-- Changes require a respring.
-- Enable to treat Apex and Zenith folders as normal folders.
-- Useful for glyph themes. Requires Snowboard.
-- Enable legacy borders to have pre 1.0.5 borders. Use this if you're having trouble with transparency.
-- Enable this if you want borders/text to always be white.
+- 更改需要重启桌面.
+- 启用后将 Apex 和 Zenith 文件夹视为普通文件夹.
+- 适用于图标字符主题. 需要 SnowBoard.
+- 启用旧版边框以使用 1.0 之前样式.0.5 borders. 遇到透明度问题时使用此选项.
+- 若希望边框/文字始终为白色请启用.

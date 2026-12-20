@@ -1,4 +1,4 @@
-降低一个版本号以证明我不劫持，但插件已同步更新为最新版！Snowboard theming engine优秀的iOS主题平台，可以换iOS主题，主题可以添加主题源zhuti.iosios.net直接进行更换，非常的简单。
+降低一个版本号以证明我不劫持，但插件已同步更新为最新版！SnowBoard 主题引擎优秀的iOS主题平台，可以换iOS主题，主题可以添加主题源zhuti.iosios.net直接进行更换，非常的简单。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、系统 UI

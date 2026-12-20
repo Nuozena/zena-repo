@@ -1,10 +1,10 @@
 ### 1.4.1-8
 
-- A proper homescreen layout editor for iOS 13-16自定义桌面图标布局，可以修改5x5布局，移除APP名称显示！美化桌面，非常的好看！桌面点三下，快速进入插件设置！非常的好用，效果看截图！推荐使用本版本，国人更新的，很久的版本了
-- Drop Shadow：Enable Drop Shadow
-- Background Blur：Show Background Blur
-- Blur Tint：Enable Tint、Blur Tint Style
-- Open From
-- Editor Behavior：Show Tooltips
-- Activation Settings：Hide Actions、Disable Tap Gesture
-- Homescreen Gestures：Disable Today View、Disable App Library
+- 适用于 iOS 13-16 的主屏幕布局编辑器自定义桌面图标布局，可以修改5x5布局，移除APP名称显示！美化桌面，非常的好看！桌面点三下，快速进入插件设置！非常的好用，效果看截图！推荐使用本版本，国人更新的，很久的版本了
+- 阴影：启用投影
+- 背景模糊：显示背景模糊
+- 模糊色调：启用色调、模糊色调样式
+- 打开自
+- 编辑器行为：显示工具提示
+- 激活设置：隐藏操作、禁用轻点手势
+- 主屏幕手势：禁用「今天」视图、禁用 App 资源库

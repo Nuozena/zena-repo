@@ -1,4 +1,4 @@
-Enables the ability to install unsigned/fakesigned iOS applications。
+启用安装未签名/伪签名的 iOS 应用程序的功能。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：等 2 个应用/进程

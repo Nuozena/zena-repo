@@ -1,4 +1,4 @@
-仅仅在iOS15.4.1上测试可行，iOS 16不行就卸载等更新，Bubble Apps 是一种新的自由方式，可让您的应用程序在 iPhone 上的任何位置都随处可见。创建这些气泡后，您可以将它们拖动到屏幕上的任何位置，然后选择哪些屏幕将包含这些气泡。它是精心制作的，考虑到了很多用户驱动的体验和温柔的爱的触感。效果看截图介绍。
+仅仅在iOS15.4.1上测试可行，iOS 16不行就卸载等更新，气泡应用 是一种新的自由方式，可让您的应用程序在 iPhone 上的任何位置都随处可见。创建这些气泡后，您可以将它们拖动到屏幕上的任何位置，然后选择哪些屏幕将包含这些气泡。它是精心制作的，考虑到了很多用户驱动的体验和温柔的爱的触感。效果看截图介绍。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,13 +9,13 @@
 
 **功能一览**
 
-- **Badges Settings**：通知
-- **Badges Customizations**：Badge Frame Color、文字颜色
-- **FLOATING BUBBLES**：Enable Floating Bubble Apps
-- Use Round Icons、Dim Bubbles after few seconds、Bubble Always Dimmed、Bubbles Size (Default: 50)、Bubble Frame Color
-- Show ONLY in APPS、Show ONLY in Springboard、Show ONLY in Lockscreen、Hide In Lockscreen、Hide In Control Center、Hide In Springboard、Hide In All Apps、Hide In Specific Apps、Stick to sides
-- **Lockscreen Apps Edit**：Enable Lockscreen Apps
-- LS Applications、Edit LS Apps Position、背景、长按
+- **角标设置**：通知
+- **角标自定义**：角标边框颜色、文字颜色
+- **悬浮气泡**：启用悬浮气泡应用
+- 使用圆形图标、数秒后使气泡变暗、气泡始终变暗、气泡大小 (默认: 50)、气泡边框颜色
+- 仅在应用内显示、仅在桌面显示、仅在锁屏显示、在锁屏隐藏、在控制中心隐藏、在桌面隐藏、在所有应用中隐藏、在指定应用中隐藏、贴靠两侧
+- **编辑锁屏应用**：启用锁屏应用
+- 锁屏应用、编辑锁屏应用位置、背景、长按
 - 开启
 - **浮动气泡设置**：浮动气泡设置
 - **锁屏气泡设置**：锁定屏幕设置
@@ -28,10 +28,10 @@
 
 **补充说明**
 
-- Choose which Bubble Apps you want to see
-- Style your Bubble Apps
-- Choose where you want the Bubble Apps to be hidden
+- 选择要显示的悬浮气泡应用
+- 设置悬浮气泡应用样式
+- 选择悬浮气泡应用的隐藏位置
 - 这些更改将影响您的浮动气泡应用程序
 - 这些更改将影响您的锁屏应用程序图标
 - 这些更改将影响您的气泡通知徽章设置
-- Made by: 0xkuj | v3.0.0搬运工源🇨🇳
+- 制作方：: 0xkuj | v3.0.0搬运工源🇨🇳

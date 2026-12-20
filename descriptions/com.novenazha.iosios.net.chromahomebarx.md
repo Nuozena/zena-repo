@@ -9,10 +9,10 @@
 
 **功能一览**
 
-- **Wave Settings**：Animation Direction、间隔
-- **Fade Style Settings**：Fade Color 1、Fade Color 2
-- **Breathing Style Settings**：Breathing Color
-- **Static Style Settings**：Static Color
+- **波纹设置**：动画方向、间隔
+- **淡入淡出样式设置**：渐变颜色 1、渐变色 2
+- **呼吸样式设置**：呼吸灯颜色
+- **静态样式设置**：静态颜色
 
 ---
 

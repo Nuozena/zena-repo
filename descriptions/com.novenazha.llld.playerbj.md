@@ -1,4 +1,4 @@
-Hide player Notification background。全透版本，隐藏播放器通知背景-rootless。
+隐藏播放器通知背景。全透版本，隐藏播放器通知背景-rootless。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

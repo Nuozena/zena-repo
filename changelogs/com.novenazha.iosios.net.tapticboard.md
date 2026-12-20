@@ -1,4 +1,4 @@
 ### 1.2
 
-- Taptic keyboard without any lag！原生键盘添加震动反馈
+- 无延迟的触感键盘！原生键盘添加震动反馈
 - 震动模式

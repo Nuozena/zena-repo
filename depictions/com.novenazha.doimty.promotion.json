@@ -1,45 +1,45 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI、桌面 SpringBoard、等 2 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.0.15-1**\n- 开发者：doimty"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.0.15-1**\n- High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.\n**1.0.8**\n- Force global 120Hz ProMotion, bypass the 80Hz system cap. iPhone 13 Pro and above only.\n**1.0.7**\n- Force global 120Hz ProMotion, bypass the 80Hz system cap. iPhone 13 Pro and above only."
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "针对支持的iPhone Pro机型的高刷新率策略调整, 随应用和系统刷新请求, 持久的桌面保活, 以及自动游戏感知调节。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI、桌面 SpringBoard、等 2 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.15-1**\n- 开发者：doimty"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.0.15-1**\n- 针对支持的iPhone Pro机型的高刷新率策略调整, 随应用和系统刷新请求, 持久的桌面保活, 以及自动游戏感知调节.\n**1.0.8**\n- 强制全局 120Hz 高刷, 绕过系统 80Hz 上限. 仅限 iPhone 13 Pro 及以上.\n**1.0.7**\n- 强制全局 120Hz 高刷, 绕过系统 80Hz 上限. 仅限 iPhone 13 Pro 及以上."
+    }
+   ]
+  }
+ ]
 }

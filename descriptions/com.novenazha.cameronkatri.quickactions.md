@@ -1,5 +1,5 @@
-QuickActions。
-Quickly launch apps from the lockscreen
+快速操作。
+从锁屏快速启动应用
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

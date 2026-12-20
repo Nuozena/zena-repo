@@ -1,5 +1,5 @@
 ### 1.2.3
 
-- Independent circular app launcher for iOS 15 and later
+- 适用于 iOS 15 及以上的独立圆形应用启动器
 - 作用范围：springboard
 - 安装后可在「设置」中调整各项参数

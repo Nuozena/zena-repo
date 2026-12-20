@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Find your iPhone using your Bluetooth devices！使用蓝牙设备查找iPhone。再也不要搜索你的iPhone了！你丢了手机，你知道它在你的房子里、床上或包里，但你没能找到它？只需连续两次（或多次）打开任何蓝牙设备，您的手机就会开始响起、振动和闪烁！它工作的唯一条件是您的手机已启用蓝牙。即使您处于静音模式或“请勿打扰”，它也能工作。它适用于之前与您的手机配对的每一个蓝牙设备（但您也可以仅限于选定的设备，例如，如果您希望它只适用于您的AirPods）。触发警报所需的重复次数是可配置的（最多5次）。每个警报选项（振铃、振动、闪烁）都可以在设置中禁用。有一个选项可以播放渐强的铃声，这样如果你的手机就在你旁边，它就不会伤害你的耳朵。当警报触发时，它会在你的iPhone上显示一个停止按钮，这样你就可以取消警报。笔记：•AirPods的连接/断开大约需要5秒。AirPods的过程是：打开机箱，等待5秒，关闭，等待5秒钟，打开，等待5分钟。•最大距离可能约为10m。如果你想尝试使用BlueFinder获得的距离，只需将iPhone放在另一个房间，并启用蓝牙设备即可查看它们是否自。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- 开启\n- **设置**：要触发的重复次数、所有蓝牙设备、仅限于某些设备\n- **警报模式**：播放声音、振动、闪烁\n- **杂项**：在手机上显示停止提醒、声音渐强\n- **搬运工源🇨🇳汉化分享-iosios.net\n作者的一些其它收费插件如下，都能在搬运工源免费下载！**：Appaze 2、Sleepizy 2\n- **仅限以下设备进行检测**：设备1、Device 2、Device 3"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 所有其他更改都会立即应用，无需重新响应。\n- Check out my other tweaks!\n- Write above the exact name of the devices you want BlueFinder to work with."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.1.3**\n- 开发者：AnthoPak"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.1.3**\n- Find your iPhone using your Bluetooth devices！使用蓝牙设备查找iPhone\n- 再也不要搜索你的iPhone了！你丢了手机，你知道它在你的房子里、床上或包里，但你没能找到它？只需连续两次（或多次）打开任何蓝牙设备，您的手机就会开始响起、振动和闪烁！它工作的唯一条件是您的手机已启用蓝牙\n- 即使您处于静音模式或“请勿打扰”，它也能工作\n- 它适用于之前与您的手机配对的每一个蓝牙设备（但您也可以仅限于选定的设备，例如，如果您希望它只适用于您的AirPods）\n- 触发警报所需的重复次数是可配置的（最多5次）\n- 每个警报选项（振铃、振动、闪烁）都可以在设置中禁用"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "通过蓝牙设备查找你的 iPhone！使用蓝牙设备查找iPhone。再也不要搜索你的iPhone了！你丢了手机，你知道它在你的房子里、床上或包里，但你没能找到它？只需连续两次（或多次）打开任何蓝牙设备，您的手机就会开始响起、振动和闪烁！它工作的唯一条件是您的手机已启用蓝牙。即使您处于静音模式或“请勿打扰”，它也能工作。它适用于之前与您的手机配对的每一个蓝牙设备（但您也可以仅限于选定的设备，例如，如果您希望它只适用于您的AirPods）。触发警报所需的重复次数是可配置的（最多5次）。每个警报选项（振铃、振动、闪烁）都可以在设置中禁用。有一个选项可以播放渐强的铃声，这样如果你的手机就在你旁边，它就不会伤害你的耳朵。当警报触发时，它会在你的iPhone上显示一个停止按钮，这样你就可以取消警报。笔记：•AirPods的连接/断开大约需要5秒。AirPods的过程是：打开机箱，等待5秒，关闭，等待5秒钟，打开，等待5分钟。•最大距离可能约为10m。如果你想尝试使用BlueFinder获得的距离，只需将iPhone放在另一个房间，并启用蓝牙设备即可查看它们是否自。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 开启\n- **设置**：要触发的重复次数、所有蓝牙设备、仅限于某些设备\n- **警报模式**：播放声音、振动、闪烁\n- **杂项**：在手机上显示停止提醒、声音渐强\n- **搬运工源🇨🇳汉化分享-iosios.net\n作者的一些其它收费插件如下，都能在搬运工源免费下载！**：Appaze 2、Sleepizy 2\n- **仅限以下设备进行检测**：设备1、设备 2、设备 3"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 所有其他更改都会立即应用，无需重新响应。\n- 查看我的其他插件!\n- 在上方填写你希望 BlueFinder 配合使用的设备的准确名称."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.1.3**\n- 开发者：AnthoPak"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.1.3**\n- 通过蓝牙设备查找你的 iPhone！使用蓝牙设备查找iPhone\n- 再也不要搜索你的iPhone了！你丢了手机，你知道它在你的房子里、床上或包里，但你没能找到它？只需连续两次（或多次）打开任何蓝牙设备，您的手机就会开始响起、振动和闪烁！它工作的唯一条件是您的手机已启用蓝牙\n- 即使您处于静音模式或“请勿打扰”，它也能工作\n- 它适用于之前与您的手机配对的每一个蓝牙设备（但您也可以仅限于选定的设备，例如，如果您希望它只适用于您的AirPods）\n- 触发警报所需的重复次数是可配置的（最多5次）\n- 每个警报选项（振铃、振动、闪烁）都可以在设置中禁用"
+    }
+   ]
+  }
+ ]
 }

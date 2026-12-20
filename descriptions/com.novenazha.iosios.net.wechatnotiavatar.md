@@ -1,4 +1,4 @@
-Display Notification Avatars for WeChat App using iOS15 APIs微信来消息通知显示好友头像，仅越狱Rootless可用！可以说是非常的骚气的！效果看截图。
+使用 iOS15 API 为微信应用显示通知头像微信来消息通知显示好友头像，仅越狱Rootless可用！可以说是非常的骚气的！效果看截图。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard、微信

@@ -1,4 +1,4 @@
-通过 Actra 执行 RootHide ManagerApp 的 Var 清理。
+通过 Actra 执行 RootHide 管理器 的 Var 清理。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

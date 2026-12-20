@@ -18,5 +18,5 @@ Siri唤醒显示色彩渐变边缘动画、四段彩色发光边框动画、完�
 
 **补充说明**
 
-- NeoWave16 v1.0.0 by SHTM
-- ⓒ 2025 NeoWave16. All Rights Reserved.
+- NeoWave16 v1.0.0 作者 SHTM
+- ⓒ 2025 NeoWave16. 保留所有权利.

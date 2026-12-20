@@ -9,13 +9,13 @@
 
 **功能一览**
 
-- **Violet Settings**：Violet on SpringBoard、Violet and Siri
-- **Custom Image**：Use custom image、Custom image、Horizontal alignment、Vertical alignment
-- **Custom Image**：Fill content mode
+- **Violet 设置**：桌面上的 Violet、Violet 与 Siri
+- **自定义图像**：使用自定义图片、自定义图像、水平对齐、垂直对齐
+- **自定义图像**：填充内容模式
 
 ---
 
 **补充说明**
 
-- Require a respring (for SpringBoard only)
-- Me in VK
+- 需要重启桌面 (仅适用于桌面)
+- 我的 VK 主页

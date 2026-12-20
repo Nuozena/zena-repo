@@ -9,19 +9,19 @@ Kayoko 剪切板，基于「乌龙工作室」版进行修改。
 
 **功能一览**
 
-- Enable Kayoko
+- 启用 Kayoko
 - 最大数量、保存文本、保存图片
-- Activation Methods、Favorites Sort Order、自动粘贴、Ignore Remote Replication、Always Show Favorites、Show Recorded Time (History)、Show Recorded Time (Favorites)
+- 激活方法、收藏排序、自动粘贴、忽略远程同步、始终显示收藏、显示录制时长 (History)、显示录制时长 (Favorites)
 - 播放音效、触发触感反馈
-- Height (Points)、Row Height (Points)
-- Add 2000 Random History Items
+- 高度 (积分)、行高 (积分)
+- 添加 2000 条随机历史记录
 
 ---
 
 **补充说明**
 
-- Direct and indirect Daemon assistance - uroboro and absidue
-- Bug fixes and iOS 16 support - Lessica
-- Testing - 0xilis, denial, flower and MrGcGamer
-- The “Prediction Bar” method displays custom suggestions on the “More Keyboard Keyplane” (123).
-- Try out your changes by typing, copying and pasting text.
+- 直接和间接守护进程协助 - uroboro 和 absidue
+- 错误修复与 iOS 16 支持 - Lessica
+- 测试中 - 0xilis, 拒绝, flower 和 MrGcGamer
+- The “预测栏” 方法在以下位置显示自定义建议： “更多键盘键位布局” (123).
+- 通过输入来试用更改, 复制粘贴文字.

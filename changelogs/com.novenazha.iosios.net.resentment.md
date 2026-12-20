@@ -1,7 +1,7 @@
 ### 1.0
 
-- Bring iOS 16 LS music player to older iOS！Cracked by CBZ又一款播放器美化插件，需要的可以下载使用
-- LICENSE AUTHENTICATION
-- Show background
-- Haptic feedback
-- Center label
+- 将 iOS 16 锁屏音乐播放器带到旧版 iOS！Cracked by CBZ又一款播放器美化插件，需要的可以下载使用
+- 许可证认证
+- 显示背景
+- 触感反馈
+- 居中标签

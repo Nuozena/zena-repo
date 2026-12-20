@@ -1,4 +1,4 @@
-Global custom vibration feedback全局自定义震动反馈，设置若显示空白，则换PreferenceLoader版本_________仅测试用,有问题卸载。
+全局自定义震动反馈全局自定义震动反馈，设置若显示空白，则换PreferenceLoader版本_________仅测试用,有问题卸载。
 **插件形态**：设置面板开关
 
 **作用范围**：设置、桌面 SpringBoard、等 1 个应用/进程
@@ -9,19 +9,19 @@ Global custom vibration feedback全局自定义震动反馈，设置若显示空
 
 **功能一览**
 
-- **Enable feedbacks**：Control center appearance、Toggle press、Module expanding
-- **Enable feedbacks**：Alert appearance、Alert disappearance、Call events、Killing App、注销桌面、Power down screen、长按、Unlock / Dismissing NC
-- **Enable feedbacks**：蓝牙、主屏幕按钮、Power button、Volume down button、Volume up button
-- **Enable feedbacks**：Folder opening、Folder closing
-- **Enable feedbacks**：Passcode buttons
-- Control center、System wide
-- **Special states**：Disable when LP is active
-- Settings designer、My website、My repo
-- **Enable feedbacks**：Nav bar buttons、Tab bar buttons
+- **启用反馈**：控制中心外观、按压切换、模块展开
+- **启用反馈**：提醒出现、提醒消失、通话事件、正在终止应用、注销桌面、关机界面、长按、解锁 / 关闭通知中心
+- **启用反馈**：蓝牙、主屏幕按钮、电源键、音量减键、音量加键
+- **启用反馈**：打开文件夹、关闭文件夹
+- **启用反馈**：密码按钮
+- 控制中心、全局
+- **特殊状态**：低电量模式开启时禁用
+- 设置设计器、我的网站、我的源
+- **启用反馈**：导航栏按钮、标签栏按钮
 
 ---
 
 **补充说明**
 
-- These options allow you to deactivate Vibrato in certain device state such as when in Low Power (LP) mode
-- This option allow you to set the vibration intensity on device that doesn't support Haptic or Taptic feedbacks (up to the 6S)
+- 这些选项可让你在特定设备状态下（如低电量）停用 Vibrato (LP) 模式
+- 此选项可在不支持触感反馈的设备上设置震动强度 (最高至 6S)

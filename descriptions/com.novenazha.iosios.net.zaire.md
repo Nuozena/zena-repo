@@ -1,4 +1,4 @@
-Displays the number of installed apps in the storage page显示存储页面中已安装的应用程序的数量。
+在存储空间页面显示已安装应用的数量显示存储页面中已安装的应用程序的数量。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：设置

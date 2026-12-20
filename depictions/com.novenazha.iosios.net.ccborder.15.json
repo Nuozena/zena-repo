@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "不支持iOS16！可配合Miumin插件换控制中心图标美化！类似iOS18样式的控制中心，可调节控制中心模块形状，模块边框粗细，音量/亮度图形颜色等。说明：真皮修复支持iOS15。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **自定义圆角**：启用、小模块圆角半径、大模块圆角半径"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.1.1-1+debug**\n- 开发者：fiore"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.1.1-1+debug**\n- 不支持iOS16！可配合Miumin插件换控制中心图标美化！类似iOS18样式的控制中心，可调节控制中心模块形状，模块边框粗细，音量/亮度图形颜色等\n- 说明：真皮修复支持iOS15\n- 不支持iOS16！iOS16用源里的另一款！可配合Miumin插件换控制中心图标美化！类似iOS18样式的控制中心，可调节控制中心模块形状，模块边框粗细，音量/亮度图形颜色等\n- 说明：真皮修复支持iOS15，群友初识 l 定制发布"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "不支持iOS16！可配合Miumin插件换控制中心图标美化！类似iOS18样式的控制中心，可调节控制中心模块形状，模块边框粗细，音量/亮度图形颜色等。说明：真皮修复支持iOS15。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **自定义圆角**：启用、小模块圆角半径、大模块圆角半径"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.1.1-1+调试**\n- 开发者：fiore"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.1.1-1+调试**\n- 不支持iOS16！可配合Miumin插件换控制中心图标美化！类似iOS18样式的控制中心，可调节控制中心模块形状，模块边框粗细，音量/亮度图形颜色等\n- 说明：真皮修复支持iOS15\n- 不支持iOS16！iOS16用源里的另一款！可配合Miumin插件换控制中心图标美化！类似iOS18样式的控制中心，可调节控制中心模块形状，模块边框粗细，音量/亮度图形颜色等\n- 说明：真皮修复支持iOS15，群友初识 l 定制发布"
+    }
+   ]
+  }
+ ]
 }

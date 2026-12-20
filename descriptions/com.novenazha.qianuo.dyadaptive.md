@@ -15,8 +15,8 @@
 - Playback 音频类别移除混音 / 压低其他音源选项，不主动激活音频会话
 .
 【配置】
-无设置页。与 dylib 同目录的 DYAdaptive.config.plist 有三个开关：
-Enabled / PadCompatibility / ExclusivePlayback
+无设置页。与 dylib 同目录的 DYAdaptive.配置.plist 有三个开关：
+已启用 / PadCompatibility / ExclusivePlayback
 修改后需完全退出并重新打开抖音。
 .
 【⚠️ 测试版说明】

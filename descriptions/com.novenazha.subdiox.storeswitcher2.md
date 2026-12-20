@@ -1,4 +1,4 @@
-Adds a button to switch account in App Store account page on iOS 11+。
+在iOS 11的App Store账户页面中添加一个切换账户的按钮+。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard、等 2 个应用/进程

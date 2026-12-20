@@ -1,4 +1,4 @@
 ### 0.1.1
 
-- Randomly animates one to three visible Home Screen icons per batch, including Rocket Launch and Slingshot. Swift-core rewrite for iOS 15 and later
+- 每批次随机为一至三个可见的主屏幕图标添加动画效果, 包括火箭发射和弹弓效果. 针对 iOS 15 及以上用 Swift 核心重写
 - 作用范围：springboard

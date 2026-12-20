@@ -1,4 +1,4 @@
 ### 0.2.0
 
 - 原生音乐触感与四种通用模式，让音乐化作触感
-- Native music haptics and four universal haptic modes for iOS 15 and later
+- 适用于 iOS 15 及更高版本的原生音乐触感和四种通用触感模式

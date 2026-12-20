@@ -1,4 +1,4 @@
-Open any app in CarPlay。
+在 CarPlay 中打开任意应用。
 **插件形态**：设置面板开关
 
 **作用范围**：系统 UI、设置、等 1 个应用/进程
@@ -9,7 +9,7 @@ Open any app in CarPlay。
 
 **功能一览**
 
-- View Agreement
-- 背景、Portal Icon、Bounty Creator
-- 繁體中文(香港)、繁體中文、简体中文、Português Brasileiro
-- Bridged Applications、Show Portal App、CarPlay Settings
+- 查看协议
+- 背景、传送门图标、悬赏创建者
+- 繁體中文(香港)、繁體中文、简体中文、Portuguê巴西葡萄牙语
+- 桥接应用、显示传送门应用、CarPlay 设置

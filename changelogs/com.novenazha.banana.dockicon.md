@@ -1,4 +1,4 @@
 ### 0.9.9
 
 - 自适应图标样式、图标包与图片壁纸暗化
-- Dark icons on iOS 15-17 and photo wallpaper dimming on iOS 16-18
+- iOS 15-17 上的深色图标和 iOS 16-18 上的照片壁纸调暗功能

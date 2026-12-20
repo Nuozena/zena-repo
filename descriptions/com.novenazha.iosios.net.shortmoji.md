@@ -9,5 +9,5 @@
 
 **功能一览**
 
-- JannikCrack (Icon)
+- JannikCrack (图标)
 - Chinese (Simplified)

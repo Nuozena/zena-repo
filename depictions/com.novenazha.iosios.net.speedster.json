@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "加速系统的一些动画效果，为旧手机提速！效果非常的不错！已汉化。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **Screen Off/On**：Screen sleep(←faster|slower→)、Screen wake\n- Icon unlock fly in、Icon edit shaking、Switcher homescreen zoom out、Switcher wallpaper zoom out\n- Add DaoDao Repo"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**2.2.2**\n- 开发者：Hoangdus、daodao"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**2.2.2**\n- 加速系统的一些动画效果，为旧手机提速！效果非常的不错！已汉化\n- App Open/Close\n- Screen Off/On：Screen sleep(←faster|slower→)、Screen wake\n- Respring to apply changes"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "加速系统的一些动画效果，为旧手机提速！效果非常的不错！已汉化。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **屏幕熄灭/点亮**：屏幕休眠(←更快|更慢→)、屏幕唤醒\n- 解锁图标飞入、图标编辑抖动、切换器主屏幕缩小、切换器壁纸缩小\n- 添加 DaoDao 源"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.2.2**\n- 开发者：Hoangdus、daodao"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**2.2.2**\n- 加速系统的一些动画效果，为旧手机提速！效果非常的不错！已汉化\n- 应用打开/关闭\n- 屏幕熄灭/点亮：屏幕休眠(←更快|更慢→)、屏幕唤醒\n- 重启桌面以应用更改"
+    }
+   ]
+  }
+ ]
 }

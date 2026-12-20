@@ -1,6 +1,6 @@
-### 1.5-6+debug
+### 1.5-6+调试
 
-- A little tweak to make your LockScreen rounder！下拉通知圆角
-- Amazing dev, nicest flower 🌸：Little Litten
-- Sharing knowledge with a beginner 🤝
-- Original idea：Ayden Panhuyzen
+- 让锁屏更圆润的小插件！下拉通知圆角
+- 很棒的开发者, 最美的花 🌸：Little Litten
+- 与新手分享知识 🤝
+- 原始创意：Ayden Panhuyzen

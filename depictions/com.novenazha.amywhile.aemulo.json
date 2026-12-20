@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "NFC Frickery。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：钱包、等 2 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **功能说明**：需要重启 Aemulo 使更改生效；key_retail.bin 未设置；检测到多个标签。每次请只提供一个标签；已下载当前语言更新翻译， 请重启 APP 生效；Aemulo 与任天堂无关。Aemulo 的开发者没有分发或分享任何有任天堂版权的材料；该标签已为 Amiibo；该标签必须为 Ultralight NTAG215\n- **可调项**：添加记录、高级指令、Amiibo 动作、Amiibo 信息、应用更改、正在尝试连接、正在检查……、已连接到%@、已连接到标签、联系人、创建记录、自定义模拟、正在下载凭证、正在下载 %@ 的凭证"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.2.5**\n- 开发者：Amy While <support@anamy.gay>"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.2.5**\n- NFC Frickery\n- 作用范围：钱包、shortcuts、PassbookUIService"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "NFC 恶作剧。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：钱包、等 2 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：需要重启 Aemulo 使更改生效；key_retail.bin 未设置；检测到多个标签。每次请只提供一个标签；已下载当前语言更新翻译， 请重启 APP 生效；Aemulo 与任天堂无关。Aemulo 的开发者没有分发或分享任何有任天堂版权的材料；该标签已为 Amiibo；该标签必须为 超轻 NTAG215\n- **可调项**：添加记录、高级指令、Amiibo 动作、Amiibo 信息、应用更改、正在尝试连接、正在检查……、已连接到%@、已连接到标签、联系人、创建记录、自定义模拟、正在下载凭证、正在下载 %@ 的凭证"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.2.5**\n- 开发者：Amy While <支持@anamy.gay>"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.2.5**\n- NFC 恶作剧\n- 作用范围：钱包、shortcuts、PassbookUIService"
+    }
+   ]
+  }
+ ]
 }

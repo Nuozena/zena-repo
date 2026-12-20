@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "一款音乐专辑旋转插图插件，支持灵动岛，控制中心，锁屏界面播放。支持的音乐软件不多，小伙们自行测试。\n**插件形态**：设置面板开关\n\n**作用范围**：等 2 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Media Controls、背景、Dynamic Island"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- It’s recommended to use this tweak with “N95” from Havoc Repo."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.5**\n- 开发者：Lessica"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.5**\n- 一款音乐专辑旋转插图插件，支持灵动岛，控制中心，锁屏界面播放\n- 支持的音乐软件不多，小伙们自行测试\n- 可配合源里面N95使用，支持的音乐软件不多，小伙们自行测试"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "一款音乐专辑旋转插图插件，支持灵动岛，控制中心，锁屏界面播放。支持的音乐软件不多，小伙们自行测试。\n**插件形态**：设置面板开关\n\n**作用范围**：等 2 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 媒体控件、背景、灵动岛"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- It’建议配合…使用本插件 “N95” 来自 Havoc 源 Repo."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.5**\n- 开发者：Lessica"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.5**\n- 一款音乐专辑旋转插图插件，支持灵动岛，控制中心，锁屏界面播放\n- 支持的音乐软件不多，小伙们自行测试\n- 可配合源里面N95使用，支持的音乐软件不多，小伙们自行测试"
+    }
+   ]
+  }
+ ]
 }

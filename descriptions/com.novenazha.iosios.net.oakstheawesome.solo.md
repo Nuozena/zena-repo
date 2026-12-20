@@ -1,4 +1,4 @@
-An iPhone Duo inspired UI tweak修改改桌面成折叠机苹果 duo 的样子，如果无效请卸载！无汉化，不做过多测试。
+受 iPhone Duo 启发的界面插件修改改桌面成折叠机苹果 duo 的样子，如果无效请卸载！无汉化，不做过多测试。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、等 1 个应用/进程
@@ -9,29 +9,29 @@ An iPhone Duo inspired UI tweak修改改桌面成折叠机苹果 duo 的样子�
 
 **功能一览**
 
-- Select Calendars
-- Show Tomorrow's Events、Show Day Long Events
-- Second Hand
-- Use Weather Services
-- Unlock Animation
-- **应用列表**：Page Bounce
-- Large Icons
-- Show Lyrics
-- Album Colors
+- 选择日历
+- 显示明日事件、显示全天事件
+- 秒针
+- 使用天气服务
+- 解锁动画
+- **应用列表**：页面回弹
+- 大图标
+- 显示歌词
+- 专辑颜色
 - 桌面
-- **Tweak Compatibility**：Use Liquid (Gl)ass Materials
-- Enable Logging、Share Report
-- Replay Welcome
+- **插件兼容性**：使用液态 (Gl)玻璃材质
+- 启用日志、分享报告
+- 重播欢迎
 
 ---
 
 **补充说明**
 
-- Select calendars to display events from.
-- Tap to preview your next alarm.
-- Weather conditions are reflected in the appearance. Turning off stops weather data requests.
-- iOS 18's large icon style.
-- Solo's search button in the corner, or iOS's own Search pill at the bottom of the screen.
-- Swipe up on the media controls for synced lyrics.
-- Choose between more standard blur materials or use Liquid Glass.
-- Turn on the switch, replicate your issue, and hit share report, then attach it to an issue or report to me.
+- 选择要显示事件的日历.
+- 轻点预览下一个闹钟.
+- 天气状况体现在外观上. 关闭后停止天气数据请求.
+- iOS 18 的大图标样式.
+- 角落里的 Solo 搜索按钮, 或 iOS 自带的屏幕底部搜索胶囊.
+- 在媒体控件上滑查看同步歌词.
+- 在更标准的模糊材质与液态玻璃之间选择.
+- 打开开关, 复现你的问题, 并点击分享报告, 然后附加到 issue 或发给我.

@@ -9,10 +9,10 @@
 
 **功能一览**
 
-- Media Controls、背景、Dynamic Island
+- 媒体控件、背景、灵动岛
 
 ---
 
 **补充说明**
 
-- It’s recommended to use this tweak with “N95” from Havoc Repo.
+- It’建议配合…使用本插件 “N95” 来自 Havoc 源 Repo.

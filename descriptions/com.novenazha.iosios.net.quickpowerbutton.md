@@ -9,8 +9,8 @@
 
 **功能一览**
 
-- **Button Settings**：Enable Power Button、Show Music Info、文字颜色、Select Title Color、副标题、背景颜色、背景颜色
-- **Enable Popup**：Enable Power Popup、Popup Related Settings
-- **Other Features**：锁屏、Hide Top Right Grabber、通知
-- **Popup Settings**：Enable Confirm Popup、Enable Gesture Dismiss、Show Device Info
-- **Function Settings**：注销桌面、注销桌面、Enable Restart SpringBoard、Enable Safe Mode、Reboot User Space、Enable Reboot Device、Enable Shutdown Device
+- **按钮设置**：启用电源按钮、显示音乐信息、文字颜色、选择标题颜色、副标题、背景颜色、背景颜色
+- **启用弹窗**：启用电源弹窗、弹窗相关设置
+- **其他功能**：锁屏、隐藏右上角把手、通知
+- **弹窗设置**：启用确认弹窗、启用手势关闭、显示设备信息
+- **功能设置**：注销桌面、注销桌面、启用重启桌面、启用安全模式、重启用户空间、启用重启设备、启用关机

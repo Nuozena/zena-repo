@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "An intuitive way to unlock your device个性化锁屏按钮，自定义图标。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Bug报告、功能请求\n- 仓库\n- **主题**：选定主题\n- **色彩着色**：使用色彩着色\n- **高亮显示**：禁用高亮显示\n- **触觉**：反馈级别\n- **编辑器**：使用锁屏编辑器、打开编辑器\n- **锁屏元素**：隐藏解锁信息、隐藏页面点\n- **操作**：自动解锁、解锁时隐藏、禁用滑动手势\n- **按钮**：自定义按钮\n- **锁屏**：配置锁屏\n- **更多信息**：关于"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**3.0.2**\n- 开发者：MTAC"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**3.0.2**\n- An intuitive way to unlock your device个性化锁屏按钮，自定义图标\n- An intuitive way to unlock your device个性化锁屏按钮，自定义图标，感谢巨魔商店M哥汉化分享"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "解锁设备的一种直观方式个性化锁屏按钮，自定义图标。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- Bug报告、功能请求\n- 仓库\n- **主题**：选定主题\n- **色彩着色**：使用色彩着色\n- **高亮显示**：禁用高亮显示\n- **触觉**：反馈级别\n- **编辑器**：使用锁屏编辑器、打开编辑器\n- **锁屏元素**：隐藏解锁信息、隐藏页面点\n- **操作**：自动解锁、解锁时隐藏、禁用滑动手势\n- **按钮**：自定义按钮\n- **锁屏**：配置锁屏\n- **更多信息**：关于"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**3.0.2**\n- 开发者：MTAC"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**3.0.2**\n- 解锁设备的一种直观方式个性化锁屏按钮，自定义图标\n- 解锁设备的一种直观方式个性化锁屏按钮，自定义图标，感谢巨魔商店M哥汉化分享"
+    }
+   ]
+  }
+ ]
 }

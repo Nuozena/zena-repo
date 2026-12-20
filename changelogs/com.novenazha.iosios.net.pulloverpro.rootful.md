@@ -1,5 +1,5 @@
 ### 2.1.4-1
 
-- A better way to multitask！Fix support for iOS14-iOS15侧边分屏神器
-- Auto-Nubbing：Auto-Nub Handle when Inactive、Nuber After
-- Extra Stuff：Follow @c1d3rDev (Developer)、@akusio_RR (Helped with iOS 13 support)、@Netskao (Add iOS 14+ support)
+- 更好的多任务处理方式！修复对 iOS14-iOS15 的支持侧边分屏神器
+- 自动触摸：无操作时自动收回把手、Nuber After
+- 额外功能：关注 @c1d3rDev (开发者)、@akusio_RR (协助提供 iOS 13 支持)、@Netskao (添加 iOS 14+ 支持)

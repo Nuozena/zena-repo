@@ -1,10 +1,10 @@
 ### 0.1.9
 
-- Edit floating style：Style to customize
-- Window scheduling：Single ordinary window、Ordinary window limit
-- Window opening animation：Window opening animation
-- Window closing animation：Window closing animation
-- Window resizing：Window resizing
-- Window 2：Show full interface、Proportional fit
-- Menu bar size
-- Move settings：Range of movement
+- 编辑悬浮样式：要自定义的样式
+- 窗口调度：单个普通窗口、普通窗口数量上限
+- 窗口打开动画：窗口打开动画
+- 窗口关闭动画：窗口关闭动画
+- 窗口大小调整：窗口大小调整
+- 窗口 2：显示完整界面、按比例适配
+- 菜单栏大小
+- 移动设置：移动范围

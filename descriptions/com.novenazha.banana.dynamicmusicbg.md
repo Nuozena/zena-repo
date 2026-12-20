@@ -1,4 +1,4 @@
-让锁屏音乐呈现流动配色、沉浸封面与旋转唱片。Album-art-driven animated color fields for Lock Screen Now Playing on iOS 15 through iOS 18。
+让锁屏音乐呈现流动配色、沉浸封面与旋转唱片。iOS 15 至 iOS 18 锁屏界面“正在播放”的专辑封面驱动动画彩色背景。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

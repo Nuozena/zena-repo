@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Lookin UI调试工具。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **开关**：功能启用、快捷菜单、晃动设备、杀死进程、选择版本\n- **应用**：应用程序\n- **工具**：注销设备、重置配置"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 快捷菜单: 3D Touch或长按应用程序图标\n晃动设备: 摇一摇设备在手机端查看视图或导出文件\n杀死进程: 通过快捷菜单切换状态时自动杀死该应用程序进程\n版本说明: 手机端查看视图需要切换到1.2.2版本 后续版本以移除该功能\n- 选择您需要注入Lookin的应用"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.2.8-2**\n- 开发者：Mr.Zhang <mr_zhang_00@163.com>"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.2.8-2**\n- 开关：功能启用、快捷菜单、晃动设备、杀死进程、选择版本\n- 应用：应用程序\n- 工具：注销设备、重置配置"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "Lookin 界面调试工具。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **开关**：功能启用、快捷菜单、晃动设备、杀死进程、选择版本\n- **应用**：应用程序\n- **工具**：注销设备、重置配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 快捷菜单: 33D Touch或长按应用程序图标\n晃动设备: 摇一摇设备在手机端查看视图或导出文件\n杀死进程: 通过快捷菜单切换状态时自动杀死该应用程序进程\n版本说明: 手机端查看视图需要切换到1.2.2版本 后续版本以移除该功能\n- 选择您需要注入Lookin的应用"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.2.8-2**\n- 开发者：Mr.Zhang <mr_zhang_00@163.com>"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.2.8-2**\n- 开关：功能启用、快捷菜单、晃动设备、杀死进程、选择版本\n- 应用：应用程序\n- 工具：注销设备、重置配置"
+    }
+   ]
+  }
+ ]
 }

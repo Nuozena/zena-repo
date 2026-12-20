@@ -1,4 +1,4 @@
-Classic Music player for LS一款播放器美化插件，效果看截图！暂时未汉化，可以耐心等待更新。
+适用于锁屏界面的经典音乐播放器一款播放器美化插件，效果看截图！暂时未汉化，可以耐心等待更新。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,15 +9,15 @@ Classic Music player for LS一款播放器美化插件，效果看截图！暂�
 
 **功能一览**
 
-- Artwork border
+- 封面边框
 - 通知
-- Timeline numbers
-- Glitch Loading Effect
+- 时间线数字
+- 故障加载效果
 - 背景
-- Nowplaying app icon
-- Playing Device Footer Text
+- 正在播放应用图标
+- 播放设备底部文字
 - 背景
 - 背景
 - 模糊样式
-- Frames border
-- Check my website!、Reo development server、Reo preferences guide
+- 边框
+- 查看我的网站!、Reo 开发服务器、Reo 偏好设置指南

@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "轻点锁屏底部快捷按钮，一次清理系统允许清除的通知。支持替换手电筒、相机或同时替换两侧。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **锁屏快捷按钮**：启用一键清通知、替换位置\n- **触感反馈**：轻点时提供触感反馈\n- **支持与交流**：加入 QQ 群 · 934601686、赞助一下（喝杯饮料）"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 轻点锁屏底部快捷按钮，一次清除系统允许清除的通知。不会删除微信、短信等 App 内的聊天内容。\n- 关闭插件后会恢复系统原有的手电筒和相机快捷按钮。\n- 季伯腾 · 季伯一键清通知 1.1.0 Beta 2\niOS 15.0 – 17.3.1"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.1.0~beta2**\n- 开发者：季伯腾"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.1.0~beta2**\n- 锁屏快捷按钮：启用一键清通知、替换位置\n- 触感反馈：轻点时提供触感反馈\n- 支持与交流：加入 QQ 群 · 934601686、赞助一下（喝杯饮料）"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "轻点锁屏底部快捷按钮，一次清理系统允许清除的通知。支持替换手电筒、相机或同时替换两侧。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **锁屏快捷按钮**：启用一键清通知、替换位置\n- **触感反馈**：轻点时提供触感反馈\n- **支持与交流**：加入 QQ 群 · 934601686、赞助一下（喝杯饮料）"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 轻点锁屏底部快捷按钮，一次清除系统允许清除的通知。不会删除微信、短信等 App 内的聊天内容。\n- 关闭插件后会恢复系统原有的手电筒和相机快捷按钮。\n- 季伯腾 · 季伯一键清通知 1.1.0 测试版 2\niOS 15.0 – 17.3.1"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.1.0~beta2**\n- 开发者：季伯腾"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.1.0~beta2**\n- 锁屏快捷按钮：启用一键清通知、替换位置\n- 触感反馈：轻点时提供触感反馈\n- 支持与交流：加入 QQ 群 · 934601686、赞助一下（喝杯饮料）"
+    }
+   ]
+  }
+ ]
 }

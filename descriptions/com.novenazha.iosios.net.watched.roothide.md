@@ -1,4 +1,4 @@
-半越狱用这个！Paired your Apple Watch on new watchOS with older iOS。配对神器。无需升级系统，低版本系统设备也可以配对高版本系统的手表。
+半越狱用这个！在新版 watchOS 上将您的 Apple Watch 与旧版 iOS 配对。配对神器。无需升级系统，低版本系统设备也可以配对高版本系统的手表。
 **插件形态**：注入式插件，无独立设置面板
 
 **实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置

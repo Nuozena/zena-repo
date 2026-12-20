@@ -1,4 +1,4 @@
 ### 4.2.1
 
-- Adding a customizable row of keyboard键盘拓展，详情见插件截图
+- 添加可自定义的一行按键键盘拓展，详情见插件截图
 - 感谢Cypwn！搬你所想

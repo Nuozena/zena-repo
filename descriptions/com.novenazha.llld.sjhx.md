@@ -1,4 +1,4 @@
-Change single-click to wake to double-click to wake (Settings-Accessibility-Touch-Tap to wake)单击唤醒改为双击唤醒(设置-辅助功能-触控-轻点唤醒)---roothide。
+将单击唤醒改为双击唤醒 (设置-辅助功能-触控-轻点唤醒)单击唤醒改为双击唤醒(设置-辅助功能-触控-轻点唤醒)---roothide。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

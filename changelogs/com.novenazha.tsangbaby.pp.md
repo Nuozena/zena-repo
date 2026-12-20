@@ -1,8 +1,8 @@
 ### 1.1.8
 
-- Beautiful battery but pp
-- Enable PP Battery
-- Show in Status Bar
-- Show on Lock Screen
-- Hide in Screenshots
-- Reset Preferences
+- 漂亮的电池样式
+- 启用 PP 电池
+- 在状态栏显示
+- 在锁屏显示
+- 在截图中隐藏
+- 重置偏好设置

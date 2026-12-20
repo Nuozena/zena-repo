@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Change your volume UI colors and more！更改音量UI颜色等。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **背景颜色**：背景颜色、Shadow Color Selector\n- **圆角半径**：圆角半径\n- **Ringer Slider Colors**：Slider Active Color Selector、背景颜色、Ringer Slider Shadow Color Selector\n- **(Real) Volume Options**：Volume Color Selector、Volume Shadow Color Selector\n- **UILabel Options**：文字颜色"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.0.0**\n- 开发者：Kota, Snoolie"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.0.0**\n- Change your volume UI colors and more！更改音量UI颜色等\n- Ringer Background Colors：Background Color Selector、Shadow Color Selector\n- Border Corner Radius Settings：Ringer Corner Radius\n- Ringer Slider Colors：Slider Active Color Selector、Slider Background Color Selector、Ringer Slider Shadow Color Selector\n- (Real) Volume Options：Volume Color Selector、Volume Shadow Color Selector\n- Set Ringer Label\n- UILabel Options：Text Color Selector"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "更改音量界面颜色等！更改音量UI颜色等。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **背景颜色**：背景颜色、阴影颜色选择器\n- **圆角半径**：圆角半径\n- **铃声音量滑块颜色**：滑块激活颜色选择器、背景颜色、铃声音量滑块阴影颜色选择器\n- **(Real) 音量选项**：音量颜色选择器、音量阴影颜色选择器\n- **UILabel 选项**：文字颜色"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.0**\n- 开发者：Kota, Snoolie"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.0.0**\n- 更改音量界面颜色等！更改音量UI颜色等\n- 铃声音量背景颜色：背景颜色选择器、阴影颜色选择器\n- 边框圆角半径设置：铃声音量圆角半径\n- 铃声音量滑块颜色：滑块激活颜色选择器、滑块背景颜色选择器、铃声音量滑块阴影颜色选择器\n- (Real) 音量选项：音量颜色选择器、音量阴影颜色选择器\n- 设置铃声音量标签\n- UILabel 选项：文字颜色选择器"
+    }
+   ]
+  }
+ ]
 }

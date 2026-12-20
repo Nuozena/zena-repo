@@ -11,9 +11,9 @@
 
 - **小鸟**：开启
 - **额外内容**：隐藏在风景中、隐藏在应用程序中
-- ★ Install Package Files (@pkgFiles)
+- ★ 安装软件包文件 (@pkgFiles)
 - [π/∞] (@[π/∞])
-- **Assets / Original Idea**：SamNChiet (@samperson)
+- **Assets / 原始创意**：SamNChiet (@samperson)
 - **动画**：动植物
 - **选项**：小鸟、植物、其他
 
@@ -21,4 +21,4 @@
 
 **补充说明**
 
-- This tweak is based on the original from @pixelomer. Without his permission, MobileMeadow Reborn would not be possible.
+- 本插件基于…的原作 @pixelomer. 未经其许可, MobileMeadow Reborn 无法实现.

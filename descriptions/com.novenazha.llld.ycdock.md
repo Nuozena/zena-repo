@@ -1,4 +1,4 @@
-Hide Dock Bar Background透明Dock栏背景---roothide。
+隐藏程序坞背景透明Dock栏背景---roothide。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

@@ -1,4 +1,4 @@
 ### 1.0.3
 
-- iOS 16 Style Time & Date Lockscreen锁屏美化，iOS16风格
-- Other Tweak：AIM (free)
+- iOS 16 风格时间 & 日期锁屏锁屏美化，iOS16风格
+- 其他调整：AIM (免费)

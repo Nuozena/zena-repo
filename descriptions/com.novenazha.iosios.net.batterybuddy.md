@@ -9,13 +9,13 @@
 
 **功能一览**
 
-- Enable BatteryBuddy
+- 启用BatteryBuddy
 - 在状态栏显示、在锁屏显示
-- fill color、充电中、body color、图标颜色
-- Jump To Filza
+- 填充颜色、充电中、主体颜色、图标颜色
+- 跳转到 Filza
 
 ---
 
 **补充说明**
 
-- BatteryBuddy iOS port by Traurige, macOS original by neilsardesai
+- BatteryBuddy iOS 移植版，作者 Traurige, macOS 原版，作者 neilsardesai

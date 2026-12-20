@@ -1,4 +1,4 @@
-App badges scale with how many notifications you have！一款非常鸡肋的插件，把你的软件图标变成你的软件通知条数，非常的丑！效果看截图，但是可以调整大小，比较鸡肋的插件就暂时不汉化了。
+应用角标随通知数量变化！一款非常鸡肋的插件，把你的软件图标变成你的软件通知条数，非常的丑！效果看截图，但是可以调整大小，比较鸡肋的插件就暂时不汉化了。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,13 +9,13 @@ App badges scale with how many notifications you have！一款非常鸡肋的插
 
 **功能一览**
 
-- Limit Badge Size
-- Reset all settings
+- 限制角标大小
+- 重置所有设置
 
 ---
 
 **补充说明**
 
-- If this is disabled, the badge will continue to grow after it reaches its max notifications.
-- This is the max amount of notifications you expect to have on an app. For example, if you set this to 1,000 and an app has that many notifications, the badge will be centered and at its maximum size.
-- Respringing is needed for changes to take effect!
+- 若禁用此项, 角标达到最大通知数后仍会继续变大.
+- 这是你预期某个应用最多收到的通知数. 例如, 若设为 1,000 且某应用有那么多通知, 角标将居中并以最大尺寸显示.
+- 更改生效需要重启桌面!

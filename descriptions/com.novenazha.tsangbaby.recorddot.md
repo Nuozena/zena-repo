@@ -1,4 +1,4 @@
-Make your screen recording pill a dot。
+让录屏胶囊变成圆点。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、设置

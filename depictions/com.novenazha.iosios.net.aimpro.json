@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "一款仿iOS 16锁屏风格的时间和日期锁屏，非常的不错，全是中文，如有和其它锁屏插件冲突问题请缷载。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- AIM Pro v1.0.7、开启、在锁屏上自定义\n- 时间、日期、小组件、杂项\n- 重置设置\n- **搬运工源🇨🇳汉化**：Ali Maulana、捐赠\n- **其它插件**：AIM (free)\n- 日期选项\n- 开启日期、格式、保存格式、日历备选\n- 对齐\n- 风格\n- 颜色、自定义颜色、图标天气颜色\n- 启用自定义字体、选择自定义字体、字体大小 :  %i\n- 位置-搬运工源🇨🇳汉化\n- Update on LastLook\n- 启用文本阴影、阴影颜色\n- 隐藏通知标题、通知偏移量Y、自定义文本没有旧版本、文字、保存\n- 自定义文本向上滑动\n- 禁用A-Font插件\n- 隐藏充电动画、隐藏快速操作（手电筒）、隐藏快速操作（相机）\n- 开启时间、24 小时制\n- 字体\n- 位置\n- 开启小组件、在锁屏上显示小部件\n- 小部件高和低\n- 小组件日出/日落/闹钟、24 小时格式、事件范围为%i天\n- 小组件电池\n- 标签颜色\n- 尺寸和位置-搬运工源🇨🇳汉化"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- E= Day, d= Date, M= Mount, Y = Year\n\nExample :\nEEEE d, MMM Y = Saturday 15, Oct 2022\n- 禁用A-Font需要重新排序\n如果重新注销后没有变化，请再次注销\n- To enable 24 Hour (HH:mm) time based on the Time & Date on your Device\n\nh= Hour, m= Minute\n\nExample :\nHH:mm = 21:41 / h:mm = 9:41"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.0.7**\n- 开发者：alimaulana"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.0.7**\n- 一款仿iOS 16锁屏风格的时间和日期锁屏，非常的不错，全是中文，如有和其它锁屏插件冲突问题请缷载\n- 一款仿iOS 16锁屏风格的时间和日期锁屏，非常的不错，全是中文，更适合中国宝宝体质，如有和其它锁屏插件冲突问题请缷载！搬你所想！爱你所爱"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "一款仿iOS 16锁屏风格的时间和日期锁屏，非常的不错，全是中文，如有和其它锁屏插件冲突问题请缷载。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- AIM Pro v1.0.7、开启、在锁屏上自定义\n- 时间、日期、小组件、杂项\n- 重置设置\n- **搬运工源🇨🇳汉化**：Ali Maulana、捐赠\n- **其它插件**：AIM (免费)\n- 日期选项\n- 开启日期、格式、保存格式、日历备选\n- 对齐\n- 风格\n- 颜色、自定义颜色、图标天气颜色\n- 启用自定义字体、选择自定义字体、字体大小 :  %i\n- 位置-搬运工源🇨🇳汉化\n- 在 LastLook 上更新\n- 启用文本阴影、阴影颜色\n- 隐藏通知标题、通知偏移量Y、自定义文本没有旧版本、文字、保存\n- 自定义文本向上滑动\n- 禁用A-Font插件\n- 隐藏充电动画、隐藏快速操作（手电筒）、隐藏快速操作（相机）\n- 开启时间、24 小时制\n- 字体\n- 位置\n- 开启小组件、在锁屏上显示小部件\n- 小部件高和低\n- 小组件日出/日落/闹钟、24 小时格式、事件范围为%i天\n- 小组件电池\n- 标签颜色\n- 尺寸和位置-搬运工源🇨🇳汉化"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- E= Day, d= 日期, M= Mount, Y = Year\n\n示例 :\nEEEE d（星期全称）, MMM Y（月份年份） = 星期六 15, 2022年10月\n- 禁用A-Font需要重新排序\n如果重新注销后没有变化，请再次注销\n- 启用 24 小时制 (HH:mm) 基于设备时间 & 设备上的日期\n\nh= 小时, m= Minute\n\n示例 :\nHH:mm = 21:41 / h:mm = 9:41"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.7**\n- 开发者：alimaulana"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.0.7**\n- 一款仿iOS 16锁屏风格的时间和日期锁屏，非常的不错，全是中文，如有和其它锁屏插件冲突问题请缷载\n- 一款仿iOS 16锁屏风格的时间和日期锁屏，非常的不错，全是中文，更适合中国宝宝体质，如有和其它锁屏插件冲突问题请缷载！搬你所想！爱你所爱"
+    }
+   ]
+  }
+ ]
 }

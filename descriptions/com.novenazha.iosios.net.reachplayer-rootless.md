@@ -1,4 +1,4 @@
-Now Playing info in Reachability Window！一个好看的音乐窗口，可能有偶尔失效的bug。
+在便捷访问窗口显示正在播放信息！一个好看的音乐窗口，可能有偶尔失效的bug。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

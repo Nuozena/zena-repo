@@ -9,13 +9,13 @@
 
 **功能一览**
 
-- **Badge Color**：Badge Color Mode
+- **角标颜色**：角标颜色模式
 - **自定义颜色**：选择颜色
 
 ---
 
 **补充说明**
 
-- Default enabled replaces app notification badges with a small hollow ring; Dot enabled replaces badges with a solid small dot.
-- Tap to select a color.
-- Respring is required for changes to take effect.
+- 默认启用时用小的空心圆环替代应用通知角标; 启用圆点时用实心小圆点替代角标.
+- 轻点选择颜色.
+- 需要重启桌面更改才生效.

@@ -1,9 +1,9 @@
 ### 1.0.0
 
 - 个性Siri插件，修改Siri样式，个人感觉这插件没必要支持正版了，就图一乐！无中文，就几个英文开关，自己玩吧
-- Violet Settings：Violet on SpringBoard、Violet and Siri
-- Enable Violet on Siri
-- Background Blur
-- Custom Image：Use custom image、Custom image、Horizontal alignment、Vertical alignment
-- Enable Violet on SpringBoard
-- Custom Image：Fill content mode
+- Violet 设置：桌面上的 Violet、Violet 与 Siri
+- 在 Siri 中启用 Violet
+- 背景模糊
+- 自定义图像：使用自定义图片、自定义图像、水平对齐、垂直对齐
+- 在桌面启用 Violet
+- 自定义图像：填充内容模式

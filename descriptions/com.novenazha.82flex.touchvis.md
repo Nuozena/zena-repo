@@ -1,4 +1,4 @@
-越狱插件，最优雅的触摸轨迹。Display your touch interactions。
+越狱插件，最优雅的触摸轨迹。显示触摸操作反馈。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：桌面 SpringBoard

@@ -9,30 +9,30 @@ iOS 15+ 越狱的 SpringBoard 定制工具，支持 Dock、主屏布局、双击
 
 **功能一览**
 
-- **Portrait Mode**：自定义、自定义、Extra Left、Extra Right、Extra Top、Extra Bottom
-- **Free Icon Placement**：Free Icon Placement
-- **Page & Search Indicator**：自定义、Portrait Horizontal、Portrait Vertical、Landscape Horizontal、Landscape Vertical
-- 自定义、Dock Icons
-- **Icon Layout Backup**：Save & Restore Icon Layout、Grid and Spacing Settings
-- **Dock Spacing**：自定义
-- **Icon Scale**：自定义、Home Icons、自定义
-- **App Library**：Hide App Library
-- 自定义、Drag Coefficient、Disable Wake Animation、Disable Screen Off Fade、Disable Unlock Icon Fly-In、Fast Copy
-- Fast Page Transitions、Fast Sheets、持续时长
-- Dismiss After Opening a Result
+- **竖屏模式**：自定义、自定义、额外左侧、额外右侧、额外顶部、额外底部
+- **自由摆放图标**：自由摆放图标
+- **页面 & 搜索指示器**：自定义、竖屏水平、竖屏垂直、横屏水平、横屏垂直
+- 自定义、程序坞图标
+- **图标布局备份**：保存 & 还原图标布局、网格与间距设置
+- **程序坞间距**：自定义
+- **图标缩放**：自定义、主屏幕图标、自定义
+- **App 资源库**：隐藏 App 资源库
+- 自定义、拖动系数、禁用唤醒动画、禁用熄屏渐隐、禁用解锁图标飞入、快速复制
+- 快速翻页、快速面板、持续时长
+- 打开结果后关闭
 - **锁屏**：自定义
 - **双击**：桌面、锁屏
-- Reset to Defaults
+- 恢复默认值
 
 ---
 
 **补充说明**
 
-- Grid layout and icon spacing are enabled independently for this orientation.
-- Apps and widgets stay on the spot they are dropped on, with gaps, like on iOS 18. Takes effect after a respring.
-- Landscape settings affect rotating Home Screens such as iPad.
-- Moves the Home Screen page dots or Search indicator from its stock position. Horizontal and vertical offsets are measured in points.
-- The master switch disables every SBTweaker feature, including system-wide animation and copy hooks. Changes take effect after a respring.
-- When enabled, SBTweaker restores the saved Home Screen and Dock layout after SpringBoard starts. SpringBoard's native icon-state saves automatically refresh the backup while jailbroken.
-- 1.0 is the default icon size (60pt). Home icon scale applies in portrait and landscape.
-- Removes the App Library page from the Home Screen.
+- 此方向独立启用网格布局与图标间距.
+- 应用和小组件停留在放置的位置, 带间距, 如 iOS 18 那样. 重启桌面后生效.
+- 横屏设置影响可旋转的主屏幕（如 iPad）.
+- 将主屏幕页面指示点或搜索指示器移离原位. 水平和垂直偏移以点为单位.
+- 主开关会禁用 SBTweaker 的所有功能, 包括全局动画和复制钩子. 更改在重启桌面后生效.
+- 启用时, SBTweaker 在桌面启动后恢复已保存的主屏幕和程序坞布局. 越狱状态下桌面的原生图标状态保存会自动刷新备份.
+- 1.0 为默认图标大小 (60pt). 主屏幕图标缩放同时适用于竖屏和横屏.
+- 从主屏幕移除 App 资源库页面.

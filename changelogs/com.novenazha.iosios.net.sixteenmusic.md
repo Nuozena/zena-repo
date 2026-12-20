@@ -1,10 +1,10 @@
 ### 1.6
 
-- iOS 16 style lock screen music player！呃，反正又不贵，具体看截图介绍，源内有中文汉化包
-- Player Y Offset Landscape
-- Artwork Size Landscape
-- Artwork Position X Landscape
-- Artwork Position Y Landscape
-- Player Y Offset Portrait
-- Artwork Size Portrait
-- Artwork Position Y Portrait
+- iOS 16 风格锁屏音乐播放器！呃，反正又不贵，具体看截图介绍，源内有中文汉化包
+- 播放器横屏垂直偏移
+- 封面横屏大小
+- 封面横屏水平位置
+- 封面横屏垂直位置
+- 播放器竖屏垂直偏移
+- 封面竖屏大小
+- 封面竖屏垂直位置

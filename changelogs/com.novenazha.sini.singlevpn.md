@@ -1,9 +1,9 @@
 ### 2.1-2
 
 - 将 VPN 状态和无线状态合并到一个图标中
-- Reverse Indicator
-- Light Color
-- Dark Color
-- Show 5G as 5G Advanced
-- Respring to Apply Changes
-- Made with ♥ by OwnGoal Studio
+- 反向指示器
+- 浅色
+- 深色
+- 将 5G 显示为 5G Advanced
+- 重启桌面以应用更改
+- 由…制作 ♥ 作者 OwnGoal Studio

@@ -1,4 +1,4 @@
 ### 1.0
 
-- Same as the name
+- 与名称相同
 - 作用范围：springboard

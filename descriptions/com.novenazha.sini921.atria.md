@@ -14,7 +14,7 @@
 - 主屏幕手势：禁用 Dock 手势、禁用 Today 视图、显示 App 资源库
 - 编辑器行为：显示工具提示、隐藏操作、禁用点击手势
 - 动态小组件尺寸调整
-- 去掉 Alderis Color Picker 依赖，编译支持 roothide
+- 去掉 Alderis 颜色选择器 依赖，编译支持 roothide
 
 ---
 

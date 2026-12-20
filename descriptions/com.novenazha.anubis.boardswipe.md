@@ -1,4 +1,4 @@
-向下滑动可关闭键盘，向上滑动可切换键盘。Swipe down to dismiss keyboard,swipe up to switch keyboards。
+向下滑动可关闭键盘，向上滑动可切换键盘。下滑收起键盘,上滑切换键盘。
 **插件形态**：设置面板开关
 
 **作用范围**：系统 UI、Safari 浏览器
@@ -9,12 +9,12 @@
 
 **功能一览**
 
-- **MASTER CONTROL**：启用插件
-- **GESTURE SETTINGS**：Swipe Down to Dismiss、Swipe Up to Switch
-- **ADDITIONAL FEATURES**：触感反馈、Force Prediction Bar
+- **主控**：启用插件
+- **手势设置**：下滑关闭、上滑切换
+- **更多功能**：触感反馈、强制显示预测栏
 
 ---
 
 **补充说明**
 
-- Changes take effect immediately - no respring required!
+- 更改立即生效 - 无需重启桌面!

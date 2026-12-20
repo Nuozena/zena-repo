@@ -9,13 +9,13 @@ Eneko视频壁纸插件，非常的酷炫！装x神器！全中文操作！下�
 
 **功能一览**
 
-- Enable Eneko
-- **桌面**：Zoom Wallpaper
-- Mute when Music Plays、低电量模式
-- **下载**：Browse Catalogue、Jump Video Catalog
+- 启用 Eneko
+- **桌面**：缩放壁纸
+- 播放音乐时静音、低电量模式
+- **下载**：浏览目录、跳转视频目录
 
 ---
 
 **补充说明**
 
-- Eneko ⓒ️ by Alexandra (@Traurige)
+- Eneko ⓒ️ 作者 Alexandra (@Traurige)

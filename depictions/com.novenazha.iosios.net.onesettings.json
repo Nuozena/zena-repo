@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "OneSettings为设置应用程序带来了全面的个性化界面定制功能，用户可以通过自定义颜色、背景图片和单元格尺寸等来实现独特的设置界面。对于许多iPhone用户而言，设置应用程序是日常使用中不可或缺的一部分，无论是用于调整网络设置、启用/禁用特定功能，还是仅查看设备硬件和软件信息。对于越狱用户来说，设置应用程序更是访问众多插件自定义选项的必经之路。然而，长期以来，设置应用程序的界面设计并未有显著改变，依旧保持着原有的简洁风格。OneSettings，这款由iOS开发人员Nightwind最新推出的越狱插件，旨在为用户提供更加多样化的设置应用程序体验。\n**插件形态**：设置面板开关\n\n**作用范围**：设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Stock iCloud Cell、Hide Search Icon、Hide Account Icon、iCloud Profile Picture、Alternative Account Icon、Hide Profile Picture\n- Enable Custom Names\n- 背景颜色\n- 深色模式颜色、浅色模式颜色、文字颜色\n- **Custom Image**：Dark Image、Light Image\n- **边框颜色**：边框颜色\n- **Title Color**：Title Color\n- **Label Colors**：Top Label Color、Bottom Label Color\n- **Switch Colors**：On Color、Off Color\n- Manual Slider Adjustment\n- **Force Landscape Mode**：Force Landscape Mode、Custom Ratio\n- Banner Spacer\n- Center Labels、Center Labels in Submenus\n- Spoof Storage、Amount (GB)\n- **Advanced Storage**：Advanced Storage Details\n- **Search Bar**：Hide Search Bar、背景\n- Show Jailbreak Icon、Clear Jailbreak Icon Cache、Show Device and iOS\n- Default Tweak Icon\n- Hide Scrollbars\n- **Navbar Menu**：Utility Navbar Menu、Menu Confirmation Popup\n- **iOS Update**：Hide Update Badge、Hide Software Update Cell\n- **Uptime Cell**：Uptime Cell\n- **Sensitive Info**：Hide Sensitive Info\n- Model Name、Model Number、Serial Number\n- **Battery Spoofing**：Battery Spoofing\n- **Position of Search Button**：X-offset、Y-offset\n- **General Customization**：Table Cells、Account Cell\n- Import Preset、Export Preset\n- **Apple ID Suggestions, Software Update Notices, etc.**：Follow Up\n- **Add/Remove Table Cells**：飞行模式、Wi-Fi、Personal Hotspot\n- Do Not Disturb、Screen Time\n- Control Center、Display & Brightness、桌面、Siri & Search、Emergency SOS、通知\n- TV Provider、Game Center\n- Third Party Apps、System Apps\n- **Cell Hiding & Grouping**：Group Connectivity、通知、Group General、Table Cell Customization\n- Table Cell Height\n- 圆角半径\n- 副标题、Remove Separators、Arrow Accessory、Hide Switches、Disable Detail Labels、Highlight Table Cells\n- Show IP for Wi-Fi、Show Amount of Storage\n- Settings Title Visible、Center Settings Title、Bold Settings Title、Small Settings Title"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- - OneUI by Samsung Electronics Co. Ltd. -\n- If enabled, you will be able to double tap on slider cells to manually type in a value for them.\n- If enabled, sensitive info will be hidden during screenshots and screen recordings."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**2.2.1**\n- 开发者：Nightwind"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**2.2.1**\n- OneSettings为设置应用程序带来了全面的个性化界面定制功能，用户可以通过自定义颜色、背景图片和单元格尺寸等来实现独特的设置界面\n- 对于许多iPhone用户而言，设置应用程序是日常使用中不可或缺的一部分，无论是用于调整网络设置、启用/禁用特定功能，还是仅查看设备硬件和软件信息\n- 对于越狱用户来说，设置应用程序更是访问众多插件自定义选项的必经之路\n- 然而，长期以来，设置应用程序的界面设计并未有显著改变，依旧保持着原有的简洁风格\n- OneSettings，这款由iOS开发人员Nightwind最新推出的越狱插件，旨在为用户提供更加多样化的设置应用程序体验"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "OneSettings为设置应用程序带来了全面的个性化界面定制功能，用户可以通过自定义颜色、背景图片和单元格尺寸等来实现独特的设置界面。对于许多iPhone用户而言，设置应用程序是日常使用中不可或缺的一部分，无论是用于调整网络设置、启用/禁用特定功能，还是仅查看设备硬件和软件信息。对于越狱用户来说，设置应用程序更是访问众多插件自定义选项的必经之路。然而，长期以来，设置应用程序的界面设计并未有显著改变，依旧保持着原有的简洁风格。OneSettings，这款由iOS开发人员夜风最新推出的越狱插件，旨在为用户提供更加多样化的设置应用程序体验。\n**插件形态**：设置面板开关\n\n**作用范围**：设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 原生 iCloud 条目、隐藏搜索图标、隐藏账户图标、iCloud 头像、备用账户图标、隐藏头像\n- 启用自定义名称\n- 背景颜色\n- 深色模式颜色、浅色模式颜色、文字颜色\n- **自定义图像**：深色图片、浅色图片\n- **边框颜色**：边框颜色\n- **标题颜色**：标题颜色\n- **标签颜色**：顶部标签颜色、底部标签颜色\n- **开关颜色**：开启颜色、关闭颜色\n- 手动调整滑块\n- **强制横屏模式**：强制横屏模式、自定义比例\n- 横幅间距\n- 居中标签、子菜单中标签居中\n- 伪装存储、Amount (GB)\n- **高级存储**：高级存储详情\n- **搜索栏**：隐藏搜索栏、背景\n- 显示越狱图标、清除越狱图标缓存、显示设备和 iOS 版本\n- 默认插件图标\n- 隐藏滚动条\n- **导航栏菜单**：实用导航栏菜单、菜单确认弹窗\n- **iOS 更新**：隐藏更新角标、隐藏软件更新条目\n- **运行时间单元**：运行时间单元\n- **敏感信息**：隐藏敏感信息\n- 型号名称、型号编号、序列号\n- **电量伪装**：电量伪装\n- **搜索按钮位置**：水平偏移、垂直偏移\n- **通用自定义**：表格单元格、账户条目\n- 导入预设、导出预设\n- **Apple ID 建议, 软件更新通知, etc.**：后续处理\n- **添加/移除表格单元格**：飞行模式、Wi-Fi、个人热点\n- 勿扰模式、屏幕使用时间\n- 控制中心、显示 & 亮度、桌面、Siri & 搜索、紧急呼叫 SOS、通知\n- 电视服务商、游戏中心\n- 第三方应用、系统应用\n- **隐藏条目 & 分组**：连接分组、通知、通用分组、表格单元格自定义\n- 表格单元格高度\n- 圆角半径\n- 副标题、移除分隔线、箭头附件、隐藏开关、禁用详情标签、高亮表格单元格\n- 显示 Wi-Fi 的 IP、显示存储容量\n- 显示设置标题、设置标题居中、粗体设置标题、小号设置标题"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- - OneUI，三星电子有限公司出品. Ltd. -\n- 如已启用, 双击滑块条目即可手动输入数值.\n- 如已启用, 截图和录屏时将隐藏敏感信息."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.2.1**\n- 开发者：夜风"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**2.2.1**\n- OneSettings为设置应用程序带来了全面的个性化界面定制功能，用户可以通过自定义颜色、背景图片和单元格尺寸等来实现独特的设置界面\n- 对于许多iPhone用户而言，设置应用程序是日常使用中不可或缺的一部分，无论是用于调整网络设置、启用/禁用特定功能，还是仅查看设备硬件和软件信息\n- 对于越狱用户来说，设置应用程序更是访问众多插件自定义选项的必经之路\n- 然而，长期以来，设置应用程序的界面设计并未有显著改变，依旧保持着原有的简洁风格\n- OneSettings，这款由iOS开发人员夜风最新推出的越狱插件，旨在为用户提供更加多样化的设置应用程序体验"
+    }
+   ]
+  }
+ ]
 }

@@ -10,8 +10,8 @@
 **功能一览**
 
 - **蜂窝网络**：自定义
-- **SIM 1**：Override Carrier、Carrier Name、Override Label in CC、Label in Control Center、信号强度、Override Celluar Type、Connection Type4G、Connection Type5G
-- **SIM 2 (eSIM)**：Activate Fake SIM2
+- **SIM 卡 1**：覆盖运营商、运营商名称、覆盖控制中心标签、控制中心标签、信号强度、覆盖蜂窝网络类型、连接类型 4G、连接类型 5G
+- **SIM 卡 2 (eSIM)**：激活虚拟 SIM2
 
 ---
 

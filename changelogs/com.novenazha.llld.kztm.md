@@ -1,4 +1,4 @@
 ### 0.0.1
 
-- Only the background of the control center is transparent to the desktop (a single module is not transparent), and it is better to use it with coolcc.仅控制中心背景透明到桌面（单个模块没透明），和coolcc一起使用效果更好
+- 只有控制中心的背景对桌面是透明的 (单个模块不透明), 最好配合 CoolCC 使用.仅控制中心背景透明到桌面（单个模块没透明），和coolcc一起使用效果更好
 - 作用范围：springboard

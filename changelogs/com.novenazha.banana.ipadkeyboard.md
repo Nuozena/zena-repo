@@ -1,4 +1,4 @@
 ### 0.1.4
 
 - 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入
-- Keep the native iPhone keyboard with customizable editing tools,menu or horizontal scrolling,compatible third-party bottom toolbars,and number/symbol flicks on supported Apple layouts (iOS 15-17)
+- 保留原生 iPhone 键盘，并提供可自定义的编辑工具,菜单或横向滚动,兼容第三方底部工具栏,以及在受支持的 Apple 布局上的数字/符号轻扫 (iOS 15-17)

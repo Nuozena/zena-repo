@@ -1,4 +1,4 @@
-Notifications page quick drop down to clean up all notifications通知栏快速下拉即可清理通知，并显示清理成功几条。
+通知页面快速下拉菜单，用于清理所有通知通知栏快速下拉即可清理通知，并显示清理成功几条。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

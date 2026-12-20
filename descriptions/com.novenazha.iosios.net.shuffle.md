@@ -1,4 +1,4 @@
-Organize your settings插件归类，功能与Settingrevamp类似，大家不要两个一起装，有冲突。感觉这个不太好用。
+整理你的设置插件归类，功能与Settingrevamp类似，大家不要两个一起装，有冲突。感觉这个不太好用。
 **插件形态**：设置面板开关
 
 **作用范围**：设置
@@ -9,13 +9,13 @@ Organize your settings插件归类，功能与Settingrevamp类似，大家不要
 
 **功能一览**
 
-- Use Banner Image、Add To iCloud Group、Add To Shuffle Group、Banner Height、Banner Image
-- Enable 3DTouch、Inset Tables、Shuffle Group Radius、Shuffle Group Index
-- Section Titles
-- Support, Creator, & Donations、Backup & Restore
-- **Shuffle Section Titles**：Tweaks Title、AppStore Title、System Apps Title
-- **Advanced Section Titles**：Bundles Title、Dylibs Title、Packages Title、Sources Title、Advanced Title
-- Make a Donation
-- Submit an Issue
-- Email Support
-- Copy Tweak List
+- 使用横幅图片、添加到 iCloud 分组、添加到随机播放组、横幅高度、横幅图片
+- 启用 3D Touch、表格缩进、随机播放组半径、随机播放组索引
+- 分组标题
+- Support, 创建者, & Donations、备份 & 还原
+- **随机播放分组标题**：插件标题、App Store 标题、系统应用标题
+- **高级分组标题**：插件包标题、动态库标题、安装包标题、软件源标题、高级标题
+- 进行捐赠
+- 提交问题
+- 电子邮件支持
+- 复制插件列表

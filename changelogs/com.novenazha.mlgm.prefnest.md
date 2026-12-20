@@ -1,4 +1,4 @@
 ### 1.2.3
 
-- Category Switches
-- Category Names & Order：Tweak Name:、System App Name:、User App Name:
+- 分类开关
+- 分类名称 & 顺序：插件名称:、系统应用名称:、用户应用名称:

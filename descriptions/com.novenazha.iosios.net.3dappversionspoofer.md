@@ -1,4 +1,4 @@
-A tweak to add app spoofing capabilities right from your 3D menu and prefs自定义修改软件版本号，可以开启长按软件图标修改软件版本号以达到解决app内部检测更新问题，不保证所有APP都生效，自行尝试！系统版本号也可进行伪装，有什么用自己去研究。
+一项调整，可直接从您的3D菜单和首选项中添加应用伪装功能自定义修改软件版本号，可以开启长按软件图标修改软件版本号以达到解决app内部检测更新问题，不保证所有APP都生效，自行尝试！系统版本号也可进行伪装，有什么用自己去研究。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、系统 UI
@@ -9,13 +9,13 @@ A tweak to add app spoofing capabilities right from your 3D menu and prefs自定
 
 **功能一览**
 
-- 启用插件、Add 3D Menu Action
-- Restore to default settings
-- DaoDao Repo
+- 启用插件、添加 3D 菜单操作
+- 恢复为默认设置
+- DaoDao 源
 
 ---
 
 **补充说明**
 
-- Restore to default settings - will restore your tweak preferences back to first-time configuration
-- Made by: 0xkuj | v2.1.1
+- 恢复为默认设置 - 将您的调整偏好恢复到首次配置时的状态
+- 制作方：: 0xkuj | v2.1.1

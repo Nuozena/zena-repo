@@ -1,6 +1,6 @@
 ### 1.1.1
 
-- Give your hand a rest by using gestures instead！EZSwipe 是一款主屏幕向下滑动手势插件，可以自定义下滑的动作
-- Swipe Down on Left Side：Swipe Down On Left
-- Swipe Down on Center：Center Swipe Action
-- Swipe Down on Right：Right Swipe Action
+- 改用手势，让手休息一下！EZSwipe 是一款主屏幕向下滑动手势插件，可以自定义下滑的动作
+- 左侧下滑：左侧下滑
+- 中间下滑：中间轻扫动作
+- 右侧下滑：右侧轻扫动作

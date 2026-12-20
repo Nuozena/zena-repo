@@ -9,20 +9,20 @@
 
 **功能一览**
 
-- Block from Launching Others、Block from Being Launched
-- Delayed Cancellation
-- Simulate Handled Request
-- **Common Blocks**：App Store
-- **Custom Blocks**：Add Custom Block…
-- **Custom Bypasses**：Add Custom Bypass…
-- Show Denied Banner、Application Settings
-- Allow Recording、Redirect History
-- Reset All…
+- 阻止启动其他应用、阻止被其他应用启动
+- 延迟取消
+- 模拟已处理的请求
+- **常用拦截**：App Store
+- **自定义拦截**：添加自定义拦截…
+- **自定义放行**：添加自定义放行…
+- 显示拒绝横幅、应用设置
+- 允许录制、重定向历史
+- 重置全部…
 
 ---
 
 **补充说明**
 
-- Pause all blocks automatically in 10 seconds each time when application become active.
-- This tweak is designed to prevent redirections from Safari, Chrome, and other apps to the App Store, Safari, and other apps.
-- These records will be cleared each time you reboot your device.
+- 应用每次进入前台时自动暂停所有拦截 10 秒.
+- 本插件旨在防止从 Safari 跳转, Chrome, 及其他应用跳转到 App Store, Safari, 及其他应用.
+- 每次重启设备时这些记录都会被清除.

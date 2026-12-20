@@ -1,10 +1,10 @@
 ### 3.6.0-9
 
-- Original Author：Source Code
-- Enable Kayoko
-- Maximum Amount
-- Save Text
-- Save Images
-- Activation Methods
-- Favorites Sort Order
-- Automatically Paste
+- 原作者：源代码
+- 启用 Kayoko
+- 最大数量
+- 保存文字
+- 保存图片
+- 激活方法
+- 收藏排序
+- 自动粘贴

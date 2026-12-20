@@ -1,10 +1,10 @@
 ### 1.8.5
 
-- You can arrange apps on the dock of keyboard ⌨️.键盘上增加APP跳转，看截图介绍，第三方键盘也可以！请大家多多支持
-- Display Style
-- Favorite Words：Favorite Words
-- Clipboard History：Clipboard History
-- Haptic Feedback：Haptic Feedback
-- Keyboard Sound：Keyboard Sound、Sound File、Add Custom Sound
-- Active Keyboards
-- Symbol Color：Light Keyboard、Dark Keyboard
+- 你可以在键盘程序坞上排列应用 ⌨️.键盘上增加APP跳转，看截图介绍，第三方键盘也可以！请大家多多支持
+- 显示样式
+- 常用词：常用词
+- 剪贴板历史：剪贴板历史
+- 触感反馈：触感反馈
+- 键盘声音：键盘声音、声音文件、添加自定义声音
+- 当前键盘
+- 符号颜色：浅色键盘、深色键盘

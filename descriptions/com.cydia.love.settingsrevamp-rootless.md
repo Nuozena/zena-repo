@@ -15,23 +15,23 @@
 
 **功能一览**
 
-- **背景**：Transparent Table、Selected desired image
-- **Blur Settings**：模糊半径
-- **Backup and Restore**：Create New Backup、Show Backups、Import Backup
-- **Banner Settings**：Enable custom Banner
-- Text Label
-- Detail Label
+- **背景**：透明表格、选择所需图片
+- **模糊设置**：模糊半径
+- **备份与还原**：新建备份、查看备份、导入备份
+- **横幅设置**：启用自定义横幅
+- 文字标签
+- 详情标签
 - 背景
-- Show Local IP、Show Disk Space、显示电量
-- **General Settings**：Center Labels、Center icloud and hide details、Circle Icons、Remove Chevrons、Disable Edge To Edge Cells、图标、Hide Search Bar、Hide Cell Separator、Remove Suggestions、通知、Remove Emergency SOS、密码
-- **Custom Label Settings**：Enable Custom Settings Label、Custom Title Label
-- **Custom Icloud Details**：First label、Second label
-- **Organize Settings**：Tweaks Title、System Apps Title、App Store Apps Title
-- Tweaks Icon、Selected desired icon
+- 显示本地 IP、显示磁盘空间、显示电量
+- **通用设置**：居中标签、居中 iCloud 信息并隐藏详情、圆形图标、移除箭头、禁用单元格边缘留白、图标、隐藏搜索栏、隐藏单元格分隔线、移除建议、通知、移除紧急呼叫 SOS、密码
+- **自定义标签设置**：启用自定义设置标签、自定义标题标签
+- **自定义 iCloud 详情**：第一标签、第二标签
+- **整理设置**：插件标题、系统应用标题、App Store 应用标题
+- 插件图标、选择所需图标
 
 ---
 
 **补充说明**
 
-- Note : To change the background color, the background image must be turned off, and the custom color option must be turned on.
-- For better compatibility , it is preferred to use the size 29x29
+- 注意：要更改背景颜色，须先关闭背景图片，并开启自定义颜色选项。
+- 为获得更好的兼容性，建议使用 29×29 尺寸。

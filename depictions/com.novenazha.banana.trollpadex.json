@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "为 iPhone 带来更灵活的多任务、窗口与外接显示体验。Enhanced iPhone multitasking and Stage Manager controls based on TrollPad。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Enable TrollPadEx、Stage Manager Side、后台切换器、Stage Manager、Display Arrangement (doesn't work?)、Use AirPlay as External Display、Hide resize corners\n- Allow Smaller Windows\n- 键盘、键盘\n- Force resizable window for games、后台切换器、iPadOS app switching animation、桌面、Floating Dock、Show App Library in Dock、Show Recents in Dock、Scale Grid Switcher\n- Banana Repository (Tap to Copy)\n- 注销桌面"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Disable TrollPadEx to remove all runtime changes immediately. On iOS 16, Control Center switches between Split View and Stage Manager. On iOS 17 and later, use the system Multitasking & Gestures page.\n- Allow app windows below the system minimum size in Stage Manager and Windowed Apps on iOS 26. Apps manage their own layouts; content is not scaled or stretched.\n- Disable the iPadOS keyboard to restore iPhone layouts, mainly for Chinese 9-Key input.\n- If the top Respring fails, use this button."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**2.0.8**\n- 开发者：khanhduytran0 & Banana"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**2.0.8**\n- 为 iPhone 带来更灵活的多任务、窗口与外接显示体验\n- Enhanced iPhone multitasking and Stage Manager controls based on TrollPad"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "为 iPhone 带来更灵活的多任务、窗口与外接显示体验。基于TrollPad的增强型iPhone多任务处理和Stage Manager控制功能。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 启用 TrollPadEx、台前调度侧边、后台切换器、台前调度、显示器布局 (不起作用?)、将AirPlay用作外接显示器、隐藏调整大小的角标\n- 允许更小窗口\n- 键盘、键盘\n- 强制游戏窗口可调整大小、后台切换器、iPadOS app switching animation、桌面、悬浮程序坞、在程序坞显示 App 资源库、在程序坞显示最近应用、缩放网格切换器\n- Banana 存储库 (轻点复制)\n- 注销桌面"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 禁用 TrollPadEx 可立即移除所有运行时更改. 在 iOS 16 上, 控制中心切换分屏视图与台前调度. 在 iOS 17 及以上, 使用系统多任务 & 手势页面.\n- 在 iOS 26 的台前调度和窗口化应用中允许应用窗口小于系统最小尺寸. 应用自行管理布局; 内容不缩放或拉伸.\n- 禁用 iPadOS 键盘以恢复 iPhone 布局, 主要针对中文九宫格输入.\n- 若上方重启桌面失败, 使用此按钮."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.0.8**\n- 开发者：khanhduytran0 & Banana"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**2.0.8**\n- 为 iPhone 带来更灵活的多任务、窗口与外接显示体验\n- 基于TrollPad的增强型iPhone多任务处理和Stage Manager控制功能"
+    }
+   ]
+  }
+ ]
 }

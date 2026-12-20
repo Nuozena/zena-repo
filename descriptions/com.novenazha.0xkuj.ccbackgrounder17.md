@@ -1,4 +1,4 @@
-Add "Toggle Background Mode" action to Control Center,with an optional auto-toggle for chosen apps。
+添加 "切换后台模式" 添加到控制中心的操作,可对指定应用选择自动切换。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,11 +9,11 @@ Add "Toggle Background Mode" action to Control Center,with an optional auto-togg
 
 **功能一览**
 
-- **Tweak State**：Auto-Toggle Enabled
+- **插件状态**：启用自动切换
 
 ---
 
 **补充说明**
 
-- Choose which applications automatically get the Background Mode toggle enabled when opened.
-- Made by: 0xkuj
+- 选择打开时自动启用后台模式开关的应用.
+- 制作方：: 0xkuj

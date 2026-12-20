@@ -1,4 +1,4 @@
-Useful at a glance information on your lockscreen！锁屏界面显示天气等信息！如果重启或注销，要打开 天气 App，刷新一次天气，锁屏才会显示。它是读取系统天气 App 的天气数据。
+锁屏上的实用信息一览！锁屏界面显示天气等信息！如果重启或注销，要打开 天气 App，刷新一次天气，锁屏才会显示。它是读取系统天气 App 的天气数据。
 **插件形态**：设置面板开关
 
 **使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
@@ -33,4 +33,4 @@ Useful at a glance information on your lockscreen！锁屏界面显示天气等�
 
 - 需要弹簧。启用此选项会忽略所有标签的Y偏移值。它将把天气和警报标签放在时间标签上，然后放在日期标签下面
 - 想捐款吗？在我的推特简历上找到捐赠链接。请点击上面的链接访问我的推特个人资料！
-- 'Show only until Noon' shows the High/Low from midnight to noon
+- '仅显示到中午' 显示从午夜到中午的最高/最低值

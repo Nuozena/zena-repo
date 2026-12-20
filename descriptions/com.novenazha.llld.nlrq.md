@@ -1,4 +1,4 @@
-Enlarge the built-in lunar calendar and date (the default is a little small)放大自带的农历和日期（默认的有点小）。
+放大内置农历和日期 (默认值略小)放大自带的农历和日期（默认的有点小）。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

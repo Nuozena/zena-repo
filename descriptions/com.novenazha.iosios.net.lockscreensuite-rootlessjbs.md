@@ -1,4 +1,4 @@
-Options to customize lockscreen dateview,time,idle timer,slide or swipe to unlock text and more,built specifically for ROOTLESS JAILBREAKS. This build is for iOS 14-16.x. Rootful builds work on iOS 7-16.x if installed using iphoneos-arm arch and not the new rootless architecture.锁屏优化，详情请看截图介绍。
+自定义锁屏日期视图的选项,时间,闲置计时器,滑动或轻扫解锁文字等,专为无根越狱打造. 此版本适用于 iOS 14-16.x. 有根版本适用于 iOS 7-16.x 如果使用 iphoneos-arm 架构而非新的无根架构安装.锁屏优化，详情请看截图介绍。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -26,7 +26,7 @@ Options to customize lockscreen dateview,time,idle timer,slide or swipe to unloc
 - 启用自定义解锁文本、自定义文本
 - 立即显示文本
 - **谢谢你的支持。**：帮助我
-- Made by i0s_tweak3r.、开发者推特、锁屏图标 by iDavie.
+- Made by i0s_tweak3r.、开发者推特、锁屏图标 作者 iDavie.
 - 注销
 
 ---

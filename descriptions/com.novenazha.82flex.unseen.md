@@ -1,4 +1,4 @@
-Neutralizes CALayer disableUpdateMask in the render server 是一个iOS调整，它降低了普通应用程序检测或干扰屏幕截图、屏幕录制和隐藏图层标志的能力。
+在渲染服务器中抵消 CALayer 的 disableUpdateMask 是一个iOS调整，它降低了普通应用程序检测或干扰屏幕截图、屏幕录制和隐藏图层标志的能力。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、等 1 个应用/进程
@@ -9,19 +9,19 @@ Neutralizes CALayer disableUpdateMask in the render server 是一个iOS调整，
 
 **功能一览**
 
-- Enable Unseen
-- Reveal Hidden Content
-- Protect System UI
-- Hide Screenshot Events
-- Hide Recording State
-- Restart Rendering Services
+- 启用 Unseen
+- 显示隐藏内容
+- 保护系统界面
+- 隐藏截图事件
+- 隐藏录制状态
+- 重启渲染服务
 
 ---
 
 **补充说明**
 
-- When disabled, Unseen will not handle hidden content, screenshot notices, or screen recording state. Restart rendering services after changing these settings.
-- When enabled, screenshots and recordings avoid showing system interface elements that should remain hidden.
-- When enabled, apps can usually no longer learn when you take a screenshot through the system screenshot notification.
-- When enabled, apps can usually no longer learn that the screen is being recorded or mirrored through the system capture-state notification.
-- Restart backboardd and SpringBoard to reload rendering-related settings immediately.
+- 禁用时, Unseen 不处理隐藏内容, 截图提示, 或屏幕录制状态. 更改这些设置后重启渲染服务.
+- 启用时, 截图和录屏时避免显示本应隐藏的系统界面元素.
+- 启用时, 应用通常无法再通过系统截图通知获知你进行了截图.
+- 启用时, 应用通常无法再通过系统捕获状态通知获知屏幕正在录制或投屏.
+- 重启 backboardd 和桌面以立即重新加载渲染相关设置.

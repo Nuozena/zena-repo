@@ -1,8 +1,8 @@
-Customize your Control Center!_________仅测试用,有问题卸载---roothide。
-Invisible Modules.
-Rearrange Connectivity Toggles.
-Change Modules Size.
-Weather Widget.
+自定义控制中心!_________仅测试用,有问题卸载---roothide。
+隐藏模块.
+重排连接开关.
+更改模块大小.
+天气小工具.
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -13,15 +13,15 @@ Weather Widget.
 
 **功能一览**
 
-- **Invisible Modules**：Show Modules、Number of Modules
-- Portrait Size、Landscape Size、Rearrange Toggles
-- Show Artwork
-- **Screen Mirroring**：Module Size
-- **Weather Widget**：Open Weather App、背景、背景
+- **隐藏模块**：显示模块、模块数量
+- 竖屏尺寸、横屏尺寸、重排开关
+- 显示封面
+- **屏幕镜像**：模块尺寸
+- **天气小工具**：打开天气应用、背景、背景
 
 ---
 
 **补充说明**
 
-- To customize your modules navigate to:
-Settings -> Control Center -> Invisible Module #.
+- 要自定义模块请前往:
+设置 -> 控制中心 -> 隐藏模块 #.

@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "An iPhone Duo inspired UI tweak修改改桌面成折叠机苹果 duo 的样子，如果无效请卸载！无汉化，不做过多测试。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Select Calendars\n- Show Tomorrow's Events、Show Day Long Events\n- Second Hand\n- Use Weather Services\n- Unlock Animation\n- **应用列表**：Page Bounce\n- Large Icons\n- Show Lyrics\n- Album Colors\n- 桌面\n- **Tweak Compatibility**：Use Liquid (Gl)ass Materials\n- Enable Logging、Share Report\n- Replay Welcome"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Select calendars to display events from.\n- Tap to preview your next alarm.\n- Weather conditions are reflected in the appearance. Turning off stops weather data requests.\n- iOS 18's large icon style.\n- Solo's search button in the corner, or iOS's own Search pill at the bottom of the screen.\n- Swipe up on the media controls for synced lyrics.\n- Choose between more standard blur materials or use Liquid Glass.\n- Turn on the switch, replicate your issue, and hit share report, then attach it to an issue or report to me."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.0.2**\n- 开发者：OaksTheAwesome"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.0.2**\n- An iPhone Duo inspired UI tweak修改改桌面成折叠机苹果 duo 的样子，如果无效请卸载！无汉化，不做过多测试\n- App List：Page Bounce\n- Material Style\n- Tweak Compatibility：Use Liquid (Gl)ass Materials\n- Version 1.0.2 | Solo by OaksTheAwesome | 2026"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "受 iPhone Duo 启发的界面插件修改改桌面成折叠机苹果 duo 的样子，如果无效请卸载！无汉化，不做过多测试。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 选择日历\n- 显示明日事件、显示全天事件\n- 秒针\n- 使用天气服务\n- 解锁动画\n- **应用列表**：页面回弹\n- 大图标\n- 显示歌词\n- 专辑颜色\n- 桌面\n- **插件兼容性**：使用液态 (Gl)玻璃材质\n- 启用日志、分享报告\n- 重播欢迎"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 选择要显示事件的日历.\n- 轻点预览下一个闹钟.\n- 天气状况体现在外观上. 关闭后停止天气数据请求.\n- iOS 18 的大图标样式.\n- 角落里的 Solo 搜索按钮, 或 iOS 自带的屏幕底部搜索胶囊.\n- 在媒体控件上滑查看同步歌词.\n- 在更标准的模糊材质与液态玻璃之间选择.\n- 打开开关, 复现你的问题, 并点击分享报告, 然后附加到 issue 或发给我."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.2**\n- 开发者：OaksTheAwesome"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.0.2**\n- 受 iPhone Duo 启发的界面插件修改改桌面成折叠机苹果 duo 的样子，如果无效请卸载！无汉化，不做过多测试\n- 应用列表：页面回弹\n- 材质样式\n- 插件兼容性：使用液态 (Gl)玻璃材质\n- 版本 1.0.2 | Solo by OaksTheAwesome | 2026"
+    }
+   ]
+  }
+ ]
 }

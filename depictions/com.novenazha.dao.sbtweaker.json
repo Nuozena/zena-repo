@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "iOS 15+ 越狱的 SpringBoard 定制工具，支持 Dock、主屏布局、双击锁屏、动画优化、App 资源库等功能；添加中英文翻译，其他微调。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **Portrait Mode**：自定义、自定义、Extra Left、Extra Right、Extra Top、Extra Bottom\n- **Free Icon Placement**：Free Icon Placement\n- **Page & Search Indicator**：自定义、Portrait Horizontal、Portrait Vertical、Landscape Horizontal、Landscape Vertical\n- 自定义、Dock Icons\n- **Icon Layout Backup**：Save & Restore Icon Layout、Grid and Spacing Settings\n- **Dock Spacing**：自定义\n- **Icon Scale**：自定义、Home Icons、自定义\n- **App Library**：Hide App Library\n- 自定义、Drag Coefficient、Disable Wake Animation、Disable Screen Off Fade、Disable Unlock Icon Fly-In、Fast Copy\n- Fast Page Transitions、Fast Sheets、持续时长\n- Dismiss After Opening a Result\n- **锁屏**：自定义\n- **双击**：桌面、锁屏\n- Reset to Defaults"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Grid layout and icon spacing are enabled independently for this orientation.\n- Apps and widgets stay on the spot they are dropped on, with gaps, like on iOS 18. Takes effect after a respring.\n- Landscape settings affect rotating Home Screens such as iPad.\n- Moves the Home Screen page dots or Search indicator from its stock position. Horizontal and vertical offsets are measured in points.\n- The master switch disables every SBTweaker feature, including system-wide animation and copy hooks. Changes take effect after a respring.\n- When enabled, SBTweaker restores the saved Home Screen and Dock layout after SpringBoard starts. SpringBoard's native icon-state saves automatically refresh the backup while jailbroken.\n- 1.0 is the default icon size (60pt). Home icon scale applies in portrait and landscape.\n- Removes the App Library page from the Home Screen."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.3.9**\n- 开发者：Kolbicz"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.3.9**\n- iOS 15+ 越狱的 SpringBoard 定制工具，支持 Dock、主屏布局、双击锁屏、动画优化、App 资源库等功能；\n- 添加中英文翻译，其他微调"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "iOS 15+ 越狱的 SpringBoard 定制工具，支持 Dock、主屏布局、双击锁屏、动画优化、App 资源库等功能；添加中英文翻译，其他微调。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **竖屏模式**：自定义、自定义、额外左侧、额外右侧、额外顶部、额外底部\n- **自由摆放图标**：自由摆放图标\n- **页面 & 搜索指示器**：自定义、竖屏水平、竖屏垂直、横屏水平、横屏垂直\n- 自定义、程序坞图标\n- **图标布局备份**：保存 & 还原图标布局、网格与间距设置\n- **程序坞间距**：自定义\n- **图标缩放**：自定义、主屏幕图标、自定义\n- **App 资源库**：隐藏 App 资源库\n- 自定义、拖动系数、禁用唤醒动画、禁用熄屏渐隐、禁用解锁图标飞入、快速复制\n- 快速翻页、快速面板、持续时长\n- 打开结果后关闭\n- **锁屏**：自定义\n- **双击**：桌面、锁屏\n- 恢复默认值"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 此方向独立启用网格布局与图标间距.\n- 应用和小组件停留在放置的位置, 带间距, 如 iOS 18 那样. 重启桌面后生效.\n- 横屏设置影响可旋转的主屏幕（如 iPad）.\n- 将主屏幕页面指示点或搜索指示器移离原位. 水平和垂直偏移以点为单位.\n- 主开关会禁用 SBTweaker 的所有功能, 包括全局动画和复制钩子. 更改在重启桌面后生效.\n- 启用时, SBTweaker 在桌面启动后恢复已保存的主屏幕和程序坞布局. 越狱状态下桌面的原生图标状态保存会自动刷新备份.\n- 1.0 为默认图标大小 (60pt). 主屏幕图标缩放同时适用于竖屏和横屏.\n- 从主屏幕移除 App 资源库页面."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.3.9**\n- 开发者：Kolbicz"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.3.9**\n- iOS 15+ 越狱的 SpringBoard 定制工具，支持 Dock、主屏布局、双击锁屏、动画优化、App 资源库等功能；\n- 添加中英文翻译，其他微调"
+    }
+   ]
+  }
+ ]
 }

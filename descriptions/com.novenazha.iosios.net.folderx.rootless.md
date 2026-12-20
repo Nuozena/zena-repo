@@ -1,4 +1,4 @@
-Allows you to configure folders自定义文件夹，很不错。可以让文件夹透明，隐藏名称，修改圆角半径等功能，非常的不错。
+可配置文件夹自定义文件夹，很不错。可以让文件夹透明，隐藏名称，修改圆角半径等功能，非常的不错。
 **插件形态**：设置面板开关
 
 **使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
@@ -7,20 +7,20 @@ Allows you to configure folders自定义文件夹，很不错。可以让文件�
 
 **功能一览**
 
-- Folder Name
-- Folder Label
-- Folder Icon
+- 文件夹名称
+- 文件夹标签
+- 文件夹图标
 - 背景
-- Launcher (swipe up)
-- Count Apps、Sort alphabetically、标签
-- Bold Title
-- Big Folder - iPhone
-- Color Settings
-- Hide Animation、背景、Hide Title on HS、Hide Title in Folder、Hide Page Dots
-- Auto Close Folder、Tap to Close Folder、Drag Multi Folders、Drag Multi Widgets
+- 启动器 (上滑)
+- 统计应用数量、按字母排序、标签
+- 粗体标题
+- 大文件夹 - iPhone
+- 颜色设置
+- 隐藏动画、背景、在主屏幕隐藏标题、在文件夹中隐藏标题、隐藏页面圆点
+- 自动关闭文件夹、轻点关闭文件夹、拖动多个文件夹、拖动多个小组件
 
 ---
 
 **补充说明**
 
-- Rename Folder (Swipe Two Finger Up) when Hide Title in Folder is enabled.
+- 重命名文件夹 (双指上滑) 当启用「在文件夹中隐藏标题」时.

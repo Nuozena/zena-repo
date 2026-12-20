@@ -1,4 +1,4 @@
-ShortLook将全屏显示您的通知。当您收到通知时，ShortLook会显示在锁定的iPhone上，它采用了漂亮的全屏设计，可以远距离阅读。它尽可能不引人注目，只要你点击屏幕或“唤醒”，它就会消失。它的可配置UI和行为确保ShortLook按照您希望的方式工作。注意：需要安装Legacy arm64e Support兼容层，16系统测试大部分不可用！不可用就缷载吧！（由来了老弟修复并汉化支持多iOS 16）。
+ShortLook将全屏显示您的通知。当您收到通知时，ShortLook会显示在锁定的iPhone上，它采用了漂亮的全屏设计，可以远距离阅读。它尽可能不引人注目，只要你点击屏幕或“唤醒”，它就会消失。它的可配置UI和行为确保ShortLook按照您希望的方式工作。注意：需要安装旧版 arm64e 支持兼容层，16系统测试大部分不可用！不可用就缷载吧！（由来了老弟修复并汉化支持多iOS 16）。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard、等 1 个应用/进程
@@ -9,12 +9,12 @@ ShortLook将全屏显示您的通知。当您收到通知时，ShortLook会显�
 
 **功能一览**
 
-- Show Special Effects
-- Hide Icon and Profile Picture
-- Debug Logging
-- Show Contact Photos、背景
+- 显示特效
+- 隐藏图标和头像
+- 调试日志
+- 显示联系人头像、背景
 - 显示通知
-- Dismiss on 'Raise to Wake'、Resume Sleep unless Acknowledged
+- 关闭方式 '抬起唤醒'、未确认则继续休眠
 - **Apple Watch**：通知
 - 通知
 
@@ -22,9 +22,9 @@ ShortLook将全屏显示您的通知。当您收到通知时，ShortLook会显�
 
 **补充说明**
 
-- Display notifications with a dark blurred translucent background rather than the default solid black background.
-- Show notifications' content underneath their title and subtitle. This will not show if you have 'Show Previews' turned off for the application sending the notification.
-- Specify how long to wait before automatically dismissing a notification.
-- Rather than showing the Lock screen, return to sleep after displaying a notification if the device is not raised or tapped.
-- By default, iOS will not wake for a notification if it appears for the paired Apple Watch. By enabling this, your device will still wake to show ShortLook.
-- Your device will return to the Lock screen and you will receive a test notification from a random application.
+- 用深色模糊半透明背景显示通知，而非默认纯黑背景.
+- 显示通知' 标题和副标题下方的内容. 若你已关闭…则不会显示 '显示预览' 针对发送通知的应用.
+- 指定自动关闭通知前的等待时长.
+- 而非显示锁屏, 显示通知后若未抬起或轻点设备则继续休眠.
+- 默认, 若通知已出现在配对的 Apple Watch 上，iOS 不会唤醒. 启用此项后, 你的设备仍会唤醒以显示 ShortLook.
+- 设备将返回锁屏，你会收到来自随机应用的测试通知.

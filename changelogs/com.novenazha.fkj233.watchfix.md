@@ -1,4 +1,4 @@
 ### 2.0.1
 
-- Fix Apple watch connection issues
+- 修复 Apple Watch 连接问题
 - 安装后可在「设置」中调整各项参数

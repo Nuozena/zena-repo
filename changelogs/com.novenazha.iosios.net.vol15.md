@@ -1,9 +1,9 @@
 ### 1.0.0
 
-- Change your volume UI colors and more！更改音量UI颜色等
-- Ringer Background Colors：Background Color Selector、Shadow Color Selector
-- Border Corner Radius Settings：Ringer Corner Radius
-- Ringer Slider Colors：Slider Active Color Selector、Slider Background Color Selector、Ringer Slider Shadow Color Selector
-- (Real) Volume Options：Volume Color Selector、Volume Shadow Color Selector
-- Set Ringer Label
-- UILabel Options：Text Color Selector
+- 更改音量界面颜色等！更改音量UI颜色等
+- 铃声音量背景颜色：背景颜色选择器、阴影颜色选择器
+- 边框圆角半径设置：铃声音量圆角半径
+- 铃声音量滑块颜色：滑块激活颜色选择器、滑块背景颜色选择器、铃声音量滑块阴影颜色选择器
+- (Real) 音量选项：音量颜色选择器、音量阴影颜色选择器
+- 设置铃声音量标签
+- UILabel 选项：文字颜色选择器

@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Floating Tab bar for iOS devices.调整软件底部底栏的高度、宽度以及清晰度等等，让你的APP底栏悬浮起来，非常的有意思！有需要的下载。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **开关项**：开关、选择其他应用程序开关\n- **风格**：宽度、高度、底栏偏移、边界半径、边框范围、笔划颜色、颜色\n- **标签**：显示标签\n- **颜色**：开启、平均应用程序图标颜色\n- 动态选项卡栏\n- 搬运工源汉化分享🇨🇳"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.0.6**\n- 开发者：yan"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.0.6**\n- Floating Tab bar for iOS devices.调整软件底部底栏的高度、宽度以及清晰度等等，让你的APP底栏悬浮起来，非常的有意思！有需要的下载\n- 开关项：开关、选择其他应用程序开关\n- 风格：宽度、高度、底栏偏移、边界半径、边框范围、笔划颜色\n- 标签：显示标签\n- 颜色：开启、平均应用程序图标颜色"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "iOS 设备悬浮标签栏.调整软件底部底栏的高度、宽度以及清晰度等等，让你的APP底栏悬浮起来，非常的有意思！有需要的下载。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **开关项**：开关、选择其他应用程序开关\n- **风格**：宽度、高度、底栏偏移、边界半径、边框范围、笔划颜色、颜色\n- **标签**：显示标签\n- **颜色**：开启、平均应用程序图标颜色\n- 动态选项卡栏\n- 搬运工源汉化分享🇨🇳"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.6**\n- 开发者：yan"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.0.6**\n- iOS 设备悬浮标签栏.调整软件底部底栏的高度、宽度以及清晰度等等，让你的APP底栏悬浮起来，非常的有意思！有需要的下载\n- 开关项：开关、选择其他应用程序开关\n- 风格：宽度、高度、底栏偏移、边界半径、边框范围、笔划颜色\n- 标签：显示标签\n- 颜色：开启、平均应用程序图标颜色"
+    }
+   ]
+  }
+ ]
 }

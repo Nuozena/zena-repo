@@ -1,4 +1,4 @@
-Add more complications to your Lock Screen.仅支持iOS16系统，锁屏挂件插件，效果看截图。
+为锁屏添加更多复杂功能.仅支持iOS16系统，锁屏挂件插件，效果看截图。
 **插件形态**：设置面板开关
 
 **作用范围**：等 1 个应用/进程
@@ -15,4 +15,4 @@ Add more complications to your Lock Screen.仅支持iOS16系统，锁屏挂件�
 
 **补充说明**
 
-- Settings changes require a respring.
+- 设置更改需要重启桌面.

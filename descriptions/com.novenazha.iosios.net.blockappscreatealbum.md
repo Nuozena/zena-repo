@@ -1,4 +1,4 @@
-Block applications from creating their own albums阻止应用程序创建自己的相册。
+阻止应用程序创建自己的相册阻止应用程序创建自己的相册。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：照片

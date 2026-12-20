@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "iPhone X gestures brought to older iPhones compatible with iOS 15为旧设备提供全面屏手势。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- 开启\n- 主要的手势\n- 隐藏Dock背景、启用最近应用（iPad）、移除APP图书馆（iPad）\n- **Quick Actions**：启用快速操作\n- **主页**：启用5行布局\n- **键盘**：强制遗留键盘"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- GesturesXV 全面屏1.6\n- GesturesXV搬运工源\n- GesturesXV全面屏"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.6.1**\n- 开发者：Ethan Whited"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.6.1**\n- iPhone X gestures brought to older iPhones compatible with iOS 15为旧设备提供全面屏手势\n- Quick Actions：启用快速操作\n- 主页：启用5行布局\n- 状态栏样式\n- 头部bar\n- 键盘：强制遗留键盘"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "iPhone X 手势引入到与 iOS 15 兼容的旧款 iPhone 中为旧设备提供全面屏手势。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 开启\n- 主要的手势\n- 隐藏Dock背景、启用最近应用（iPad）、移除APP图书馆（iPad）\n- **快捷操作**：启用快速操作\n- **主页**：启用5行布局\n- **键盘**：强制遗留键盘"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- GesturesXV 全面屏1.6\n- GesturesXV搬运工源\n- GesturesXV全面屏"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.6.1**\n- 开发者：Ethan Whited"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.6.1**\n- iPhone X 手势引入到与 iOS 15 兼容的旧款 iPhone 中为旧设备提供全面屏手势\n- 快捷操作：启用快速操作\n- 主页：启用5行布局\n- 状态栏样式\n- 头部条\n- 键盘：强制遗留键盘"
+    }
+   ]
+  }
+ ]
 }

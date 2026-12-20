@@ -1,10 +1,10 @@
 ### 3.0.1-1
 
-- Background Settings：Transparent Table、Selected desired image
-- Blur Settings：Blur Radius
+- 背景设置：透明表格、选择所需图片
+- 模糊设置：模糊半径
 - ©️SOPPPra 2024
-- Backup and Restore：Create New Backup、Show Backups、Import Backup
-- Banner Settings：Enable custom Banner
-- Custom Image Height
-- Custom Colors
-- General Settings：Center Labels、Center icloud and hide details、Circle Icons、Remove Chevrons、Disable Edge To Edge Cells、Hide Icons
+- 备份与还原：新建备份、查看备份、导入备份
+- 横幅设置：启用自定义横幅
+- 自定义图片高度
+- 自定义颜色
+- 通用设置：居中标签、居中 iCloud 信息并隐藏详情、圆形图标、移除箭头、禁用单元格边缘留白、隐藏图标

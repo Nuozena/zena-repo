@@ -1,4 +1,4 @@
 ### 0.0.1
 
-- Office 2013-styled cursor animation
+- Office 2013 风格光标动画
 - 作用范围：系统 UI

@@ -1,4 +1,4 @@
-Office 2013-styled cursor animation。
+Office 2013 风格光标动画。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：系统 UI

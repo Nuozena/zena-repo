@@ -1,4 +1,4 @@
 ### 2.3
 
-- Process Viewer for iOS GUI,updated for iOS 13 by SXX
+- iOS GUI 进程查看器,由 SXX 更新以支持 iOS 13
 - 插件形态：注入式插件，无独立设置面板

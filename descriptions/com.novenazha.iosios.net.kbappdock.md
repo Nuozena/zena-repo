@@ -1,4 +1,4 @@
-You can arrange apps on the dock of keyboard ⌨️.键盘上增加APP跳转，看截图介绍，第三方键盘也可以！请大家多多支持。
+你可以在键盘程序坞上排列应用 ⌨️.键盘上增加APP跳转，看截图介绍，第三方键盘也可以！请大家多多支持。
 **插件形态**：设置面板开关
 
 **使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
@@ -7,26 +7,26 @@ You can arrange apps on the dock of keyboard ⌨️.键盘上增加APP跳转，�
 
 **功能一览**
 
-- Apps or Modules
-- Color Picker
+- 应用或模块
+- 颜色选择器
 - 语言
-- **Favorite Words**：Favorite Words
+- **常用词**：常用词
 - **剪贴板**：剪贴板
 - **触感反馈**：触感反馈
-- **键盘**：键盘、Sound File、Add Custom Sound
-- **Symbol Color**：键盘、键盘
-- Smaller Symbols
-- **触感反馈**：Feedback on Swipe
-- Reset Flick Settings
+- **键盘**：键盘、声音文件、添加自定义声音
+- **符号颜色**：键盘、键盘
+- 更小的符号
+- **触感反馈**：滑动反馈
+- 重置 Flick 设置
 - SF Symbols
-- Email Support
+- 电子邮件支持
 
 ---
 
 **补充说明**
 
-- Add apps and keyboard modules to the dock.
-- Show dock items as icons or as text buttons.
-- Custom color is applied to module icons and text labels.
-- If text is selected, only the selection is translated. Otherwise the whole field is used.
-- Debug mode colors the dock so left/right and up/down adjustments are easier to see.
+- 将应用和键盘模块添加到程序坞.
+- 将程序坞项目显示为图标或文字按钮.
+- 自定义颜色应用于模块图标和文字标签.
+- 若选中了文字, 仅翻译选中内容. 否则使用整个字段.
+- 调试模式为程序坞着色，便于查看左右和上下调整.

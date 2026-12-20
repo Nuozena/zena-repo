@@ -1,5 +1,5 @@
 桌面图标可以随意摆放。
-* Layout your icons anywhere you want!
+* 随意摆放你的图标!
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：桌面 SpringBoard

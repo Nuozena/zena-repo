@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "仅仅在iOS15.4.1上测试可行，iOS 16不行就卸载等更新，Bubble Apps 是一种新的自由方式，可让您的应用程序在 iPhone 上的任何位置都随处可见。创建这些气泡后，您可以将它们拖动到屏幕上的任何位置，然后选择哪些屏幕将包含这些气泡。它是精心制作的，考虑到了很多用户驱动的体验和温柔的爱的触感。效果看截图介绍。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **Badges Settings**：通知\n- **Badges Customizations**：Badge Frame Color、文字颜色\n- **FLOATING BUBBLES**：Enable Floating Bubble Apps\n- Use Round Icons、Dim Bubbles after few seconds、Bubble Always Dimmed、Bubbles Size (Default: 50)、Bubble Frame Color\n- Show ONLY in APPS、Show ONLY in Springboard、Show ONLY in Lockscreen、Hide In Lockscreen、Hide In Control Center、Hide In Springboard、Hide In All Apps、Hide In Specific Apps、Stick to sides\n- **Lockscreen Apps Edit**：Enable Lockscreen Apps\n- LS Applications、Edit LS Apps Position、背景、长按\n- 开启\n- **浮动气泡设置**：浮动气泡设置\n- **锁屏气泡设置**：锁定屏幕设置\n- **徽章**：徽章设置\n- **有些更改需要注销**：注销\n- **将设置恢复为默认值**：恢复到默认设置\n- **关于我**：搬运工源🇨🇳汉化"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- Choose which Bubble Apps you want to see\n- Style your Bubble Apps\n- Choose where you want the Bubble Apps to be hidden\n- 这些更改将影响您的浮动气泡应用程序\n- 这些更改将影响您的锁屏应用程序图标\n- 这些更改将影响您的气泡通知徽章设置\n- Made by: 0xkuj | v3.0.0搬运工源🇨🇳"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**3.0.0**\n- 开发者：0xkuj"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**3.0.0**\n- 仅仅在iOS15.4.1上测试可行，iOS 16不行就卸载等更新，Bubble Apps 是一种新的自由方式，可让您的应用程序在 iPhone 上的任何位置都随处可见\n- 创建这些气泡后，您可以将它们拖动到屏幕上的任何位置，然后选择哪些屏幕将包含这些气泡\n- 它是精心制作的，考虑到了很多用户驱动的体验和温柔的爱的触感\n- 效果看截图介绍"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "仅仅在iOS15.4.1上测试可行，iOS 16不行就卸载等更新，气泡应用 是一种新的自由方式，可让您的应用程序在 iPhone 上的任何位置都随处可见。创建这些气泡后，您可以将它们拖动到屏幕上的任何位置，然后选择哪些屏幕将包含这些气泡。它是精心制作的，考虑到了很多用户驱动的体验和温柔的爱的触感。效果看截图介绍。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **角标设置**：通知\n- **角标自定义**：角标边框颜色、文字颜色\n- **悬浮气泡**：启用悬浮气泡应用\n- 使用圆形图标、数秒后使气泡变暗、气泡始终变暗、气泡大小 (默认: 50)、气泡边框颜色\n- 仅在应用内显示、仅在桌面显示、仅在锁屏显示、在锁屏隐藏、在控制中心隐藏、在桌面隐藏、在所有应用中隐藏、在指定应用中隐藏、贴靠两侧\n- **编辑锁屏应用**：启用锁屏应用\n- 锁屏应用、编辑锁屏应用位置、背景、长按\n- 开启\n- **浮动气泡设置**：浮动气泡设置\n- **锁屏气泡设置**：锁定屏幕设置\n- **徽章**：徽章设置\n- **有些更改需要注销**：注销\n- **将设置恢复为默认值**：恢复到默认设置\n- **关于我**：搬运工源🇨🇳汉化"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 选择要显示的悬浮气泡应用\n- 设置悬浮气泡应用样式\n- 选择悬浮气泡应用的隐藏位置\n- 这些更改将影响您的浮动气泡应用程序\n- 这些更改将影响您的锁屏应用程序图标\n- 这些更改将影响您的气泡通知徽章设置\n- 制作方：: 0xkuj | v3.0.0搬运工源🇨🇳"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**3.0.0**\n- 开发者：0xkuj"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**3.0.0**\n- 仅仅在iOS15.4.1上测试可行，iOS 16不行就卸载等更新，气泡应用 是一种新的自由方式，可让您的应用程序在 iPhone 上的任何位置都随处可见\n- 创建这些气泡后，您可以将它们拖动到屏幕上的任何位置，然后选择哪些屏幕将包含这些气泡\n- 它是精心制作的，考虑到了很多用户驱动的体验和温柔的爱的触感\n- 效果看截图介绍"
+    }
+   ]
+  }
+ ]
 }

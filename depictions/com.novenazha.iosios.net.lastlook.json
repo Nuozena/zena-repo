@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "An AOD tweak that feels stock,with endless possibilities！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- AOD Mode Enabled\n- **Screen Burn In Protection**：Burn in protection enabled、Configure Burn In Protection\n- **Custom backlight level (Dim screen)**：Custom backlight level %\n- **自定义**：Lower brightness level by %、Min brightness、Max brightness\n- **Disable AOD Mode on following conditions**：When under battery percent %、When LPM enabled、When DND enabled、手动、充电中\n- **Only enable AOD Mode on following conditions**：充电中、Only enable if media is playing\n- **DISABLE AOD MODE WHEN DEVICE IS INACTIVE**：Hide after inactivity、Hide after inactivity time (in minutes)\n- **PREVENT SCREEN WAKES**：Prevent notifs from waking screen、Prevent charger from waking screen\n- **Battery Saving Features**：Enable LPM、Lower Refresh Rate\n- **通知**：背景、White text、White media buttons & sliders\n- Force Dark Mode UI、White Date Text\n- **On Lock Message**：Show On Lock Message、Random Mantra\n- **Scale Effect**：Scale Effect enabled\n- Ambient Mode enabled\n- 显示日期\n- **Exit Mode Behavior**：Exit when receiving notif、Exit on media changes、Exit with Raise to Wake\n- Top offset\n- Battery Indicator enabled\n- **Percent Value**：显示百分比、Show % value inline\n- **Ambient Mode**：Only show in Ambient mode、Don't move in Ambient mode\n- Touch gestures enabled、Setup touch gestures\n- **Forward touches**：Forward touches after wake\n- **Prevent pocket touches**：Prevent touches with prox sensor\n- **Inactivity timer**：Gestures reset inactivity timer\n- Touch gestures\n- Turn off gestures\n- Only show when using Lock button\n- Disable anim when locking from apps or HS\n- Disable anim when awaken by notif\n- NC stock anim when locking from apps or HS\n- Workaround white lines artifacts\n- Short Mode Enabled、持续时长\n- **Disable Short mode on following conditions**：If woke by notif\n- 通知\n- Dots Configuration\n- Filter to unread notifs only\n- Pulse animation enabled\n- Alternate color detection algorithm\n- Use unthemed icons for color detection\n- **Stay On Other Tweaks Items**：Xen HTML、LockPlus Pro、Axon / Grupi\n- **Complications Settings**：Update Complications in AOD\n- **Configure the 2 Modes**：Short Mode、AOD Mode\n- **Stay On Items**：Stock Items、Other Tweaks Items\n- **Additional Indicators**：通知、Battery Indicator\n- Ambient Mode\n- UI Adjustments\n- Shortcuts Actions\n- **My other tweaks**：Appaze 3、Sleepizy 2\n- 双击、长按、Swipe Up、Swipe Down、Swipe Left、Swipe Right、Swipe Up From Extreme Bottom、Swipe Down From Extreme Top\n- **Stay On Stock Items**：Date and hour、通知、通知、状态栏、Today / Sleep View、Widgets View\n- **Gestures to turn the screen off**：When phone face down、When phone in pocket、With proximity detector"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- All other changes are applied immediately, no need to respring.\n- Check out my other tweaks!"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**4.2.2**\n- 开发者：AnthoPak"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**4.2.2**\n- An AOD tweak that feels stock,with endless possibilities！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新\n- Screen Burn In Protection：Burn in protection enabled、Configure Burn In Protection\n- Custom backlight level (Dim screen)\n- Customize brightness：Min brightness、Max brightness\n- Disable AOD Mode on following conditions：When LPM enabled、When DND enabled、Always show if charging\n- Only enable AOD Mode on following conditions：Only enable if charging、Only enable if media is playing\n- DISABLE AOD MODE WHEN DEVICE IS INACTIVE：Hide after inactivity、Hide after inactivity time (in minutes)\n- PREVENT SCREEN WAKES：Prevent notifs from waking screen、Prevent charger from waking screen"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "一款感觉像原生的息屏显示插件,拥有无限可能！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 启用息屏显示模式\n- **屏幕烧屏保护**：启用烧屏保护、配置烧屏保护\n- **自定义背光亮度 (调暗屏幕)**：自定义背光亮度 %\n- **自定义**：降低亮度 %、最低亮度、最高亮度\n- **在以下情况禁用息屏显示模式**：当电量低于百分比时 %、启用低电量模式时、专注模式开启时、手动、充电中\n- **仅在以下情况启用息屏显示模式**：充电中、仅在播放媒体时启用\n- **设备无操作时禁用息屏显示模式**：无操作后隐藏、无操作隐藏时长 (以分钟计)\n- **阻止屏幕点亮**：阻止通知点亮屏幕、阻止充电点亮屏幕\n- **省电功能**：启用 LPM、降低刷新率\n- **通知**：背景、白色文字、白色媒体按钮 & sliders\n- 强制深色模式界面、白色日期文字\n- **锁屏信息**：显示锁屏信息、随机箴言\n- **缩放效果**：启用缩放效果\n- 启用环境模式\n- 显示日期\n- **退出模式行为**：收到通知时退出、媒体变化时退出、抬起唤醒时退出\n- 顶部偏移\n- 启用电量指示器\n- **百分比数值**：显示百分比、显示 % 行内显示数值\n- **环境模式**：仅在环境模式显示、环境模式下不移动\n- 启用触摸手势、设置触摸手势\n- **转发触摸**：唤醒后转发触摸\n- **防止口袋误触**：通过距离传感器防止误触\n- **无操作计时器**：手势重置无操作计时\n- 触摸手势\n- 关闭手势\n- 仅使用锁屏键时显示\n- 从应用或主屏幕锁定时禁用动画\n- 由通知唤醒时禁用动画\n- 从应用或主屏幕锁定时使用原生通知中心动画\n- 规避白线瑕疵\n- 启用短模式、持续时长\n- **在以下情况禁用短模式**：若由通知唤醒\n- 通知\n- 圆点配置\n- 仅筛选未读通知\n- 启用脉冲动画\n- 备用颜色检测算法\n- 使用无主题图标进行颜色检测\n- **保留其他插件项目**：Xen HTML、LockPlus Pro、Axon / Grupi\n- **复杂功能设置**：在息屏显示中更新复杂功能\n- **配置两种模式**：短模式、息屏显示模式\n- **保留项目**：原生项目、其他插件项目\n- **额外指示器**：通知、电量指示器\n- 环境模式\n- 界面调整\n- 快捷指令操作\n- **我的其他调整**：Appaze 3、Sleepizy 2\n- 双击、长按、上滑、下滑、左滑、右滑、从最底部上滑、从最顶部下滑\n- **保留原生项目**：日期和小时、通知、通知、状态栏、Today / 休眠视图、小组件视图\n- **熄屏手势**：手机朝下时、手机在口袋中时、使用距离检测器"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 其他所有更改立即生效, 无需重启桌面.\n- 查看我的其他插件!"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**4.2.2**\n- 开发者：AnthoPak"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**4.2.2**\n- 一款感觉像原生的息屏显示插件,拥有无限可能！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新\n- 屏幕烧屏保护：启用烧屏保护、配置烧屏保护\n- 自定义背光亮度 (调暗屏幕)\n- 自定义亮度：最低亮度、最高亮度\n- 在以下情况禁用息屏显示模式：启用低电量模式时、专注模式开启时、充电时始终显示\n- 仅在以下情况启用息屏显示模式：仅充电时启用、仅在播放媒体时启用\n- 设备无操作时禁用息屏显示模式：无操作后隐藏、无操作隐藏时长 (以分钟计)\n- 阻止屏幕点亮：阻止通知点亮屏幕、阻止充电点亮屏幕"
+    }
+   ]
+  }
+ ]
 }

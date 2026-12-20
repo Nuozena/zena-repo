@@ -1,4 +1,4 @@
 ### 1.1-1
 
-- Quickly switch the type of cellular data 2/3/4/5G currently in use via the Control Center,only the types supported in the current device settings will be displayed控制中心快速开启2/3/4/5G
+- 通过控制中心快速切换当前正在使用的蜂窝数据类型2/3/4/5G,仅显示当前设备设置中支持的类型控制中心快速开启2/3/4/5G
 - 通过控制中心组件进行开关与调节

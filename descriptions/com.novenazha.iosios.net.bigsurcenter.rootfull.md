@@ -10,35 +10,35 @@
 **功能一览**
 
 - 蜂窝网络、蓝牙
-- Really turn off Wifi、蓝牙
-- Layout style
-- Slider style
-- Slider percent label、Continuous module corners
-- Hide AirPlay button、Alternate AirPlay position
-- **Status views**：Hide battery percent、Hide battery view、Hide time
+- 真正关闭 Wi-Fi、蓝牙
+- 布局样式
+- 滑块样式
+- 滑块百分比标签、连续模块圆角
+- 隐藏 AirPlay 按钮、备用 AirPlay 位置
+- **状态视图**：隐藏电池电量百分比、隐藏电池视图、隐藏时间
 - 背景、背景
 - 背景、背景
-- **Size offsets**：Power module height
-- Display module height
-- Audio module height
-- Media module height
-- Toggle modules size
+- **尺寸偏移**：电源模块高度
+- 显示模块高度
+- 音频模块高度
+- 媒体模块高度
+- 开关模块大小
 - **圆角半径**：圆角半径
 - 圆角半径、圆角半径
-- Global colors、浅色模式颜色、深色模式颜色
-- Slider color、背景颜色、背景颜色、Selected module color
-- Hide rewind button、Hide media module when inactive
-- Run ldrestart instead of rebooting
-- **Confirmation alerts**：Shutdown confirmation、Reboot confirmation、注销桌面、Safemode confirmation、Lock confirmation
-- Favorite modules、Manage modules
-- Presentation style、Present fully expanded
-- Presentation speed
+- 全局颜色、浅色模式颜色、深色模式颜色
+- 滑块颜色、背景颜色、背景颜色、选中模块颜色
+- 隐藏快退按钮、未播放时隐藏媒体模块
+- 运行 ldrestart 而非重启
+- **确认提醒**：关机确认、重启确认、注销桌面、安全模式确认、锁定确认
+- 收藏模块、管理模块
+- 呈现样式、完全展开显示
+- 呈现速度
 
 ---
 
 **补充说明**
 
-- If above settings are off, Wifi/Bluetooth aren't fully turned off when pressing on them like stock functionality.
-- *Default corner radius.
-- Tap and hold on a color cell to revert to default settings. Both light and dark colors needs to be set for them to work.
-- Module specific settings are available in "Manage modules"
+- 若以上设置关闭, 按下时，无线网络/蓝牙不会像原生功能那样完全关闭.
+- *默认圆角半径.
+- 轻触并按住一个颜色单元格，即可恢复为默认设置. 需要同时设置浅色和深色，才能正常工作.
+- 模块专属设置位于 "管理模块"

@@ -1,4 +1,4 @@
-An intuitive way to unlock your device个性化锁屏按钮，自定义图标。
+解锁设备的一种直观方式个性化锁屏按钮，自定义图标。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

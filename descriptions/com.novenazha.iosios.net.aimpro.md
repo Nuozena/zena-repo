@@ -13,7 +13,7 @@
 - 时间、日期、小组件、杂项
 - 重置设置
 - **搬运工源🇨🇳汉化**：Ali Maulana、捐赠
-- **其它插件**：AIM (free)
+- **其它插件**：AIM (免费)
 - 日期选项
 - 开启日期、格式、保存格式、日历备选
 - 对齐
@@ -21,7 +21,7 @@
 - 颜色、自定义颜色、图标天气颜色
 - 启用自定义字体、选择自定义字体、字体大小 :  %i
 - 位置-搬运工源🇨🇳汉化
-- Update on LastLook
+- 在 LastLook 上更新
 - 启用文本阴影、阴影颜色
 - 隐藏通知标题、通知偏移量Y、自定义文本没有旧版本、文字、保存
 - 自定义文本向上滑动
@@ -41,15 +41,15 @@
 
 **补充说明**
 
-- E= Day, d= Date, M= Mount, Y = Year
+- E= Day, d= 日期, M= Mount, Y = Year
 
-Example :
-EEEE d, MMM Y = Saturday 15, Oct 2022
+示例 :
+EEEE d（星期全称）, MMM Y（月份年份） = 星期六 15, Oct 2022
 - 禁用A-Font需要重新排序
 如果重新注销后没有变化，请再次注销
-- To enable 24 Hour (HH:mm) time based on the Time & Date on your Device
+- 启用 24 小时制 (HH:mm) 基于设备时间 & 设备上的日期
 
-h= Hour, m= Minute
+h= 小时, m= Minute
 
-Example :
+示例 :
 HH:mm = 21:41 / h:mm = 9:41

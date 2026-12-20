@@ -1,4 +1,4 @@
-为 iPhone 带来更灵活的多任务、窗口与外接显示体验。Enhanced iPhone multitasking and Stage Manager controls based on TrollPad。
+为 iPhone 带来更灵活的多任务、窗口与外接显示体验。基于TrollPad的增强型iPhone多任务处理和Stage Manager控制功能。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：桌面 SpringBoard、系统 UI
@@ -9,18 +9,18 @@
 
 **功能一览**
 
-- Enable TrollPadEx、Stage Manager Side、后台切换器、Stage Manager、Display Arrangement (doesn't work?)、Use AirPlay as External Display、Hide resize corners
-- Allow Smaller Windows
+- 启用 TrollPadEx、台前调度侧边、后台切换器、台前调度、显示器布局 (不起作用?)、将AirPlay用作外接显示器、隐藏调整大小的角标
+- 允许更小窗口
 - 键盘、键盘
-- Force resizable window for games、后台切换器、iPadOS app switching animation、桌面、Floating Dock、Show App Library in Dock、Show Recents in Dock、Scale Grid Switcher
-- Banana Repository (Tap to Copy)
+- 强制游戏窗口可调整大小、后台切换器、iPadOS app switching animation、桌面、悬浮程序坞、在程序坞显示 App 资源库、在程序坞显示最近应用、缩放网格切换器
+- Banana 存储库 (轻点复制)
 - 注销桌面
 
 ---
 
 **补充说明**
 
-- Disable TrollPadEx to remove all runtime changes immediately. On iOS 16, Control Center switches between Split View and Stage Manager. On iOS 17 and later, use the system Multitasking & Gestures page.
-- Allow app windows below the system minimum size in Stage Manager and Windowed Apps on iOS 26. Apps manage their own layouts; content is not scaled or stretched.
-- Disable the iPadOS keyboard to restore iPhone layouts, mainly for Chinese 9-Key input.
-- If the top Respring fails, use this button.
+- 禁用 TrollPadEx 可立即移除所有运行时更改. 在 iOS 16 上, 控制中心切换分屏视图与台前调度. 在 iOS 17 及以上, 使用系统多任务 & 手势页面.
+- 在 iOS 26 的台前调度和窗口化应用中允许应用窗口小于系统最小尺寸. 应用自行管理布局; 内容不缩放或拉伸.
+- 禁用 iPadOS 键盘以恢复 iPhone 布局, 主要针对中文九宫格输入.
+- 若上方重启桌面失败, 使用此按钮.

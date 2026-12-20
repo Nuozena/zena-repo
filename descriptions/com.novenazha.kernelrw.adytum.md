@@ -1,4 +1,4 @@
-真正的应用程序后台管理。True application backgrounding management。
+真正的应用程序后台管理。真正的应用后台管理。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：桌面 SpringBoard

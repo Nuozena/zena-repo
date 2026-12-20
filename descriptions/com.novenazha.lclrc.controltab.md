@@ -1,4 +1,4 @@
-tweak for Safari。
+Safari 插件。
 **插件形态**：注入式插件，无独立设置面板
 
 **作用范围**：Safari 浏览器

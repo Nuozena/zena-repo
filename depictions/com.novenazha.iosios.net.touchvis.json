@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "一款新的触摸显示轨迹插件。由乌龙工作室 82flex 开发。现已免费。支持多巴胺无根，支持Relaxin 隐根，支持多巴胺隐根。更好的动画和绘图性能，没有烦恼的触摸阻隔。支持仅录屏时显示，支持多点触控，支持使用图片效果，支持 iPad。支持控制中心一键开关。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **功能说明**：Touch-Viz 已从“控制中心”关闭；Touch-Viz 已从“控制中心”打开；自动旋转图片以匹配路径方向；仅在屏幕录制期间显示触摸指示器；启用 Touch-Viz\n- **可调项**：触摸轨迹、表情符号与人物、食物与饮料、动物与自然、旅行与地点、移除图片、使用透明颜色、更换 Emoji、不透明度、跟踪效果、重置设置、圆角半径、使用建议颜色、笔刷效果"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**4.2**\n- 开发者：Lessica"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**4.2**\n- 一款新的触摸显示轨迹插件\n- 由乌龙工作室 82flex 开发\n- 现已免费\n- 支持多巴胺无根，支持Relaxin 隐根，支持多巴胺隐根\n- 更好的动画和绘图性能，没有烦恼的触摸阻隔\n- 支持仅录屏时显示，支持多点触控，支持使用图片效果，支持 iPad"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "一款新的触摸显示轨迹插件。由乌龙工作室 82伟创力 开发。现已免费。支持多巴胺无根，支持Relaxin 隐根，支持多巴胺隐根。更好的动画和绘图性能，没有烦恼的触摸阻隔。支持仅录屏时显示，支持多点触控，支持使用图片效果，支持 iPad。支持控制中心一键开关。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **功能说明**：Touch-Viz 已从“控制中心”关闭；Touch-Viz 已从“控制中心”打开；自动旋转图片以匹配路径方向；仅在屏幕录制期间显示触摸指示器；启用 Touch-Viz\n- **可调项**：触摸轨迹、表情符号与人物、食物与饮料、动物与自然、旅行与地点、移除图片、使用透明颜色、更换 Emoji、不透明度、跟踪效果、重置设置、圆角半径、使用建议颜色、笔刷效果"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**4.2**\n- 开发者：Lessica"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**4.2**\n- 一款新的触摸显示轨迹插件\n- 由乌龙工作室 82伟创力 开发\n- 现已免费\n- 支持多巴胺无根，支持Relaxin 隐根，支持多巴胺隐根\n- 更好的动画和绘图性能，没有烦恼的触摸阻隔\n- 支持仅录屏时显示，支持多点触控，支持使用图片效果，支持 iPad"
+    }
+   ]
+  }
+ ]
 }

@@ -1,7 +1,7 @@
 ### 1.0
 
-- Customize the size of modules in the Control Center,including Connectivity and other modules.一款可以调整控制中心模块大小的插件，自带中文
-- Connectivity Module Size
-- Apple Modules Size
-- Brightness Modules Size
-- Volume Modules Size
+- 自定义控制中心模块大小,包括连接及其他模块.一款可以调整控制中心模块大小的插件，自带中文
+- 连接模块大小
+- Apple 模块大小
+- 亮度模块大小
+- 音量模块大小

@@ -1,4 +1,4 @@
-温控插件 — 注入 thermalmonitord 阻止高温降频/降亮度。双防护层：IOKit 层拦截传感器读写 + Darwin 通知广播；ObjC 层钩住 ThermalManager/ThermalControl 决策树、控制力度计算、热压力升级。所有钩子有独立开关，75°C 安全阀自动放行紧急保护。支持软化模式（减半不归零）和热配置表修改（+5°C 阈值）。
+温控插件 — 注入 thermalmonitord 阻止高温降频/降亮度。双防护层：IOKit 层拦截传感器读写 + 达尔文 通知广播；ObjC 层钩住 ThermalManager/ThermalControl 决策树、控制力度计算、热压力升级。所有钩子有独立开关，75°C 安全阀自动放行紧急保护。支持软化模式（减半不归零）和热配置表修改（+5°C 阈值）。
 **插件形态**：控制中心模块 + 设置面板开关
 
 **作用范围**：桌面 SpringBoard、设置、系统 UI、等 3 个应用/进程
@@ -16,7 +16,7 @@
 - **阳光暴晒**：锁定阳光暴晒模式
 - 屏蔽部件与维修记录
 - **SmartBatteryAPI 智能停充**：使用 SmartBatteryAPI、智能停充、停充时自动禁流、停充电量
-- **ProMotion 刷新率**：强制 120Hz
+- **ProMotion 高刷 刷新率**：强制 120Hz
 - 重启用户空间
 
 ---
@@ -30,4 +30,4 @@
 - 强制锁定阳光暴晒 (Sunlight) 模式：屏幕亮度上限与对比度按强光环境提升，不再等待环境光判断；关闭即恢复系统自动检测。
 - 开启后隐藏设置首页及“通用 → 关于本机”中的部件与服务历史，覆盖电池、屏幕、相机等未知/更换部件记录，并保留电池健康页面显示。关闭后恢复系统原生记录。
 - 移植 ChargeLimiter 电量阈值核心：可优先使用 AppleSmartBattery，达到阈值后通过 PredictiveChargingInhibit 停充；可选同时将 ExternalConnected 置为 false 禁流。电量下降 5% 后先恢复输入再恢复充电。
-- 强制 120Hz 仅作用于支持 ProMotion 的设备。开启后对 CADisplayLink、CAFrameRateRange、CAContext 与显示偏好统一提升到 120Hz，不包含温度回落保护。
+- 强制 120Hz 仅作用于支持 ProMotion 高刷 的设备。开启后对 CADisplayLink、CAFrameRateRange、CAContext 与显示偏好统一提升到 120Hz，不包含温度回落保护。

@@ -1,4 +1,4 @@
 ### 0.1.5
 
 - 随倾斜变化的场景效果、横屏侧边 Dock与可展开状态星环
-- Tilt-driven scene shade, native landscape Dock, status ring and Control Center controls
+- 倾斜驱动的场景阴影, 原生横屏程序坞, 状态环和控制中心控件

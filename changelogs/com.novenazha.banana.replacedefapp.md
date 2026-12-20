@@ -1,4 +1,4 @@
 ### 0.1.0
 
-- 为 ioS 17 集中管理默认 App与支持的链接操作
-- Unified default-app settings, URL routing and selected-text translation for iOS 17
+- 为 iOS 17 集中管理默认 App与支持的链接操作
+- 统一默认应用设置, 适用于 iOS 17 的 URL 路由与选中文本翻译

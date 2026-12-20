@@ -1,4 +1,4 @@
-Control Your Dock一款可以透明dock栏，添加多个图标到dock栏的插件。
+控制你的程序坞一款可以透明dock栏，添加多个图标到dock栏的插件。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

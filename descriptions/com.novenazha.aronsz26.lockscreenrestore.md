@@ -7,26 +7,26 @@
 
 **功能一览**
 
-- iOS 15 Clock
-- iOS 15 Focus
+- iOS 15 时钟
+- iOS 15 专注模式
 - 通知
-- iOS 15 Music Player
-- iOS 15 Unlock Animation
-- iOS 15 Icon Label Shadows
-- iOS 15 Live Wallpaper
-- Fix Positions
+- iOS 15 音乐播放器
+- iOS 15 解锁动画
+- iOS 15 图标标签阴影
+- iOS 15 动态壁纸
+- 修正位置
 - 注销桌面
-- Reset to Defaults
+- 恢复默认值
 
 ---
 
 **补充说明**
 
-- Padlock, time and date with iOS 15 sizes and positions, plain white instead of tinted, no depth effect.
-- Clock size relative to the calculated iOS 15 size (1.0). Adjust it if the clock looks too small or too big on your iPhone, then respring.
-- Focus shown as a pill under the date instead of at the bottom of the screen.
-- Notifications listed right under the clock instead of anchored at the bottom, with iOS 15 card shape and spacing.
-- Music player with the iOS 15 layout: large artwork, AirPlay next to the title, time under the progress bar and a volume slider.
-- The iOS 15 unlock animation: the home screen wallpaper follows your swipe with a little parallax, and the lock screen only blurs when lock and home screen have different wallpapers.
-- The lighter iOS 15 shadow under the app names on the home screen. iOS 16 draws it much darker.
-- Sizes and positions are calculated for your screen every time SpringBoard starts. Fix Positions shows what was detected and recalculates.
+- Padlock, 采用 iOS 15 尺寸和位置的时间与日期, 纯白色而非着色, 无景深效果.
+- 时钟大小相对于计算出的 iOS 15 尺寸 (1.0). 若时钟在你的 iPhone 上显得过小或过大可调整, 然后重启桌面.
+- 专注模式以胶囊形式显示在日期下方，而非屏幕底部.
+- 通知显示在时钟正下方，而非固定在底部, 采用 iOS 15 卡片形状和间距.
+- 采用 iOS 15 布局的音乐播放器: 大封面, 标题旁的 AirPlay 按钮, 进度条下方的时间和音量滑块.
+- iOS 15 解锁动画: 主屏幕壁纸随滑动产生轻微视差, 仅当锁屏与主屏幕壁纸不同时锁屏才模糊.
+- 主屏幕上应用名称下方较轻的 iOS 15 阴影. iOS 16 绘制得更暗.
+- 每次桌面启动时都会为你的屏幕计算尺寸和位置. 「修正位置」显示检测到的值并重新计算.

@@ -7,5 +7,5 @@
 
 **功能一览**
 
-- Use ColorBanners coloring、Replace Location Services Indicator、通知、Hide While Screen Recording、触感反馈、通知、Disable Minotaur when Locked
-- **Icon Designer**：图标↓   汉化+支持dopamine(@laileld)
+- 使用 ColorBanners 着色、替换定位服务指示器、通知、录屏时隐藏、触感反馈、通知、锁定时禁用 Minotaur
+- **图标设计器**：图标↓   汉化+支持dopamine(@laileld)

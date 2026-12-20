@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "拨动静音开关时不再弹出屏幕顶部的「静音/响铃」横幅，音量 HUD（按音量键那条）完全不受影响。装即生效，设置里可随时开关。本插件只注入 SpringBoard、不启动任何后台定时器、不 hook responder 基础方法。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **隐藏静音弹窗**：隐藏静音弹窗"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- 拨动静音开关时，系统会在屏幕顶部弹出一条「静音 / 响铃」横幅。开启本插件后，这条横幅不再出现。\n\n按音量键弹出的音量条（音量 HUD）完全不受影响。\n\n本插件只注入 SpringBoard，不启动任何后台定时器、不做后台轮询、不 hook responder 基础方法，因此几乎不耗电、也不会拖慢系统。\n\n改动开关后需注销（Respring）一次生效。"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.0.1**\n- 开发者：wacljcr"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.0.1**\n- 拨动静音开关时不再弹出屏幕顶部的「静音/响铃」横幅，音量 HUD（按音量键那条）完全不受影响\n- 装即生效，设置里可随时开关\n- 本插件只注入 SpringBoard、不启动任何后台定时器、不 hook responder 基础方法"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "拨动静音开关时不再弹出屏幕顶部的「静音/响铃」横幅，音量 HUD（按音量键那条）完全不受影响。装即生效，设置里可随时开关。本插件只注入 SpringBoard、不启动任何后台定时器、不 钩子响应器 基础方法。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **隐藏静音弹窗**：隐藏静音弹窗"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 拨动静音开关时，系统会在屏幕顶部弹出一条「静音 / 响铃」横幅。开启本插件后，这条横幅不再出现。\n\n按音量键弹出的音量条（音量 HUD）完全不受影响。\n\n本插件只注入 SpringBoard，不启动任何后台定时器、不做后台轮询、不 钩子响应器 基础方法，因此几乎不耗电、也不会拖慢系统。\n\n改动开关后需注销（重启桌面）一次生效。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.1**\n- 开发者：wacljcr"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.0.1**\n- 拨动静音开关时不再弹出屏幕顶部的「静音/响铃」横幅，音量 HUD（按音量键那条）完全不受影响\n- 装即生效，设置里可随时开关\n- 本插件只注入 SpringBoard、不启动任何后台定时器、不 钩子响应器 基础方法"
+    }
+   ]
+  }
+ ]
 }

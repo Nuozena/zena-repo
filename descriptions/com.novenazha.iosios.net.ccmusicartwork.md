@@ -1,4 +1,4 @@
-Shows album artwork behind the music module in the iOS 11-13 control center控制中心音乐模块显示音乐专辑背景。
+在 iOS 11-13 控制中心中的音乐模块后显示专辑封面控制中心音乐模块显示音乐专辑背景。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,4 +9,4 @@ Shows album artwork behind the music module in the iOS 11-13 control center控�
 
 **功能一览**
 
-- **Extra Settings**：Hide Default Prysm Artwork、Image Fill Mode
+- **额外设置**：隐藏 Prysm 默认封面、图片填充模式

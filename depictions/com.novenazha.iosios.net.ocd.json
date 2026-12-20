@@ -1,52 +1,52 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "OCD will let the option to color icon lables & badges background based on app color！一款彩色角标插件，适配多巴胺，本插件也很好看，大家自行选择。\n**插件形态**：设置面板开关\n\n**作用范围**：设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- **Border Options**：背景、边框宽度、圆角半径\n- 模糊样式\n- Enable Dotto (Master Switch)、Use No Fill Dotto、自定义颜色、自定义颜色\n- 自定义颜色\n- **Badge Coloring Options**：Enable Badge Coloring、自定义颜色\n- **图标颜色**：图标颜色"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**5.4.1.1**\n- 开发者：b4db1r3"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**5.4.1.1**\n- OCD will let the option to color icon lables & badges background based on app color！一款彩色角标插件，适配多巴胺，本插件也很好看，大家自行选择\n- OCD will let the option to color icon lables & badges background based on app color！一款彩色角标插件，适配多巴胺，本插件也很好看，本源四款角标插件，大家自行选择"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "OCD 将提供为图标标签着色的选项 & 徽章背景基于应用颜色！一款彩色角标插件，适配多巴胺，本插件也很好看，大家自行选择。\n**插件形态**：设置面板开关\n\n**作用范围**：设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **边框选项**：背景、边框宽度、圆角半径\n- 模糊样式\n- 启用 Dotto (主开关)、使用无填充 Dotto、自定义颜色、自定义颜色\n- 自定义颜色\n- **角标着色选项**：启用角标着色、自定义颜色\n- **图标颜色**：图标颜色"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**5.4.1.1**\n- 开发者：b4db1r3"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**5.4.1.1**\n- OCD 将提供为图标标签着色的选项 & 徽章背景基于应用颜色！一款彩色角标插件，适配多巴胺，本插件也很好看，大家自行选择\n- OCD 将提供为图标标签着色的选项 & 徽章背景基于应用颜色！一款彩色角标插件，适配多巴胺，本插件也很好看，本源四款角标插件，大家自行选择"
+    }
+   ]
+  }
+ ]
 }

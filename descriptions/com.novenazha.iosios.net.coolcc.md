@@ -1,4 +1,4 @@
-This tweak makes ControlCenter cool！Compatible with iOS15、iOS16/rootless.控制中心透明插件。
+让控制中心更酷的插件！兼容 iOS15、iOS16/无根.控制中心透明插件。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,12 +9,12 @@ This tweak makes ControlCenter cool！Compatible with iOS15、iOS16/rootless.控
 
 **功能一览**
 
-- 背景、Remove Highlight
-- **border setting**：边框宽度、边框颜色
-- Effects Volume HUD
+- 背景、移除高亮
+- **边框设置**：边框宽度、边框颜色
+- 音量 HUD 特效
 
 ---
 
 **补充说明**
 
-- Only iOS13+
+- 仅 iOS13+

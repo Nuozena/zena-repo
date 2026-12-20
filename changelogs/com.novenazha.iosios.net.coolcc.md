@@ -1,4 +1,4 @@
 ### 2.0.1-1
 
-- This tweak makes ControlCenter cool！Compatible with iOS15、iOS16/rootless.控制中心透明插件
-- border setting：Border width、Border Color
+- 让控制中心更酷的插件！兼容 iOS15、iOS16/无根.控制中心透明插件
+- 边框设置：边框宽度、边框颜色

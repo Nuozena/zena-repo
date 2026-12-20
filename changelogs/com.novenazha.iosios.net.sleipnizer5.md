@@ -1,10 +1,10 @@
 ### 12.0.1
 
-- convenient faster browsing with gestures暂时没汉化，自己截图翻译，内容太多，后面更新汉化！这是一款Safari浏览器手势插件，多种手势，非常好用！有需要的下载
-- 3D Touch：3D Touch Action
-- "L" Letter Gestures：UL Action、UR Action、DL Action、DR Action
-- "U" Letter Gestures：ULD Action、URD Action、DLU Action、DRU Action
-- Glitchy Gestures：Glitchy Gestures
-- JavaScript Action：Safari Bookmarklet
-- JavaScript Action
-- Glitchy Gestures：UD Action、DU Action、DUD Action、UDU Action、L Action、R Action
+- 用手势更便捷地浏览暂时没汉化，自己截图翻译，内容太多，后面更新汉化！这是一款Safari浏览器手势插件，多种手势，非常好用！有需要的下载
+- 33D Touch：33D Touch 操作
+- "L" 字母手势：上左操作、上右操作、下左操作、下右操作
+- "U" 字母手势：上左下操作、上右下操作、下左上操作、下右上操作
+- 故障手势：故障手势
+- JavaScript 操作：Safari 书签小工具
+- JavaScript 操作
+- 故障手势：上下操作、下上操作、下上下操作、上下上操作、左滑操作、右滑操作

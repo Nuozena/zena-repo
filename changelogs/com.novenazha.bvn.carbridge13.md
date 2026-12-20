@@ -1,4 +1,4 @@
 ### 2.0.18k
 
-- Open any app in CarPlay
-- Translation Credits：繁體中文(香港)、繁體中文、简体中文、Português Brasileiro
+- 在 CarPlay 中打开任意应用
+- 翻译致谢：繁體中文(香港)、繁體中文、简体中文、Portuguê巴西葡萄牙语

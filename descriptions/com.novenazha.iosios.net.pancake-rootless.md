@@ -1,4 +1,4 @@
-Interactive dismiss gesture on the whole screen in all apps and ability to restore previous page手势插件，功能如下：所有应用程序中整个屏幕上的交互式关闭手势以及恢复上一页的能力。详情请看插件截图介绍。
+在所有应用的全屏界面上使用交互式关闭手势，并能够恢复上一页手势插件，功能如下：所有应用程序中整个屏幕上的交互式关闭手势以及恢复上一页的能力。详情请看插件截图介绍。
 **插件形态**：设置面板开关
 
 **作用范围**：系统 UI、桌面 SpringBoard
@@ -9,19 +9,19 @@ Interactive dismiss gesture on the whole screen in all apps and ability to resto
 
 **功能一览**
 
-- **Interactive Back gesture on whole page**：Back gesture on whole page enabled
-- **Restore previous page**：Restore previous page enabled
-- **黑名单**：Disable in selected apps
+- **全页交互式返回手势**：启用全页返回手势
+- **还原上一页**：启用还原上一页
+- **黑名单**：在指定应用中禁用
 - **触感反馈**：触感反馈
-- **SpringBoard support**：Inject into SpringBoard
-- **My other tweaks**：Appaze 2
+- **桌面支持**：注入桌面
+- **我的其他调整**：Appaze 2
 
 ---
 
 **补充说明**
 
-- Kill apps or respring for change to take effect in already running apps.
-- Disable PanCake in certain apps. Use it if you encounter gesture conflicts. Relaunch app for change to take effect.
-Some apps are already added on the list by default for your convenience.
-- Enable haptic feedback on dismiss end. Enable/Disable requires a respring. Changing strength requires relaunching apps.
-- Check out my other tweaks!
+- 结束应用或重启桌面以使更改在已运行的应用中生效.
+- 在特定应用中禁用 PanCake. 遇到手势冲突时使用. 重新启动应用后更改生效.
+为方便起见，部分应用已默认加入列表.
+- 关闭结束时启用触感反馈. 启用/禁用需要重启桌面. 更改强度需要重新启动应用.
+- 查看我的其他插件!

@@ -1,4 +1,4 @@
-以智能方式在Wi-Fi和蜂窝网络之间切换！Switch between Wi-Fi and Cellular the Smart Way。
+以智能方式在Wi-Fi和蜂窝网络之间切换！智能切换 Wi-Fi 与蜂窝网络。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

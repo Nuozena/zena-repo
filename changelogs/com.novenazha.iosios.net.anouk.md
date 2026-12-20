@@ -1,6 +1,6 @@
 ### 1.2
 
-- Authentication for the hidden album.Anouk 目前版本 主要特点：完全免费，开源
+- 隐藏相册需要认证.Anouk 目前版本 主要特点：完全免费，开源
 - 支持已隐藏加锁
 - 默认开启
 - 支持最近删除加锁

@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Neutralizes CALayer disableUpdateMask in the render server 是一个iOS调整，它降低了普通应用程序检测或干扰屏幕截图、屏幕录制和隐藏图层标志的能力。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- Enable Unseen\n- Reveal Hidden Content\n- Protect System UI\n- Hide Screenshot Events\n- Hide Recording State\n- Restart Rendering Services"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- When disabled, Unseen will not handle hidden content, screenshot notices, or screen recording state. Restart rendering services after changing these settings.\n- When enabled, screenshots and recordings avoid showing system interface elements that should remain hidden.\n- When enabled, apps can usually no longer learn when you take a screenshot through the system screenshot notification.\n- When enabled, apps can usually no longer learn that the screen is being recorded or mirrored through the system capture-state notification.\n- Restart backboardd and SpringBoard to reload rendering-related settings immediately."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**0.0.5**\n- 开发者：82flex"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**0.0.5**\n- Neutralizes CALayer disableUpdateMask in the render server 是一个iOS调整，它降低了普通应用程序检测或干扰屏幕截图、屏幕录制和隐藏图层标志的能力\n- Enable Unseen\n- Reveal Hidden Content\n- Protect System UI\n- Hide Screenshot Events\n- Hide Recording State\n- Restart Rendering Services\n- Made with ♥ by OwnGoal Studio"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "在渲染服务器中抵消 CALayer 的 disableUpdateMask 是一个iOS调整，它降低了普通应用程序检测或干扰屏幕截图、屏幕录制和隐藏图层标志的能力。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- 启用 Unseen\n- 显示隐藏内容\n- 保护系统界面\n- 隐藏截图事件\n- 隐藏录制状态\n- 重启渲染服务"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 禁用时, Unseen 不处理隐藏内容, 截图提示, 或屏幕录制状态. 更改这些设置后重启渲染服务.\n- 启用时, 截图和录屏时避免显示本应隐藏的系统界面元素.\n- 启用时, 应用通常无法再通过系统截图通知获知你进行了截图.\n- 启用时, 应用通常无法再通过系统捕获状态通知获知屏幕正在录制或投屏.\n- 重启 backboardd 和桌面以立即重新加载渲染相关设置."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**0.0.5**\n- 开发者：82伟创力"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**0.0.5**\n- 在渲染服务器中抵消 CALayer 的 disableUpdateMask 是一个iOS调整，它降低了普通应用程序检测或干扰屏幕截图、屏幕录制和隐藏图层标志的能力\n- 启用 Unseen\n- 显示隐藏内容\n- 保护系统界面\n- 隐藏截图事件\n- 隐藏录制状态\n- 重启渲染服务\n- 由…制作 ♥ 作者 OwnGoal Studio"
+    }
+   ]
+  }
+ ]
 }

@@ -17,7 +17,7 @@
 - **Aestea Akara**：开启切换颜色、关闭切换颜色
 - **也许**：发展支持、源代码🔥
 - **Aestea Prysm**：启用颜色切换、关闭颜色切换
-- Big Sur Center、Stock CC
+- Big Sur 中心、原生控制中心
 - 贡献
 - 看一看
 - 恢复默认设置

@@ -1,4 +1,4 @@
-在ios 17.0-17.3.1 上确认、允许或阻止App 发起的跨应用跳转。Confirm or block cross-app launch requests on RootHide iOS。
+在iOS 17.0-17.3.1 上确认、允许或阻止App 发起的跨应用跳转。在 RootHide iOS 上确认或阻止跨应用启动请求。
 **插件形态**：设置面板开关
 
 **使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
@@ -7,12 +7,12 @@
 
 **功能一览**
 
-- Blocked Source Apps、Jump History、Jump Rules
+- 已拦截的来源应用、跳转历史、跳转规则
 
 ---
 
 **补充说明**
 
-- Ask before identifiable third-party apps open another app. Unknown and critical system requests are allowed.
-- Blocked source apps are denied silently. Other third-party apps ask unless an allow rule matches.
-- History stores complete URLs locally. Sensitive URL data is hidden by default and can be revealed temporarily with the eye button. History is capped at 10 MiB and 200 groups.
+- 可识别的第三方应用打开其他应用前先询问. 允许未知和关键的系统请求.
+- 静默拒绝已拦截来源应用的请求. 其他第三方应用默认询问，除非匹配放行规则.
+- 历史记录在本地存储完整 URL. 敏感 URL 数据默认隐藏，可通过眼睛按钮临时显示. 历史上限为 10 MiB 和 200 组.

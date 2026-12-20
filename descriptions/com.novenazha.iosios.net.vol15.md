@@ -1,4 +1,4 @@
-Change your volume UI colors and more！更改音量UI颜色等。
+更改音量界面颜色等！更改音量UI颜色等。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -9,8 +9,8 @@ Change your volume UI colors and more！更改音量UI颜色等。
 
 **功能一览**
 
-- **背景颜色**：背景颜色、Shadow Color Selector
+- **背景颜色**：背景颜色、阴影颜色选择器
 - **圆角半径**：圆角半径
-- **Ringer Slider Colors**：Slider Active Color Selector、背景颜色、Ringer Slider Shadow Color Selector
-- **(Real) Volume Options**：Volume Color Selector、Volume Shadow Color Selector
-- **UILabel Options**：文字颜色
+- **铃声音量滑块颜色**：滑块激活颜色选择器、背景颜色、铃声音量滑块阴影颜色选择器
+- **(Real) 音量选项**：音量颜色选择器、音量阴影颜色选择器
+- **UILabel 选项**：文字颜色

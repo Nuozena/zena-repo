@@ -1,4 +1,4 @@
-modify the upper and lower offset, left and right offset of the smart island，You need to install Dynamic or bring up Dynamic to match this tweak。设置在手机系统设置中，***调节灵动岛上下的偏移，左右的偏移，大小值***,这是辅助工具，自备灵动岛(DynamicCow之类的)。
+修改上下偏移量, 灵动岛的左右偏移，您需要安装 Dynamic 或调出 Dynamic 以匹配此项调整。设置在手机系统设置中，***调节灵动岛上下的偏移，左右的偏移，大小值***,这是辅助工具，自备灵动岛(DynamicCow之类的)。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard

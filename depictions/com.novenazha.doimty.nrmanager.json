@@ -1,59 +1,59 @@
 {
-  "class": "DepictionTabView",
-  "minVersion": "0.4",
-  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
-  "tintColor": "#A2E9FC",
-  "tabs": [
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
     {
-      "class": "DepictionStackView",
-      "tabname": "角色详情",
-      "views": [
-        {
-          "class": "DepictionButtonView",
-          "text": "欢迎使用诺泽娜的越狱源",
-          "action": "",
-          "tintColor": "#A2E9FC"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**功能一览**\n\n- NR Manager\n- **NR Band Management**：Enable NR band management、Transition state\n- **NR Band Selection**：Bands to keep enabled\n- **Current State**：Requested policy、Applied policy、Current serving network、Data line、Refresh serving status\n- **Recovery & Maintenance**：Recovery state、Required action、Restore saved configuration"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**补充说明**\n\n- When enabled, NR allows only the selected bands. LTE bands remain unchanged and can be used when 5G is unavailable.\n- Choose which of the NR bands your system already allows should remain enabled. The selection is applied by the switch above; changing it requires turning the switch off first.\n- Requested policy, verified applied policy, and the actual serving network are shown independently.\n- Developed and maintained by the NR Manager project."
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "版本信息"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.7.5**\n- 开发者：doimty"
-        }
-      ]
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
     },
     {
-      "class": "DepictionStackView",
-      "tabname": "抽取记录",
-      "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**1.7.5**\n- Select NR bands and view live serving status in Control Center"
-        }
-      ]
+     "class": "DepictionMarkdownView",
+     "markdown": "每张 SIM 的 5G NR / 4LTE 频段限制，带自动安全回滚, 以及实时服务频段控制中心磁贴。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- NR Manager\n- **NR 频段管理**：启用 NR 频段管理、过渡状态\n- **NR 频段选择**：保持启用的频段\n- **当前状态**：请求的策略、已应用的策略、当前服务网络、数据线路、刷新服务状态\n- **Recovery & Maintenance**：恢复状态、所需操作、还原已保存的配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 启用时, NR 仅允许所选频段. LTE 频段保持不变，5G 不可用时可使用.\n- 选择系统已允许的 NR 频段中要保持启用的. 选择由上方开关应用; 更改时需先关闭开关.\n- 请求的策略, 已验证应用的策略, 以及实际服务网络均独立显示.\n- 由 NR Manager 项目开发和维护."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.7.5**\n- 开发者：doimty"
     }
-  ]
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**1.7.5**\n- 选择 NR 频段并在控制中心查看实时服务状态"
+    }
+   ]
+  }
+ ]
 }

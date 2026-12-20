@@ -8,32 +8,32 @@
 **功能一览**
 
 - 顶部按钮
-- Add Button Color、Power Button Color
-- Enable Liquid Glass
-- Render Rate
-- Capture Rate、Adaptive Capture
-- Capture Quality
-- Glass Tint、Backdrop Blur、Chromatic Dispersion、Specular Highlights
-- **GLASS SHAPE**：Bezel Width、Glass Thickness
-- Refraction Scale、Refractive Index
-- Specular Intensity、Light Angle
+- 添加按钮颜色、电源按钮颜色
+- 启用液态玻璃
+- 渲染频率
+- 捕获频率、自适应捕获
+- 捕获质量
+- 玻璃色调、背景模糊、色散、镜面高光
+- **玻璃形状**：边框宽度、玻璃厚度
+- 折射缩放、折射率
+- 镜面强度、光线角度
 - 模糊半径
-- Enable Material Overrides
-- 顶部按钮、Media Player
-- **Liquid Glass Add-On**：Liquid Glass、Material Settings
-- Enable Tinted Slider Glyphs
-- **Brightness Slider**：图标颜色
-- **Volume Slider**：图标颜色
+- 启用材质覆盖
+- 顶部按钮、媒体播放器
+- **液态玻璃附加组件**：液态玻璃、材质设置
+- 启用着色滑块图标
+- **亮度滑块**：图标颜色
+- **音量滑块**：图标颜色
 
 ---
 
 **补充说明**
 
-- Render Rate controls how often the glass shader draws. Higher = smoother but more GPU usage.
-- Capture Rate controls how often the wallpaper behind modules is re-captured. This is the main CPU cost — lower values reduce scroll stutter. Each capture takes ~30ms on A-series chips.
-- Capture Quality sets the resolution of the backdrop texture. 15% = fastest/blurriest, 35% = balanced (default), 100% = pixel-perfect but heavy on CPU/GPU.
-- Glass Tint (0–80%): darkens the backdrop behind modules for better readability. 0 = fully clear, 15% = subtle tint, 50%+ = very dark. Default 15%. Disabling other effects reduces GPU workload.
-- Bezel Width (2–40): thickness of the refractive edge ring. Default 14. Glass Thickness (10–200): depth of the virtual lens. Higher values increase refraction distortion. Default 80.
-- Blur Radius (0.5–20): Gaussian sigma applied to the captured backdrop. 0.5 = nearly clear, 4 = frosted, 20 = heavily blurred. Default 4. Higher values slightly increase GPU load.
-- Controls the material for auxiliary elements such as expanded module overlays and secondary panels. Blur Radius adjusts the background blur intensity behind these elements.
-- Set to -1 to use default values.
+- 渲染频率控制玻璃着色器绘制频率. 越高 = 越流畅但 GPU 占用越高.
+- 捕获频率控制模块背后壁纸的重新捕获频率. 这是主要的 CPU 开销 — 较低的值可减少滚动卡顿. 每次捕获耗时 ~30A 系列芯片上以毫秒计.
+- 捕获质量设置背景纹理分辨率. 15% = fastest/blurriest, 35% = balanced (默认), 100% = 像素级清晰但 CPU/GPU 占用高.
+- 玻璃色调 (0–80%): 使模块背后的背景变暗以提高可读性. 0 = 完全透明, 15% = 淡色调, 50%+ = 很暗. 默认 15%. 禁用其他效果可降低 GPU 负载.
+- 边框宽度 (2–40): 折射边缘环的厚度. 默认 14. 玻璃厚度 (10–200): 虚拟镜片的深度. 数值越高折射扭曲越强. 默认 80.
+- 模糊半径 (0.5–20): 对捕获背景应用的高斯模糊系数. 0.5 = 近乎清晰, 4 = frosted, 20 = 重度模糊. 默认 4. 数值越高 GPU 负载略增.
+- 控制辅助元素的材质，如展开的模块覆盖层和次级面板. 模糊半径调整这些元素背后的背景模糊强度.
+- 设为 -1 以使用默认值.

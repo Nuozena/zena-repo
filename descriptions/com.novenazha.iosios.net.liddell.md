@@ -1,4 +1,4 @@
-Liddell迷你通知-Rootless —— 一款实用越狱插件，安装后可在设置中按需启用。
+利德尔迷你通知-Rootless —— 一款实用越狱插件，安装后可在设置中按需启用。
 **插件形态**：设置面板开关
 
 **作用范围**：桌面 SpringBoard
@@ -23,7 +23,7 @@ Liddell迷你通知-Rootless —— 一款实用越狱插件，安装后可在�
 
 **补充说明**
 
-- Code idea/base - @Nepeta
-- Marquee Label - @cbpowell
-- Icon - @74k1_
+- 代码思路/基础 - @Nepeta
+- 跑马灯标签 - @cbpowell
+- 图标 - @74k1_
 - -1值为圆形图标。
