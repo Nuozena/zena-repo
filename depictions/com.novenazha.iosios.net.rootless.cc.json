@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "集合的控制中心模块：定位、注销、设置、VPN等模块来自skypain。一键清角标、微信扫码、支付宝扫码、双卡切换、蜂窝切换、迷你音量-亮度、启动QX等模块来自Netskao。实时CPU使用率模块来自SOPPPra。系统运行时间模块来自MTAC。更新増加配合snapper2控制中心快速截图！无法安装请卸载相同类型插件。\n**插件形态**：控制中心模块\n\n**使用方式**：安装后进入「设置」→ 控制中心，编辑控制中心项目即可找到本插件新增的开关"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **功能说明**：QuantumultX快捷切换"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**2.1-1**\n- 开发者：妖刀"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "集合的控制中心模块：定位、注销、设置、VPN等模块来自skypain。一键清角标、微信扫码、支付宝扫码、双卡切换、蜂窝切换、迷你音量-亮度、启动QX等模块来自Netskao。实时CPU使用率模块来自SOPPPra。系统运行时间模块来自MTAC。更新増加配合snapper2控制中心快速截图！无法安装请卸载相同类型插件。\n**插件形态**：控制中心模块\n\n**使用方式**：安装后进入「设置」→ 控制中心，编辑控制中心项目即可找到本插件新增的开关"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **功能说明**：QuantumultX快捷切换"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**2.1-1**\n- 开发者：妖刀"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**2.1-1**\n- 集合的控制中心模块：定位、注销、设置、VPN等模块来自skypain\n- 一键清角标、微信扫码、支付宝扫码、双卡切换、蜂窝切换、迷你音量-亮度、启动QX等模块来自Netskao\n- 实时CPU使用率模块来自SOPPPra\n- 系统运行时间模块来自MTAC\n- 更新増加配合snapper2控制中心快速截图！无法安装请卸载相同类型插件"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 集合的控制中心模块：定位、注销、设置、VPN等模块来自skypain。一键清角标、微信扫码、支付宝扫码、双卡切换、蜂窝切换、迷你音量-亮度、启动QX等模块来自Netskao。实时CPU使用率模块来自SOPPPra。系统运行时间模块来自MTAC。更新増加配合snapper2控制中心快速截图！无法安装请卸载相同类型插件"
-    }
-   ]
-  }
- ]
+  ]
 }

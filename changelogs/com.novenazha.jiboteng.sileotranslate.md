@@ -1,1 +1,5 @@
-- Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺
+### 0.1.0-beta3
+
+- 翻译服务（按顺序回退）：Google Translate（公共接口）、LibreTranslate（astian 公共实例）、LibreTranslate（德国公共实例）、版本
+- 隐私说明
+- 阅读方式

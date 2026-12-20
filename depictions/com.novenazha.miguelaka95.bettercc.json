@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Customize your Control Center!_________仅测试用,有问题卸载---roothide。\nInvisible Modules.\nRearrange Connectivity Toggles.\nChange Modules Size.\nWeather Widget.\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **Invisible Modules**：Show Modules、Number of Modules\n- Portrait Size、Landscape Size、Rearrange Toggles\n- Show Artwork\n- **Screen Mirroring**：Module Size\n- **Weather Widget**：Open Weather App、背景、背景"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- To customize your modules navigate to:\nSettings -> Control Center -> Invisible Module #."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.0.51**\n- 开发者：Miguelaka95 <miguelaka95@gmail.com>"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Customize your Control Center!_________仅测试用,有问题卸载---roothide。\nInvisible Modules.\nRearrange Connectivity Toggles.\nChange Modules Size.\nWeather Widget.\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **Invisible Modules**：Show Modules、Number of Modules\n- Portrait Size、Landscape Size、Rearrange Toggles\n- Show Artwork\n- **Screen Mirroring**：Module Size\n- **Weather Widget**：Open Weather App、背景、背景"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- To customize your modules navigate to:\nSettings -> Control Center -> Invisible Module #."
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.0.51**\n- 开发者：Miguelaka95 <miguelaka95@gmail.com>"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.0.51**\n- Invisible Modules：Show Modules、Number of Modules:\n- Screen Mirroring：Module Size\n- Weather Widget：Open Weather App、Weather Background View、Weather Background Effects\n- Control Center Background\n- Other Options：Reset Preferences"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Customize your Control Center!_________仅测试用,有问题卸载---roothide"
-    }
-   ]
-  }
- ]
+  ]
 }

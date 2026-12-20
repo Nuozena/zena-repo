@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "把你的HomeBar小白条变成玉米！插件效果如截图所示！还可以更改其它自定义图片，一款花里胡哨的小插件，欢迎使用。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **开启**：开启、玉米长度\n- **色调**：启用着色、色调\n- **Custom image**：启用自定义图像、选择自定义图像\n- 重置所有设置、注销"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 作为参考，中等玉米粒径为512x68。文件将保存到您的文档目录中，名为cornbar_custom.png。确保您的图像具有透明背景。\n- 需要重新注销才能使更改生效！"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.1.0**\n- 开发者：Wes"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "把你的HomeBar小白条变成玉米！插件效果如截图所示！还可以更改其它自定义图片，一款花里胡哨的小插件，欢迎使用。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **开启**：开启、玉米长度\n- **色调**：启用着色、色调\n- **Custom image**：启用自定义图像、选择自定义图像\n- 重置所有设置、注销"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 作为参考，中等玉米粒径为512x68。文件将保存到您的文档目录中，名为cornbar_custom.png。确保您的图像具有透明背景。\n- 需要重新注销才能使更改生效！"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.1.0**\n- 开发者：Wes"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.1.0**\n- 把你的HomeBar小白条变成玉米！插件效果如截图所示！还可以更改其它自定义图片，一款花里胡哨的小插件，欢迎使用\n- 开启：开启、玉米长度\n- 色调：启用着色、色调\n- Custom image：启用自定义图像、选择自定义图像\n- 不透明度\n- 垂直偏移\n- 开发者-搬运工源🇨🇳汉化分享：Email Me、Source Code"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 把你的HomeBar小白条变成玉米！插件效果如截图所示！还可以更改其它自定义图片，一款花里胡哨的小插件，欢迎使用"
-    }
-   ]
-  }
- ]
+  ]
 }

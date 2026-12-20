@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "一款用于聊天界面多选(长)截图自动拼接的小插件，增加时间标签 • 支持按选择拼接截图 • 支持快捷分享给联系人 • 支持聊天背景图展示配置 • 支持隐藏群成员名字标签 • 支持选择是否显示群名、输入框 • 适配主题情况下的导航栏资源裁剪等布局 • 支持选择成员显示名类型（备注、网名、群名） 注意：此插件默认开启 触发方式如下：多选消息后点击「更多」→ 截图；齿轮图标进入设置。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：微信\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**2.0**\n- 开发者：huami, Mallin"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "一款用于聊天界面多选(长)截图自动拼接的小插件，增加时间标签 • 支持按选择拼接截图 • 支持快捷分享给联系人 • 支持聊天背景图展示配置 • 支持隐藏群成员名字标签 • 支持选择是否显示群名、输入框 • 适配主题情况下的导航栏资源裁剪等布局 • 支持选择成员显示名类型（备注、网名、群名） 注意：此插件默认开启 触发方式如下：多选消息后点击「更多」→ 截图；齿轮图标进入设置。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：微信\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**2.0**\n- 开发者：huami, Mallin"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**2.0**\n- 一款用于聊天界面多选(长)截图自动拼接的小插件，增加时间标签\n- 支持按选择拼接截图\n- 支持快捷分享给联系人\n- 支持聊天背景图展示配置\n- 支持隐藏群成员名字标签\n- 支持选择是否显示群名、输入框"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 一款用于聊天界面多选(长)截图自动拼接的小插件，增加时间标签 • 支持按选择拼接截图 • 支持快捷分享给联系人 • 支持聊天背景图展示配置 • 支持隐藏群成员名字标签 • 支持选择是否显示群名、输入框 • 适配主题情况下的导航栏资源裁剪等布局 • 支持选择成员显示名类型（备注、网名、群名） 注意：此插件默认开启 触发方式如下：多选消息后点击「更多」→ 截图；齿轮图标进入设置"
-    }
-   ]
-  }
- ]
+  ]
 }

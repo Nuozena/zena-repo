@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "本插件的作用是在控制中心添加收付款码，比如支付宝，微信。安装之后去控制中心添加即可。\n**插件形态**：控制中心模块\n\n**使用方式**：安装后进入「设置」→ 控制中心，编辑控制中心项目即可找到本插件新增的开关"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.0.1**\n- 开发者：zqbb"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "本插件的作用是在控制中心添加收付款码，比如支付宝，微信。安装之后去控制中心添加即可。\n**插件形态**：控制中心模块\n\n**使用方式**：安装后进入「设置」→ 控制中心，编辑控制中心项目即可找到本插件新增的开关"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.0.1**\n- 开发者：zqbb"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.0.1**\n- 本插件的作用是在控制中心添加收付款码，比如支付宝，微信\n- 安装之后去控制中心添加即可"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 本插件的作用是在控制中心添加收付款码，比如支付宝，微信。安装之后去控制中心添加即可"
-    }
-   ]
-  }
- ]
+  ]
 }

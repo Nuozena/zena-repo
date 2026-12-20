@@ -1,1 +1,10 @@
-- 自由组合玻璃信息胶囊、Duo 状态环与mini Dock，打造完整状态栏体验。Customizable glass status bar capsules with weather, media, notifications and mini Dock
+### 1.1.9
+
+- Banana Repository：Copy Banana Repository Address
+- Configuration Backup：Export Configuration、Import Configuration
+- Reset Configuration：Completely Reset Configuration
+- CPU Diagnostics：Record CPU for 60 Seconds、Export CPU Diagnostics
+- Date Style：Show This Element、Font Family、Bold Text、Text Direction
+- Element Placement：Horizontal Offset (pt)、Vertical Offset (pt)
+- Gregorian Date Format：Date Format
+- Lunar Date Layout

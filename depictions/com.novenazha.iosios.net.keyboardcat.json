@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "系统键盘上的一只小猫，跟随你点击的按键伸出猫爪。修复与KeyboardTools插件界面串台的bug。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **基本设置**：启用插件、动画样式"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**5.2.0-10**\n- 开发者：Axs"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "系统键盘上的一只小猫，跟随你点击的按键伸出猫爪。修复与KeyboardTools插件界面串台的bug。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **基本设置**：启用插件、动画样式"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**5.2.0-10**\n- 开发者：Axs"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**5.2.0-10**\n- 系统键盘上的一只小猫，跟随你点击的按键伸出猫爪\n- 修复与KeyboardTools插件界面串台的bug"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 系统键盘上的一只小猫，跟随你点击的按键伸出猫爪。修复与KeyboardTools插件界面串台的bug"
-    }
-   ]
-  }
- ]
+  ]
 }

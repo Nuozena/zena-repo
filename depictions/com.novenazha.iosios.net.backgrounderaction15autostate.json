@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Save Action state for BackgrounderAction15 CC Toggle一款自动真后台插件，实现打开某个APP自动设置真后台效果，无需复杂的操作！非常好用！请缷载其它源的真后台插件再进行安装。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **开关**：开启\n- **应用**：选择应用\n- **关于插件**：搬运工源🇨🇳汉化分享iosios.net、务必添加搬运工源"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 选择哪些应用程序将触发BackgrounderAction15自动切换！"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.0.3**\n- 开发者：0xkuj"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Save Action state for BackgrounderAction15 CC Toggle一款自动真后台插件，实现打开某个APP自动设置真后台效果，无需复杂的操作！非常好用！请缷载其它源的真后台插件再进行安装。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **开关**：开启\n- **应用**：选择应用\n- **关于插件**：搬运工源🇨🇳汉化分享iosios.net、务必添加搬运工源"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 选择哪些应用程序将触发BackgrounderAction15自动切换！"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.0.3**\n- 开发者：0xkuj"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.3**\n- Save Action state for BackgrounderAction15 CC Toggle一款自动真后台插件，实现打开某个APP自动设置真后台效果，无需复杂的操作！非常好用！请缷载其它源的真后台插件再进行安装\n- 开关：开启\n- 应用：选择应用\n- 关于插件：搬运工源🇨🇳汉化分享iosios.net、务必添加搬运工源、Source Code"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Save Action state for BackgrounderAction15 CC Toggle一款自动真后台插件，实现打开某个APP自动设置真后台效果，无需复杂的操作！非常好用！请缷载其它源的真后台插件再进行安装"
-    }
-   ]
-  }
- ]
+  ]
 }

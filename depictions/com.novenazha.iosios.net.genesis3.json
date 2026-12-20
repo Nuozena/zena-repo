@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "主界面，状态栏，系统设置，控制中心，图标等多功能隐藏和美化，无法安装请卸载再安装，因为此插件需要依赖，我如果改了标识符就无法调取，不改又被骂劫持，无奈，正在寻求解决方法。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- 禁用图标飞入、禁用图标抖动、禁用视差效果、禁用切换器缩放\n- 禁用 App 资源库\n- App 资源库风格\n- 隐藏类别背景、隐藏类别标签\n- 隐藏文件夹标签、隐藏文件夹标题\n- **打字指示**：自定义颜色、气泡颜色、圆点颜色\n- **未读提示**：未读颜色\n- 默认选项卡\n- 隐藏收藏夹选项卡、隐藏最近通话标签、隐藏联系人选项、隐藏键盘标签、隐藏语音信箱选项\n- 显示通话的准确时间\n- 显示完整的建议\n- 添加Respring按钮、添加UDID到“关于”、添加运行时间到关于\n- 自定义帐户单元格\n- 归类分组（插件、应用分类）\n- 隐藏帐户单元格、隐藏后续单元格、隐藏搜索栏\n- 信息、电话、Safari 浏览器、设置\n- 隐藏 App 图标、隐藏 App 标签、隐藏 App 建议\n- 自定义声音\n- 选择声音、播放声音\n- 隐藏状态栏\n- 圆形模块\n- 从顶部呈现\n- 在滑块中显示百分比\n- 日期颜色\n- 日期格式\n- 字体大小\n- 纵向填充\n- 隐藏Dock背景\n- Dock 布局、图标数量\n- 调整图标大小、比例\n- Face ID 颜色、FaceID 颜色\n- 隐藏文件夹背景、隐藏文件夹图标\n- 添加 \"复制 Bundle ID\"、隐藏“删除/移除” App\"、隐藏“编辑主屏幕”、隐藏“分享 App\"、隐藏小组件\n- 隐藏Beta点、隐藏图标标签、隐藏更新点\n- 布局选项\n- 自定义布局、列数、行数\n- 自定义间距、顶部插入、底部插入、侧面插入\n- Icon Scale\n- 禁用相机视图、禁用今天视图\n- 隐藏CC 抓取器、隐藏充电提示、隐藏锁屏图标、隐藏“没有更早的通知”、隐藏快速动作、隐藏计时器、隐藏解锁提示\n- 新设计\n- 自定义字体、选择字体\n- 通知填充\n- 日期选项、Face ID 选项、时间选项、天气选项\n- 选择外观\n- 启用\n- 动画、App 资源库、App 选项、App 切换器、控制中心、锁屏界面、电源菜单、声音、状态栏、系统范围\n- 重置默认\n- 特别感谢\n- Tyler (aka. Nebbs)\n- 充电声音、键盘声音、锁定声音、密码声音、音量声音\n- 自定义角标半径、角标半径\n- 角标配色、通知配色\n- 禁用搜索 Spotlight\n- 隐藏 App、自定义隐藏 App\n- 隐藏页面点\n- 保留图标布局\n- Dock 选项、文件夹选项、强制 Touch 选项、图标选项\n- 自定义运营商\n- 自定义日期\n- 隐藏飞行模式、隐藏闹钟、隐藏蓝牙、隐藏siri、隐藏 CarPlay、隐藏勿扰模式、隐藏定位、隐藏旋转锁、隐藏信号、隐藏 VPN、隐藏 Wi-Fi\n- 现代电池、隐藏充电螺栓、轻按低功耗模式\n- 禁用Beta提醒、禁用SIM卡提醒\n- 隐藏滚动条、隐藏分隔符、隐藏选项标签\n- 时间颜色\n- 时间格式\n- 天气颜色"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 添加 .caf 文件可以放在: /var/jb/Library/Tweak Support/Nebbs/Genesis3/Sounds/Charge/\n- 这使得呈现控制中心的新手势像在有凹口的设备上一样。\n- 添加 .caf 文件可以放在: /var/jb/Library/Tweak Support/Nebbs/Genesis3/Sounds/Keyboard/\n- 添加 .caf 文件可以放在: /var/jb/Library/Tweak Support/Nebbs/Genesis3/Sounds/Lock/\n- 添加 .caf 文件可以放在: /var/jb/Library/Tweak Support/Nebbs/Genesis3/Sounds/Passcode/\n- 在iPhone 8和更高版本上，有两个电源菜单。要查看定制的:\n\n1.按下音量+键\n2.按下音量-键\n3.按住侧面电源按钮\n- 确定您在“设置”的“声音”部分启用了“随按钮改变”选项。这允许根据铃声音量播放声音。\n- 添加 .caf 文件可以放在: /var/jb/Library/Tweak Support/Nebbs/Genesis3/Sounds/Volume/"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.5**\n- 开发者：Nebbs"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "主界面，状态栏，系统设置，控制中心，图标等多功能隐藏和美化，无法安装请卸载再安装，因为此插件需要依赖，我如果改了标识符就无法调取，不改又被骂劫持，无奈，正在寻求解决方法。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- 禁用图标飞入、禁用图标抖动、禁用视差效果、禁用切换器缩放\n- 禁用 App 资源库\n- App 资源库风格\n- 隐藏类别背景、隐藏类别标签\n- 隐藏文件夹标签、隐藏文件夹标题\n- **打字指示**：自定义颜色、气泡颜色、圆点颜色\n- **未读提示**：未读颜色\n- 默认选项卡\n- 隐藏收藏夹选项卡、隐藏最近通话标签、隐藏联系人选项、隐藏键盘标签、隐藏语音信箱选项\n- 显示通话的准确时间\n- 显示完整的建议\n- 添加Respring按钮、添加UDID到“关于”、添加运行时间到关于\n- 自定义帐户单元格\n- 归类分组（插件、应用分类）\n- 隐藏帐户单元格、隐藏后续单元格、隐藏搜索栏\n- 信息、电话、Safari 浏览器、设置\n- 隐藏 App 图标、隐藏 App 标签、隐藏 App 建议\n- 自定义声音\n- 选择声音、播放声音\n- 隐藏状态栏\n- 圆形模块\n- 从顶部呈现\n- 在滑块中显示百分比\n- 日期颜色\n- 日期格式\n- 字体大小\n- 纵向填充\n- 隐藏Dock背景\n- Dock 布局、图标数量\n- 调整图标大小、比例\n- Face ID 颜色、FaceID 颜色\n- 隐藏文件夹背景、隐藏文件夹图标\n- 添加 \"复制 Bundle ID\"、隐藏“删除/移除” App\"、隐藏“编辑主屏幕”、隐藏“分享 App\"、隐藏小组件\n- 隐藏Beta点、隐藏图标标签、隐藏更新点\n- 布局选项\n- 自定义布局、列数、行数\n- 自定义间距、顶部插入、底部插入、侧面插入\n- Icon Scale\n- 禁用相机视图、禁用今天视图\n- 隐藏CC 抓取器、隐藏充电提示、隐藏锁屏图标、隐藏“没有更早的通知”、隐藏快速动作、隐藏计时器、隐藏解锁提示\n- 新设计\n- 自定义字体、选择字体\n- 通知填充\n- 日期选项、Face ID 选项、时间选项、天气选项\n- 选择外观\n- 启用\n- 动画、App 资源库、App 选项、App 切换器、控制中心、锁屏界面、电源菜单、声音、状态栏、系统范围\n- 重置默认\n- 特别感谢\n- Tyler (aka. Nebbs)\n- 充电声音、键盘声音、锁定声音、密码声音、音量声音\n- 自定义角标半径、角标半径\n- 角标配色、通知配色\n- 禁用搜索 Spotlight\n- 隐藏 App、自定义隐藏 App\n- 隐藏页面点\n- 保留图标布局\n- Dock 选项、文件夹选项、强制 Touch 选项、图标选项\n- 自定义运营商\n- 自定义日期\n- 隐藏飞行模式、隐藏闹钟、隐藏蓝牙、隐藏siri、隐藏 CarPlay、隐藏勿扰模式、隐藏定位、隐藏旋转锁、隐藏信号、隐藏 VPN、隐藏 Wi-Fi\n- 现代电池、隐藏充电螺栓、轻按低功耗模式\n- 禁用Beta提醒、禁用SIM卡提醒\n- 隐藏滚动条、隐藏分隔符、隐藏选项标签\n- 时间颜色\n- 时间格式\n- 天气颜色"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 添加 .caf 文件可以放在: /var/jb/Library/Tweak Support/Nebbs/Genesis3/Sounds/Charge/\n- 这使得呈现控制中心的新手势像在有凹口的设备上一样。\n- 添加 .caf 文件可以放在: /var/jb/Library/Tweak Support/Nebbs/Genesis3/Sounds/Keyboard/\n- 添加 .caf 文件可以放在: /var/jb/Library/Tweak Support/Nebbs/Genesis3/Sounds/Lock/\n- 添加 .caf 文件可以放在: /var/jb/Library/Tweak Support/Nebbs/Genesis3/Sounds/Passcode/\n- 在iPhone 8和更高版本上，有两个电源菜单。要查看定制的:\n\n1.按下音量+键\n2.按下音量-键\n3.按住侧面电源按钮\n- 确定您在“设置”的“声音”部分启用了“随按钮改变”选项。这允许根据铃声音量播放声音。\n- 添加 .caf 文件可以放在: /var/jb/Library/Tweak Support/Nebbs/Genesis3/Sounds/Volume/"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.5**\n- 开发者：Nebbs"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.5**\n- 主界面，状态栏，系统设置，控制中心，图标等多功能隐藏和美化，无法安装请卸载再安装，因为此插件需要依赖，我如果改了标识符就无法调取，不改又被骂劫持，无奈，正在寻求解决方法\n- 主界面，状态栏，系统设置，控制中心，图标等多功能隐藏和美化，巨魔商店-M哥汉化，感谢M哥！无法安装请卸载再安装，因为此插件需要依赖，我如果改了标识符就无法调取，不改又被骂劫持，无奈，正在寻求解决方法"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 主界面，状态栏，系统设置，控制中心，图标等多功能隐藏和美化，无法安装请卸载再安装，因为此插件需要依赖，我如果改了标识符就无法调取，不改又被骂劫持，无奈，正在寻求解决方法"
-    }
-   ]
-  }
- ]
+  ]
 }

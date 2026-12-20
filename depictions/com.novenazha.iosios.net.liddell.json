@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Liddell迷你通知-Rootless —— 一款实用越狱插件，安装后可在设置中按需启用。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- 开启\n- **显示**：显示图标、显示标题、显示消息\n- **偏好设置**：高度、圆角半径、偏移、滚动速度\n- **背景**：背景颜色、自定义背景颜色、模糊\n- **文本**：文本颜色、自定义文本颜色、内容、标题字体大小、内容字体大小\n- **边框**：边框宽度、边框颜色、自定义边框颜色\n- **工具**：注销、重置、测试通知\n- 贡献\n- 开源代码、问题反馈、捐助"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- Code idea/base - @Nepeta\n- Marquee Label - @cbpowell\n- Icon - @74k1_\n- -1值为圆形图标。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.4.2**\n- 开发者：Traurige"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Liddell迷你通知-Rootless —— 一款实用越狱插件，安装后可在设置中按需启用。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- 开启\n- **显示**：显示图标、显示标题、显示消息\n- **偏好设置**：高度、圆角半径、偏移、滚动速度\n- **背景**：背景颜色、自定义背景颜色、模糊\n- **文本**：文本颜色、自定义文本颜色、内容、标题字体大小、内容字体大小\n- **边框**：边框宽度、边框颜色、自定义边框颜色\n- **工具**：注销、重置、测试通知\n- 贡献\n- 开源代码、问题反馈、捐助"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- Code idea/base - @Nepeta\n- Marquee Label - @cbpowell\n- Icon - @74k1_\n- -1值为圆形图标。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.4.2**\n- 开发者：Traurige"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.4.2**\n- Liddell迷你通知-Rootless —— 一款实用越狱插件，安装后可在设置中按需启用\n- 显示：显示图标、显示标题、显示消息\n- 偏好设置：高度、圆角半径、偏移、滚动速度\n- 背景：背景颜色、自定义背景颜色：、模糊：\n- 文本：文本颜色、自定义文本颜色：、内容、标题字体大小、内容字体大小\n- 边框：边框宽度、边框颜色、自定义边框颜色：\n- 工具：注销、重置、测试通知"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Liddell迷你通知-Rootless —— 一款实用越狱插件，安装后可在设置中按需启用"
-    }
-   ]
-  }
- ]
+  ]
 }

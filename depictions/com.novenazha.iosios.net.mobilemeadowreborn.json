@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "这款插件，它将你的手机Dock栏变成一片宁静的草地，你的应用程序上盛开着鲜艳的花朵，优雅的鸟儿在你的屏幕上自由翱翔。让大自然接管你的数字世界，为每一次点击和滑动带来宁静和美丽的感觉。效果看截图。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **小鸟**：开启\n- **额外内容**：隐藏在风景中、隐藏在应用程序中\n- ★ Install Package Files (@pkgFiles)\n- [π/∞] (@[π/∞])\n- **Assets / Original Idea**：SamNChiet (@samperson)\n- **动画**：动植物\n- **选项**：小鸟、植物、其他"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- This tweak is based on the original from @pixelomer. Without his permission, MobileMeadow Reborn would not be possible."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.0.2**\n- 开发者：pkgFiles"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "这款插件，它将你的手机Dock栏变成一片宁静的草地，你的应用程序上盛开着鲜艳的花朵，优雅的鸟儿在你的屏幕上自由翱翔。让大自然接管你的数字世界，为每一次点击和滑动带来宁静和美丽的感觉。效果看截图。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **小鸟**：开启\n- **额外内容**：隐藏在风景中、隐藏在应用程序中\n- ★ Install Package Files (@pkgFiles)\n- [π/∞] (@[π/∞])\n- **Assets / Original Idea**：SamNChiet (@samperson)\n- **动画**：动植物\n- **选项**：小鸟、植物、其他"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- This tweak is based on the original from @pixelomer. Without his permission, MobileMeadow Reborn would not be possible."
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.0.2**\n- 开发者：pkgFiles"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.2**\n- 这款插件，它将你的手机Dock栏变成一片宁静的草地，你的应用程序上盛开着鲜艳的花朵，优雅的鸟儿在你的屏幕上自由翱翔\n- 让大自然接管你的数字世界，为每一次点击和滑动带来宁静和美丽的感觉\n- 效果看截图"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 这款插件，它将你的手机Dock栏变成一片宁静的草地，你的应用程序上盛开着鲜艳的花朵，优雅的鸟儿在你的屏幕上自由翱翔。让大自然接管你的数字世界，为每一次点击和滑动带来宁静和美丽的感觉。效果看截图"
-    }
-   ]
-  }
- ]
+  ]
 }

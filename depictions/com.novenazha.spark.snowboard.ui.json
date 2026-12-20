@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "UI Extension for SnowBoard滑雪板拓展有需要的安装，不需要的无视！降低版本号以证明我不劫持依赖，我对你的依赖不感兴趣，为了用户方便才上传，被喷子一直喷，何必如此呢。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.2.9~Beta2-rootless**\n- 开发者：Spark"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "UI Extension for SnowBoard滑雪板拓展有需要的安装，不需要的无视！降低版本号以证明我不劫持依赖，我对你的依赖不感兴趣，为了用户方便才上传，被喷子一直喷，何必如此呢。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.2.9~Beta2-rootless**\n- 开发者：Spark"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.2.9~Beta2-rootless**\n- UI Extension for SnowBoard滑雪板拓展有需要的安装，不需要的无视！降低版本号以证明我不劫持依赖，我对你的依赖不感兴趣，为了用户方便才上传，被喷子一直喷，何必如此呢\n- UI Extension for SnowBoard滑雪板拓展有需要的安装，不需要的无视！降低版本号以证明我不劫持依赖，我对你的依赖不感兴趣，为了用户方便才上传，被喷子一直喷，公益免费源，何必如此呢"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- UI Extension for SnowBoard滑雪板拓展有需要的安装，不需要的无视！降低版本号以证明我不劫持依赖，我对你的依赖不感兴趣，为了用户方便才上传，被喷子一直喷，何必如此呢"
-    }
-   ]
-  }
- ]
+  ]
 }

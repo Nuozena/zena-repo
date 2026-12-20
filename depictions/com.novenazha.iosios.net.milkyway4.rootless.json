@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "MilkyWay4 是一老牌的分屏插件，长按APP图标分屏！无视的可忽略，基本上没区别！无脑黑子只会黑，一年多了。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- 启用\n- **高级**：深色模式\n- **自定义App配置**：缩放模式、强制调整大小和旋转\n- **更多**：注销"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 缩放模式是实验性的"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.1.1**\n- 开发者：@akusio_RR"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "MilkyWay4 是一老牌的分屏插件，长按APP图标分屏！无视的可忽略，基本上没区别！无脑黑子只会黑，一年多了。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- 启用\n- **高级**：深色模式\n- **自定义App配置**：缩放模式、强制调整大小和旋转\n- **更多**：注销"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 缩放模式是实验性的"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.1.1**\n- 开发者：@akusio_RR"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.1.1**\n- MilkyWay4 是一老牌的分屏插件，长按APP图标分屏！无视的可忽略，基本上没区别！无脑黑子只会黑，一年多了\n- MilkyWay4 是一老牌的分屏插件，长按APP图标分屏！在本源安装每次注销会提示去作者源安装，所以才一直没上架，无视的可忽略，也可以去作者源下载安装！基本上没区别！无脑黑子只会黑，一年多了"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- MilkyWay4 是一老牌的分屏插件，长按APP图标分屏！无视的可忽略，基本上没区别！无脑黑子只会黑，一年多了"
-    }
-   ]
-  }
- ]
+  ]
 }

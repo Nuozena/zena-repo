@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "VisionOS theme一款和iOS26一样的主题！让你无需升级iOS26即可体验新系统，很多人说iOS26就是换了个主题，哈哈哈，现在的设计师磨砂观感，非常的不错！在全新的 iOS 26 系统中，带来了全新的设计风格。连苹果的高级副总裁 Craig Federighi 都称之为继 iOS7 后，设计变化最大的一次。苹果把这种风格称之为「Liquid Glass」，即液态玻璃。效果看截图介绍！喜欢的小伙伴们可以现在就体验啦！更多主题可以添加主题源免费下载。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**3.5.1**\n- 开发者：Billie"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "VisionOS theme一款和iOS26一样的主题！让你无需升级iOS26即可体验新系统，很多人说iOS26就是换了个主题，哈哈哈，现在的设计师磨砂观感，非常的不错！在全新的 iOS 26 系统中，带来了全新的设计风格。连苹果的高级副总裁 Craig Federighi 都称之为继 iOS7 后，设计变化最大的一次。苹果把这种风格称之为「Liquid Glass」，即液态玻璃。效果看截图介绍！喜欢的小伙伴们可以现在就体验啦！更多主题可以添加主题源免费下载。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**3.5.1**\n- 开发者：Billie"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**3.5.1**\n- VisionOS theme一款和iOS26一样的主题！让你无需升级iOS26即可体验新系统，很多人说iOS26就是换了个主题，哈哈哈，现在的设计师磨砂观感，非常的不错！在全新的 iOS 26 系统中，带来了全新的设计风格\n- 连苹果的高级副总裁 Craig Federighi 都称之为继 iOS7 后，设计变化最大的一次\n- 苹果把这种风格称之为「Liquid Glass」，即液态玻璃\n- 效果看截图介绍！喜欢的小伙伴们可以现在就体验啦！更多主题可以添加主题源免费下载"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- VisionOS theme一款和iOS26一样的主题！让你无需升级iOS26即可体验新系统，很多人说iOS26就是换了个主题，哈哈哈，现在的设计师磨砂观感，非常的不错！在全新的 iOS 26 系统中，带来了全新的设计风格。连苹果的高级副总裁 Craig Federighi 都称之为继 iOS7 后，设计变化最大的一次。苹果把这种风格称之为「Liquid Glass」，即液态玻璃。效果看截图介绍！喜欢的小伙伴们可以现在就体验啦！更多主题可以添加主题源免费下载"
-    }
-   ]
-  }
- ]
+  ]
 }

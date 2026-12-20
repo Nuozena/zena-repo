@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：桌面 SpringBoard\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.3**\n- 开发者：doimty"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：桌面 SpringBoard\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.3**\n- 开发者：doimty"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.3**\n- 锁屏时保持 WiFi 连接；热点无客户端时不自动关闭。无开关，安装即生效；\n**0.2**\n- 锁屏时保持 WiFi 连接。无开关，安装即生效；"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install"
-    }
-   ]
-  }
- ]
+  ]
 }

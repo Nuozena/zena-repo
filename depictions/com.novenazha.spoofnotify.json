@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "从虚拟权限插件独立出来的通知权限伪装插件。\n使关闭了通知权限的 App 认为已开启通知，不再出现建议开启通知权限的弹窗。\nApp 正常开启通知权限时不会被拦截，通知提醒正常放行。\n.\n兼容 iOS 15 及以上版本越狱，支持 rootless、roothide、巨魔注入、证书自签。\n.\n越狱环境安装后在桌面打开「通知权限伪装」进行配置；巨魔/自签环境直接注入目标 App\n即可生效，默认伪装已开启通知权限，无需配置。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.0.2**\n- 开发者：Junhong"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "从虚拟权限插件独立出来的通知权限伪装插件。\n使关闭了通知权限的 App 认为已开启通知，不再出现建议开启通知权限的弹窗。\nApp 正常开启通知权限时不会被拦截，通知提醒正常放行。\n.\n兼容 iOS 15 及以上版本越狱，支持 rootless、roothide、巨魔注入、证书自签。\n.\n越狱环境安装后在桌面打开「通知权限伪装」进行配置；巨魔/自签环境直接注入目标 App\n即可生效，默认伪装已开启通知权限，无需配置。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.0.2**\n- 开发者：Junhong"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.2**\n- 从虚拟权限插件独立出来的通知权限伪装插件\n- 插件形态：注入式插件，无独立设置面板"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 从虚拟权限插件独立出来的通知权限伪装插件"
-    }
-   ]
-  }
- ]
+  ]
 }

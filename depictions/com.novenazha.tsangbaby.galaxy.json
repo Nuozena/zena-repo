@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Independent circular app launcher for iOS 15 and later。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **功能说明**：仅导入所选照片，生成不含原始元数据的本地图标；组内顺序 · %1$ld/47；等待系统能力报告，请解锁设备后重试；仅显示仍在一级的已选项目。空的二级菜单可保存，但不显示运行入口。修改后点右上角保存；通过 FloatingView 打开；范围 %1$@–%2$@；解散二级菜单，项目返回一级；通过 Myrtle 打开\n- **可调项**：返回一级，不参与排序、快捷位置、编辑 URL 功能、飞行模式、可提交；效果待设备确认、深色模式、已开启、菜单容量、横屏启用、触发区域、正在读取…、所选菜单项目均不可用、App 图标大小"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.2.3**\n- 开发者：Tsangbaby"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Independent circular app launcher for iOS 15 and later。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **功能说明**：仅导入所选照片，生成不含原始元数据的本地图标；组内顺序 · %1$ld/47；等待系统能力报告，请解锁设备后重试；仅显示仍在一级的已选项目。空的二级菜单可保存，但不显示运行入口。修改后点右上角保存；通过 FloatingView 打开；范围 %1$@–%2$@；解散二级菜单，项目返回一级；通过 Myrtle 打开\n- **可调项**：返回一级，不参与排序、快捷位置、编辑 URL 功能、飞行模式、可提交；效果待设备确认、深色模式、已开启、菜单容量、横屏启用、触发区域、正在读取…、所选菜单项目均不可用、App 图标大小"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.2.3**\n- 开发者：Tsangbaby"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.2.3**\n- Independent circular app launcher for iOS 15 and later\n- 作用范围：springboard\n- 安装后可在「设置」中调整各项参数"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Independent circular app launcher for iOS 15 and later"
-    }
-   ]
-  }
- ]
+  ]
 }

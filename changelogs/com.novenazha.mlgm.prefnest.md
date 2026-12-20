@@ -1,1 +1,4 @@
-- 整理设置首页，集中收纳越狱插件
+### 1.2.3
+
+- Category Switches
+- Category Names & Order：Tweak Name:、System App Name:、User App Name:

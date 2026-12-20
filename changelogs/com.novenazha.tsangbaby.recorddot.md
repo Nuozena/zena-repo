@@ -1,1 +1,7 @@
-- Make your screen recording pill a dot
+### 0.3.5
+
+- 位置预览：状态栏实时预览
+- X 轴：X 轴
+- Y 轴：Y 轴
+- 圆点大小：圆点大小
+- 动画：出现过渡动画

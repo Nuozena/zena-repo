@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "自由组合玻璃信息胶囊、Duo 状态环与mini Dock，打造完整状态栏体验。Customizable glass status bar capsules with weather, media, notifications and mini Dock。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- Original Project\n- **Banana Repository**：Copy Banana Repository Address\n- What’s New and Placement Guide、Reload SpringBoard\n- **Configuration Backup**：Export Configuration、Import Configuration\n- **Reset Configuration**：Completely Reset Configuration\n- Record Layout for 30 Seconds、Export Diagnostics\n- **CPU Diagnostics**：Record CPU for 60 Seconds、Export CPU Diagnostics\n- **Date Style**：Show This Element、Font Family、Bold Text、字号、Text Direction\n- **Element Placement**：Horizontal Offset (pt)、Vertical Offset (pt)\n- **日期格式**：日期格式\n- 日期格式\n- **Icon Style**：Icon Style\n- **Style Settings**：Show Content Beside Orbit、Content and Text Style、Size and Position\n- **Status Content**：电池百分比、Network Icon and Text\n- **Panel Interaction**：Panel Pointer、触感反馈\n- **Capsule Animation**：Water-Drop Spring Animation、Animation Amplitude (%)\n- **Capsule Appearance**：Capsule Style、Glass Layout\n- **Liquid Glass**：Liquid Glass、Full Edge Highlight、Glass Material Opacity (%)\n- **背景**：Shared Capsule Fill\n- **Glass Outline**：Soften Outline Colors\n- 背景\n- 电池百分比、充电中、Device Low Battery Alerts、充电中\n- **Battery Milestones**：阈值、持续时长\n- **Module Icons**：电池图标、电池图标、图标颜色、图标颜色\n- Enable Left Capsule\n- **Content and Modules**：Resting Module、Module Menu、Module Settings\n- **Return to Previous App**：Show Return to Previous App\n- **Appearance and Layout**：Appearance and Glass、Status Icons and Border\n- **Display and Interaction**：Display and Interaction\n- **Native System Text**：Native Carrier (Left Capsule Off)、Native Time and Date\n- Show Both SIM Carriers、Two-Row Carriers、Primary Carrier Text、次要\n- **Module Icons**：Show Carrier Icon、图标颜色\n- **Text Style**：Carrier Font Family、文字颜色、字号\n- **Text Position**：Carrier Text X (pt)、Carrier Text Y (pt)\n- **Time / Date**：Two-Line Time + Date、Clock Format\n- 时间格式、Hide AM/PM、AM/PM Position\n- **Text Style**：Clock Font Family、文字颜色、字号\n- **Text Position**：CapsuleDate Text X (pt)、CapsuleDate Text Y (pt)\n- **Calendar Display**：Date Calendar、Lunar Calendar、Lunar Date Display\n- **Independent Text Styles**：Arrange Date, Time, Lunar and Weekday、Drag to Arrange、Time Style、Date Style、Lunar Date Layout、Weekday Style\n- **Device Connections**：Connection Alerts、持续时长\n- **Module Icons**：Show Module Icon\n- Calendar Outlook\n- Reminder Outlook\n- **Module Icons**：Show Calendar Icon、Show Reminders Icon、图标颜色、图标颜色\n- **Reminder Range**：Use Calendar Days\n- **Reminder Completion**：触感反馈\n- **Status Frame**：Battery Border、Wi-Fi / Network Indicator、蜂窝网络\n- **Outline Width**：Outline Width (%)\n- **Capsule Border**：Show Border、边框颜色、边框颜色\n- **Content Icons**：System Icon Visibility、System Icons Below Capsule、Below-Capsule Icon Alignment、图标大小、Below-Capsule Icon Vertical Offset (pt)\n- Merge Icon Display、图标大小\n- Do Not Display Icons、When Icons Are Not Displayed\n- **Wi-Fi Bottom Marks**：Wi-Fi Strength on Bottom Edge\n- **Screen Placement**：Distance from Left Edge (pt)、Distance from Top Edge (pt)、Width Before Scaling (pt)、Height Before Scaling (pt)、Overall Scale (%)\n- **Screen Placement**：Screen Placement\n- **Music Visualization**：Music Visualization\n- **Audio Sampling**：Reload Audio Services、Get Audio Service\n- 自动、Include Artist in Capsule\n- **After Pausing**：Pause Hold (s)\n- **Module Settings**：Time / Date、Device Connections、Network Speed、Calendar and Reminders\n- **Network Speed**：Traffic Direction、Speed Units\n- **Capsule Display**：通知\n- **Incoming Alerts**：通知、通知、持续时长\n- **通知**：通知、通知\n- **通知**：通知\n- **自动**：Dynamic Capsules\n- **Display Range**：在锁屏显示、通知\n- 横屏时隐藏、App Exclusions\n- Dim Behind Panels\n- **Activity Marks**：Activity Mark Style\n- **Normally Visible System Icons**：静音模式、Show Focus Icon、Show Location Icon、Show Alarm Icon、方向锁定、Show Other Captured Icons\n- **Temporary Icon Row**：Show All System Icons on Tap、Show Electronic Toll Collection Icon\n- 自动、百分比、Return Delay (s)\n- **System Volume HUD**：Hide System Volume HUD、Restore System Volume HUD in Landscape\n- **Volume Border**：Volume on Capsule Border\n- Temperature Units\n- **Native Carrier (Left Capsule Off)**：自定义、Scroll Carrier Text、Carrier Text Width (pt)、Carrier Horizontal Offset (pt)、Carrier Vertical Offset (pt)\n- **Capsule Date**：显示日期、Independent Date Rendering\n- **System Banner**：Hide Stock Banner\n- **Dynamic Island**：通知、通知\n- **电池百分比**：Hide Capsule Battery Outline\n- **百分比**：百分比、Orbit Battery Placement、Capsule Battery Alignment、电池百分比、电池百分比、Show % at Top\n- **百分比**：百分比、百分比\n- **Battery Animation**：充电中\n- 显示电量、Always-On Flow Color\n- **Battery Details**：Long-Press Battery Details\n- **Gesture Compatibility**：Battery Long-Press Compatibility\n- **Left System Time**：Do Not Hide Left Time\n- **Text Style**：Right Clock Font、Font Weight (%)\n- **Display Content**：Content Preset、Edit Content and Line Breaks\n- **Text Layout**：Maximum Lines、When Text Does Not Fit\n- Text Alignment\n- **Network Speed**：Direction Symbols\n- **透明度**：Transparent Used Battery、蜂窝网络、Transparent Inactive Wi-Fi\n- **Outline Width**：Capsule / Orbit Outline Width (%)\n- **自定义颜色**：自定义颜色、背景\n- 充电中、Battery Color、充电中\n- Wi-Fi Color、5G / LTE Color、SIM 1 Color、SIM 2 Color、Reset Colors\n- **VPN Coloring**：Use VPN Coloring for Network Icon\n- **Right Mode**：Right Mode\n- **Mode Settings**：Duo Settings、mini Dock Settings\n- **Shared Appearance**：Glass Material、Status Colors and Outline、VPN Indicator\n- **锁屏**：锁屏、Animate Return After Unlocking\n- **Control Center**：Native Icons in Control Center、Animate Return After Control Center\n- **Orbit Reveal Animation**：Orbit Reveal Animation\n- **Incoming Calls**：Incoming Call Only While Ringing\n- **mini Dock**：Dock Content Source、Dock Apps、通知、通知\n- **Companion Orbit**：Show Orbit、Dock Orbit Size (%)、Dock Orbit Horizontal Offset (pt)\n- **Dock Icons**：图标大小、Round Dock Icons、Dock Folders、Show App Badges、Follow AmbientBadge Style\n- 通知、Native App Long-Press Menu、Folder Style、Close Folder After Launch\n- **Iya Split Integration**：Iya Split Gesture\n- **Screen Placement**：Distance from Right Edge (pt)\n- **蜂窝网络**：Displayed Signal SIM\n- **Network Icon and Text**：Hide Capsule Network Icon、Use Custom Network Text、Custom Network Text\n- **Size and Position**：图标大小、Wi-Fi Stroke Thickness (%)、Network Icon Horizontal Offset (pt)、Network Icon Vertical Offset (pt)、文字大小、Custom Text Horizontal Offset (pt)、Custom Text Vertical Offset (pt)\n- **VPN Indicator**：Hide VPN Icon、Color VPN Status、VPN Indicator Color、Reverse Indicator、蜂窝网络\n- **状态栏**：Right Display\n- **Behavior and Compatibility**：Disable Lunora in Landscape\n- Mikkyy Compatibility\n- **Dynamic Island**：Avoid Expanded Island\n- **When Space Is Insufficient**：Overflow Behavior、Left: Narrowing Behavior\n- Left: Allow Moving Left to Preserve Width、Left: Keep Text Area、Right: Narrowing Behavior、Right: Keep Icon Area\n- **Common Settings**：Interaction and Animation、信号强度\n- **Shared Capsule Fill**：Fill Style、Fill Color、Fill Opacity (%)\n- **Display Overrides**：蜂窝网络、Override Wi-Fi Strength、Wi-Fi Strength、蜂窝网络、蜂窝网络"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- Settings apply immediately. Use this button when you need to reload SpringBoard manually.\n- Export a backup first. Completely resets the preference domain, including saved positions and old settings, and turns Lunora off.\n- Manual 60-second SpringBoard thread CPU recording. Sparse dylib samples are clues, not exact per-plugin CPU attribution. The recorder reports its own sampling cost. Nothing is uploaded automatically.\n- Each element has its own anchor and offsets. Moving one does not move the others. Text keeps its selected size; adjust placement or size if space is limited.\n- Tap to unfold the system's own cellular, Wi-Fi and battery icons. After three seconds they animate back into the combined icon. Changes to settings take effect immediately.\n- A brief damped wobble on appearance and size changes. Text stays steady. Respects Reduce Motion.\n- 100% keeps the current amplitude. Adjust to preview once on visible capsules; rapid changes are combined. Requires Water-Drop Spring Animation and respects Reduce Motion.\n- Illuminate the entire glass edge. Off preserves the existing directional highlights."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.1.9**\n- 开发者：Banana"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "自由组合玻璃信息胶囊、Duo 状态环与mini Dock，打造完整状态栏体验。Customizable glass status bar capsules with weather, media, notifications and mini Dock。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- Original Project\n- **Banana Repository**：Copy Banana Repository Address\n- What’s New and Placement Guide、Reload SpringBoard\n- **Configuration Backup**：Export Configuration、Import Configuration\n- **Reset Configuration**：Completely Reset Configuration\n- Record Layout for 30 Seconds、Export Diagnostics\n- **CPU Diagnostics**：Record CPU for 60 Seconds、Export CPU Diagnostics\n- **Date Style**：Show This Element、Font Family、Bold Text、字号、Text Direction\n- **Element Placement**：Horizontal Offset (pt)、Vertical Offset (pt)\n- **日期格式**：日期格式\n- 日期格式\n- **Icon Style**：Icon Style\n- **Style Settings**：Show Content Beside Orbit、Content and Text Style、Size and Position\n- **Status Content**：电池百分比、Network Icon and Text\n- **Panel Interaction**：Panel Pointer、触感反馈\n- **Capsule Animation**：Water-Drop Spring Animation、Animation Amplitude (%)\n- **Capsule Appearance**：Capsule Style、Glass Layout\n- **Liquid Glass**：Liquid Glass、Full Edge Highlight、Glass Material Opacity (%)\n- **背景**：Shared Capsule Fill\n- **Glass Outline**：Soften Outline Colors\n- 背景\n- 电池百分比、充电中、Device Low Battery Alerts、充电中\n- **Battery Milestones**：阈值、持续时长\n- **Module Icons**：电池图标、电池图标、图标颜色、图标颜色\n- Enable Left Capsule\n- **Content and Modules**：Resting Module、Module Menu、Module Settings\n- **Return to Previous App**：Show Return to Previous App\n- **Appearance and Layout**：Appearance and Glass、Status Icons and Border\n- **Display and Interaction**：Display and Interaction\n- **Native System Text**：Native Carrier (Left Capsule Off)、Native Time and Date\n- Show Both SIM Carriers、Two-Row Carriers、Primary Carrier Text、次要\n- **Module Icons**：Show Carrier Icon、图标颜色\n- **Text Style**：Carrier Font Family、文字颜色、字号\n- **Text Position**：Carrier Text X (pt)、Carrier Text Y (pt)\n- **Time / Date**：Two-Line Time + Date、Clock Format\n- 时间格式、Hide AM/PM、AM/PM Position\n- **Text Style**：Clock Font Family、文字颜色、字号\n- **Text Position**：CapsuleDate Text X (pt)、CapsuleDate Text Y (pt)\n- **Calendar Display**：Date Calendar、Lunar Calendar、Lunar Date Display\n- **Independent Text Styles**：Arrange Date, Time, Lunar and Weekday、Drag to Arrange、Time Style、Date Style、Lunar Date Layout、Weekday Style\n- **Device Connections**：Connection Alerts、持续时长\n- **Module Icons**：Show Module Icon\n- Calendar Outlook\n- Reminder Outlook\n- **Module Icons**：Show Calendar Icon、Show Reminders Icon、图标颜色、图标颜色\n- **Reminder Range**：Use Calendar Days\n- **Reminder Completion**：触感反馈\n- **Status Frame**：Battery Border、Wi-Fi / Network Indicator、蜂窝网络\n- **Outline Width**：Outline Width (%)\n- **Capsule Border**：Show Border、边框颜色、边框颜色\n- **Content Icons**：System Icon Visibility、System Icons Below Capsule、Below-Capsule Icon Alignment、图标大小、Below-Capsule Icon Vertical Offset (pt)\n- Merge Icon Display、图标大小\n- Do Not Display Icons、When Icons Are Not Displayed\n- **Wi-Fi Bottom Marks**：Wi-Fi Strength on Bottom Edge\n- **Screen Placement**：Distance from Left Edge (pt)、Distance from Top Edge (pt)、Width Before Scaling (pt)、Height Before Scaling (pt)、Overall Scale (%)\n- **Screen Placement**：Screen Placement\n- **Music Visualization**：Music Visualization\n- **Audio Sampling**：Reload Audio Services、Get Audio Service\n- 自动、Include Artist in Capsule\n- **After Pausing**：Pause Hold (s)\n- **Module Settings**：Time / Date、Device Connections、Network Speed、Calendar and Reminders\n- **Network Speed**：Traffic Direction、Speed Units\n- **Capsule Display**：通知\n- **Incoming Alerts**：通知、通知、持续时长\n- **通知**：通知、通知\n- **通知**：通知\n- **自动**：Dynamic Capsules\n- **Display Range**：在锁屏显示、通知\n- 横屏时隐藏、App Exclusions\n- Dim Behind Panels\n- **Activity Marks**：Activity Mark Style\n- **Normally Visible System Icons**：静音模式、Show Focus Icon、Show Location Icon、Show Alarm Icon、方向锁定、Show Other Captured Icons\n- **Temporary Icon Row**：Show All System Icons on Tap、Show Electronic Toll Collection Icon\n- 自动、百分比、Return Delay (s)\n- **System Volume HUD**：Hide System Volume HUD、Restore System Volume HUD in Landscape\n- **Volume Border**：Volume on Capsule Border\n- Temperature Units\n- **Native Carrier (Left Capsule Off)**：自定义、Scroll Carrier Text、Carrier Text Width (pt)、Carrier Horizontal Offset (pt)、Carrier Vertical Offset (pt)\n- **Capsule Date**：显示日期、Independent Date Rendering\n- **System Banner**：Hide Stock Banner\n- **Dynamic Island**：通知、通知\n- **电池百分比**：Hide Capsule Battery Outline\n- **百分比**：百分比、Orbit Battery Placement、Capsule Battery Alignment、电池百分比、电池百分比、Show % at Top\n- **百分比**：百分比、百分比\n- **Battery Animation**：充电中\n- 显示电量、Always-On Flow Color\n- **Battery Details**：Long-Press Battery Details\n- **Gesture Compatibility**：Battery Long-Press Compatibility\n- **Left System Time**：Do Not Hide Left Time\n- **Text Style**：Right Clock Font、Font Weight (%)\n- **Display Content**：Content Preset、Edit Content and Line Breaks\n- **Text Layout**：Maximum Lines、When Text Does Not Fit\n- Text Alignment\n- **Network Speed**：Direction Symbols\n- **透明度**：Transparent Used Battery、蜂窝网络、Transparent Inactive Wi-Fi\n- **Outline Width**：Capsule / Orbit Outline Width (%)\n- **自定义颜色**：自定义颜色、背景\n- 充电中、Battery Color、充电中\n- Wi-Fi Color、5G / LTE Color、SIM 1 Color、SIM 2 Color、Reset Colors\n- **VPN Coloring**：Use VPN Coloring for Network Icon\n- **Right Mode**：Right Mode\n- **Mode Settings**：Duo Settings、mini Dock Settings\n- **Shared Appearance**：Glass Material、Status Colors and Outline、VPN Indicator\n- **锁屏**：锁屏、Animate Return After Unlocking\n- **Control Center**：Native Icons in Control Center、Animate Return After Control Center\n- **Orbit Reveal Animation**：Orbit Reveal Animation\n- **Incoming Calls**：Incoming Call Only While Ringing\n- **mini Dock**：Dock Content Source、Dock Apps、通知、通知\n- **Companion Orbit**：Show Orbit、Dock Orbit Size (%)、Dock Orbit Horizontal Offset (pt)\n- **Dock Icons**：图标大小、Round Dock Icons、Dock Folders、Show App Badges、Follow AmbientBadge Style\n- 通知、Native App Long-Press Menu、Folder Style、Close Folder After Launch\n- **Iya Split Integration**：Iya Split Gesture\n- **Screen Placement**：Distance from Right Edge (pt)\n- **蜂窝网络**：Displayed Signal SIM\n- **Network Icon and Text**：Hide Capsule Network Icon、Use Custom Network Text、Custom Network Text\n- **Size and Position**：图标大小、Wi-Fi Stroke Thickness (%)、Network Icon Horizontal Offset (pt)、Network Icon Vertical Offset (pt)、文字大小、Custom Text Horizontal Offset (pt)、Custom Text Vertical Offset (pt)\n- **VPN Indicator**：Hide VPN Icon、Color VPN Status、VPN Indicator Color、Reverse Indicator、蜂窝网络\n- **状态栏**：Right Display\n- **Behavior and Compatibility**：Disable Lunora in Landscape\n- Mikkyy Compatibility\n- **Dynamic Island**：Avoid Expanded Island\n- **When Space Is Insufficient**：Overflow Behavior、Left: Narrowing Behavior\n- Left: Allow Moving Left to Preserve Width、Left: Keep Text Area、Right: Narrowing Behavior、Right: Keep Icon Area\n- **Common Settings**：Interaction and Animation、信号强度\n- **Shared Capsule Fill**：Fill Style、Fill Color、Fill Opacity (%)\n- **Display Overrides**：蜂窝网络、Override Wi-Fi Strength、Wi-Fi Strength、蜂窝网络、蜂窝网络"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- Settings apply immediately. Use this button when you need to reload SpringBoard manually.\n- Export a backup first. Completely resets the preference domain, including saved positions and old settings, and turns Lunora off.\n- Manual 60-second SpringBoard thread CPU recording. Sparse dylib samples are clues, not exact per-plugin CPU attribution. The recorder reports its own sampling cost. Nothing is uploaded automatically.\n- Each element has its own anchor and offsets. Moving one does not move the others. Text keeps its selected size; adjust placement or size if space is limited.\n- Tap to unfold the system's own cellular, Wi-Fi and battery icons. After three seconds they animate back into the combined icon. Changes to settings take effect immediately.\n- A brief damped wobble on appearance and size changes. Text stays steady. Respects Reduce Motion.\n- 100% keeps the current amplitude. Adjust to preview once on visible capsules; rapid changes are combined. Requires Water-Drop Spring Animation and respects Reduce Motion.\n- Illuminate the entire glass edge. Off preserves the existing directional highlights."
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.1.9**\n- 开发者：Banana"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.1.9**\n- Banana Repository：Copy Banana Repository Address\n- Configuration Backup：Export Configuration、Import Configuration\n- Reset Configuration：Completely Reset Configuration\n- CPU Diagnostics：Record CPU for 60 Seconds、Export CPU Diagnostics\n- Date Style：Show This Element、Font Family、Bold Text、Text Direction\n- Element Placement：Horizontal Offset (pt)、Vertical Offset (pt)\n- Gregorian Date Format：Date Format\n- Lunar Date Layout"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 自由组合玻璃信息胶囊、Duo 状态环与mini Dock，打造完整状态栏体验。Customizable glass status bar capsules with weather, media, notifications and mini Dock"
-    }
-   ]
-  }
- ]
+  ]
 }

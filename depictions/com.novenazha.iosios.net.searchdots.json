@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Search Pill Ported from iOS 16 体验iOS16的搜索小圆点功能，貌似还不错哦。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **配置调整**：启用\n- **隐藏背景**：隐藏背景\n- **单页支持**：单页支持、注销"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- Spotlight 搜索：一旦按下，将调用聚光灯搜索。\n\nApp资源库搜索：一旦按下，将调用应用程序库搜索。\n- 如果启用，则会隐藏药丸的背景。\n- 此选项需要注销才能应用。即使主屏幕上只有一个页面，它也会强制显示药丸。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.1.4**\n- 开发者：Nightwind"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Search Pill Ported from iOS 16 体验iOS16的搜索小圆点功能，貌似还不错哦。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **配置调整**：启用\n- **隐藏背景**：隐藏背景\n- **单页支持**：单页支持、注销"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- Spotlight 搜索：一旦按下，将调用聚光灯搜索。\n\nApp资源库搜索：一旦按下，将调用应用程序库搜索。\n- 如果启用，则会隐藏药丸的背景。\n- 此选项需要注销才能应用。即使主屏幕上只有一个页面，它也会强制显示药丸。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.1.4**\n- 开发者：Nightwind"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.1.4**\n- Search Pill Ported from iOS 16 体验iOS16的搜索小圆点功能，貌似还不错哦\n- Search Pill Ported from iOS 16 体验iOS16的搜索小圆点功能，貌似还不错哦，感谢巨魔商店M哥汉化"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Search Pill Ported from iOS 16 体验iOS16的搜索小圆点功能，貌似还不错哦"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "我不知道这插件有什么用，下面我来给大家介绍：我写这篇文章是为了最初解决我在消息应用程序中的烦恼！从那时起，添加了更多功能来增强 iOS 设备的消息传递体验：无缝调整集成到“信息”中，提供类似 Apple 的体验。所有设置都在应用程序本身中配置 - 不再转到设置！如果您在对话中选择“消息”时将其置于背景或关闭，则系统会推回对话列表，而不是停留在上一个对话上（这是激发此调整的最初问题）。手动读取/取消读取消息的能力！如果启用此选项，您将在对话中看到“已读”或“未读”，具体取决于您是否真的有未读消息。手动未读聊天也会有不同的未读指示器颜色，让您知道它是手动未读的。打开“消息”应用，然后单击“撰写新消息”按钮左侧的省略号（3 个点）。这将打开一个上下文菜单来配置MessagesXI。正如一开始我所说，我不知道这插件有什么用！没用就卸载。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：信息\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**2.3**\n- 开发者：Excalibur"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "我不知道这插件有什么用，下面我来给大家介绍：我写这篇文章是为了最初解决我在消息应用程序中的烦恼！从那时起，添加了更多功能来增强 iOS 设备的消息传递体验：无缝调整集成到“信息”中，提供类似 Apple 的体验。所有设置都在应用程序本身中配置 - 不再转到设置！如果您在对话中选择“消息”时将其置于背景或关闭，则系统会推回对话列表，而不是停留在上一个对话上（这是激发此调整的最初问题）。手动读取/取消读取消息的能力！如果启用此选项，您将在对话中看到“已读”或“未读”，具体取决于您是否真的有未读消息。手动未读聊天也会有不同的未读指示器颜色，让您知道它是手动未读的。打开“消息”应用，然后单击“撰写新消息”按钮左侧的省略号（3 个点）。这将打开一个上下文菜单来配置MessagesXI。正如一开始我所说，我不知道这插件有什么用！没用就卸载。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：信息\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**2.3**\n- 开发者：Excalibur"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**2.3**\n- 我不知道这插件有什么用，下面我来给大家介绍：我写这篇文章是为了最初解决我在消息应用程序中的烦恼！从那时起，添加了更多功能来增强 iOS 设备的消息传递体验：无缝调整集成到“信息”中，提供类似 Apple 的体验\n- 所有设置都在应用程序本身中配置 - 不再转到设置！如果您在对话中选择“消息”时将其置于背景或关闭，则系统会推回对话列表，而不是停留在上一个对话上（这是激发此调整的最初问题）\n- 手动读取/取消读取消息的能力！如果启用此选项，您将在对话中看到“已读”或“未读”，具体取决于您是否真的有未读消息\n- 手动未读聊天也会有不同的未读指示器颜色，让您知道它是手动未读的\n- 打开“消息”应用，然后单击“撰写新消息”按钮左侧的省略号（3 个点）\n- 这将打开一个上下文菜单来配置MessagesXI"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 我不知道这插件有什么用，下面我来给大家介绍：我写这篇文章是为了最初解决我在消息应用程序中的烦恼！从那时起，添加了更多功能来增强 iOS 设备的消息传递体验：无缝调整集成到“信息”中，提供类似 Apple 的体验。所有设置都在应用程序本身中配置 - 不再转到设置！如果您在对话中选择“消息”时将其置于背景或关闭，则系统会推回对话列表，而不是停留在上一个对话上（这是激发此调整的最初问题）。手动读取/取消读取消息的能力！如果启用此选项，您将在对话中看到“已读”或“未读”，具体取决于您是否真的有未读消息。手动未读聊天也会有不同的未读指示器颜色，让您知道它是手动未读的。打开“消息”应用，然后单击“撰写新消息”按钮左侧的省略号（3 个点）。这将打开一个上下文菜单来配置MessagesXI。正如一开始我所说，我不知道这插件有什么用！没用就卸载"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "越狱版 TrollFools 注入工具 * 支持将 dylib 注入到应用内。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **功能说明**：%@ 意外退出，返回值 %d；%@ 意外终止，未捕获的信号 %d；“%2$@” 的 %1$ld 个插件；App 更新后，所有已注入的插件都会被禁用。你需要手动重新启用它们；最强大的系统和安全分析工具，再次归来；如果你喜欢巨魔注入器，请购买我们的付费产品以支持我们！；选择 TrollFools 尝试注入目标的方式。如果插件没有按预期工作，可以切换到其他选项再试；已通过兼容模式完成注入。插件可能在打开应用内部分功能后才会生效\n- **可调项**：白魔注入器、%@ 行未加载、高级选项、所有应用、已完成、继续且不再提示、全部禁用、全部推出、全部启用、启用兼容模式回退、全部导出、可注入的系统应用、注入中"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**5.2.3**\n- 开发者：zqbb <zqbbzz@gmail.com>"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "越狱版 TrollFools 注入工具 * 支持将 dylib 注入到应用内。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **功能说明**：%@ 意外退出，返回值 %d；%@ 意外终止，未捕获的信号 %d；“%2$@” 的 %1$ld 个插件；App 更新后，所有已注入的插件都会被禁用。你需要手动重新启用它们；最强大的系统和安全分析工具，再次归来；如果你喜欢巨魔注入器，请购买我们的付费产品以支持我们！；选择 TrollFools 尝试注入目标的方式。如果插件没有按预期工作，可以切换到其他选项再试；已通过兼容模式完成注入。插件可能在打开应用内部分功能后才会生效\n- **可调项**：白魔注入器、%@ 行未加载、高级选项、所有应用、已完成、继续且不再提示、全部禁用、全部推出、全部启用、启用兼容模式回退、全部导出、可注入的系统应用、注入中"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**5.2.3**\n- 开发者：zqbb <zqbbzz@gmail.com>"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**5.2.3**\n- 越狱版 TrollFools 注入工具 * 支持将 dylib 注入到应用内\n- 插件形态：注入式插件，无独立设置面板"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 越狱版 TrollFools 注入工具 * 支持将 dylib 注入到应用内"
-    }
-   ]
-  }
- ]
+  ]
 }

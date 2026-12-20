@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Notification priority hub tweak. Organize your lockscreen notification.主要功能：锁屏通知聚合，按照 App 图标归纳在一起，锁屏变得简洁。自定义选项丰富，多种样式。支持 Axon 样式，回归经典。插件免费，简单易用。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- Cell Style\n- Sort Apps By、At Open Show\n- 背景、Stock Icons Coloring\n- Cells Spacing\n- Enable on LockScreen、Enable on CoverSheet (NC)、Hide When Authenticated\n- Round Icons、Max. %i Icons、Icons Size、Icons Spacing\n- Force Bypass AutoUnlockX\n- Main View、Grouped View\n- **Other options**：触感反馈"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- Change Y Axis Position of Main View For Both LS and NC.\n- No respring needed.\n- Only use stock coloring require respring.\n- Will Automatically Hide Grouped View When Autenticated and Will Show Main View.\n- Some settings needs respring.\n- Change Y Axis Grouped View for Both LS and NC.\n- Notification priority hub\n- Some changes needs respring."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**3.5.2.1**\n- 开发者：Xyaman"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Notification priority hub tweak. Organize your lockscreen notification.主要功能：锁屏通知聚合，按照 App 图标归纳在一起，锁屏变得简洁。自定义选项丰富，多种样式。支持 Axon 样式，回归经典。插件免费，简单易用。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- Cell Style\n- Sort Apps By、At Open Show\n- 背景、Stock Icons Coloring\n- Cells Spacing\n- Enable on LockScreen、Enable on CoverSheet (NC)、Hide When Authenticated\n- Round Icons、Max. %i Icons、Icons Size、Icons Spacing\n- Force Bypass AutoUnlockX\n- Main View、Grouped View\n- **Other options**：触感反馈"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- Change Y Axis Position of Main View For Both LS and NC.\n- No respring needed.\n- Only use stock coloring require respring.\n- Will Automatically Hide Grouped View When Autenticated and Will Show Main View.\n- Some settings needs respring.\n- Change Y Axis Grouped View for Both LS and NC.\n- Notification priority hub\n- Some changes needs respring."
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**3.5.2.1**\n- 开发者：Xyaman"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**3.5.2.1**\n- Notification priority hub tweak. Organize your lockscreen notification.主要功能：锁屏通知聚合，按照 App 图标归纳在一起，锁屏变得简洁\n- 自定义选项丰富，多种样式\n- 支持 Axon 样式，回归经典\n- 插件免费，简单易用"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Notification priority hub tweak. Organize your lockscreen notification.主要功能：锁屏通知聚合，按照 App 图标归纳在一起，锁屏变得简洁。自定义选项丰富，多种样式。支持 Axon 样式，回归经典。插件免费，简单易用"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "一个牛逼的息屏动画特效！看起来还不错，希望花里胡哨的小伙们有福啦！（由国人lans233汉化并分享，只为越狱分享。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **设置（翻译：lans233）**：开启、在低电量模式时关闭\n- **动画特效移动的方向**：方向\n- 重置到默认设置\n- **开发者**：Reddit (/u/p0358)、源代码、打赏"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 现在的默认值是 0.5，不过之前是 2.0。这一数值指定了最后一个三角形离开的时间\n- 现在默认是 1.5，以前是 3.0\n- 默认的值为 0.1\n- 默认值是 66，这是一个合理的默认设置。如果太大可能会在某些设备上导致动画延迟，但具体情况取决于您。如果您觉得动画延迟过多，可以尝试减少这个值"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.0.1**\n- 开发者：p0358"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "一个牛逼的息屏动画特效！看起来还不错，希望花里胡哨的小伙们有福啦！（由国人lans233汉化并分享，只为越狱分享。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **设置（翻译：lans233）**：开启、在低电量模式时关闭\n- **动画特效移动的方向**：方向\n- 重置到默认设置\n- **开发者**：Reddit (/u/p0358)、源代码、打赏"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 现在的默认值是 0.5，不过之前是 2.0。这一数值指定了最后一个三角形离开的时间\n- 现在默认是 1.5，以前是 3.0\n- 默认的值为 0.1\n- 默认值是 66，这是一个合理的默认设置。如果太大可能会在某些设备上导致动画延迟，但具体情况取决于您。如果您觉得动画延迟过多，可以尝试减少这个值"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.0.1**\n- 开发者：p0358"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.1**\n- 一个牛逼的息屏动画特效！看起来还不错，希望花里胡哨的小伙们有福啦！（由国人lans233汉化并分享，只为越狱分享\n- 设置（翻译：lans233）：开启、在低电量模式时关闭\n- 动画特效移动的方向：方向\n- 最大动画开始时间\n- 动画持续时间\n- 动画特效的随机效果大小\n- 预计的三角形数量\n- 开发者：Reddit (/u/p0358)、源代码、打赏"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 一个牛逼的息屏动画特效！看起来还不错，希望花里胡哨的小伙们有福啦！（由国人lans233汉化并分享，只为越狱分享"
-    }
-   ]
-  }
- ]
+  ]
 }

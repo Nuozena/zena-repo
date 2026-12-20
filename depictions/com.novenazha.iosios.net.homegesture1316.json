@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "本插件功能较单一！旧设备的主页/滑动手势，以及SE等无缺口的新设备。向上滑动以调用应用程序切换器，打开设备，从上角向下滑动以调用控制中心。不需要主页按钮！iOS 13-16无根越狱，包括多巴胺，Xina和Palera1n无根。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **插件设置**：开启\n- 注销\n- **开发者**：搬运工源汉化🇨🇳\n- 👉 添加搬运工源byg.iosios.net、捐赠此插件"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 不需要注销，但如果设置没有立即更新，则可以使用。\n- 如果你觉得这个调整很有用，请考虑捐款，或者购买我的付费调整。看看ModernBarz和XConditoPro在iOS 16之前运行得很好，大多数EnableMeAhora也在运行。\n我的回购中都有。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.0.1-7**\n- 开发者：i0s_tweak3r"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "本插件功能较单一！旧设备的主页/滑动手势，以及SE等无缺口的新设备。向上滑动以调用应用程序切换器，打开设备，从上角向下滑动以调用控制中心。不需要主页按钮！iOS 13-16无根越狱，包括多巴胺，Xina和Palera1n无根。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **插件设置**：开启\n- 注销\n- **开发者**：搬运工源汉化🇨🇳\n- 👉 添加搬运工源byg.iosios.net、捐赠此插件"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 不需要注销，但如果设置没有立即更新，则可以使用。\n- 如果你觉得这个调整很有用，请考虑捐款，或者购买我的付费调整。看看ModernBarz和XConditoPro在iOS 16之前运行得很好，大多数EnableMeAhora也在运行。\n我的回购中都有。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.0.1-7**\n- 开发者：i0s_tweak3r"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.0.1-7**\n- 本插件功能较单一！旧设备的主页/滑动手势，以及SE等无缺口的新设备\n- 向上滑动以调用应用程序切换器，打开设备，从上角向下滑动以调用控制中心\n- 不需要主页按钮！iOS 13-16无根越狱，包括多巴胺，Xina和Palera1n无根"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 本插件功能较单一！旧设备的主页/滑动手势，以及SE等无缺口的新设备。向上滑动以调用应用程序切换器，打开设备，从上角向下滑动以调用控制中心。不需要主页按钮！iOS 13-16无根越狱，包括多巴胺，Xina和Palera1n无根"
-    }
-   ]
-  }
- ]
+  ]
 }

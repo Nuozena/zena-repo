@@ -1,1 +1,7 @@
-- Customize your Control Center!_________仅测试用,有问题卸载---roothide
+### 0.0.51
+
+- Invisible Modules：Show Modules、Number of Modules:
+- Screen Mirroring：Module Size
+- Weather Widget：Open Weather App、Weather Background View、Weather Background Effects
+- Control Center Background
+- Other Options：Reset Preferences

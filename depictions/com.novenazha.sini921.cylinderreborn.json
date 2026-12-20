@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**版本演进**\n\n**1.2.0-1**\n- 有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide\n- 作用范围：springboard\n- 安装后可在「设置」中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.2.0-1**\n- 开发者：Ryan Nair & SINI"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**版本演进**\n\n**1.2.0-1**\n- 优化选择动画的列表,现在已选择的动画置顶显示,更直观的看到自己选择了什么\n- 同步原作者的更新:"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.2.0-1**\n- 开发者：Ryan Nair & SINI"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.2.0-1**\n- 有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide\n- 作用范围：springboard\n- 安装后可在「设置」中调整各项参数"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- **1.2.0-1**：优化选择动画的列表,现在已选择的动画置顶显示,更直观的看到自己选择了什么\n- **1.2.0-1**：同步原作者的更新:"
-    }
-   ]
-  }
- ]
+  ]
 }

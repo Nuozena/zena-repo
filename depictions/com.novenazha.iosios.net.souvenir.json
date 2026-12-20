@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Lockscreen customization tweak！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- Alignment style\n- **hide elements**：Hide time、Hide date、计时器、Hide alternate calendar、Hide lock icon、hide Focus icon (ios 15)、通知、Hide camera button、手电筒、Hide home bar、Hide footer text、Hide footer indicators、状态栏\n- **自定义颜色**：Time Color、Date Color、Timer Color、Alternate Date Color、图标颜色、Home Bar Color、浅色模式颜色、Camera Color\n- **透明度**：透明度、透明度、透明度、透明度、透明度、透明度\n- **custom Fonts**：Time font、Date font、Timer font、Alternate Calendar font\n- Selected fonts、Reset Fonts\n- **语言**：语言\n- 语言\n- Format info\n- **Android time layout**：Android 12 time style、Space between the 2 lines、时间格式、Hour color、Minutes color\n- **大小**：Custom time size、Custom date size、Custom timer size、Custom Alternate Calendar size、Custom lock size\n- **custom x**：Custom time x、Custom date x、Custom timer x、Custom Alternate Calendar x、Custom lock icon x\n- **custom y**：Custom time y、Custom date y、Custom timer y、Custom Alternate Calendar y、Custom lock icon y\n- **Focus icon (ios 15 only)**：Enable custom x\n- **hide elements**：Hide focus icon (ios 15)\n- **Light Setup**：Light Setup\n- **Dark Setup**：Dark Setup\n- **Toggle Light/Dark mode from lockscreen tap**：Number of taps\n- **Falling elements**：Falling elements style\n- Save Backup、Rename Backup、Load Backup、Delete Backup\n- Copy Light mode presets to Dark mode、Copy Dark mode presets to Light mode\n- Reset all preferences"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- respring required"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.32**\n- 开发者：Elio Feghali"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Lockscreen customization tweak！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- Alignment style\n- **hide elements**：Hide time、Hide date、计时器、Hide alternate calendar、Hide lock icon、hide Focus icon (ios 15)、通知、Hide camera button、手电筒、Hide home bar、Hide footer text、Hide footer indicators、状态栏\n- **自定义颜色**：Time Color、Date Color、Timer Color、Alternate Date Color、图标颜色、Home Bar Color、浅色模式颜色、Camera Color\n- **透明度**：透明度、透明度、透明度、透明度、透明度、透明度\n- **custom Fonts**：Time font、Date font、Timer font、Alternate Calendar font\n- Selected fonts、Reset Fonts\n- **语言**：语言\n- 语言\n- Format info\n- **Android time layout**：Android 12 time style、Space between the 2 lines、时间格式、Hour color、Minutes color\n- **大小**：Custom time size、Custom date size、Custom timer size、Custom Alternate Calendar size、Custom lock size\n- **custom x**：Custom time x、Custom date x、Custom timer x、Custom Alternate Calendar x、Custom lock icon x\n- **custom y**：Custom time y、Custom date y、Custom timer y、Custom Alternate Calendar y、Custom lock icon y\n- **Focus icon (ios 15 only)**：Enable custom x\n- **hide elements**：Hide focus icon (ios 15)\n- **Light Setup**：Light Setup\n- **Dark Setup**：Dark Setup\n- **Toggle Light/Dark mode from lockscreen tap**：Number of taps\n- **Falling elements**：Falling elements style\n- Save Backup、Rename Backup、Load Backup、Delete Backup\n- Copy Light mode presets to Dark mode、Copy Dark mode presets to Light mode\n- Reset all preferences"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- respring required"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.32**\n- 开发者：Elio Feghali"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.32**\n- Lockscreen customization tweak！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化\n- DARK MODE\n- hide elements：Hide time、Hide date、Hide timer、Hide alternate calendar、Hide lock icon、hide Focus icon (ios 15)\n- custom color：Time Color、Date Color、Timer Color、Alternate Date Color、LockIcon Color、Home Bar Color\n- Custom Transparency：Time transparency、Date transparency、Timer transparency、Alternate Calendar transparency、Lock Icon transparency、Home Bar transparency\n- custom Fonts：Time font、Date font、Timer font、Alternate Calendar font\n- language format：Enable custom language\n- time format"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Lockscreen customization tweak！又一款锁屏美化插件，非常的好看，可以更改锁屏字体，结合多种插件使用美化！已汉化"
-    }
-   ]
-  }
- ]
+  ]
 }

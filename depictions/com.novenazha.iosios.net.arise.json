@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Customize and automate your lock screen.锁屏增强，界面显示通知视图等等。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **自动化**：显示通知中心、显示今日视图\n- **实时壁纸**：启动实时壁纸、停止动态壁纸、播放音频、…嗯。。。？（解说）搬运工源🇨🇳汉化\n- **插件**：显示通知阴影、显示密码前的生物识别\n- **调整兼容性**：光子（传统）\n- 注销\n- **额外！**：Arise有什么新鲜事、再次查看欢迎屏幕\n- **另请查看**：我的网站、背景图像、捐赠"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 今日视图是从屏幕左边缘滑动时出现的视图。\n- 在带有Touch ID的设备上，设置为“始终”以在密码键盘前显示Touch ID动画，或设置为“从不”以始终显示键盘，即使在点击通知时也是如此。在Face ID设备上，设置为“从不”可跳过Face ID动画并立即显示键盘。\n- 如果你使用的是iOS 15或更高版本，不要担心这个。\n- 大多数变化会立即发生。\n- 由EthanRDoesMC创建。马哈洛。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.2.3**\n- 开发者：EthanRDoesMC"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Customize and automate your lock screen.锁屏增强，界面显示通知视图等等。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **自动化**：显示通知中心、显示今日视图\n- **实时壁纸**：启动实时壁纸、停止动态壁纸、播放音频、…嗯。。。？（解说）搬运工源🇨🇳汉化\n- **插件**：显示通知阴影、显示密码前的生物识别\n- **调整兼容性**：光子（传统）\n- 注销\n- **额外！**：Arise有什么新鲜事、再次查看欢迎屏幕\n- **另请查看**：我的网站、背景图像、捐赠"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 今日视图是从屏幕左边缘滑动时出现的视图。\n- 在带有Touch ID的设备上，设置为“始终”以在密码键盘前显示Touch ID动画，或设置为“从不”以始终显示键盘，即使在点击通知时也是如此。在Face ID设备上，设置为“从不”可跳过Face ID动画并立即显示键盘。\n- 如果你使用的是iOS 15或更高版本，不要担心这个。\n- 大多数变化会立即发生。\n- 由EthanRDoesMC创建。马哈洛。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.2.3**\n- 开发者：EthanRDoesMC"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.2.3**\n- Customize and automate your lock screen.锁屏增强，界面显示通知视图等等\n- 自动化：显示通知中心、显示今日视图\n- 实时壁纸：启动实时壁纸、停止动态壁纸、播放音频、…嗯。。。？（解说）搬运工源🇨🇳汉化\n- 插件：显示通知阴影、显示密码前的生物识别\n- 调整兼容性：光子（传统）\n- 额外！：Arise有什么新鲜事、再次查看欢迎屏幕\n- 另请查看：我的网站、背景图像、捐赠"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Customize and automate your lock screen.锁屏增强，界面显示通知视图等等"
-    }
-   ]
-  }
- ]
+  ]
 }

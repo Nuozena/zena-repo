@@ -1,1 +1,6 @@
-- Rewritten through reverse engineering, with bug fixes, detail refinements, RootHide support, and Chinese localization. Minimal, customisable notification dots for Home Screen icons and folders
+### 1.0.5
+
+- Size & Position：Dot Size、Ring Thickness、Horizontal Offset、Vertical Offset
+- Adaptive Colour
+- Pastel Colours
+- Restore Defaults

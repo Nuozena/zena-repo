@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "功能：页面自动滑动，全局生效，APP内双指长按出现设置菜单，然后自行设置功能即可，不要屏蔽插件注入应用，不然不会出现此插件！本插件能够跟随你的手指滑动幅度，页面始终自动滑动，直到你触摸屏幕才停止！一款小插件！还不错。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.0.5**\n- 开发者：iamdega&daodao"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "功能：页面自动滑动，全局生效，APP内双指长按出现设置菜单，然后自行设置功能即可，不要屏蔽插件注入应用，不然不会出现此插件！本插件能够跟随你的手指滑动幅度，页面始终自动滑动，直到你触摸屏幕才停止！一款小插件！还不错。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.0.5**\n- 开发者：iamdega&daodao"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.5**\n- 功能：页面自动滑动，全局生效，APP内双指长按出现设置菜单，然后自行设置功能即可，不要屏蔽插件注入应用，不然不会出现此插件！本插件能够跟随你的手指滑动幅度，页面始终自动滑动，直到你触摸屏幕才停止！一款小插件！还不错\n- 作用范围：系统 UI"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 功能：页面自动滑动，全局生效，APP内双指长按出现设置菜单，然后自行设置功能即可，不要屏蔽插件注入应用，不然不会出现此插件！本插件能够跟随你的手指滑动幅度，页面始终自动滑动，直到你触摸屏幕才停止！一款小插件！还不错"
-    }
-   ]
-  }
- ]
+  ]
 }

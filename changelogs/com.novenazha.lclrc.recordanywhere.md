@@ -1,1 +1,3 @@
-- enable screen recorder always work even on lock screen
+### 1.1.0
+
+- 使手机在锁屏状态也可以继续录屏。修复支持Dopamine，感谢原作者提供的思路。

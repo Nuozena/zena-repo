@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The most complete tweak against pranksters,annoying nosy people and thieves这是一款手机保护插件，比如说谁动了你的手机会自动发出报警声音或者自动拍照发到你的邮箱！时刻保护你的手机。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- تفعيل (الشاحن)\n- تفعيل (رمز الدخول)\n- أخذ صورة\n- إرسال معلومات الموقع\n- تعطيل إيقاف التشغيل\n- خيارات إضافية\n- إنذار مخصص\n- جودة الصورة\n- عدد المحاولات\n- مدة العد التنازلي\n- **رمز مخصص**：رمز مخصص、أدخل رمز\n- **أرقام الهواتف**：إرسال رسالة قصيرة、رقم الهاتف\n- **التحكم عن بعد**：إرسال بريد إلكتروني\n- **Email option**：Send Email、إرسال نسخة احتياطية\n- البريد الإلكتروني\n- لدي مشكلة\n- تطبيق التغييرات\n- **تواصل معي**：تابعني على تويتر\n- Enable (charger)\n- Enable Lockscreen (Pass)\n- Take Photo\n- Send Location Info\n- Extra Options\n- Alarm Sounds\n- 照片画质\n- **自定义固定**：自定义固定、输入密码\n- MP3 Files\n- Custom Sounds\n- تفعيل نمط الطاقة المنخفضة\n- تفعيل البيانات الخلوية\n- تفعيل الموقع\n- Enable LPM\n- Enable Data\n- Enable Location\n- أصوات الإنذار"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- افتراضيًا، تستخدم No2Theft بصمة إصبعك لإيقاف الإنذار، ولكن يمكنك تفعيل رمز.\n- انطلاق إنذار عند فصل الشاحن.\n- انطلاق إنذار عند إدخال رمز الدخول بشكل خاطئ.\n- التقاط صورة بالكاميرا الأمامية عند انطلاق الإنذار.\n- إرسال الموقع عبر البريد الإلكتروني أو الرسالة القصيرة عند انطلاق الإنذار.\n- تعطيل خاصية إيقاف تشغيل الجهاز عند انطلاق الإنذار. (الميزة تجريبية حتى الآن)\n- خيارات إضافية عند انطلاق الإنذار\n- تخصيص صوت الإنذار"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.1.1**\n- 开发者：elias"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "The most complete tweak against pranksters,annoying nosy people and thieves这是一款手机保护插件，比如说谁动了你的手机会自动发出报警声音或者自动拍照发到你的邮箱！时刻保护你的手机。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- تفعيل (الشاحن)\n- تفعيل (رمز الدخول)\n- أخذ صورة\n- إرسال معلومات الموقع\n- تعطيل إيقاف التشغيل\n- خيارات إضافية\n- إنذار مخصص\n- جودة الصورة\n- عدد المحاولات\n- مدة العد التنازلي\n- **رمز مخصص**：رمز مخصص、أدخل رمز\n- **أرقام الهواتف**：إرسال رسالة قصيرة、رقم الهاتف\n- **التحكم عن بعد**：إرسال بريد إلكتروني\n- **Email option**：Send Email、إرسال نسخة احتياطية\n- البريد الإلكتروني\n- لدي مشكلة\n- تطبيق التغييرات\n- **تواصل معي**：تابعني على تويتر\n- Enable (charger)\n- Enable Lockscreen (Pass)\n- Take Photo\n- Send Location Info\n- Extra Options\n- Alarm Sounds\n- 照片画质\n- **自定义固定**：自定义固定、输入密码\n- MP3 Files\n- Custom Sounds\n- تفعيل نمط الطاقة المنخفضة\n- تفعيل البيانات الخلوية\n- تفعيل الموقع\n- Enable LPM\n- Enable Data\n- Enable Location\n- أصوات الإنذار"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- افتراضيًا، تستخدم No2Theft بصمة إصبعك لإيقاف الإنذار، ولكن يمكنك تفعيل رمز.\n- انطلاق إنذار عند فصل الشاحن.\n- انطلاق إنذار عند إدخال رمز الدخول بشكل خاطئ.\n- التقاط صورة بالكاميرا الأمامية عند انطلاق الإنذار.\n- إرسال الموقع عبر البريد الإلكتروني أو الرسالة القصيرة عند انطلاق الإنذار.\n- تعطيل خاصية إيقاف تشغيل الجهاز عند انطلاق الإنذار. (الميزة تجريبية حتى الآن)\n- خيارات إضافية عند انطلاق الإنذار\n- تخصيص صوت الإنذار"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.1.1**\n- 开发者：elias"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.1.1**\n- The most complete tweak against pranksters,annoying nosy people and thieves这是一款手机保护插件，比如说谁动了你的手机会自动发出报警声音或者自动拍照发到你的邮箱！时刻保护你的手机\n- The most complete tweak against pranksters,annoying nosy people and thieves这是一款手机保护插件，比如说谁动了你的手机会自动发出报警声音或者自动拍照发到你的邮箱！时刻保护你的手机，感谢来了老弟分享汉化包"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- The most complete tweak against pranksters,annoying nosy people and thieves这是一款手机保护插件，比如说谁动了你的手机会自动发出报警声音或者自动拍照发到你的邮箱！时刻保护你的手机"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Classic Music player for LS一款播放器美化插件，效果看截图！暂时未汉化，可以耐心等待更新。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- Artwork border\n- 通知\n- Timeline numbers\n- Glitch Loading Effect\n- 背景\n- Nowplaying app icon\n- Playing Device Footer Text\n- 背景\n- 背景\n- 模糊样式\n- Frames border\n- Check my website!、Reo development server、Reo preferences guide"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**3.1.0**\n- 开发者：Mystery"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Classic Music player for LS一款播放器美化插件，效果看截图！暂时未汉化，可以耐心等待更新。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- Artwork border\n- 通知\n- Timeline numbers\n- Glitch Loading Effect\n- 背景\n- Nowplaying app icon\n- Playing Device Footer Text\n- 背景\n- 背景\n- 模糊样式\n- Frames border\n- Check my website!、Reo development server、Reo preferences guide"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**3.1.0**\n- 开发者：Mystery"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**3.1.0**\n- Classic Music player for LS一款播放器美化插件，效果看截图！暂时未汉化，可以耐心等待更新\n- Classic Music player for LS一款播放器美化插件，效果看截图！暂时未汉化，源主精力有限，可以耐心等待更新"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Classic Music player for LS一款播放器美化插件，效果看截图！暂时未汉化，可以耐心等待更新"
-    }
-   ]
-  }
- ]
+  ]
 }

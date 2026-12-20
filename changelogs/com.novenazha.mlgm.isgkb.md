@@ -1,1 +1,5 @@
-- 更换搜狗输入法 Logo，自定义动作快捷呼出剪贴板
+### 1.1.1
+
+- Keyboard Logo：Choose from Photos、Restore Default Logo
+- Logo Tap
+- Logo Long Press

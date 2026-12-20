@@ -1,1 +1,4 @@
-- Count those notifications inside Apple notifications grouping！众所周知苹果的APP通知达到一定的数量就会被归纳到一个分组里，这个插件的作用就是统计这个分组里有几条消息，效果如截图所示！机车主感觉有点鸡肋！大爱无疆，有你真好
+### 1.0.6
+
+- 更多的对齐修复
+- 这要归功于p2kdev

@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "系统照片增强，隐藏多个自定义选项，温暖春风！这次是跟着官方更新汉化。\n**插件形态**：设置面板开关\n\n**作用范围**：等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- 启用\n- **附加功能**：隐藏人物相册！、隐藏地点相册！、隐藏我的相册！、隐藏iOS 12/13/14相册！、隐藏最近删除的相册！、隐藏“隐藏相册”！、隐藏预览相册！、隐藏除“相机胶卷”以外的所有相册！、隐藏除相机胶卷以外的所有内容iOS 12/13/14、隐藏“适合您”（iOS 12/13/14）！、隐藏搜索(iOS 12/13/14)！、隐藏相册标题！、隐藏收藏夹相册！、隐藏选项卡栏（iOS 12-13-14）！、禁用向上滑动照片菜单！、全屏照片！、在横屏时显示状态栏！、设置图片为背景时显示状态栏、显示完整的图像预览！、启用最大缩放！、跳过删除确认！、禁用媒体共享操作！、禁用媒体编辑操作！、禁用相册创建！\n- 在Cydia上添加我的回购、干杯啤酒🍻\n- **我做的其他调整**：我的小工具在 BigBoss 软件源上。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 隐藏不必要的照片相册！\n（例如：视频、自拍、全景、截屏等）。\n- 启用/禁用选项无需重新启动 SpringBoard，只需要从任务切换器中结束照片应用程序，然后再次打开即可看到更改！"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.2.1**\n- 开发者：CydiaGeek"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "系统照片增强，隐藏多个自定义选项，温暖春风！这次是跟着官方更新汉化。\n**插件形态**：设置面板开关\n\n**作用范围**：等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- 启用\n- **附加功能**：隐藏人物相册！、隐藏地点相册！、隐藏我的相册！、隐藏iOS 12/13/14相册！、隐藏最近删除的相册！、隐藏“隐藏相册”！、隐藏预览相册！、隐藏除“相机胶卷”以外的所有相册！、隐藏除相机胶卷以外的所有内容iOS 12/13/14、隐藏“适合您”（iOS 12/13/14）！、隐藏搜索(iOS 12/13/14)！、隐藏相册标题！、隐藏收藏夹相册！、隐藏选项卡栏（iOS 12-13-14）！、禁用向上滑动照片菜单！、全屏照片！、在横屏时显示状态栏！、设置图片为背景时显示状态栏、显示完整的图像预览！、启用最大缩放！、跳过删除确认！、禁用媒体共享操作！、禁用媒体编辑操作！、禁用相册创建！\n- 在Cydia上添加我的回购、干杯啤酒🍻\n- **我做的其他调整**：我的小工具在 BigBoss 软件源上。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 隐藏不必要的照片相册！\n（例如：视频、自拍、全景、截屏等）。\n- 启用/禁用选项无需重新启动 SpringBoard，只需要从任务切换器中结束照片应用程序，然后再次打开即可看到更改！"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.2.1**\n- 开发者：CydiaGeek"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.2.1**\n- 系统照片增强，隐藏多个自定义选项，温暖春风！这次是跟着官方更新汉化\n- 附加功能：隐藏人物相册！、隐藏地点相册！、隐藏我的相册！、隐藏iOS 12/13/14相册！、隐藏最近删除的相册！、隐藏“隐藏相册”\n- Twitter / 存储库开发者和鸣谢：：在Twitter上关注我、在Cydia上添加我的回购、干杯啤酒🍻\n- 我做的其他调整:：我的小工具在 BigBoss 软件源上"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 系统照片增强，隐藏多个自定义选项，温暖春风！这次是跟着官方更新汉化"
-    }
-   ]
-  }
- ]
+  ]
 }

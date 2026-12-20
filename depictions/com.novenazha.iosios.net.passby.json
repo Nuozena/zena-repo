@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Bypass passcode in many ways临时绕过人脸，WiFi自动解锁，更多功能请看截图或者安装后体验，如果有问题安装无效或者安全模式请卸载！已汉化支持。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- 前两位数字、自定义数字、反转前两位数字、后两位数字、反转后两位数字、最后两位数字、反转最后两位数字、时间转移\n- **没有选项要求去注销！**：指引、捐赠、Giorgio Iavicoli的源代码\n- **常规**：启用、通过注销保存密码、显示上次解锁时间、使用24小时格式\n- **激活器–激活方法**：解锁并关闭锁屏、禁用，直到下一次真正解锁\n- **自动解锁选项**：使用自动解锁、自动解锁超时、超时单位\n- **Wi-Fi自动解锁选项**：使用WI-FI自动解锁、即使在锁定状态下连接、Wi-Fi超时、启用的Wi-Fi网络列表\n- **蓝牙自动解锁选项**：使用蓝牙自动解锁、蓝牙超时、启用的蓝牙设备列表\n- **其他自动解锁选项**：使用耳机时自动解锁、手表可触及时自动解锁、如果没有通知，关闭锁屏、即使在显示媒体控制时\n- **神奇密码选项**：使用神奇密码、密码长度、神奇密码配置\n- **禁用选项**：SOS模式下禁用、在时间间隔内禁用、同时禁用触控ID/Face ID、从那时起、到时间、保持禁用，直到下一次真正解锁、禁用“PassBy已启用”警报\n- **重置**：重置设置、发送反馈"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 首次启用插件时，请在下次解锁设备时输入密码！\n- 启用或禁用此插件的所有功能\n- 保存密码，这样您就不需要在每次响铃时都输入一次。您的密码将始终加密保存。\n- 如果使用4位数密码，则禁用\n- 将密码视图上方的标题替换为设备上次解锁的时间\n- 适用于上次解锁和神奇密码\n- 当设备在一定时间内解锁时，绕过密码锁定\n- 当连接到特定的Wi-Fi网络时，在一定时间内绕过密码锁定"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.9.1**\n- 开发者：M哥"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Bypass passcode in many ways临时绕过人脸，WiFi自动解锁，更多功能请看截图或者安装后体验，如果有问题安装无效或者安全模式请卸载！已汉化支持。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- 前两位数字、自定义数字、反转前两位数字、后两位数字、反转后两位数字、最后两位数字、反转最后两位数字、时间转移\n- **没有选项要求去注销！**：指引、捐赠、Giorgio Iavicoli的源代码\n- **常规**：启用、通过注销保存密码、显示上次解锁时间、使用24小时格式\n- **激活器–激活方法**：解锁并关闭锁屏、禁用，直到下一次真正解锁\n- **自动解锁选项**：使用自动解锁、自动解锁超时、超时单位\n- **Wi-Fi自动解锁选项**：使用WI-FI自动解锁、即使在锁定状态下连接、Wi-Fi超时、启用的Wi-Fi网络列表\n- **蓝牙自动解锁选项**：使用蓝牙自动解锁、蓝牙超时、启用的蓝牙设备列表\n- **其他自动解锁选项**：使用耳机时自动解锁、手表可触及时自动解锁、如果没有通知，关闭锁屏、即使在显示媒体控制时\n- **神奇密码选项**：使用神奇密码、密码长度、神奇密码配置\n- **禁用选项**：SOS模式下禁用、在时间间隔内禁用、同时禁用触控ID/Face ID、从那时起、到时间、保持禁用，直到下一次真正解锁、禁用“PassBy已启用”警报\n- **重置**：重置设置、发送反馈"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 首次启用插件时，请在下次解锁设备时输入密码！\n- 启用或禁用此插件的所有功能\n- 保存密码，这样您就不需要在每次响铃时都输入一次。您的密码将始终加密保存。\n- 如果使用4位数密码，则禁用\n- 将密码视图上方的标题替换为设备上次解锁的时间\n- 适用于上次解锁和神奇密码\n- 当设备在一定时间内解锁时，绕过密码锁定\n- 当连接到特定的Wi-Fi网络时，在一定时间内绕过密码锁定"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.9.1**\n- 开发者：M哥"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.9.1**\n- Bypass passcode in many ways临时绕过人脸，WiFi自动解锁，更多功能请看截图或者安装后体验，如果有问题安装无效或者安全模式请卸载！已汉化支持\n- 重要–如何启用\n- 通过注销保存密码\n- 密码是6位数\n- 显示上次解锁时间\n- 使用24小时格式\n- 使用自动解锁\n- 使用WIFI自动解锁"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Bypass passcode in many ways临时绕过人脸，WiFi自动解锁，更多功能请看截图或者安装后体验，如果有问题安装无效或者安全模式请卸载！已汉化支持"
-    }
-   ]
-  }
- ]
+  ]
 }

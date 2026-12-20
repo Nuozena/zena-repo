@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "An AOD tweak that feels stock,with endless possibilities！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- AOD Mode Enabled\n- **Screen Burn In Protection**：Burn in protection enabled、Configure Burn In Protection\n- **Custom backlight level (Dim screen)**：Custom backlight level %\n- **自定义**：Lower brightness level by %、Min brightness、Max brightness\n- **Disable AOD Mode on following conditions**：When under battery percent %、When LPM enabled、When DND enabled、手动、充电中\n- **Only enable AOD Mode on following conditions**：充电中、Only enable if media is playing\n- **DISABLE AOD MODE WHEN DEVICE IS INACTIVE**：Hide after inactivity、Hide after inactivity time (in minutes)\n- **PREVENT SCREEN WAKES**：Prevent notifs from waking screen、Prevent charger from waking screen\n- **Battery Saving Features**：Enable LPM、Lower Refresh Rate\n- **通知**：背景、White text、White media buttons & sliders\n- Force Dark Mode UI、White Date Text\n- **On Lock Message**：Show On Lock Message、Random Mantra\n- **Scale Effect**：Scale Effect enabled\n- Ambient Mode enabled\n- 显示日期\n- **Exit Mode Behavior**：Exit when receiving notif、Exit on media changes、Exit with Raise to Wake\n- Top offset\n- Battery Indicator enabled\n- **Percent Value**：显示百分比、Show % value inline\n- **Ambient Mode**：Only show in Ambient mode、Don't move in Ambient mode\n- Touch gestures enabled、Setup touch gestures\n- **Forward touches**：Forward touches after wake\n- **Prevent pocket touches**：Prevent touches with prox sensor\n- **Inactivity timer**：Gestures reset inactivity timer\n- Touch gestures\n- Turn off gestures\n- Only show when using Lock button\n- Disable anim when locking from apps or HS\n- Disable anim when awaken by notif\n- NC stock anim when locking from apps or HS\n- Workaround white lines artifacts\n- Short Mode Enabled、持续时长\n- **Disable Short mode on following conditions**：If woke by notif\n- 通知\n- Dots Configuration\n- Filter to unread notifs only\n- Pulse animation enabled\n- Alternate color detection algorithm\n- Use unthemed icons for color detection\n- **Stay On Other Tweaks Items**：Xen HTML、LockPlus Pro、Axon / Grupi\n- **Complications Settings**：Update Complications in AOD\n- **Configure the 2 Modes**：Short Mode、AOD Mode\n- **Stay On Items**：Stock Items、Other Tweaks Items\n- **Additional Indicators**：通知、Battery Indicator\n- Ambient Mode\n- UI Adjustments\n- Shortcuts Actions\n- **My other tweaks**：Appaze 3、Sleepizy 2\n- 双击、长按、Swipe Up、Swipe Down、Swipe Left、Swipe Right、Swipe Up From Extreme Bottom、Swipe Down From Extreme Top\n- **Stay On Stock Items**：Date and hour、通知、通知、状态栏、Today / Sleep View、Widgets View\n- **Gestures to turn the screen off**：When phone face down、When phone in pocket、With proximity detector"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- All other changes are applied immediately, no need to respring.\n- Check out my other tweaks!"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**4.2.2**\n- 开发者：AnthoPak"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "An AOD tweak that feels stock,with endless possibilities！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- AOD Mode Enabled\n- **Screen Burn In Protection**：Burn in protection enabled、Configure Burn In Protection\n- **Custom backlight level (Dim screen)**：Custom backlight level %\n- **自定义**：Lower brightness level by %、Min brightness、Max brightness\n- **Disable AOD Mode on following conditions**：When under battery percent %、When LPM enabled、When DND enabled、手动、充电中\n- **Only enable AOD Mode on following conditions**：充电中、Only enable if media is playing\n- **DISABLE AOD MODE WHEN DEVICE IS INACTIVE**：Hide after inactivity、Hide after inactivity time (in minutes)\n- **PREVENT SCREEN WAKES**：Prevent notifs from waking screen、Prevent charger from waking screen\n- **Battery Saving Features**：Enable LPM、Lower Refresh Rate\n- **通知**：背景、White text、White media buttons & sliders\n- Force Dark Mode UI、White Date Text\n- **On Lock Message**：Show On Lock Message、Random Mantra\n- **Scale Effect**：Scale Effect enabled\n- Ambient Mode enabled\n- 显示日期\n- **Exit Mode Behavior**：Exit when receiving notif、Exit on media changes、Exit with Raise to Wake\n- Top offset\n- Battery Indicator enabled\n- **Percent Value**：显示百分比、Show % value inline\n- **Ambient Mode**：Only show in Ambient mode、Don't move in Ambient mode\n- Touch gestures enabled、Setup touch gestures\n- **Forward touches**：Forward touches after wake\n- **Prevent pocket touches**：Prevent touches with prox sensor\n- **Inactivity timer**：Gestures reset inactivity timer\n- Touch gestures\n- Turn off gestures\n- Only show when using Lock button\n- Disable anim when locking from apps or HS\n- Disable anim when awaken by notif\n- NC stock anim when locking from apps or HS\n- Workaround white lines artifacts\n- Short Mode Enabled、持续时长\n- **Disable Short mode on following conditions**：If woke by notif\n- 通知\n- Dots Configuration\n- Filter to unread notifs only\n- Pulse animation enabled\n- Alternate color detection algorithm\n- Use unthemed icons for color detection\n- **Stay On Other Tweaks Items**：Xen HTML、LockPlus Pro、Axon / Grupi\n- **Complications Settings**：Update Complications in AOD\n- **Configure the 2 Modes**：Short Mode、AOD Mode\n- **Stay On Items**：Stock Items、Other Tweaks Items\n- **Additional Indicators**：通知、Battery Indicator\n- Ambient Mode\n- UI Adjustments\n- Shortcuts Actions\n- **My other tweaks**：Appaze 3、Sleepizy 2\n- 双击、长按、Swipe Up、Swipe Down、Swipe Left、Swipe Right、Swipe Up From Extreme Bottom、Swipe Down From Extreme Top\n- **Stay On Stock Items**：Date and hour、通知、通知、状态栏、Today / Sleep View、Widgets View\n- **Gestures to turn the screen off**：When phone face down、When phone in pocket、With proximity detector"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- All other changes are applied immediately, no need to respring.\n- Check out my other tweaks!"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**4.2.2**\n- 开发者：AnthoPak"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**4.2.2**\n- An AOD tweak that feels stock,with endless possibilities！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新\n- Screen Burn In Protection：Burn in protection enabled、Configure Burn In Protection\n- Custom backlight level (Dim screen)\n- Customize brightness：Min brightness、Max brightness\n- Disable AOD Mode on following conditions：When LPM enabled、When DND enabled、Always show if charging\n- Only enable AOD Mode on following conditions：Only enable if charging、Only enable if media is playing\n- DISABLE AOD MODE WHEN DEVICE IS INACTIVE：Hide after inactivity、Hide after inactivity time (in minutes)\n- PREVENT SCREEN WAKES：Prevent notifs from waking screen、Prevent charger from waking screen"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- An AOD tweak that feels stock,with endless possibilities！另一款息屏特效插件，如果你不想继续做一个海盗，可以购买此插件！无法更新请缷载汉化插件再更新"
-    }
-   ]
-  }
- ]
+  ]
 }

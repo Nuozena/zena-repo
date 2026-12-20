@@ -1,1 +1,3 @@
-- Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile
+### 1.7.5
+
+- Select NR bands and view live serving status in Control Center

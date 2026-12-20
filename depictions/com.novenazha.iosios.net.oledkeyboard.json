@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "OLED Dark Mode for iOS System Keyboard深色模式下键盘背景显示为纯黑，效果看截图，一款小插件，喜欢的小伙伴们可以试试。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.0.3**\n- 开发者：dvntm"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "OLED Dark Mode for iOS System Keyboard深色模式下键盘背景显示为纯黑，效果看截图，一款小插件，喜欢的小伙伴们可以试试。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.0.3**\n- 开发者：dvntm"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.0.3**\n- OLED Dark Mode for iOS System Keyboard深色模式下键盘背景显示为纯黑，效果看截图，一款小插件，喜欢的小伙伴们可以试试\n- OLED Dark Mode for iOS System Keyboard深色模式下键盘背景显示为纯黑，效果看截图，一款小插件，喜欢的小伙伴们可以试试！搬你所想"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- OLED Dark Mode for iOS System Keyboard深色模式下键盘背景显示为纯黑，效果看截图，一款小插件，喜欢的小伙伴们可以试试"
-    }
-   ]
-  }
- ]
+  ]
 }

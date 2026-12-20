@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "本插件深度重构iOS系统音频架构,通过底层算法优化与硬件资源调度,实现Hi-Res级音质输出,集成杜比全景声支持、智能降噪、动态均衡等专业级音频处理技术。全局开启杜比音效、杜比音效和普通音效的区别在于杜比音效加强了立体声效果和低音效果，能够使播放的音频声音更具立体环绕感，给人一种身临其境的。有没有效自测！没效就卸载。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI、等 4 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.0.6**\n- 开发者：Huayuarc"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "本插件深度重构iOS系统音频架构,通过底层算法优化与硬件资源调度,实现Hi-Res级音质输出,集成杜比全景声支持、智能降噪、动态均衡等专业级音频处理技术。全局开启杜比音效、杜比音效和普通音效的区别在于杜比音效加强了立体声效果和低音效果，能够使播放的音频声音更具立体环绕感，给人一种身临其境的。有没有效自测！没效就卸载。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：系统 UI、等 4 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.0.6**\n- 开发者：Huayuarc"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.0.6**\n- 本插件深度重构iOS系统音频架构,通过底层算法优化与硬件资源调度,实现Hi-Res级音质输出,集成杜比全景声支持、智能降噪、动态均衡等专业级音频处理技术\n- 全局开启杜比音效、杜比音效和普通音效的区别在于杜比音效加强了立体声效果和低音效果，能够使播放的音频声音更具立体环绕感，给人一种身临其境的\n- 有没有效自测！没效就卸载"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 本插件深度重构iOS系统音频架构,通过底层算法优化与硬件资源调度,实现Hi-Res级音质输出,集成杜比全景声支持、智能降噪、动态均衡等专业级音频处理技术。全局开启杜比音效、杜比音效和普通音效的区别在于杜比音效加强了立体声效果和低音效果，能够使播放的音频声音更具立体环绕感，给人一种身临其境的。有没有效自测！没效就卸载"
-    }
-   ]
-  }
- ]
+  ]
 }

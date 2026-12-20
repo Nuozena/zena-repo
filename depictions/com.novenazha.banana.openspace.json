@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "在 ios 17.0-17.3.1 上实现主屏幕自由布局与小组件尺寸切换。Bring free Home Screen placement and native widget resizing to iOS 17 while preserving the system layout。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- Widget Resizing\n- **Private Layout**：Save Current Layout、Create Backup from System"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- When enabled, SpringBoard uses the OpenSpace private layout and lets icons remain in any Home Screen grid slot. Disable it and Respring to return to the original system layout.\n- Show supported Small, Medium, and Large controls in the widget shortcut menu. Requires the master switch and a Respring.\n- Only IconState_OpenSpace.plist and DesiredIconState_OpenSpace.plist are used. System icon-state files are never written or removed."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.1.3**\n- 开发者：banana"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "在 ios 17.0-17.3.1 上实现主屏幕自由布局与小组件尺寸切换。Bring free Home Screen placement and native widget resizing to iOS 17 while preserving the system layout。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- Widget Resizing\n- **Private Layout**：Save Current Layout、Create Backup from System"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- When enabled, SpringBoard uses the OpenSpace private layout and lets icons remain in any Home Screen grid slot. Disable it and Respring to return to the original system layout.\n- Show supported Small, Medium, and Large controls in the widget shortcut menu. Requires the master switch and a Respring.\n- Only IconState_OpenSpace.plist and DesiredIconState_OpenSpace.plist are used. System icon-state files are never written or removed."
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.1.3**\n- 开发者：banana"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.1.3**\n- Private Layout：Save Current Layout、Create Backup from System\n- Widget Resizing"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 在 ios 17.0-17.3.1 上实现主屏幕自由布局与小组件尺寸切换。Bring free Home Screen placement and native widget resizing to iOS 17 while preserving the system layout"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,1 +1,3 @@
-- 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+### 1.8.80~cardposition
+
+- Pullover-X窗口调度版

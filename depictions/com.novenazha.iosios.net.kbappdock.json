@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "You can arrange apps on the dock of keyboard ⌨️.键盘上增加APP跳转，看截图介绍，第三方键盘也可以！请大家多多支持。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- Apps or Modules\n- Color Picker\n- 语言\n- **Favorite Words**：Favorite Words\n- **剪贴板**：剪贴板\n- **触感反馈**：触感反馈\n- **键盘**：键盘、Sound File、Add Custom Sound\n- **Symbol Color**：键盘、键盘\n- Smaller Symbols\n- **触感反馈**：Feedback on Swipe\n- Reset Flick Settings\n- SF Symbols\n- Email Support"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- Add apps and keyboard modules to the dock.\n- Show dock items as icons or as text buttons.\n- Custom color is applied to module icons and text labels.\n- If text is selected, only the selection is translated. Otherwise the whole field is used.\n- Debug mode colors the dock so left/right and up/down adjustments are easier to see."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.8.5**\n- 开发者：Dcsyhi"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "You can arrange apps on the dock of keyboard ⌨️.键盘上增加APP跳转，看截图介绍，第三方键盘也可以！请大家多多支持。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- Apps or Modules\n- Color Picker\n- 语言\n- **Favorite Words**：Favorite Words\n- **剪贴板**：剪贴板\n- **触感反馈**：触感反馈\n- **键盘**：键盘、Sound File、Add Custom Sound\n- **Symbol Color**：键盘、键盘\n- Smaller Symbols\n- **触感反馈**：Feedback on Swipe\n- Reset Flick Settings\n- SF Symbols\n- Email Support"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- Add apps and keyboard modules to the dock.\n- Show dock items as icons or as text buttons.\n- Custom color is applied to module icons and text labels.\n- If text is selected, only the selection is translated. Otherwise the whole field is used.\n- Debug mode colors the dock so left/right and up/down adjustments are easier to see."
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.8.5**\n- 开发者：Dcsyhi"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.8.5**\n- You can arrange apps on the dock of keyboard ⌨️.键盘上增加APP跳转，看截图介绍，第三方键盘也可以！请大家多多支持\n- Display Style\n- Favorite Words：Favorite Words\n- Clipboard History：Clipboard History\n- Haptic Feedback：Haptic Feedback\n- Keyboard Sound：Keyboard Sound、Sound File、Add Custom Sound\n- Active Keyboards\n- Symbol Color：Light Keyboard、Dark Keyboard"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- You can arrange apps on the dock of keyboard ⌨️.键盘上增加APP跳转，看截图介绍，第三方键盘也可以！请大家多多支持"
-    }
-   ]
-  }
- ]
+  ]
 }

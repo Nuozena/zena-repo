@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "越狱源浏览 / deb 下载 / dylib 提取工具。原 iOS 16 IPA 修改最低系统版本为 15.0 后转换为 rootless (多巴胺无根) 版本，可在 iOS 15 设备安装。不构成包管理器，仅用于浏览与下载。感谢二改作者Ntonia的分享。该插件适配处理器 A9～A16 以及系统版本 iOS15～16 的设备。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**2.0.5**\n- 开发者：诺泽娜"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "越狱源浏览 / deb 下载 / dylib 提取工具。原 iOS 16 IPA 修改最低系统版本为 15.0 后转换为 rootless (多巴胺无根) 版本，可在 iOS 15 设备安装。不构成包管理器，仅用于浏览与下载。感谢二改作者Ntonia的分享。该插件适配处理器 A9～A16 以及系统版本 iOS15～16 的设备。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**2.0.5**\n- 开发者：诺泽娜"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**2.0.5**\n- 越狱源浏览、deb 下载与 dylib 提取工具\n- 原 iOS 16 IPA 修改最低系统版本为 15.0 后转换为 rootless（多巴胺无根）版本，可在 iOS 15 设备安装\n- 不构成包管理器，仅用于浏览与下载\n- 适配处理器 A9～A16 以及系统版本 iOS 15～16 的设备"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "越狱源浏览 / deb 下载 / dylib 提取工具。原 iOS 16 IPA 修改最低系统版本为 15.0 后转换为 rootless (多巴胺无根) 版本，可在 iOS 15 设备安装。不构成包管理器，仅用于浏览与下载。感谢二改作者Ntonia的分享。该插件适配处理器 A9～A16 以及系统版本 iOS15～16 的设备。"
-    }
-   ]
-  }
- ]
+  ]
 }

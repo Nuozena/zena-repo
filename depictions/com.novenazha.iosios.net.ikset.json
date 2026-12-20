@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "美化设置，隐藏设置某些选项等各项功能、自定义文本（汉化：lans233）具体请看插件截图介绍，一个抵一万个，越狱必备。\n**插件形态**：设置面板开关\n\n**作用范围**：设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- 总开关\n- **常规的**：隐藏设置标签、自定义设置标签、完成编辑、自定义 apple id 文本、圆角设置、居中标签、隐藏单元格间的分割线、隐藏图片表格、隐藏箭头符号、关闭搜索横条、隐藏紧急 SOS、隐藏曝光通知（即禁用 COVID-19 警告）、隐藏从 app store 下载的软件\n- iCTMiZ XiV"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**3.4**\n- 开发者：iKarwan"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "美化设置，隐藏设置某些选项等各项功能、自定义文本（汉化：lans233）具体请看插件截图介绍，一个抵一万个，越狱必备。\n**插件形态**：设置面板开关\n\n**作用范围**：设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- 总开关\n- **常规的**：隐藏设置标签、自定义设置标签、完成编辑、自定义 apple id 文本、圆角设置、居中标签、隐藏单元格间的分割线、隐藏图片表格、隐藏箭头符号、关闭搜索横条、隐藏紧急 SOS、隐藏曝光通知（即禁用 COVID-19 警告）、隐藏从 app store 下载的软件\n- iCTMiZ XiV"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**3.4**\n- 开发者：iKarwan"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**3.4**\n- 美化设置，隐藏设置某些选项等各项功能、自定义文本（汉化：lans233）具体请看插件截图介绍，一个抵一万个，越狱必备\n- 常规的：隐藏设置标签、自定义设置标签、完成编辑、自定义 apple id 文本、圆角设置、居中标签"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 美化设置，隐藏设置某些选项等各项功能、自定义文本（汉化：lans233）具体请看插件截图介绍，一个抵一万个，越狱必备"
-    }
-   ]
-  }
- ]
+  ]
 }

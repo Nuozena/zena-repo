@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "让选定的 app 退到后台保持常驻不被杀，重新打开直接回到上次界面。\n微信、QQ、闲鱼、淘宝、京东、抖音、小红书、支付宝、微博等 app 退到后台经常被系统杀掉，\n重新打开只能冷启动。本插件让勾选的 app 退到后台后保持常驻，过很久再打开直接回到上次界面。\n支持 iOS 15.0 – 16.6 的 rootless 越狱（Relaxin / RootHide / Dopamine）。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **总开关**：启用后台常驻\n- **被刷掉**：允许被一键清理/划掉刷掉\n- **要常驻的 app**：微信、闲鱼、淘宝、京东、抖音、小红书、支付宝、微博、使用说明"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 勾选要常驻后台的 app，可多选。下方「选择要管理的 App」可添加任意其它 app。\n- 打开后，勾选的 app 退到后台会保持存活，重新打开直接回到上次界面（非冷启动）；关闭后恢复系统正常管理，app 可被正常回收。\n- 勾选哪个 app 就常驻哪个，可多选。\n- 从已安装列表勾选任意 app 加入常驻，与预置功能完全一致（同样的音频保活 + SpringBoard 拦截 + 优先级提升）。\n- 点「联系作者」自动复制作者 QQ 号，并弹窗提示，请自行打开 QQ 搜索添加。\n- 改完设置后，上滑杀掉对应 app 再重新打开即可生效。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.0.5**\n- 开发者：wacljcr"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "让选定的 app 退到后台保持常驻不被杀，重新打开直接回到上次界面。\n微信、QQ、闲鱼、淘宝、京东、抖音、小红书、支付宝、微博等 app 退到后台经常被系统杀掉，\n重新打开只能冷启动。本插件让勾选的 app 退到后台后保持常驻，过很久再打开直接回到上次界面。\n支持 iOS 15.0 – 16.6 的 rootless 越狱（Relaxin / RootHide / Dopamine）。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **总开关**：启用后台常驻\n- **被刷掉**：允许被一键清理/划掉刷掉\n- **要常驻的 app**：微信、闲鱼、淘宝、京东、抖音、小红书、支付宝、微博、使用说明"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 勾选要常驻后台的 app，可多选。下方「选择要管理的 App」可添加任意其它 app。\n- 打开后，勾选的 app 退到后台会保持存活，重新打开直接回到上次界面（非冷启动）；关闭后恢复系统正常管理，app 可被正常回收。\n- 勾选哪个 app 就常驻哪个，可多选。\n- 从已安装列表勾选任意 app 加入常驻，与预置功能完全一致（同样的音频保活 + SpringBoard 拦截 + 优先级提升）。\n- 点「联系作者」自动复制作者 QQ 号，并弹窗提示，请自行打开 QQ 搜索添加。\n- 改完设置后，上滑杀掉对应 app 再重新打开即可生效。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.0.5**\n- 开发者：wacljcr"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.5**\n- 让选定的 app 退到后台保持常驻不被杀，重新打开直接回到上次界面\n- 总开关：启用后台常驻\n- 被刷掉：允许被一键清理/划掉刷掉\n- 要常驻的 app：微信、闲鱼、淘宝、京东、抖音、小红书\n- 启用后台常驻（总开关）\n- 允许被刷掉\n- 要常驻的 app\n- 选择要管理的 App"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 让选定的 app 退到后台保持常驻不被杀，重新打开直接回到上次界面"
-    }
-   ]
-  }
- ]
+  ]
 }

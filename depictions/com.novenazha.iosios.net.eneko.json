@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Eneko视频壁纸插件，非常的酷炫！装x神器！全中文操作！下载插件之后，去系统设置里开启，选择你需要的视频壁纸，然后点右上角妙手回春注销生效！提醒一下，你用了和灵动岛相关的插件，或者分屏什么的，都有可能导致视频壁纸失效，请自己排查！欢迎大家多多推广，更新才快！一个抵一万个。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- Enable Eneko\n- **桌面**：Zoom Wallpaper\n- Mute when Music Plays、低电量模式\n- **下载**：Browse Catalogue、Jump Video Catalog"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- Eneko ⓒ️ by Alexandra (@Traurige)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.4-5**\n- 开发者：Traurige & SINI"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Eneko视频壁纸插件，非常的酷炫！装x神器！全中文操作！下载插件之后，去系统设置里开启，选择你需要的视频壁纸，然后点右上角妙手回春注销生效！提醒一下，你用了和灵动岛相关的插件，或者分屏什么的，都有可能导致视频壁纸失效，请自己排查！欢迎大家多多推广，更新才快！一个抵一万个。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- Enable Eneko\n- **桌面**：Zoom Wallpaper\n- Mute when Music Plays、低电量模式\n- **下载**：Browse Catalogue、Jump Video Catalog"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- Eneko ⓒ️ by Alexandra (@Traurige)"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.4-5**\n- 开发者：Traurige & SINI"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.4-5**\n- 修复滑块单元格没有对齐的问题\n**1.4-4**\n- 新增跳转到已选视频目录的按钮\n**1.4-3**\n- 新增循环播放与仅播放一次的选项(一个季伯的要求，从侧面模拟实现实况壁纸，再提要求就退群吧)\n- 本次更新的所有代码由@鲨了个鱼撰写，感谢好兄弟的帮助"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Eneko视频壁纸插件，非常的酷炫！装x神器！全中文操作！下载插件之后，去系统设置里开启，选择你需要的视频壁纸，然后点右上角妙手回春注销生效！提醒一下，你用了和灵动岛相关的插件，或者分屏什么的，都有可能导致视频壁纸失效，请自己排查！欢迎大家多多推广，更新才快！一个抵一万个"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "* 仅支持微信 8.0.54 及以上，仅支持 iOS 16 及以上，86+ 号码强制激活“通行密钥”补丁（该功能原生仅支持海外号码，小编也不知道！作用如下：通过iCloud账号创建一个通行密钥；创建后可凭指纹，面容解锁方式登录微信账号；在使用相同iCloud账号的设备中可免密码登录。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.1-1**\n- 开发者：Netskao"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "* 仅支持微信 8.0.54 及以上，仅支持 iOS 16 及以上，86+ 号码强制激活“通行密钥”补丁（该功能原生仅支持海外号码，小编也不知道！作用如下：通过iCloud账号创建一个通行密钥；创建后可凭指纹，面容解锁方式登录微信账号；在使用相同iCloud账号的设备中可免密码登录。\n**插件形态**：注入式插件，无独立设置面板\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.1-1**\n- 开发者：Netskao"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.1-1**\n- * 仅支持微信 8.0.54 及以上，仅支持 iOS 16 及以上，86+ 号码强制激活“通行密钥”补丁（该功能原生仅支持海外号码，小编也不知道！作用如下：通过iCloud账号创建一个通行密钥；\n- 创建后可凭指纹，面容解锁方式登录微信账号；\n- 在使用相同iCloud账号的设备中可免密码登录"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- * 仅支持微信 8.0.54 及以上，仅支持 iOS 16 及以上，86+ 号码强制激活“通行密钥”补丁（该功能原生仅支持海外号码，小编也不知道！作用如下：通过iCloud账号创建一个通行密钥；创建后可凭指纹，面容解锁方式登录微信账号；在使用相同iCloud账号的设备中可免密码登录"
-    }
-   ]
-  }
- ]
+  ]
 }

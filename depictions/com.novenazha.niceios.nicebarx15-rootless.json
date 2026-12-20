@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "NiceBarX(iOS15)-Rootless —— 一款实用越狱插件，安装后可在设置中按需启用。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、微信、等 3 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **功能说明**：在控制中心关闭蓝牙后将彻底关闭；在控制中心关闭WIFI后将彻底关闭；如果开启该功能导致安全模式,可以尝试关闭接力(设置-通用-隔空播放与接力-接力)功能；开启该功能可能会导致安全模式；在状态栏显示指定APP的图标；一些实用的快捷操作手势,可显示电池详情；提示用户当前APP已处于临退状态；开启或关闭Fugu15临退模式\n- **可调项**：通知中心、打开通知中心、微信消息防撤回、主屏幕下滑、主屏幕上滑、主屏幕长按、显示风格、完整导入、无布局导入、彻底关闭蓝牙、彻底关闭WIFI、图标显示设置、常用手势、清理后台应用"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.0.1.2-0**\n- 开发者：niceios"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "NiceBarX(iOS15)-Rootless —— 一款实用越狱插件，安装后可在设置中按需启用。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、微信、等 3 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **功能说明**：在控制中心关闭蓝牙后将彻底关闭；在控制中心关闭WIFI后将彻底关闭；如果开启该功能导致安全模式,可以尝试关闭接力(设置-通用-隔空播放与接力-接力)功能；开启该功能可能会导致安全模式；在状态栏显示指定APP的图标；一些实用的快捷操作手势,可显示电池详情；提示用户当前APP已处于临退状态；开启或关闭Fugu15临退模式\n- **可调项**：通知中心、打开通知中心、微信消息防撤回、主屏幕下滑、主屏幕上滑、主屏幕长按、显示风格、完整导入、无布局导入、彻底关闭蓝牙、彻底关闭WIFI、图标显示设置、常用手势、清理后台应用"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.0.1.2-0**\n- 开发者：niceios"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.1.2-0**\n- NiceBarX(iOS15)-Rootless —— 一款实用越狱插件，安装后可在设置中按需启用\n- 作用范围：springboard、mobileslideshow\n- 安装后可在「设置」中调整各项参数"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- NiceBarX(iOS15)-Rootless —— 一款实用越狱插件，安装后可在设置中按需启用"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "由巨佬来了老弟修复支持多巴胺，仅供尝鮮，以及来了老弟给大家带来修复！ShortMoji 是一款键盘增强插件，键盘增加预测栏，键盘增加底部栏，支持显示表情，方便快速选择，支持快捷方式，包含复制、剪贴、粘贴、全选、撤销、重做等。_________仅测试用,有问题卸载！依赖较多，小心使用。\n**插件形态**：设置面板开关\n\n**作用范围**：设置、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- JannikCrack (Icon)\n- Chinese (Simplified)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**4.7-1**\n- 开发者：MiRO  laileld"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "由巨佬来了老弟修复支持多巴胺，仅供尝鮮，以及来了老弟给大家带来修复！ShortMoji 是一款键盘增强插件，键盘增加预测栏，键盘增加底部栏，支持显示表情，方便快速选择，支持快捷方式，包含复制、剪贴、粘贴、全选、撤销、重做等。_________仅测试用,有问题卸载！依赖较多，小心使用。\n**插件形态**：设置面板开关\n\n**作用范围**：设置、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- JannikCrack (Icon)\n- Chinese (Simplified)"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**4.7-1**\n- 开发者：MiRO  laileld"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**4.7-1**\n- 由巨佬来了老弟修复支持多巴胺，仅供尝鮮，以及来了老弟给大家带来修复！ShortMoji 是一款键盘增强插件，键盘增加预测栏，键盘增加底部栏，支持显示表情，方便快速选择，支持快捷方式，包含复制、剪贴、粘贴、全选、撤销、重做等\n- _________仅测试用,有问题卸载！依赖较多，小心使用"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 由巨佬来了老弟修复支持多巴胺，仅供尝鮮，以及来了老弟给大家带来修复！ShortMoji 是一款键盘增强插件，键盘增加预测栏，键盘增加底部栏，支持显示表情，方便快速选择，支持快捷方式，包含复制、剪贴、粘贴、全选、撤销、重做等。_________仅测试用,有问题卸载！依赖较多，小心使用"
-    }
-   ]
-  }
- ]
+  ]
 }

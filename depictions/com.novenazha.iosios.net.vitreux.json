@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "模仿iOS 26 系统液态玻璃风格插件，无需更新系统，一键体验液态玻璃风格。锁屏、主屏、控制中心、通知、App 资源库、小组件等都有效果。自定义选项丰富，仅支持 iOS 15.x - 17.x 系统。已汉化！免费下载。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置、等 3 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- 搬运工源🇨🇳汉化\n- 报告问题\n- 功能请求\n- 重置首选项\n- 模块效果\n- 模块强度\n- 背景强度\n- 禁用背景缩放\n- 颜色亮度图标\n- 亮度颜色\n- 彩色音量图标\n- 声音颜色\n- 模糊变焦\n- 模糊半径\n- 模糊饱和度\n- 阴影半径\n- 阴影不透明度\n- 阴影颜色\n- 图标叠加效果\n- 图标底图效果\n- 图标覆盖半径\n- 小部件效果\n- Dock 效果\n- 应用程序库效果\n- 文件夹效果\n- 文件夹图像效果\n- 菜单效果\n- Spotlight 效果\n- 通知效果\n- 日期标签样式\n- 文字外观\n- 快速操作按钮效果\n- 主屏幕\n- 锁定屏幕\n- 控制中心\n- 模糊设置\n- 关于-搬运工源🇨🇳汉化"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 不要让越狱成为过去，考虑支持开发人员保持这种自由"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.3**\n- 开发者：MTAC"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "模仿iOS 26 系统液态玻璃风格插件，无需更新系统，一键体验液态玻璃风格。锁屏、主屏、控制中心、通知、App 资源库、小组件等都有效果。自定义选项丰富，仅支持 iOS 15.x - 17.x 系统。已汉化！免费下载。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置、等 3 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- 搬运工源🇨🇳汉化\n- 报告问题\n- 功能请求\n- 重置首选项\n- 模块效果\n- 模块强度\n- 背景强度\n- 禁用背景缩放\n- 颜色亮度图标\n- 亮度颜色\n- 彩色音量图标\n- 声音颜色\n- 模糊变焦\n- 模糊半径\n- 模糊饱和度\n- 阴影半径\n- 阴影不透明度\n- 阴影颜色\n- 图标叠加效果\n- 图标底图效果\n- 图标覆盖半径\n- 小部件效果\n- Dock 效果\n- 应用程序库效果\n- 文件夹效果\n- 文件夹图像效果\n- 菜单效果\n- Spotlight 效果\n- 通知效果\n- 日期标签样式\n- 文字外观\n- 快速操作按钮效果\n- 主屏幕\n- 锁定屏幕\n- 控制中心\n- 模糊设置\n- 关于-搬运工源🇨🇳汉化"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 不要让越狱成为过去，考虑支持开发人员保持这种自由"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.3**\n- 开发者：MTAC"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.3**\n- 修复了在iOS 15.x上启用控制中心效果时崩溃的问题\n**1.2**\n- 添加了与 BetterCCBrightness 的兼容性\n- 添加了调整控制中心模块和背景模糊设置的选项\n- 添加了在控制中心背景上禁用缩放的选项\n- 添加了控制中心滑块图标着色的选项\n- 添加了在透明图标上使用模糊衬底的选项\n- 添加了为关闭的主屏幕文件夹图标添加模糊效果的选项\n- 添加了调整通知上文本标签样式的选项\n- 修复了完全轻扫以清除通知时的视觉错误\n- 修复了使用浮动 Dock 时 Dock 背景效果不起作用的问题\n- 修复了某些控制中心模块子菜单未应用玻璃效果的问题\n**1.1**\n- 修复音量HUD和扩展的控制中心模块内的按钮上的阴影剪裁超出界限的问题\n- 添加对控制中心模块和iOS15.x设备的支持\n**1.0**\n- 初始版本"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 模仿iOS 26 系统液态玻璃风格插件，无需更新系统，一键体验液态玻璃风格。锁屏、主屏、控制中心、通知、App 资源库、小组件等都有效果。自定义选项丰富，仅支持 iOS 15.x - 17.x 系统。已汉化！免费下载"
-    }
-   ]
-  }
- ]
+  ]
 }

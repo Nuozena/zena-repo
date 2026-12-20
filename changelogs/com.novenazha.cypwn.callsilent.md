@@ -1,1 +1,4 @@
-- 使用翻转/轻拍设备静音和拒绝通话。Mute & Decline Call with Flip/Tap Device
+### 1.0.5k
+
+- 链接：关注公众号
+- 插件未激活：购买授权码、激活授权码

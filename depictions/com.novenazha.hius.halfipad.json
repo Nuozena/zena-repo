@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "让非全面屏 iPhone 获得全面屏手势、状态栏样式、开关应用模糊、Dock/圆角等完整功能。 iOS 15.4.1 / Dopamine rootless (arm64 + arm64e) 适配版。原作者 Hius。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **✯ 键盘设置**：◦ 深色外观、◦ 使用非拉丁语言键盘、◦ 底部抬高\n- **✯ 充电**：◦ 隐藏指示器、◦ 仅在控制中心显示百分比 *\n- **✯ 百分比**：◦ 在状态栏隐藏\n- ◦ 自动隐藏、◦ 应用内、◦ 锁屏、◦ 自定义尺寸\n- ◦ 使用时禁用手势\n- **✯ 相机界面**：◦ 底部留白、◦ iPhone 11 样式 [测试]、◦ 变焦 / 翻转控制\n- **✯ Dock 栏**：◦ 更多图标、◦ 无背景\n- **✯ 主屏幕**：◦ 解锁时图标不飞入、◦ 减少图标行数\n- **✯ 桌面（SpringBoard）**：◦ 强制横屏锁定、◦ 关闭应用启动动画、◦ 隐藏页码点/图标文字\n- **✯ 状态栏**：◦ 下滑截图\n- 原作者 Hius\n- **▽ 手势模式**：◦ 双击/二次滑动手势\n- **✯ 通用设置**：◦ 控制中心状态栏、◦ 面容 ID / 锁屏动画、◦ 隐藏返回上级面包屑、◦ 锁屏快捷按钮（手电筒/相机）\n- **✯ 其他设置**：◦ 控制中心动画\n- **◦ 横屏控制中心状态栏动画起始高度**：◦ 控制中心顶部指示条、◦ 全面屏式按键组合（音量+电源截图）、◦ 下滑触发单手可达\n- **✯ 自定义**：▷ 电池百分比、▷ 底部横条、▷ 底部留白、▷ iPad 功能、▷ 键盘、▷ 杂项\n- ✓ 应用并重启用户空间、↺ 重置设置\n- ◦ 网格状后台、◦ 画中画\n- **✯ Dock 设置**：◦ iPad 式 Dock、◦ 应用内 Dock、◦ 最近使用的应用\n- **✯ 应用样式**：◦ 分屏/侧滑"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- * 请先在「设置-电池」中关闭系统自带百分比。\n- 需先关闭「仅在控制中心显示百分比」。\n- ◦ 双指从状态栏同时下滑即可截图。\n- △ 需将手势模式设为「现代（全面屏）」。\n- 下拉与收起共用同一数值；数值越大起点越靠上（0 为系统原轨迹）。\n- ⚠ 部分应用需开启分屏/侧滑，或仅在 iPad 样式下生效。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**3.9.25**\n- 开发者：Roxy99999"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "让非全面屏 iPhone 获得全面屏手势、状态栏样式、开关应用模糊、Dock/圆角等完整功能。 iOS 15.4.1 / Dopamine rootless (arm64 + arm64e) 适配版。原作者 Hius。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **✯ 键盘设置**：◦ 深色外观、◦ 使用非拉丁语言键盘、◦ 底部抬高\n- **✯ 充电**：◦ 隐藏指示器、◦ 仅在控制中心显示百分比 *\n- **✯ 百分比**：◦ 在状态栏隐藏\n- ◦ 自动隐藏、◦ 应用内、◦ 锁屏、◦ 自定义尺寸\n- ◦ 使用时禁用手势\n- **✯ 相机界面**：◦ 底部留白、◦ iPhone 11 样式 [测试]、◦ 变焦 / 翻转控制\n- **✯ Dock 栏**：◦ 更多图标、◦ 无背景\n- **✯ 主屏幕**：◦ 解锁时图标不飞入、◦ 减少图标行数\n- **✯ 桌面（SpringBoard）**：◦ 强制横屏锁定、◦ 关闭应用启动动画、◦ 隐藏页码点/图标文字\n- **✯ 状态栏**：◦ 下滑截图\n- 原作者 Hius\n- **▽ 手势模式**：◦ 双击/二次滑动手势\n- **✯ 通用设置**：◦ 控制中心状态栏、◦ 面容 ID / 锁屏动画、◦ 隐藏返回上级面包屑、◦ 锁屏快捷按钮（手电筒/相机）\n- **✯ 其他设置**：◦ 控制中心动画\n- **◦ 横屏控制中心状态栏动画起始高度**：◦ 控制中心顶部指示条、◦ 全面屏式按键组合（音量+电源截图）、◦ 下滑触发单手可达\n- **✯ 自定义**：▷ 电池百分比、▷ 底部横条、▷ 底部留白、▷ iPad 功能、▷ 键盘、▷ 杂项\n- ✓ 应用并重启用户空间、↺ 重置设置\n- ◦ 网格状后台、◦ 画中画\n- **✯ Dock 设置**：◦ iPad 式 Dock、◦ 应用内 Dock、◦ 最近使用的应用\n- **✯ 应用样式**：◦ 分屏/侧滑"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- * 请先在「设置-电池」中关闭系统自带百分比。\n- 需先关闭「仅在控制中心显示百分比」。\n- ◦ 双指从状态栏同时下滑即可截图。\n- △ 需将手势模式设为「现代（全面屏）」。\n- 下拉与收起共用同一数值；数值越大起点越靠上（0 为系统原轨迹）。\n- ⚠ 部分应用需开启分屏/侧滑，或仅在 iPad 样式下生效。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**3.9.25**\n- 开发者：Roxy99999"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**3.9.25**\n- ✯ 应用样式\n- ✯ 底部留白\n- ✯ 键盘设置：◦ 深色外观、◦ 使用非拉丁语言键盘、◦ 底部抬高\n- ✔ 结束应用进程\n- ✯ 边框颜色\n- ✯ 充电：◦ 隐藏指示器、◦ 仅在控制中心显示百分比 *\n- ✯ 百分比：◦ 在状态栏隐藏\n- ◦ 宽度："
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 让非全面屏 iPhone 获得全面屏手势、状态栏样式、开关应用模糊、Dock/圆角等完整功能。 iOS 15.4.1 / Dopamine rootless (arm64 + arm64e) 适配版。原作者 Hius"
-    }
-   ]
-  }
- ]
+  ]
 }

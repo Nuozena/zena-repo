@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "左滑返回 —— 一款实用越狱插件，安装后可在设置中按需启用。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- 启用插件、应用程序列表\n- 关闭弹出控制器、返回桌面\n- 灵敏度\n- 启用震动反馈"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 启用/关闭插件需要注销后生效。黑名单模式对应用程序列表中选定的应用不生效，白名单模式仅对应用程序列表中选定的应用生效，选定应用/切换模式需注销后生效\n- 在导航栈已到根页时，侧滑关闭 present 弹出的控制器，或返回桌面。\n- 设定左滑手势灵敏度\n- 开启返回震动反馈"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**2.0-1**\n- 开发者：Mao"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "左滑返回 —— 一款实用越狱插件，安装后可在设置中按需启用。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- 启用插件、应用程序列表\n- 关闭弹出控制器、返回桌面\n- 灵敏度\n- 启用震动反馈"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 启用/关闭插件需要注销后生效。黑名单模式对应用程序列表中选定的应用不生效，白名单模式仅对应用程序列表中选定的应用生效，选定应用/切换模式需注销后生效\n- 在导航栈已到根页时，侧滑关闭 present 弹出的控制器，或返回桌面。\n- 设定左滑手势灵敏度\n- 开启返回震动反馈"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**2.0-1**\n- 开发者：Mao"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**2.0-1**\n- 左滑返回 —— 一款实用越狱插件，安装后可在设置中按需启用\n- 启用插件\n- 应用程序列表\n- 关闭弹出控制器\n- 返回桌面\n- 灵敏度\n- 启用震动反馈"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 左滑返回 —— 一款实用越狱插件，安装后可在设置中按需启用"
-    }
-   ]
-  }
- ]
+  ]
 }

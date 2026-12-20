@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱，插件介绍看截图！大家多多支持！初心未改。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI、微信、等 5 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **生效开关**：开启插件\n- **触发方式**：套壳触发方式\n- **套壳编辑**：套壳编辑器、本地套壳、本地水印\n- **套壳设置**：开启截图套壳、开启录屏套壳、显示套壳进度、任务完成提示、气泡快捷相册、处理后删原件、包括录屏原件、截图复制剪贴、剪切删除相册、提升套壳兼容、随机套壳素材、套壳素材库、区域套壳素材库\n- **水印设置**：开启截图水印、开启录屏水印、随机水印素材、水印生效设置、水印位置、文字水印颜色、选择颜色、水印透明度、图片水印大小、文字水印间距、文字粗细、文字大小、预览当前水印效果、水印素材库\n- **水印设置2**：开启截图水印2、开启录屏水印2、随机水印素材2、水印生效设置2、水印位置2、文字水印颜色2、选择颜色2、水印透明度2、图片水印大小2、文字水印间距2、文字粗细2、文字大小2、预览当前水印效果2、水印素材库2\n- **高级选项**：在 Filza 打开素材路径、在 Filza 打开水印素材路径"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**11.3**\n- 开发者：iosdump"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱，插件介绍看截图！大家多多支持！初心未改。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI、微信、等 5 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **生效开关**：开启插件\n- **触发方式**：套壳触发方式\n- **套壳编辑**：套壳编辑器、本地套壳、本地水印\n- **套壳设置**：开启截图套壳、开启录屏套壳、显示套壳进度、任务完成提示、气泡快捷相册、处理后删原件、包括录屏原件、截图复制剪贴、剪切删除相册、提升套壳兼容、随机套壳素材、套壳素材库、区域套壳素材库\n- **水印设置**：开启截图水印、开启录屏水印、随机水印素材、水印生效设置、水印位置、文字水印颜色、选择颜色、水印透明度、图片水印大小、文字水印间距、文字粗细、文字大小、预览当前水印效果、水印素材库\n- **水印设置2**：开启截图水印2、开启录屏水印2、随机水印素材2、水印生效设置2、水印位置2、文字水印颜色2、选择颜色2、水印透明度2、图片水印大小2、文字水印间距2、文字粗细2、文字大小2、预览当前水印效果2、水印素材库2\n- **高级选项**：在 Filza 打开素材路径、在 Filza 打开水印素材路径"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**11.3**\n- 开发者：iosdump"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**11.3**\n- 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱，插件介绍看截图！大家多多支持！初心未改\n- 生效开关：开启插件\n- 触发方式：套壳触发方式\n- 套壳编辑：套壳编辑器、本地套壳、本地水印\n- 套壳设置：开启截图套壳、开启录屏套壳、显示套壳进度、任务完成提示、气泡快捷相册、处理后删原件\n- 水印设置：开启截图水印、开启录屏水印、随机水印素材、水印生效设置、水印位置、文字水印颜色\n- 水印设置2：开启截图水印2、开启录屏水印2、随机水印素材2、水印生效设置2、水印位置2、文字水印颜色2\n- 高级选项：在 Filza 打开素材路径、在 Filza 打开水印素材路径"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱，插件介绍看截图！大家多多支持！初心未改"
-    }
-   ]
-  }
- ]
+  ]
 }

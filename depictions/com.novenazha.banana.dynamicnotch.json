@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "让刘海承载通知、活动与可调玻璃外观。Notch activities, notifications and adjustable glass for iOS 15–26。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 10 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **功能说明**：iOS 15–26。长按展开，轻点进入 App，上划收起或隐藏。保留系统状态栏；仅导出接口能力、活动数量与性能状态，不含通知正文、联系人、歌曲名、录音或位置。缺少私有接口的功能回退至系统；Apple Watch 充电；已解锁时依次显示普通通知，音乐和实时活动不会阻挡。时钟、通话和关键提醒保留系统呈现。锁定时不显示通知内容；独立玻璃：实时背景模糊、折射与边缘高光，无需其他玻璃插件。低电量模式或减少透明度时使用纯黑，默认关闭；窄刘海 · iPhone 13；宽刘海 · iPhone X–12\n- **可调项**：动态刘海、玻璃参数、触感反馈、计时器／闹钟、已取消、折射强度、低电量与充电、取消麦克风静音、隔空投送、折射边缘宽度、认证成功、%lu 圈、正在播放"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.1.4**\n- 开发者：Banana"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "让刘海承载通知、活动与可调玻璃外观。Notch activities, notifications and adjustable glass for iOS 15–26。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、等 10 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **功能说明**：iOS 15–26。长按展开，轻点进入 App，上划收起或隐藏。保留系统状态栏；仅导出接口能力、活动数量与性能状态，不含通知正文、联系人、歌曲名、录音或位置。缺少私有接口的功能回退至系统；Apple Watch 充电；已解锁时依次显示普通通知，音乐和实时活动不会阻挡。时钟、通话和关键提醒保留系统呈现。锁定时不显示通知内容；独立玻璃：实时背景模糊、折射与边缘高光，无需其他玻璃插件。低电量模式或减少透明度时使用纯黑，默认关闭；窄刘海 · iPhone 13；宽刘海 · iPhone X–12\n- **可调项**：动态刘海、玻璃参数、触感反馈、计时器／闹钟、已取消、折射强度、低电量与充电、取消麦克风静音、隔空投送、折射边缘宽度、认证成功、%lu 圈、正在播放"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.1.4**\n- 开发者：Banana"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.1.4**\n- 让刘海承载通知、活动与可调玻璃外观\n- Notch activities, notifications and adjustable glass for iOS 15–26"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 让刘海承载通知、活动与可调玻璃外观。Notch activities, notifications and adjustable glass for iOS 15–26"
-    }
-   ]
-  }
- ]
+  ]
 }

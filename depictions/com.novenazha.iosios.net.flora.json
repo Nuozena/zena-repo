@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "A modern color changer,built for today's jailbreaks.本插件可以调整系统显示颜色，比如说你喜欢的粉色，软件内颜色也可以调，尽情享受吧，为您越狱保驾护航。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- 功能\n- **颜色**：主要、次要\n- **影响**：饱和度、对比度\n- **颜色**：基本颜色、系统颜色、动态颜色、表格颜色、其它颜色\n- **管理**：导入数据、导出数据\n- **公共设置**：注销、重置设置、在应用程序中禁用、启用白色\n- **✦   关于**：打开调试器"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 上面的模式选择器允许您在不同的功能之间进行选择：简单（两种颜色的主题）或高级（您可以手动主题化每种颜色）。\n- 值为0的饱和度影响表示颜色保持其原始饱和度，而值为1表示颜色仅使用自定义颜色的饱和度。\n- 调整的设置（如启用状态和功能类型）由于其性质而不会导出。这些按钮只能导出和导入颜色。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.1.3**\n- 开发者：Rosie"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "A modern color changer,built for today's jailbreaks.本插件可以调整系统显示颜色，比如说你喜欢的粉色，软件内颜色也可以调，尽情享受吧，为您越狱保驾护航。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- 功能\n- **颜色**：主要、次要\n- **影响**：饱和度、对比度\n- **颜色**：基本颜色、系统颜色、动态颜色、表格颜色、其它颜色\n- **管理**：导入数据、导出数据\n- **公共设置**：注销、重置设置、在应用程序中禁用、启用白色\n- **✦   关于**：打开调试器"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 上面的模式选择器允许您在不同的功能之间进行选择：简单（两种颜色的主题）或高级（您可以手动主题化每种颜色）。\n- 值为0的饱和度影响表示颜色保持其原始饱和度，而值为1表示颜色仅使用自定义颜色的饱和度。\n- 调整的设置（如启用状态和功能类型）由于其性质而不会导出。这些按钮只能导出和导入颜色。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.1.3**\n- 开发者：Rosie"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.1.3**\n- A modern color changer,built for today's jailbreaks.本插件可以调整系统显示颜色，比如说你喜欢的粉色，软件内颜色也可以调，尽情享受吧，为您越狱保驾护航\n- 颜色：主要、次要\n- 影响：饱和度、对比度\n- 颜色：基本颜色、系统颜色、动态颜色、表格颜色、其它颜色\n- 管理：导入数据、导出数据\n- 公共设置：注销、重置设置、在应用程序中禁用、启用白色\n- ✦ 关于：打开调试器"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- A modern color changer,built for today's jailbreaks.本插件可以调整系统显示颜色，比如说你喜欢的粉色，软件内颜色也可以调，尽情享受吧，为您越狱保驾护航"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Minimal design without compromise一款控制中心美化插件，尽情享受吧。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **Akara美化**：启用、重置模块默认值、重置首选项默认值\n- **布局设置**：大型模式、SE兼容性\n- **背景设置**：使用背景模糊、模糊样式、使用背景图像、选择图片\n- **连接设置**：使用静态Wi-Fi图标、使用静态蓝牙图标、使用母语标签名称、打开时重置页面\n- **滑块设置**：使用静态亮度滑块图标、使用静态音量滑块图标、滑块高度\n- **模块设置**：使用自定义透明度Alpha、透明度Alpha\n- 介质模块宽度、介质模块高度、显示单选按钮\n- **锁定屏幕设置**：放松锁定屏幕手势\n- **状态栏设置**：显示阿卡拉状态栏、显示正常状态栏\n- **额外设置（需要响应）**：在横向模式中使用标准CC、启用右上角手势\n- 启用右上角和下角手势"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 为SE大小的设备启用SE兼容性后，按Apply\n- 首页订单-1:飞机-2:Wi-Fi-3:蓝牙\n- 第二页顺序-4:蜂窝-5:热点-6:空投\n- 更改媒体模块的大小后，按Apply\n- 启用此选项将在锁定屏幕上通过简单的轻弹手势打开Akara。这只适用于底部手势。\n- 启用“Show Akara StatusBar”以显示缺口设备的Akara内部的StatusBar。启用“显示正常状态栏”以显示所有设备上的正常状态栏。\n- 启用右上角手势，可以像在缺口设备上正常打开Akara一样打开它。一个简单的轻弹手势。启用此选项将禁用从屏幕底部向上滑动打开阿卡拉的手势。\n- 启用这两个手势将允许您使用右下角和右上角的手势打开阿卡拉。如果启用此选项，请确保禁用“启用右上角手势”，否则调整可能会出现故障。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**2.0.0k**\n- 开发者：Tr1Fecta & Kennyroo"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Minimal design without compromise一款控制中心美化插件，尽情享受吧。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **Akara美化**：启用、重置模块默认值、重置首选项默认值\n- **布局设置**：大型模式、SE兼容性\n- **背景设置**：使用背景模糊、模糊样式、使用背景图像、选择图片\n- **连接设置**：使用静态Wi-Fi图标、使用静态蓝牙图标、使用母语标签名称、打开时重置页面\n- **滑块设置**：使用静态亮度滑块图标、使用静态音量滑块图标、滑块高度\n- **模块设置**：使用自定义透明度Alpha、透明度Alpha\n- 介质模块宽度、介质模块高度、显示单选按钮\n- **锁定屏幕设置**：放松锁定屏幕手势\n- **状态栏设置**：显示阿卡拉状态栏、显示正常状态栏\n- **额外设置（需要响应）**：在横向模式中使用标准CC、启用右上角手势\n- 启用右上角和下角手势"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 为SE大小的设备启用SE兼容性后，按Apply\n- 首页订单-1:飞机-2:Wi-Fi-3:蓝牙\n- 第二页顺序-4:蜂窝-5:热点-6:空投\n- 更改媒体模块的大小后，按Apply\n- 启用此选项将在锁定屏幕上通过简单的轻弹手势打开Akara。这只适用于底部手势。\n- 启用“Show Akara StatusBar”以显示缺口设备的Akara内部的StatusBar。启用“显示正常状态栏”以显示所有设备上的正常状态栏。\n- 启用右上角手势，可以像在缺口设备上正常打开Akara一样打开它。一个简单的轻弹手势。启用此选项将禁用从屏幕底部向上滑动打开阿卡拉的手势。\n- 启用这两个手势将允许您使用右下角和右上角的手势打开阿卡拉。如果启用此选项，请确保禁用“启用右上角手势”，否则调整可能会出现故障。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**2.0.0k**\n- 开发者：Tr1Fecta & Kennyroo"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**2.0.0k**\n- Minimal design without compromise一款控制中心美化插件，尽情享受吧\n- Minimal design without compromise一款控制中心美化插件，源主已连夜汉化完成，尽情享受吧"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Minimal design without compromise一款控制中心美化插件，尽情享受吧"
-    }
-   ]
-  }
- ]
+  ]
 }

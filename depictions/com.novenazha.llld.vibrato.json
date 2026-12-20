@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Global custom vibration feedback全局自定义震动反馈，设置若显示空白，则换PreferenceLoader版本_________仅测试用,有问题卸载。\n**插件形态**：设置面板开关\n\n**作用范围**：设置、桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **Enable feedbacks**：Control center appearance、Toggle press、Module expanding\n- **Enable feedbacks**：Alert appearance、Alert disappearance、Call events、Killing App、注销桌面、Power down screen、长按、Unlock / Dismissing NC\n- **Enable feedbacks**：蓝牙、主屏幕按钮、Power button、Volume down button、Volume up button\n- **Enable feedbacks**：Folder opening、Folder closing\n- **Enable feedbacks**：Passcode buttons\n- Control center、System wide\n- **Special states**：Disable when LP is active\n- Settings designer、My website、My repo\n- **Enable feedbacks**：Nav bar buttons、Tab bar buttons"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- These options allow you to deactivate Vibrato in certain device state such as when in Low Power (LP) mode\n- This option allow you to set the vibration intensity on device that doesn't support Haptic or Taptic feedbacks (up to the 6S)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**2.12**\n- 开发者：SynnyG 来了老弟"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Global custom vibration feedback全局自定义震动反馈，设置若显示空白，则换PreferenceLoader版本_________仅测试用,有问题卸载。\n**插件形态**：设置面板开关\n\n**作用范围**：设置、桌面 SpringBoard、等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **Enable feedbacks**：Control center appearance、Toggle press、Module expanding\n- **Enable feedbacks**：Alert appearance、Alert disappearance、Call events、Killing App、注销桌面、Power down screen、长按、Unlock / Dismissing NC\n- **Enable feedbacks**：蓝牙、主屏幕按钮、Power button、Volume down button、Volume up button\n- **Enable feedbacks**：Folder opening、Folder closing\n- **Enable feedbacks**：Passcode buttons\n- Control center、System wide\n- **Special states**：Disable when LP is active\n- Settings designer、My website、My repo\n- **Enable feedbacks**：Nav bar buttons、Tab bar buttons"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- These options allow you to deactivate Vibrato in certain device state such as when in Low Power (LP) mode\n- This option allow you to set the vibration intensity on device that doesn't support Haptic or Taptic feedbacks (up to the 6S)"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**2.12**\n- 开发者：SynnyG 来了老弟"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**2.12**\n- Global custom vibration feedback全局自定义震动反馈，设置若显示空白，则换PreferenceLoader版本_________仅测试用,有问题卸载\n- Enable feedbacks：Control center appearance、Toggle press、Module expanding\n- Feedback settings\n- Enable feedbacks：Alert appearance、Alert disappearance、Call events、Killing App、Lock / Opening NC / Respring、Power down screen\n- Enable feedbacks：Bluetooth connection、Home button、Power button、Volume down button、Volume up button\n- Enable feedbacks：Folder opening、Folder closing\n- Enable feedbacks：Passcode buttons\n- Special states：Disable when LP is active"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Global custom vibration feedback全局自定义震动反馈，设置若显示空白，则换PreferenceLoader版本_________仅测试用,有问题卸载"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "自定义通知横幅，非常的个性化，好看的一款插件，效果看截图，还是不错的！可以自定义！喜欢美化的小伙伴们不要错过啦。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- 颜色、自定义颜色\n- 填充时间、填充时间\n- 填充宽度、填充宽度\n- 圆形颜色\n- 文本颜色\n- **日期标签**：隐藏\n- 位置设置、Y 偏移、X 偏移\n- 大小设置、圆形计时器大小:%i、字体大小:%i、线条描边:%i\n- 启用\n- **取消可视化样式**：计时器设置、填充设置\n- **在之后取消通知横幅**：%i 秒"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 此参数控制通知横幅内填充的动画速度，应与通知消除时间配合使用。\n- 此设置调整填充覆盖通知横幅长度的范围。\n- 所有更改都需要注销才能生效\n- 将隐藏横幅上的“现在”日期\n- 主要是为了防止无意的敲击。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.5**\n- 开发者：b4db1r3"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "自定义通知横幅，非常的个性化，好看的一款插件，效果看截图，还是不错的！可以自定义！喜欢美化的小伙伴们不要错过啦。\n**插件形态**：设置面板开关\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- 颜色、自定义颜色\n- 填充时间、填充时间\n- 填充宽度、填充宽度\n- 圆形颜色\n- 文本颜色\n- **日期标签**：隐藏\n- 位置设置、Y 偏移、X 偏移\n- 大小设置、圆形计时器大小:%i、字体大小:%i、线条描边:%i\n- 启用\n- **取消可视化样式**：计时器设置、填充设置\n- **在之后取消通知横幅**：%i 秒"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 此参数控制通知横幅内填充的动画速度，应与通知消除时间配合使用。\n- 此设置调整填充覆盖通知横幅长度的范围。\n- 所有更改都需要注销才能生效\n- 将隐藏横幅上的“现在”日期\n- 主要是为了防止无意的敲击。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.5**\n- 开发者：b4db1r3"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.5**\n- 自定义通知横幅，非常的个性化，好看的一款插件，效果看截图，还是不错的！可以自定义！喜欢美化的小伙伴们不要错过啦\n- 日期标签：隐藏\n- 取消可视化样式：计时器设置、填充设置\n- 停用点击功能(秒)\n- 在之后取消通知横幅"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 自定义通知横幅，非常的个性化，好看的一款插件，效果看截图，还是不错的！可以自定义！喜欢美化的小伙伴们不要错过啦"
-    }
-   ]
-  }
- ]
+  ]
 }

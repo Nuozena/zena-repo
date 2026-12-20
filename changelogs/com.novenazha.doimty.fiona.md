@@ -1,1 +1,8 @@
-- Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install
+### 0.3
+
+- 锁屏时保持 WiFi 连接；热点无客户端时不自动关闭。无开关，安装即生效；
+
+
+### 0.2
+
+- 锁屏时保持 WiFi 连接。无开关，安装即生效；

@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Global vibration configuration,covering almost any vibration adjustment that can be touched，全局震动配置，几乎覆盖能触摸的任意震感调节。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、电话、Safari 浏览器、等 6 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **Taptic Feedback Strength**：Use Taptic Feedback\n- **触感反馈**：触感反馈\n- **Legacy Support**：Use Legacy Engine、Custom Legacy Settings\n- **触感反馈**：Hardware Buttons、Control Center、Status Changes、Other Hardware Actions、System Wide\n- **Haptic Delay - Seconds**：延迟\n- **触感反馈**：Killing App、后台切换器、Calling Siri、Taking Screenshot、Begin/End Reachability、Using Text Selection、Entering Power Down View、Using Homebar、Alert Appears、Alert Disappears\n- **Custom Strength Settings**：Custom Killing Strength、Custom Switcher Strength、Custom Siri Strength、Custom Screenshot Strength、Custom Reachability Strength、Custom Text Selection Strength、Custom Power Down View Strength、注销桌面、Custom Typing Strength、Custom Using Homebar Strength、Custom Alert Appearing Strength、Custom Alert Disappearing Strength\n- **触感反馈**：Tapping The Jump Bar、Tapping The Floating Button、Tapping Most Elements、Tapping UIButton Elements\n- **Custom Strength Settings**：Custom Jump Bar Strength、Custom Floating Button Strength、Custom Certain Elements Strength、Custom UIButton Strength\n- **触感反馈**：Tapping A Keypad Button\n- **Custom Strength Settings**：Custom Keypad Button Strength\n- Tom T.\n- **触感反馈**：Toggling Connectivity Toggle、Opening Control Center、Toggling CC Module\n- **Custom Strength Settings**：Custom Connectivity Toggle Strength、Custom Open Control Center Strength、Custom CC Module Strength\n- **Disable Feedback When..**：低电量模式、DND Is On\n- **Only Enable Feedback When..**：Ringer Is Silent\n- **触感反馈**：Volume Changed、Pressing Only Sleep Button\n- **Custom Strength Settings**：Custom Volume Strength、Custom Sleep Button Strength、Custom Ringer Strength\n- **触感反馈**：3DTouch Action/Dismisses、Opening Folder、Closing Folder、Tapping Icon、Swiping To Next/Previous Page、Opening Spotlight Search\n- **Custom Strength Settings**：Custom 3D Touch Strength、Custom Folder Open Strength、Custom Folder Close Strength、Custom Icon Tap Strength、Custom Page Swipe Strength、Custom Spotlight Strength\n- **触感反馈**：Tapping Like Button、双击、Tapping Comment Button、Tapping Save Button、Tapping Send Button\n- **Custom Strength Settings**：Custom Like Button Strength、双击、Custom Comment Button Strength、Custom Save Button Strength、Custom Send Button Strength\n- **触感反馈**：Entering Passcode、Pressing Quick Actions Button\n- **Custom Strength Settings**：Custom Passcode Strength、Custom Quick Actions Strength\n- **触感反馈**：Tapping Music Control Buttons、Tapping Volume Slider、Tapping More Button、Tapping Time Slider、Tapping Song Cell、Tapping Library Cell、Tapping Album Cell、Tapping Airplay Button、Tapping Lyrics, Queue, Play, Skip, Previous Button\n- **Custom Strength Settings**：Custom Music Controls Strength、Custom Volume Slider Strength、Custom More Button Strength、Custom Time Slider Strength、Custom Song Cell Strength、Custom Library Cell Strength、Custom Album Cell Strength、Custom Airplay Button Strength、Custom Lyrics, Queue, Play, Skip, Previous Button Strength\n- **触感反馈**：Display Wakes、Charger Plugged In/Out\n- **Custom Strength Settings**：Custom Wake Strength、Custom Plugged Strength\n- **触感反馈**：Tapping Dialer Number Pad Button、Tapping Contacts Cell、Tapping Dialer Delete Button、Tapping Dialer Call Button\n- **Custom Strength Settings**：Custom Dialer Number Pad Strength、Custom Contacts Cell Strength、Custom Dialer Delete Button Strength、Custom Dialer Call Button Strength\n- **触感反馈**：Tapping The URL Bar\n- **Custom Strength Settings**：Custom URL Strength\n- **触感反馈**：Resuming/Pausing Song、Mini Player Resuming/Pausing Song、Rewinding Song、Skipping Song、Tapping Repeat Button、Tapping Shuffle Button、Tapping Queue Button、Using Time Slider、Tapping Devices Button、Tapping Song Label、Tapping Playlist Buttons\n- **Custom Strength Settings**：Custom Play Button Strength、Custom Mini Player Play Button Strength、Custom Previous Button Strength、Custom Skip Button Strength、Custom Repeat Button Strength、Custom Shuffle Button Strength、Custom Queue Button Strength、Custom Devices Button Strength、Custom Label Strength、Custom Playlist Buttons Strength\n- **触感反馈**：Autheticated With Touch/FaceID、Call Connects/Disconnects\n- **Custom Strength Settings**：Custom Unlock Strength、Custom Lock Strength、Custom Authetication Strength、Custom Call Strength\n- **触感反馈**：Tapping UIButton、Tapping UIButtonBarButton、Tapping UITabBarButton、Tapping UIImageView、Tapping UIView、Tapping UIWindow\n- **Custom Strength Settings**：Custom UIButtonBarButton Strength、Custom UITabBarButton Strength、Custom UIImageView Strength、Custom UIView Strength、Custom UIWindow Strength\n- **触感反馈**：Using Tabbar、Tapping On A Tweet、Tapping A DM Chat、通知、Using The Floating Tweet Button\n- **Custom Strength Settings**：Custom TabBar Strength、Custom Tweet Strength、Custom DM Strength、通知、Custom Floating Tweet Button Strength"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- iPhone 7/7+ And Up\n- iPhone 6s/6s+\n- iPhone 5s/SE/6/6+\n- Rose By Litten, Icon And Banner By taki\n- princess of daydreaming"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.0.9**\n- 开发者：Litten 来了老弟"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Global vibration configuration,covering almost any vibration adjustment that can be touched，全局震动配置，几乎覆盖能触摸的任意震感调节。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、电话、Safari 浏览器、等 6 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **Taptic Feedback Strength**：Use Taptic Feedback\n- **触感反馈**：触感反馈\n- **Legacy Support**：Use Legacy Engine、Custom Legacy Settings\n- **触感反馈**：Hardware Buttons、Control Center、Status Changes、Other Hardware Actions、System Wide\n- **Haptic Delay - Seconds**：延迟\n- **触感反馈**：Killing App、后台切换器、Calling Siri、Taking Screenshot、Begin/End Reachability、Using Text Selection、Entering Power Down View、Using Homebar、Alert Appears、Alert Disappears\n- **Custom Strength Settings**：Custom Killing Strength、Custom Switcher Strength、Custom Siri Strength、Custom Screenshot Strength、Custom Reachability Strength、Custom Text Selection Strength、Custom Power Down View Strength、注销桌面、Custom Typing Strength、Custom Using Homebar Strength、Custom Alert Appearing Strength、Custom Alert Disappearing Strength\n- **触感反馈**：Tapping The Jump Bar、Tapping The Floating Button、Tapping Most Elements、Tapping UIButton Elements\n- **Custom Strength Settings**：Custom Jump Bar Strength、Custom Floating Button Strength、Custom Certain Elements Strength、Custom UIButton Strength\n- **触感反馈**：Tapping A Keypad Button\n- **Custom Strength Settings**：Custom Keypad Button Strength\n- Tom T.\n- **触感反馈**：Toggling Connectivity Toggle、Opening Control Center、Toggling CC Module\n- **Custom Strength Settings**：Custom Connectivity Toggle Strength、Custom Open Control Center Strength、Custom CC Module Strength\n- **Disable Feedback When..**：低电量模式、DND Is On\n- **Only Enable Feedback When..**：Ringer Is Silent\n- **触感反馈**：Volume Changed、Pressing Only Sleep Button\n- **Custom Strength Settings**：Custom Volume Strength、Custom Sleep Button Strength、Custom Ringer Strength\n- **触感反馈**：3DTouch Action/Dismisses、Opening Folder、Closing Folder、Tapping Icon、Swiping To Next/Previous Page、Opening Spotlight Search\n- **Custom Strength Settings**：Custom 3D Touch Strength、Custom Folder Open Strength、Custom Folder Close Strength、Custom Icon Tap Strength、Custom Page Swipe Strength、Custom Spotlight Strength\n- **触感反馈**：Tapping Like Button、双击、Tapping Comment Button、Tapping Save Button、Tapping Send Button\n- **Custom Strength Settings**：Custom Like Button Strength、双击、Custom Comment Button Strength、Custom Save Button Strength、Custom Send Button Strength\n- **触感反馈**：Entering Passcode、Pressing Quick Actions Button\n- **Custom Strength Settings**：Custom Passcode Strength、Custom Quick Actions Strength\n- **触感反馈**：Tapping Music Control Buttons、Tapping Volume Slider、Tapping More Button、Tapping Time Slider、Tapping Song Cell、Tapping Library Cell、Tapping Album Cell、Tapping Airplay Button、Tapping Lyrics, Queue, Play, Skip, Previous Button\n- **Custom Strength Settings**：Custom Music Controls Strength、Custom Volume Slider Strength、Custom More Button Strength、Custom Time Slider Strength、Custom Song Cell Strength、Custom Library Cell Strength、Custom Album Cell Strength、Custom Airplay Button Strength、Custom Lyrics, Queue, Play, Skip, Previous Button Strength\n- **触感反馈**：Display Wakes、Charger Plugged In/Out\n- **Custom Strength Settings**：Custom Wake Strength、Custom Plugged Strength\n- **触感反馈**：Tapping Dialer Number Pad Button、Tapping Contacts Cell、Tapping Dialer Delete Button、Tapping Dialer Call Button\n- **Custom Strength Settings**：Custom Dialer Number Pad Strength、Custom Contacts Cell Strength、Custom Dialer Delete Button Strength、Custom Dialer Call Button Strength\n- **触感反馈**：Tapping The URL Bar\n- **Custom Strength Settings**：Custom URL Strength\n- **触感反馈**：Resuming/Pausing Song、Mini Player Resuming/Pausing Song、Rewinding Song、Skipping Song、Tapping Repeat Button、Tapping Shuffle Button、Tapping Queue Button、Using Time Slider、Tapping Devices Button、Tapping Song Label、Tapping Playlist Buttons\n- **Custom Strength Settings**：Custom Play Button Strength、Custom Mini Player Play Button Strength、Custom Previous Button Strength、Custom Skip Button Strength、Custom Repeat Button Strength、Custom Shuffle Button Strength、Custom Queue Button Strength、Custom Devices Button Strength、Custom Label Strength、Custom Playlist Buttons Strength\n- **触感反馈**：Autheticated With Touch/FaceID、Call Connects/Disconnects\n- **Custom Strength Settings**：Custom Unlock Strength、Custom Lock Strength、Custom Authetication Strength、Custom Call Strength\n- **触感反馈**：Tapping UIButton、Tapping UIButtonBarButton、Tapping UITabBarButton、Tapping UIImageView、Tapping UIView、Tapping UIWindow\n- **Custom Strength Settings**：Custom UIButtonBarButton Strength、Custom UITabBarButton Strength、Custom UIImageView Strength、Custom UIView Strength、Custom UIWindow Strength\n- **触感反馈**：Using Tabbar、Tapping On A Tweet、Tapping A DM Chat、通知、Using The Floating Tweet Button\n- **Custom Strength Settings**：Custom TabBar Strength、Custom Tweet Strength、Custom DM Strength、通知、Custom Floating Tweet Button Strength"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- iPhone 7/7+ And Up\n- iPhone 6s/6s+\n- iPhone 5s/SE/6/6+\n- Rose By Litten, Icon And Banner By taki\n- princess of daydreaming"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.0.9**\n- 开发者：Litten 来了老弟"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.9**\n- Global vibration configuration,covering almost any vibration adjustment that can be touched，全局震动配置，几乎覆盖能触摸的任意震感调节\n- Taptic Feedback Strength：Use Taptic Feedback\n- Haptic Feedback Strength：Use Haptic Feedback\n- Legacy Support：Use Legacy Engine、Custom Legacy Settings\n- Haptic Feedback Options：Hardware Buttons、Control Center、Status Changes、Other Hardware Actions、System Wide\n- Haptic Delay - Seconds：Enable Delay\n- Other Options：Reset Preferences\n- You Might Like:"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Global vibration configuration,covering almost any vibration adjustment that can be touched，全局震动配置，几乎覆盖能触摸的任意震感调节"
-    }
-   ]
-  }
- ]
+  ]
 }

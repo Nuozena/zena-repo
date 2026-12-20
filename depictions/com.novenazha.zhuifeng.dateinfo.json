@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **总开关**：启用快捷时间胶囊\n- **活动状态**：活动时不弹，放行给 App\n- **气泡交互**：收起方式\n- **显示模块**：顶部日期样式、更多工具\n- **节假日**：显示节假日倒计时\n- **日志**：运行日志\n- **注销**：立即注销（Respring）\n- ☕ 请我喝杯咖啡"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 开启后，点击状态栏左上角的时间即可弹出显示日期、时间与实时网速的气泡。开关即时生效，无需注销。\n- 开启后，当左上角时间变为彩色胶囊（正在导航、录音、通话、个人热点等后台活动）时，不弹出气泡，让点击正常跳回对应 App。关闭则此类状态仍会弹出气泡。\n- 点击外部收起：点击屏幕其他区域、在气泡上滑或再次点击时间均可收起。上滑气泡收起：点击其他区域不会收起且可正常操作页面，仅在气泡上滑或再次点击时间时收起。\n- 可自由开关天气、实时网速，以及充电、电池、CPU 频率、运行内存、存储空间、设备运行时间等紧凑信息卡片。开关即时生效，无需注销。\n- 在时间下方显示最近四个法定假期的倒计时（分两行，如“元旦 32天后 | 春节 67天后”）。内置法定节假日基线秒出，后台自动通过苹果官方日历及国内高速接口同步最新放假安排，每月最多检查一次，离线时使用本地缓存。\n- 注销会重启 SpringBoard 并让所有 App 冷启动，用于彻底刷新界面。上方开关本身即时生效，通常不需要注销。\n- 作者 zhuifeng · 快捷时间胶囊 1.5.7"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.5.7**\n- 开发者：zhuifeng"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **总开关**：启用快捷时间胶囊\n- **活动状态**：活动时不弹，放行给 App\n- **气泡交互**：收起方式\n- **显示模块**：顶部日期样式、更多工具\n- **节假日**：显示节假日倒计时\n- **日志**：运行日志\n- **注销**：立即注销（Respring）\n- ☕ 请我喝杯咖啡"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 开启后，点击状态栏左上角的时间即可弹出显示日期、时间与实时网速的气泡。开关即时生效，无需注销。\n- 开启后，当左上角时间变为彩色胶囊（正在导航、录音、通话、个人热点等后台活动）时，不弹出气泡，让点击正常跳回对应 App。关闭则此类状态仍会弹出气泡。\n- 点击外部收起：点击屏幕其他区域、在气泡上滑或再次点击时间均可收起。上滑气泡收起：点击其他区域不会收起且可正常操作页面，仅在气泡上滑或再次点击时间时收起。\n- 可自由开关天气、实时网速，以及充电、电池、CPU 频率、运行内存、存储空间、设备运行时间等紧凑信息卡片。开关即时生效，无需注销。\n- 在时间下方显示最近四个法定假期的倒计时（分两行，如“元旦 32天后 | 春节 67天后”）。内置法定节假日基线秒出，后台自动通过苹果官方日历及国内高速接口同步最新放假安排，每月最多检查一次，离线时使用本地缓存。\n- 注销会重启 SpringBoard 并让所有 App 冷启动，用于彻底刷新界面。上方开关本身即时生效，通常不需要注销。\n- 作者 zhuifeng · 快捷时间胶囊 1.5.7"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.5.7**\n- 开发者：zhuifeng"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.5.7**\n- 总开关：启用快捷时间胶囊\n- 活动状态：活动时不弹，放行给 App\n- 气泡交互：收起方式\n- 显示模块：顶部日期样式、更多工具\n- 节假日：显示节假日倒计时\n- 日志：运行日志\n- 注销：立即注销（Respring）"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动"
-    }
-   ]
-  }
- ]
+  ]
 }

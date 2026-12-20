@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Kayoko 剪切板，基于「乌龙工作室」版进行修改。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- Enable Kayoko\n- 最大数量、保存文本、保存图片\n- Activation Methods、Favorites Sort Order、自动粘贴、Ignore Remote Replication、Always Show Favorites、Show Recorded Time (History)、Show Recorded Time (Favorites)\n- 播放音效、触发触感反馈\n- Height (Points)、Row Height (Points)\n- Add 2000 Random History Items"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- Direct and indirect Daemon assistance - uroboro and absidue\n- Bug fixes and iOS 16 support - Lessica\n- Testing - 0xilis, denial, flower and MrGcGamer\n- The “Prediction Bar” method displays custom suggestions on the “More Keyboard Keyplane” (123).\n- Try out your changes by typing, copying and pasting text."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**3.6.0-9**\n- 开发者：Alexandra Aurora Göttlicher"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Kayoko 剪切板，基于「乌龙工作室」版进行修改。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- Enable Kayoko\n- 最大数量、保存文本、保存图片\n- Activation Methods、Favorites Sort Order、自动粘贴、Ignore Remote Replication、Always Show Favorites、Show Recorded Time (History)、Show Recorded Time (Favorites)\n- 播放音效、触发触感反馈\n- Height (Points)、Row Height (Points)\n- Add 2000 Random History Items"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- Direct and indirect Daemon assistance - uroboro and absidue\n- Bug fixes and iOS 16 support - Lessica\n- Testing - 0xilis, denial, flower and MrGcGamer\n- The “Prediction Bar” method displays custom suggestions on the “More Keyboard Keyplane” (123).\n- Try out your changes by typing, copying and pasting text."
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**3.6.0-9**\n- 开发者：Alexandra Aurora Göttlicher"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**3.6.0-9**\n- Original Author：Source Code\n- Enable Kayoko\n- Maximum Amount\n- Save Text\n- Save Images\n- Activation Methods\n- Favorites Sort Order\n- Automatically Paste"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Kayoko 剪切板，基于「乌龙工作室」版进行修改"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools,menu or horizontal scrolling,compatible third-party bottom toolbars,and number/symbol flicks on supported Apple layouts (iOS 15-17)。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **0.1.4 · iOS 15–17**：Editing toolbar、Key flicks\n- **Toolbar layout**：Toolbar position、顶部按钮、Overflow style、Button appearance、Button order\n- **Toolbar buttons**：密码、键盘、Select all、剪贴板、Move cursor left、Move cursor right、Clear input、Common phrases\n- **Common phrases**：Manage common phrases\n- **键盘**：Test text、Restore stock behavior\n- **Banana community**：Copy Banana repository"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- Keeps the native iPhone keyboard. First installation starts disabled. Enable FlickBar manually in Settings."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.1.4**\n- 开发者：Banana"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools,menu or horizontal scrolling,compatible third-party bottom toolbars,and number/symbol flicks on supported Apple layouts (iOS 15-17)。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **0.1.4 · iOS 15–17**：Editing toolbar、Key flicks\n- **Toolbar layout**：Toolbar position、顶部按钮、Overflow style、Button appearance、Button order\n- **Toolbar buttons**：密码、键盘、Select all、剪贴板、Move cursor left、Move cursor right、Clear input、Common phrases\n- **Common phrases**：Manage common phrases\n- **键盘**：Test text、Restore stock behavior\n- **Banana community**：Copy Banana repository"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- Keeps the native iPhone keyboard. First installation starts disabled. Enable FlickBar manually in Settings."
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.1.4**\n- 开发者：Banana"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.1.4**\n- 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入\n- Keep the native iPhone keyboard with customizable editing tools,menu or horizontal scrolling,compatible third-party bottom toolbars,and number/symbol flicks on supported Apple layouts (iOS 15-17)"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools,menu or horizontal scrolling,compatible third-party bottom toolbars,and number/symbol flicks on supported Apple layouts (iOS 15-17)"
-    }
-   ]
-  }
- ]
+  ]
 }

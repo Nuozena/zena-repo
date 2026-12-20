@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Independent Arc-X fullscreen app launcher。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **连续调节参数**：调节条粗细、填充占比、长按触发时间、开灯默认亮度\n- **联动打开**：从PullOver X打开\n- **触发与菜单**：启用这一组手势、调试模式、录屏过滤、Arc触发区 ▸、触发位置、对称镜像、手势识别区、X 轴偏移、Y 轴偏移、半径大小、矩形长度、矩形高度、矩形圆角、Arc菜单区 ▸、应用图标形状、应用图标占比（%）、圆形背景透明度（%）、竖屏对角线偏移（pt）、横屏非刘海侧偏移（pt）、刘海／灵动岛侧偏移（pt）、第一排数量、图标大小、图标间隙、竖屏菜单缩放（%）、横屏菜单缩放（%）、ARC 弹簧动画、弹簧阻尼、显示选中图标、ARC 音效、ARC 背景、背景透明度\n- **维护**：恢复自定义参数\n- **Arc-X 1.1.3**：启用Arc-X\n- **应用与菜单顺序**：选择应用程序、选择菜单顺序\n- **系统控制**：选择系统快捷、选择动态动作\n- **触发与菜单自定义**：Arc-X竖屏参数、Arc-X横屏参数、Arc-X联动对象\n- **Arc-X视图优先级调整**：视图优先级\n- **配置**：导出Arc-X配置、导入Arc-X配置、恢复Arc-X配置\n- **高级兼容**：UIKit触发区回退\n- **关于**：开发者"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 关闭时保持全屏打开。开启后通过PullOver X实际的后台启动与原生临时托管接口打开普通App，支持目标未运行时冷启动；系统快捷和动态动作不变。\n- 独立弧形启动器，默认全屏打开，可选联动托管。\n- 已启用应用在列表前面；完整菜单顺序在“选择菜单顺序”中统一调整。\n- “至高无上”使用很高的普通窗口层级，不保证盖过iOS安全界面，也不取消锁屏保护。自定义默认46，范围0～2200。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.1.3**\n- 开发者：Tsangbaby"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Independent Arc-X fullscreen app launcher。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **连续调节参数**：调节条粗细、填充占比、长按触发时间、开灯默认亮度\n- **联动打开**：从PullOver X打开\n- **触发与菜单**：启用这一组手势、调试模式、录屏过滤、Arc触发区 ▸、触发位置、对称镜像、手势识别区、X 轴偏移、Y 轴偏移、半径大小、矩形长度、矩形高度、矩形圆角、Arc菜单区 ▸、应用图标形状、应用图标占比（%）、圆形背景透明度（%）、竖屏对角线偏移（pt）、横屏非刘海侧偏移（pt）、刘海／灵动岛侧偏移（pt）、第一排数量、图标大小、图标间隙、竖屏菜单缩放（%）、横屏菜单缩放（%）、ARC 弹簧动画、弹簧阻尼、显示选中图标、ARC 音效、ARC 背景、背景透明度\n- **维护**：恢复自定义参数\n- **Arc-X 1.1.3**：启用Arc-X\n- **应用与菜单顺序**：选择应用程序、选择菜单顺序\n- **系统控制**：选择系统快捷、选择动态动作\n- **触发与菜单自定义**：Arc-X竖屏参数、Arc-X横屏参数、Arc-X联动对象\n- **Arc-X视图优先级调整**：视图优先级\n- **配置**：导出Arc-X配置、导入Arc-X配置、恢复Arc-X配置\n- **高级兼容**：UIKit触发区回退\n- **关于**：开发者"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 关闭时保持全屏打开。开启后通过PullOver X实际的后台启动与原生临时托管接口打开普通App，支持目标未运行时冷启动；系统快捷和动态动作不变。\n- 独立弧形启动器，默认全屏打开，可选联动托管。\n- 已启用应用在列表前面；完整菜单顺序在“选择菜单顺序”中统一调整。\n- “至高无上”使用很高的普通窗口层级，不保证盖过iOS安全界面，也不取消锁屏保护。自定义默认46，范围0～2200。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.1.3**\n- 开发者：Tsangbaby"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.1.3**\n- 连续调节参数：调节条粗细、填充占比、长按触发时间、开灯默认亮度\n- 联动打开：从PullOver X打开\n- 触发与菜单：启用这一组手势、调试模式、录屏过滤、Arc触发区 ▸、触发位置、对称镜像\n- 维护：恢复自定义参数\n- Arc-X 1.1.3：启用Arc-X\n- 应用与菜单顺序：选择应用程序、选择菜单顺序\n- 系统控制：选择系统快捷、选择动态动作\n- 触发与菜单自定义：Arc-X竖屏参数、Arc-X横屏参数、Arc-X联动对象"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Independent Arc-X fullscreen app launcher"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "系统相机App简单优化，使用了一些PoomSmart的开源代码。\n**插件形态**：设置面板开关\n\n**作用范围**：等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **相机界面设置**：相机全屏模式\n- **便捷切换镜头**：双击切换镜头\n- **拍照快门声音**：禁用快门声音\n- **录制暂停恢复**：暂停恢复按钮\n- **视频录制配置**：快速更改配置\n- **快速启用手电**：快速开关手电\n- **视频录制时间**：录制显示毫秒、时间格式设置\n- **相机模式设置**：自定相机模式、相机模式设置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**版本演进**\n\n**0.0.1-5**\n- 新增取景框全屏功能\n- 新增双击取景框切换前后摄像头功能\n- 新增禁用拍照快门声功能"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.0.1-5**\n- 开发者：PoomSmart & SINI"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "系统相机App简单优化，使用了一些PoomSmart的开源代码。\n**插件形态**：设置面板开关\n\n**作用范围**：等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **相机界面设置**：相机全屏模式\n- **便捷切换镜头**：双击切换镜头\n- **拍照快门声音**：禁用快门声音\n- **录制暂停恢复**：暂停恢复按钮\n- **视频录制配置**：快速更改配置\n- **快速启用手电**：快速开关手电\n- **视频录制时间**：录制显示毫秒、时间格式设置\n- **相机模式设置**：自定相机模式、相机模式设置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**版本演进**\n\n**0.0.1-5**\n- 新增取景框全屏功能\n- 新增双击取景框切换前后摄像头功能\n- 新增禁用拍照快门声功能"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.0.1-5**\n- 开发者：PoomSmart & SINI"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.0.1-5**\n- 新增取景框全屏功能\n- 新增双击取景框切换前后摄像头功能\n- 新增禁用拍照快门声功能"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- **0.0.1-5**：新增取景框全屏功能\n- **0.0.1-5**：新增双击取景框切换前后摄像头功能\n- **0.0.1-5**：新增禁用拍照快门声功能"
-    }
-   ]
-  }
- ]
+  ]
 }

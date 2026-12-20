@@ -1,1 +1,10 @@
-- Kayoko 剪切板，基于「乌龙工作室」版进行修改
+### 3.6.0-9
+
+- Original Author：Source Code
+- Enable Kayoko
+- Maximum Amount
+- Save Text
+- Save Images
+- Activation Methods
+- Favorites Sort Order
+- Automatically Paste

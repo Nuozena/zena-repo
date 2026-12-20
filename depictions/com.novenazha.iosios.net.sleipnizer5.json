@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "convenient faster browsing with gestures暂时没汉化，自己截图翻译，内容太多，后面更新汉化！这是一款Safari浏览器手势插件，多种手势，非常好用！有需要的下载。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：Safari 浏览器、桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **3D Touch**：3D Touch Action\n- Activator Method\n- Add Action...\n- Sensitivity (pt)\n- **\"L\" Letter Gestures**：UL Action、UR Action、DL Action、DR Action\n- **\"U\" Letter Gestures**：ULD Action、URD Action、DLU Action、DRU Action\n- **Glitchy Gestures**：Glitchy Gestures\n- **JavaScript**：Safari Bookmarklet\n- How to add bookmarklet to safari\n- **Glitchy Gestures**：UD Action、DU Action、DUD Action、UDU Action、L Action、R Action、LU Action、LD Action、RU Action、RD Action、LR Action、RL Action、Prevent L/R Gesture If Zoomed\n- Pull down to\n- Pull up to\n- Pull right to\n- Pull left to\n- OpenTabBG+ Enabled、SocialFormatter Enabled、SmartBannerKiller Enabled、AutoReader Enabled、键盘、InfiniRestoreTab Enabled、BookmarkLongPressMenu Enabled、FullScreenDisabler Enabled、TabCountLabel Enabled\n- **Action Events**：Letter Gestures、Pull Gestures、Tap Gestures、Action Panel、3D Touch\n- JavaScript、JavaScript\n- **One Finger**：Single Tap、双击、Triple Tap"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 3D Touch action required 3D Touch capable devices. Invoke action via strong press on web page except link(A) or image(IMG) element that used by native preview feature.\n- Sleipnizer support Activator \"In Application\" mode. All of the Sleipnizer action via Activator are able to call when Safari is frontmost app.\n- U=Up, D=Down, L=Left, R=Right\n- The above list is Safari bookmarks that have \"javascript\" prefix. Sleipnizer will not change your bookmark even if modify your own code.\n- You have not any bookmarklet script in your bookmark of Safari. This JavaScript Action will be available when you have bookmarklet that have \"javascript\" prefix.\n- Glitchy actions!! You have been warned.\n- Sleipnir by Fenrir Inc.\n- If 'No Action', disappear image."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**12.0.1**\n- 开发者：r_plus"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "convenient faster browsing with gestures暂时没汉化，自己截图翻译，内容太多，后面更新汉化！这是一款Safari浏览器手势插件，多种手势，非常好用！有需要的下载。\n**插件形态**：控制中心模块 + 设置面板开关\n\n**作用范围**：Safari 浏览器、桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **3D Touch**：3D Touch Action\n- Activator Method\n- Add Action...\n- Sensitivity (pt)\n- **\"L\" Letter Gestures**：UL Action、UR Action、DL Action、DR Action\n- **\"U\" Letter Gestures**：ULD Action、URD Action、DLU Action、DRU Action\n- **Glitchy Gestures**：Glitchy Gestures\n- **JavaScript**：Safari Bookmarklet\n- How to add bookmarklet to safari\n- **Glitchy Gestures**：UD Action、DU Action、DUD Action、UDU Action、L Action、R Action、LU Action、LD Action、RU Action、RD Action、LR Action、RL Action、Prevent L/R Gesture If Zoomed\n- Pull down to\n- Pull up to\n- Pull right to\n- Pull left to\n- OpenTabBG+ Enabled、SocialFormatter Enabled、SmartBannerKiller Enabled、AutoReader Enabled、键盘、InfiniRestoreTab Enabled、BookmarkLongPressMenu Enabled、FullScreenDisabler Enabled、TabCountLabel Enabled\n- **Action Events**：Letter Gestures、Pull Gestures、Tap Gestures、Action Panel、3D Touch\n- JavaScript、JavaScript\n- **One Finger**：Single Tap、双击、Triple Tap"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 3D Touch action required 3D Touch capable devices. Invoke action via strong press on web page except link(A) or image(IMG) element that used by native preview feature.\n- Sleipnizer support Activator \"In Application\" mode. All of the Sleipnizer action via Activator are able to call when Safari is frontmost app.\n- U=Up, D=Down, L=Left, R=Right\n- The above list is Safari bookmarks that have \"javascript\" prefix. Sleipnizer will not change your bookmark even if modify your own code.\n- You have not any bookmarklet script in your bookmark of Safari. This JavaScript Action will be available when you have bookmarklet that have \"javascript\" prefix.\n- Glitchy actions!! You have been warned.\n- Sleipnir by Fenrir Inc.\n- If 'No Action', disappear image."
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**12.0.1**\n- 开发者：r_plus"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**12.0.1**\n- convenient faster browsing with gestures暂时没汉化，自己截图翻译，内容太多，后面更新汉化！这是一款Safari浏览器手势插件，多种手势，非常好用！有需要的下载\n- 3D Touch：3D Touch Action\n- \"L\" Letter Gestures：UL Action、UR Action、DL Action、DR Action\n- \"U\" Letter Gestures：ULD Action、URD Action、DLU Action、DRU Action\n- Glitchy Gestures：Glitchy Gestures\n- JavaScript Action：Safari Bookmarklet\n- JavaScript Action\n- Glitchy Gestures：UD Action、DU Action、DUD Action、UDU Action、L Action、R Action"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- convenient faster browsing with gestures暂时没汉化，自己截图翻译，内容太多，后面更新汉化！这是一款Safari浏览器手势插件，多种手势，非常好用！有需要的下载"
-    }
-   ]
-  }
- ]
+  ]
 }

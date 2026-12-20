@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Make your screen recording pill a dot。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **位置预览**：状态栏实时预览\n- **X 轴**：X 轴\n- **Y 轴**：Y 轴\n- **圆点大小**：圆点大小\n- **动画**：出现过渡动画"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 打开「状态栏实时预览」后，本页顶部状态栏会直接显示真实的小圆点和时间，拖动滑块即实时看到最终效果；离开设置页自动关闭。网格单位为状态栏点（pt），蓝线为原点，虚线为系统原胶囊，时间按实机尺寸绘制。\n- 录屏开始时圆点弹出、时间淡入。长按任意滑动条可输入精确数值。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.3.5**\n- 开发者：Tsangbaby"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Make your screen recording pill a dot。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard、设置\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **位置预览**：状态栏实时预览\n- **X 轴**：X 轴\n- **Y 轴**：Y 轴\n- **圆点大小**：圆点大小\n- **动画**：出现过渡动画"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 打开「状态栏实时预览」后，本页顶部状态栏会直接显示真实的小圆点和时间，拖动滑块即实时看到最终效果；离开设置页自动关闭。网格单位为状态栏点（pt），蓝线为原点，虚线为系统原胶囊，时间按实机尺寸绘制。\n- 录屏开始时圆点弹出、时间淡入。长按任意滑动条可输入精确数值。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.3.5**\n- 开发者：Tsangbaby"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.3.5**\n- 位置预览：状态栏实时预览\n- X 轴：X 轴\n- Y 轴：Y 轴\n- 圆点大小：圆点大小\n- 动画：出现过渡动画"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Make your screen recording pill a dot"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,45 +1,45 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Playing photos and videos in the album can produce picture-in-picture effects！在相册中播放照片视频可以画中画效果！_________仅测试，有问题请卸载。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：等 1 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.0.1**\n- 开发者：MiRO 来了老弟"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Playing photos and videos in the album can produce picture-in-picture effects！在相册中播放照片视频可以画中画效果！_________仅测试，有问题请卸载。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：等 1 个应用/进程\n\n**实现方式**：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.0.1**\n- 开发者：MiRO 来了老弟"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.1**\n- Playing photos and videos in the album can produce picture-in-picture effects！在相册中播放照片视频可以画中画效果！_________仅测试，有问题请卸载\n- 作用范围：mobileslideshow"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Playing photos and videos in the album can produce picture-in-picture effects！在相册中播放照片视频可以画中画效果！_________仅测试，有问题请卸载"
-    }
-   ]
-  }
- ]
+  ]
 }

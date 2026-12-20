@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则。\n**插件形态**：设置面板开关\n\n**作用范围**：等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **功能说明**：未单独设置 nice 时，此扩展跟随所属 App；CPU 跟随 App；其他规则已开；保存的回收优先级规则与生效状态分开显示：当前版本仅保存。档位因系统版本而异；0 = idle、-1 会实际写入默认档；已确认 %@/%@ 个已识别实例；nice 跟随所属 App；仅部分已识别的实例得到确认。统计分别保留未应用、待处理和未确认的结果；点按结果可查看详情。这里显示最近记录的检查结果，并非实时监控；删除已保存的规则，并请求恢复系统 CPU 限制\n- **可调项**：写入回调调用数、最近尝试批次、暂无应用、独立 · 开启、进程规则、读回符合目标，本次免写、检查时间未记录、记录实例数、最近检查结果、回执对应旧设置、是否进入写入执行器、未配置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.2.3**\n- 开发者：doimty"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则。\n**插件形态**：设置面板开关\n\n**作用范围**：等 1 个应用/进程\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **功能说明**：未单独设置 nice 时，此扩展跟随所属 App；CPU 跟随 App；其他规则已开；保存的回收优先级规则与生效状态分开显示：当前版本仅保存。档位因系统版本而异；0 = idle、-1 会实际写入默认档；已确认 %@/%@ 个已识别实例；nice 跟随所属 App；仅部分已识别的实例得到确认。统计分别保留未应用、待处理和未确认的结果；点按结果可查看详情。这里显示最近记录的检查结果，并非实时监控；删除已保存的规则，并请求恢复系统 CPU 限制\n- **可调项**：写入回调调用数、最近尝试批次、暂无应用、独立 · 开启、进程规则、读回符合目标，本次免写、检查时间未记录、记录实例数、最近检查结果、回执对应旧设置、是否进入写入执行器、未配置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.2.3**\n- 开发者：doimty"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.2.3**\n- 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则\n- 作用范围：Security\n- 安装后可在「设置」中调整各项参数"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则"
-    }
-   ]
-  }
- ]
+  ]
 }

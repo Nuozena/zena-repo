@@ -1,66 +1,66 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "在后台界面添加一个清除所有App的按钮。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **功能说明**：启用后你可以在下方自定义按钮背景的颜色；调整按钮内标题文本的大小；开启了对应开关的App为加入白名单,不会被清除,反之未开启对应开关App则会被清除；对应用列表进行过滤以快速找到想要找的App；进入白名单设置界面,开关打开的App为加入白名单；启用后点击清除按钮或者下滑卡片都不会清除白名单中的App；调整卡片下滑触发灵敏度,数值越小越容易触发,反之数值越大越难触发；启用后下滑后台界面的任意App卡片清除所有App,你可以自己选择下滑触发灵敏度\n- **可调项**：调整按钮的垂直位置、按钮高度设置、按钮触发方式、按钮垂直位置、自定背景颜色、选择背景颜色、调整按钮的宽度大小、按钮点击触发、调整按钮的高度大小、深色模糊背景、按钮标题颜色、选择触发方式、按钮标题大小、按钮布局设置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- QuickAppsKill 2025 ⓒ️ by思念变成海"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**版本演进**\n\n**0.0.1-14**\n- 在后台界面添加一个清除所有App的按钮\n- 作用范围：springboard\n- 安装后可在「设置」中调整各项参数\n**0.0.1-13**\n- 更新英语\n**0.0.1-12**\n- 添加本地化语言支持\n- 添加英语\n**0.0.1-10**\n- 稍微加大了一点点震动强度以提升手感，修复了偶现的触发两次震动的bug\n- 显示内存信息标签功能改为可以单独开启，不再依赖按钮功能\n- 提前异步加载App信息，提升流畅度\n- 其他代码优化\n**0.0.1-9**\n- 保留媒体应用功能回归\n**0.0.1-8**\n- 修复点击开关闪退的问题\n**0.0.1-7**\n- 白名单设置项界面优化\n- 新增应用列表过滤，可以选择已开启或者未开启\n**0.0.1-6**\n- 去除保留播放媒体的App的功能\n- 新增清除白名单功能，启用后可以设置不想被清除的App\n**0.0.1-5**\n- 新增下滑卡片清除，可以自定义下滑触发灵敏度\n**0.0.1-4**\n- 按钮触发方式新增可选项，可以选择点击或者长按触发\n**0.0.1-3**\n- 新增内存标签大小自定义\n- 优化设置项布局\n**0.0.1-2**\n- 新增显示内存信息的标签"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**0.0.1-14**\n- 开发者：SINI"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "在后台界面添加一个清除所有App的按钮。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **功能说明**：启用后你可以在下方自定义按钮背景的颜色；调整按钮内标题文本的大小；开启了对应开关的App为加入白名单,不会被清除,反之未开启对应开关App则会被清除；对应用列表进行过滤以快速找到想要找的App；进入白名单设置界面,开关打开的App为加入白名单；启用后点击清除按钮或者下滑卡片都不会清除白名单中的App；调整卡片下滑触发灵敏度,数值越小越容易触发,反之数值越大越难触发；启用后下滑后台界面的任意App卡片清除所有App,你可以自己选择下滑触发灵敏度\n- **可调项**：调整按钮的垂直位置、按钮高度设置、按钮触发方式、按钮垂直位置、自定背景颜色、选择背景颜色、调整按钮的宽度大小、按钮点击触发、调整按钮的高度大小、深色模糊背景、按钮标题颜色、选择触发方式、按钮标题大小、按钮布局设置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- QuickAppsKill 2025 ⓒ️ by思念变成海"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**版本演进**\n\n**0.0.1-13**\n- 更新英语\n**0.0.1-12**\n- 添加本地化语言支持\n- 添加英语\n**0.0.1-10**\n- 稍微加大了一点点震动强度以提升手感，修复了偶现的触发两次震动的bug\n- 显示内存信息标签功能改为可以单独开启，不再依赖按钮功能\n- 提前异步加载App信息，提升流畅度\n- 其他代码优化\n**0.0.1-9**\n- 保留媒体应用功能回归\n**0.0.1-8**\n- 修复点击开关闪退的问题\n**0.0.1-7**\n- 白名单设置项界面优化\n- 新增应用列表过滤，可以选择已开启或者未开启\n**0.0.1-6**\n- 去除保留播放媒体的App的功能"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**0.0.1-14**\n- 开发者：SINI"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.0.1-14**\n- 在后台界面添加一个清除所有App的按钮\n- 作用范围：springboard\n- 安装后可在「设置」中调整各项参数\n**0.0.1-13**\n- 更新英语\n**0.0.1-12**\n- 添加本地化语言支持\n- 添加英语\n**0.0.1-10**\n- 稍微加大了一点点震动强度以提升手感，修复了偶现的触发两次震动的bug\n- 显示内存信息标签功能改为可以单独开启，不再依赖按钮功能\n- 提前异步加载App信息，提升流畅度\n- 其他代码优化\n**0.0.1-9**\n- 保留媒体应用功能回归\n**0.0.1-8**\n- 修复点击开关闪退的问题\n**0.0.1-7**\n- 白名单设置项界面优化\n- 新增应用列表过滤，可以选择已开启或者未开启\n**0.0.1-6**\n- 去除保留播放媒体的App的功能\n- 新增清除白名单功能，启用后可以设置不想被清除的App\n**0.0.1-5**\n- 新增下滑卡片清除，可以自定义下滑触发灵敏度\n**0.0.1-4**\n- 按钮触发方式新增可选项，可以选择点击或者长按触发\n**0.0.1-3**\n- 新增内存标签大小自定义\n- 优化设置项布局\n**0.0.1-2**\n- 新增显示内存信息的标签"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- **0.0.1-13**：更新英语\n- **0.0.1-12**：添加本地化语言支持\n- **0.0.1-12**：添加英语\n- **0.0.1-10**：稍微加大了一点点震动强度以提升手感，修复了偶现的触发两次震动的bug\n- **0.0.1-10**：显示内存信息标签功能改为可以单独开启，不再依赖按钮功能\n- **0.0.1-10**：提前异步加载App信息，提升流畅度\n- **0.0.1-10**：其他代码优化\n- **0.0.1-9**：保留媒体应用功能回归\n- **0.0.1-8**：修复点击开关闪退的问题\n- **0.0.1-7**：白名单设置项界面优化\n- **0.0.1-7**：新增应用列表过滤，可以选择已开启或者未开启\n- **0.0.1-6**：去除保留播放媒体的App的功能\n- **0.0.1-6**：新增清除白名单功能，启用后可以设置不想被清除的App\n- **0.0.1-5**：新增下滑卡片清除，可以自定义下滑触发灵敏度\n- **0.0.1-4**：按钮触发方式新增可选项，可以选择点击或者长按触发"
-    }
-   ]
-  }
- ]
+  ]
 }

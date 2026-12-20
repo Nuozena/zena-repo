@@ -1,52 +1,52 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "给灵动岛的外框内框添加自定义颜色，通知背景颜色等。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **功能说明**：插件实际使用的文件,该文件丢失后会自动拷贝镜像文件；一键清除配置文件和镜像文件；镜像文件保存在系统目录,清除越狱不会丢失,用于恢复配置文件；灵动岛机型系统横幅来电窗口显示内容；通讯录列表里显示联系人头像；通讯录列表里显示联系人电话号码；始终使用这个SIM卡拨打电话,不会弹出选卡对话框询；双卡机型有二个卡的情况下仅显示一个拨打按纽\n- **可调项**：来电横幅显示、原始数据、视频教程、通讯录头像、通讯录号码、正在重拨%d...、自动重拨、自动重拨未接听的电话、固定SIM卡拨打电话、停止语音转文本、语音转文本、清除位置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.0.0.2-235**\n- 开发者：MoreColor"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "给灵动岛的外框内框添加自定义颜色，通知背景颜色等。\n**插件形态**：设置面板开关\n\n**作用范围**：系统 UI、桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **功能说明**：插件实际使用的文件,该文件丢失后会自动拷贝镜像文件；一键清除配置文件和镜像文件；镜像文件保存在系统目录,清除越狱不会丢失,用于恢复配置文件；灵动岛机型系统横幅来电窗口显示内容；通讯录列表里显示联系人头像；通讯录列表里显示联系人电话号码；始终使用这个SIM卡拨打电话,不会弹出选卡对话框询；双卡机型有二个卡的情况下仅显示一个拨打按纽\n- **可调项**：来电横幅显示、原始数据、视频教程、通讯录头像、通讯录号码、正在重拨%d...、自动重拨、自动重拨未接听的电话、固定SIM卡拨打电话、停止语音转文本、语音转文本、清除位置"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.0.0.2-235**\n- 开发者：MoreColor"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.0.2-235**\n- 给灵动岛的外框内框添加自定义颜色，通知背景颜色等\n- 作用范围：系统 UI、springboard\n- 安装后可在「设置」中调整各项参数"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 给灵动岛的外框内框添加自定义颜色，通知背景颜色等"
-    }
-   ]
-  }
- ]
+  ]
 }

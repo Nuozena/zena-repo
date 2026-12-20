@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "在主屏幕摇晃设备，图标会因重力感应下坠* 再次摇晃设备，将恢复原样* 长按桌面，图标会被吸引过去。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **物理主屏幕**：启用\n- **请勿使用**：请勿使用\n- **请勿使用 2**：请勿使用 2\n- **预设方案**：预设\n- **摇晃力度**：摇晃力度\n- **物理倍率**：物理倍率\n- **重力强度**：重力强度\n- **弹性**：弹性\n- **摩擦力**：摩擦力\n- **按住聚集**：按住聚集\n- **聚集模式**：聚集模式\n- **跟随响应**：跟随响应\n- **吸引强度**：吸引强度\n- **聚集甩出**：聚集甩出\n- **按住延迟**：按住延迟\n- 注销"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 摇动设备，释放图标。倾斜 iPad 控制重力，也可以按住屏幕让图标聚集在手指周围。\n- 选择完整的物理效果方案。稳重模式更加可控，经典模式为默认设置，混乱模式更加活跃，疯狂模式则是故意夸张的效果。\n- 控制重力启动时图标初始抛出的力度。左侧较轻柔，右侧会更强烈地将图标甩出。\n- 控制倾斜设备时图标受到重力加速的强度。左侧更轻盈，右侧更沉重。\n- 控制图标碰撞后的能量保留程度。左侧几乎不反弹，右侧弹性更强。\n- 控制图标与边界及彼此碰撞时的滑动阻力。左侧更滑，右侧减速更快。\n- 启用后，在物理效果运行时按住任意位置。移动手指，图标会聚集到手指周围。\n- 手指跟随使用原始螺旋聚集效果。惯性甩出会让图标向指定方向移动。单个图标吸引只吸引一个图标。直接拖拽图标可抓取、移动并甩出单个图标，而不会影响其他图标。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.9.0**\n- 开发者：Chloe"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "在主屏幕摇晃设备，图标会因重力感应下坠* 再次摇晃设备，将恢复原样* 长按桌面，图标会被吸引过去。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **物理主屏幕**：启用\n- **请勿使用**：请勿使用\n- **请勿使用 2**：请勿使用 2\n- **预设方案**：预设\n- **摇晃力度**：摇晃力度\n- **物理倍率**：物理倍率\n- **重力强度**：重力强度\n- **弹性**：弹性\n- **摩擦力**：摩擦力\n- **按住聚集**：按住聚集\n- **聚集模式**：聚集模式\n- **跟随响应**：跟随响应\n- **吸引强度**：吸引强度\n- **聚集甩出**：聚集甩出\n- **按住延迟**：按住延迟\n- 注销"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 摇动设备，释放图标。倾斜 iPad 控制重力，也可以按住屏幕让图标聚集在手指周围。\n- 选择完整的物理效果方案。稳重模式更加可控，经典模式为默认设置，混乱模式更加活跃，疯狂模式则是故意夸张的效果。\n- 控制重力启动时图标初始抛出的力度。左侧较轻柔，右侧会更强烈地将图标甩出。\n- 控制倾斜设备时图标受到重力加速的强度。左侧更轻盈，右侧更沉重。\n- 控制图标碰撞后的能量保留程度。左侧几乎不反弹，右侧弹性更强。\n- 控制图标与边界及彼此碰撞时的滑动阻力。左侧更滑，右侧减速更快。\n- 启用后，在物理效果运行时按住任意位置。移动手指，图标会聚集到手指周围。\n- 手指跟随使用原始螺旋聚集效果。惯性甩出会让图标向指定方向移动。单个图标吸引只吸引一个图标。直接拖拽图标可抓取、移动并甩出单个图标，而不会影响其他图标。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.9.0**\n- 开发者：Chloe"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.9.0**\n- 在主屏幕摇晃设备，图标会因重力感应下坠* 再次摇晃设备，将恢复原样* 长按桌面，图标会被吸引过去\n- 物理主屏幕：启用\n- 请勿使用：请勿使用\n- 请勿使用 2：请勿使用 2\n- 预设方案：预设\n- 摇晃力度：摇晃力度\n- 物理倍率：物理倍率\n- 重力强度：重力强度"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 在主屏幕摇晃设备，图标会因重力感应下坠* 再次摇晃设备，将恢复原样* 长按桌面，图标会被吸引过去"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Easy app shortcuts这是一款应用快捷方式的插件，效果如截图所示，又一款鸡肋插件，虽然没啥用的插件，不然小编要扣工资的。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- Menu Direction、Menu Blur、背景、Use Icon Limit\n- **App Selection**：黑名单\n- **Icon Badges**：Use Badges、图标颜色\n- Reset All Settings\n- **菜单外观**：隐藏背景\n- **应用程序图标**：显示通知点\n- **黑名单**：选择列入黑名单的应用程序"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- Selecting down as activation direction will also disable the homescreen Spotlight gesture"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**2.1**\n- 开发者：MTAC"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "Easy app shortcuts这是一款应用快捷方式的插件，效果如截图所示，又一款鸡肋插件，虽然没啥用的插件，不然小编要扣工资的。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- Menu Direction、Menu Blur、背景、Use Icon Limit\n- **App Selection**：黑名单\n- **Icon Badges**：Use Badges、图标颜色\n- Reset All Settings\n- **菜单外观**：隐藏背景\n- **应用程序图标**：显示通知点\n- **黑名单**：选择列入黑名单的应用程序"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- Selecting down as activation direction will also disable the homescreen Spotlight gesture"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**2.1**\n- 开发者：MTAC"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**2.1**\n- Easy app shortcuts这是一款应用快捷方式的插件，效果如截图所示，又一款鸡肋插件，虽然没啥用的插件，不然小编要扣工资的\n- App Selection：Blacklisted Apps\n- Icon Badges：Use Badges、Use Icon Color\n- 菜单外观：隐藏背景\n- 应用程序图标：显示通知点\n- 黑名单：选择列入黑名单的应用程序"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Easy app shortcuts这是一款应用快捷方式的插件，效果如截图所示，又一款鸡肋插件，虽然没啥用的插件，不然小编要扣工资的"
-    }
-   ]
-  }
- ]
+  ]
 }

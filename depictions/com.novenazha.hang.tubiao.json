@@ -1,59 +1,59 @@
 {
- "class": "DepictionTabView",
- "minVersion": "0.4",
- "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
- "tintColor": "#A2E9FC",
- "tabs": [
-  {
-   "class": "DepictionStackView",
-   "tabname": "角色详情",
-   "views": [
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+  "tintColor": "#A2E9FC",
+  "tabs": [
     {
-     "class": "DepictionButtonView",
-     "text": "欢迎使用诺泽娜的越狱源",
-     "action": "",
-     "tintColor": "#A2E9FC"
+      "class": "DepictionStackView",
+      "tabname": "角色详情",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "欢迎使用诺泽娜的越狱源",
+          "action": "",
+          "tintColor": "#A2E9FC"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "自定义锁屏时间/日期位置与大小。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**功能一览**\n\n- **功能开关**：启用插件\n- **高度调节**：时间高度、日期高度\n- **左右偏移**：时间左右偏移、日期左右偏移\n- **大小调节**：时间大小、日期大小\n- 重启 SpringBoard"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**补充说明**\n\n- 高度是父视图内的 Y 坐标，数值越大越靠下。可直接输入，点键盘“完成”保存；后面的 − / + 每次调节 1。\n- 0 为原生水平位置；负数向左，正数向右。时间和日期独立调节，范围 −600～600。\n- 修改后锁屏查看；关闭插件会撤回本插件的字体、缩放和位置修改。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 当前版本：**1.2**\n- 开发者：航"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "自定义锁屏时间/日期位置与大小。\n**插件形态**：设置面板开关\n\n**作用范围**：桌面 SpringBoard\n\n**使用方式**：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**功能一览**\n\n- **功能开关**：启用插件\n- **高度调节**：时间高度、日期高度\n- **左右偏移**：时间左右偏移、日期左右偏移\n- **大小调节**：时间大小、日期大小\n- 重启 SpringBoard"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "**补充说明**\n\n- 高度是父视图内的 Y 坐标，数值越大越靠下。可直接输入，点键盘“完成”保存；后面的 − / + 每次调节 1。\n- 0 为原生水平位置；负数向左，正数向右。时间和日期独立调节，范围 −600～600。\n- 修改后锁屏查看；关闭插件会撤回本插件的字体、缩放和位置修改。"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "版本信息"
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 当前版本：**1.2**\n- 开发者：航"
+      "class": "DepictionStackView",
+      "tabname": "抽取记录",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.2**\n- 功能开关：启用插件\n- 高度调节：时间高度、日期高度\n- 左右偏移：时间左右偏移、日期左右偏移\n- 大小调节：时间大小、日期大小"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "class": "DepictionStackView",
-   "tabname": "抽取记录",
-   "views": [
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- 自定义锁屏时间/日期位置与大小"
-    }
-   ]
-  }
- ]
+  ]
 }
