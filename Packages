@@ -19427,24 +19427,7 @@ Size: 239860
 MD5sum: b1222d1e0a1bcf3dea04925ed58d790e
 SHA1: 683a6151de8e80a6e16b501b4f865f760ba59313
 SHA256: c26e2714644eb73379232110071505db96b048702b3a17b0a4822346628db2b3
-Installed-Size: 1220Package: com.novenazha.jkclub.app
-Name: JKClub
-Version: 1.0.9
-Architecture: iphoneos-arm64
-Section: 实用工具
-Author: JKClub
-Maintainer: 诺泽娜
-Depends: firmware (>= 15.0)
-Conflicts: com.jkclub.app
-Replaces: com.jkclub.app
-Description: JKClub
- 插件形态：注入式插件，无独立设置面板
- 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
-Size: 1192340
-MD5sum: 3c6abea0925e7e1f04bfed2f44992c34
-SHA1: 35bf14a2213ecc2444f57ab3b8aec1b5bcabd817
-SHA256: f4124ebad10326d31563e3d296a47b364d790ed35fdc5788203bdaf2aa7320bc
-Installed-Size: 2420
+Installed-Size: 1220
 
 Package: com.novenazha.kernelrw.adytum
 Name: Adytum
