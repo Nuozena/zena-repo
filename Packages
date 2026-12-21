@@ -25634,8 +25634,8 @@ Maintainer: 诺泽娜
 Description: 这个越狱源本来是泽娜自己用的，但是有很多小伙伴想要越狱设备的插件，所以就公开了；有时间的话就会搬运一些插件，或者是自己写一些；泽娜也只是个普通人，平日里还要上班呢，所以可能没时间上架新的插件；请大家不要责怪泽娜～︎♥︎
 Tag: cydia::commercial, role::cydia
 Icon: https://nuozena.github.io/zena-repo/CydiaIcon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.html?v=1.0.c74527ca
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.json?v=1.0.7d975cd4
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.html?v=1.0.cfd8b9ac
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zena.json?v=1.0.ec7c49bb
 Filename: debs/com.novenazha.zena_1.0_iphoneos-arm64.deb
 Size: 1000
 MD5sum: e138d3b492176164c2c00a043372e9af
@@ -26598,8 +26598,8 @@ Maintainer: 诺泽娜
 Description: 这个越狱源本来是泽娜自己用的，但是有很多小伙伴想要越狱设备的插件，所以就公开了；有时间的话就会搬运一些插件，或者是自己写一些；泽娜也只是个普通人，平日里还要上班呢，所以可能没时间上架新的插件；请大家不要责怪泽娜～︎♥︎
 Tag: cydia::commercial
 Icon: https://nuozena.github.io/zena-repo/CydiaIcon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.html?v=1.0.c74527ca
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.json?v=1.0.7d975cd4
+Depiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.html?v=1.0.cfd8b9ac
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/gsc.novenazha.zena.json?v=1.0.ec7c49bb
 Filename: debs/gsc.novenazha.zena_1.0_iphoneos-arm64.deb.unavailable
 Size: 988
 MD5sum: 92c37b7e48f2df2d922a806f2933cf32
