@@ -1,13 +1,57 @@
 {
- "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
  "tintColor": "#A2E9FC",
  "tabs": [
   {
-   "title": "详情",
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
    "views": [
     {
-     "markdown": "强制关闭系统与应用弹出的提示窗口，例如授权弹窗、App 签名到期弹窗等。\n\n若在当前系统版本上无效，通常是尚未适配，等待插件更新即可。",
-     "title": "屏蔽软件弹窗"
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "强制关闭系统与应用弹出的提示窗口，例如授权弹窗、App 签名到期弹窗等。\n\n若在当前系统版本上无效，通常是尚未适配，等待插件更新即可。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：全局（系统与应用弹窗）\n\n**使用方式**：安装后自动生效，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **强制关闭弹窗**：拦截并强制关闭系统与应用弹出的提示窗口\n- **授权弹窗**：屏蔽应用首次授权请求弹窗\n- **签名到期弹窗**：清除签名到期提示窗口"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 若在当前系统版本上无效，通常是插件尚未适配该版本，等待更新即可。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.0**\n- 适用架构：Rootless（iphoneos-arm64）\n- 作者：lenglengyu"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.0.0\n\n- 强制关闭授权类系统弹窗\n- 关闭 App 签名到期等提示窗口\n- 部分系统版本需等待适配"
     }
    ]
   }

@@ -1,13 +1,57 @@
 {
- "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
  "tintColor": "#A2E9FC",
  "tabs": [
   {
-   "title": "详情",
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
    "views": [
     {
-     "markdown": "一款界面美观的定时器与闹钟应用，界面与功能均可个性化自定义，闹钟提醒方式多样。",
-     "title": "BetterAlarm 个性闹钟"
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "一款界面美观的定时器与闹钟应用，界面与功能均可个性化自定义，闹钟提醒方式多样。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：全局（主屏与后台计时）\n\n**使用方式**：安装后打开时钟应用使用，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **界面美化**：闹钟与计时器界面可个性化定制\n- **提醒方式**：多种提醒方式，支持自定义铃声\n- **中文化**：界面已汉化，中文可直接使用"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 自定义铃声需系统已导入对应音频文件。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.4.1**\n- 适用架构：Rootless（iphoneos-arm64）\n- 作者：NoisyFlake"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.4.1\n\n- 闹钟与计时器界面可个性化定制\n- 多种提醒方式，支持自定义铃声\n- 界面已汉化，中文可用"
     }
    ]
   }

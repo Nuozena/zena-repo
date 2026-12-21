@@ -1,13 +1,57 @@
 {
- "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
  "tintColor": "#A2E9FC",
  "tabs": [
   {
-   "title": "详情",
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
    "views": [
     {
-     "markdown": "为应用添加 Touch ID（面容 ID）锁定验证，类似 iOS 18 自带的安全功能。开启后长按 App 图标即可为其单独加锁。",
-     "title": "LockTouchX 应用锁"
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "为应用添加 Touch ID（面容 ID）锁定验证，类似 iOS 18 自带的安全功能。开启后长按 App 图标即可为其单独加锁。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：全局（主屏 App 图标）\n\n**使用方式**：安装后在主屏长按目标 App 图标即可为它加锁，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **应用加锁**：为指定应用添加 Touch ID / 面容 ID 锁定验证\n- **长按入口**：长按 App 图标即可单独加锁\n- **独立密码**：每个应用可设置独立的验证方式"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 类似 iOS 18 自带的应用锁定功能，锁定的应用需通过生物识别或密码验证后才能打开。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.3-18+debug**\n- 适用架构：Rootless（iphoneos-arm64）\n- 作者：MrDeNsor"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.3-18+debug\n\n- 可为任意 App 单独添加生物识别锁\n- 长按 App 图标即可开启锁定\n- 类似系统自带的应用锁功能"
     }
    ]
   }

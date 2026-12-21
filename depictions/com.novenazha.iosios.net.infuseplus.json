@@ -1,13 +1,57 @@
 {
- "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
  "tintColor": "#A2E9FC",
  "tabs": [
   {
-   "title": "详情",
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
    "views": [
     {
-     "markdown": "Infuse 播放器增强插件，开放原本需要付费的专业功能，并可自定义播放与通知中心表现。",
-     "title": "Infuse Plus 播放器增强"
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Infuse 播放器增强插件，开放原本需要付费的专业功能，并可自定义播放与通知中心表现。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：Infuse 播放器 App\n\n**使用方式**：安装后打开 Infuse 即可生效，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **专业功能开放**：开放原本需要付费的专业功能\n- **播放自定义**：自定义播放表现与相关选项\n- **通知中心表现**：可调整通知中心内的显示方式"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 仅作用于 Infuse 播放器 App。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**2.6**\n- 适用架构：Rootless（iphoneos-arm64）\n- 作者：dvntm"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 2.6\n\n- 强制后台播放，专业功能解锁\n- 双击播放/暂停手势\n- 自定义搜索跳转时长与播放速度\n- 播放设置菜单中支持音量增强\n- 通知中心可自定义海报与名称"
     }
    ]
   }

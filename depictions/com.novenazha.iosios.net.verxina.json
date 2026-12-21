@@ -1,13 +1,57 @@
 {
- "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
  "tintColor": "#A2E9FC",
  "tabs": [
   {
-   "title": "详情",
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
    "views": [
     {
-     "markdown": "扩展坞增强插件，让 Dock 栏更好用：可打开应用、应用资料库与 URL Scheme、控制媒体播放、查看电池信息，并能从扩展坞弹出。",
-     "title": "Verxina 拓展 Dock"
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "扩展坞增强插件，让 Dock 栏更好用：可打开应用、应用资料库与 URL Scheme、控制媒体播放、查看电池信息，并能从扩展坞弹出。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：全局（主屏与系统界面）\n\n**使用方式**：安装后自动生效，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **界面定制**：提供主屏与系统界面的定制项\n- **主题支持**：配合主题资源使用\n- **细节调整**：多项可调参数可按需修改"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 效果与系统版本、主题资源相关，个别系统上表现可能有差异。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0**\n- 适用架构：Rootless（iphoneos-arm64）\n- 作者：uz.ra"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.0\n\n- Dock 可直接打开应用、应用资料库与 URL Scheme\n- 支持媒体播放控制与电池信息查看\n- 可从扩展坞弹出对应内容"
     }
    ]
   }

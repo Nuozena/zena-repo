@@ -1,13 +1,57 @@
 {
- "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
  "tintColor": "#A2E9FC",
  "tabs": [
   {
-   "title": "详情",
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
    "views": [
     {
-     "markdown": "功能完整的智能截图工具，支持长截图、标注编辑、OCR 文字识别等，并修复了 OCR 识图问题。插件自带中文界面。\n\n与 Snapper 2 等旧版截图插件互相冲突，请二选一安装。",
-     "title": "Snapper 3 智能截图"
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "功能完整的智能截图工具，支持长截图、标注编辑、OCR 文字识别等，并修复了 OCR 识图问题。插件自带中文界面。\n\n与 Snapper 2 等旧版截图插件互相冲突，请二选一安装。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：全局（主屏与多任务界面）\n\n**使用方式**：安装后打开 Snapper 3 即可使用，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **截图编辑**：截图后可直接进入编辑流程\n- **标注工具**：提供标注与绘制能力\n- **多系统兼容**：适配多种 iOS 版本"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 若出现闪退，多为系统版本更新导致，等待适配即可。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.2**\n- 适用架构：Rootless（iphoneos-arm64）\n- 作者：Jonathan Winger-lang"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.0.2\n\n- 支持长截图、标注、编辑等完整截图流程\n- 内置 OCR 文字识别，1.0.2 起已修复识图问题\n- 自带中文界面\n- 与旧版截图插件冲突，同类插件请二选一"
     }
    ]
   }

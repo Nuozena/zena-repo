@@ -8280,8 +8280,8 @@ Section: 杂项收藏
 Author: 季伯腾
 Maintainer: Zena
 Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: byg.iosios.net.dateinfo
-Replaces: byg.iosios.net.dateinfo
+Conflicts: byg.iosios.net.dateinfo, com.jiboteng.weatherclock
+Replaces: byg.iosios.net.dateinfo, com.jiboteng.weatherclock
 Provides: byg.iosios.net.dateinfo
 Description: 点击状态栏时间弹出时间卡片，展示秒级时钟、实时网速、开机时长、充电功率与电池温度。可选开启天气预报：当前天气、体感温度、未来三天预报与穿衣提醒，按设置填写的天气城市查询。支持自定义卡片背景色与字体颜色；各信息项可在设置中独立开关，可填写个性名称。提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
  插件形态：设置面板开关
@@ -8303,10 +8303,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.dateinfo.html?v=2.3.7.678988fe
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.dateinfo.json?v=2.3.7.8792124e
 Filename: debs/com.novenazha.iosios.net.dateinfo_2.3.7_iphoneos-arm64.deb
-Size: 287612
-MD5sum: ead8f997f79457c4a7d666dc5d5460ef
-SHA1: 5cf8f33db7a7a6ec48cd7ce35b0af4a9015140b2
-SHA256: 124991e8ba1962d7a91776646f8701f72aecddda098bf3c3207a28641369e867
+Size: 287324
+MD5sum: 3f7e4b86387d376d858a376e80327b09
+SHA1: cc5e68d77602e97af56c65ad0beac14fc2ccc829
+SHA256: fb5fefb6d7fc2e702351d8573a91bcb6b10b8f6ba0146072933066e30cd5b0fb
 Installed-Size: 1452
 
 Package: com.novenazha.iosios.net.denyphotoalbumsllld.rootless
@@ -19437,46 +19437,7 @@ Size: 239860
 MD5sum: b1222d1e0a1bcf3dea04925ed58d790e
 SHA1: 683a6151de8e80a6e16b501b4f865f760ba59313
 SHA256: c26e2714644eb73379232110071505db96b048702b3a17b0a4822346628db2b3
-Installed-Size: 1220
-
-Package: com.novenazha.jiboteng.weatherclock
-Name: 时间卡片
-Version: 2.3.17
-Architecture: iphoneos-arm64
-Section: Tweaks
-Author: 季伯腾
-Maintainer: 诺泽娜
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.jiboteng.weatherclock
-Replaces: com.jiboteng.weatherclock
-Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
- 卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
- 系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
- 天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
- 节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
- 卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
- 交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
- 外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
- 触发热区可在设置中微调位置尺寸，带红色预览。
- 提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
- 插件形态：设置面板开关
- 作用范围：桌面 SpringBoard
- 使用方式：安装后进入「设置」→ 插件设置 → 对应插件名中调整各项参数
- 功能一览
- · ⚙️ 通用：启用插件
- · 🖐️ 呼出方式：点状态栏时间时的动作、卡片出现方式、放着不动，几秒后自动收起、点卡片外面的空白处收起、点一下卡片就收起、长按卡片进入设置
-Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.jiboteng.weatherclock.html?v=2.3.17.a8913456
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.jiboteng.weatherclock.json?v=2.3.17.f14e5693
-Filename: debs/com.novenazha.jiboteng.weatherclock_2.3.17_iphoneos-arm64.deb
-Size: 356932
-MD5sum: 9d5e8ac834f4f7e10538b2c48977b839
-SHA1: dd9474a19b0f8d52a55fc189943951cb3069856d
-SHA256: 887472ad1f57ef66547227f2ecfe5990bb4ce2cfaed58ef7fc6804d4d5ead766
-Installed-Size: 1852
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
-
-Package: com.novenazha.jkclub.app
+Installed-Size: 1220Package: com.novenazha.jkclub.app
 Name: JKClub
 Version: 1.0.9
 Architecture: iphoneos-arm64
@@ -20828,8 +20789,8 @@ Description: 将 LookInside 服务注入你选定的 App，这样你就能在 Ma
  · 功能说明：更改会在 App 下次启动时生效。已在运行的 App 需要先退出再重新打开；启用 LookInside；关闭后，所有 App 都不会载入 LookInside Server；已开启的 App 会在下次启动时载入 LookInside Server
  · 可调项：选择 App、系统 App
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lookinside.tweak.html?v=0.1.2.6367d6df
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lookinside.tweak.json?v=0.1.2.75bb519d
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lookinside.tweak.html?v=1.0.c144ae86
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lookinside.tweak.json?v=1.0.3da79a4c
 Filename: debs/com.novenazha.lookinside.tweak_0.1.2_iphoneos-arm64.deb
 Size: 905828
 MD5sum: 8114a69f907ec2168b399e8b92b77c83
@@ -23116,8 +23077,8 @@ Description: 锁屏界面相关的简单优化
  · 新增禁止录屏结束后的通知出现在锁屏或者通知中心
  0.0.1-11
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.lockscreenhelper.html?v=0.0.1-21.d13e4251
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.lockscreenhelper.json?v=0.0.1-21.c085d5ce
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.lockscreenhelper.html?v=1.0.f0b97921
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.lockscreenhelper.json?v=1.0.b6e67232
 Filename: debs/com.novenazha.sini921.lockscreenhelper_0.0.1-21_iphoneos-arm64.deb
 Size: 91296
 MD5sum: bca228c059de954f003fd96ed253f973
@@ -27040,22 +27001,18 @@ Depends: firmware (>= 11.0), mobilesubstrate
 Conflicts: apt.deonrepo.net.7days-antirevoke, byg.iosios.net.7days-antirevoke
 Replaces: apt.deonrepo.net.7days-antirevoke, byg.iosios.net.7days-antirevoke
 Provides: apt.deonrepo.net.7days-antirevoke
-Description: AntiRevoke 无视证书掉签
- .
- 企业证书掉签后，已安装的应用无法再打开，这个插件可以让企业证书应用忽略掉签限制，恢复正常使用。
- .
+Description: 企业证书掉签后，已安装的应用无法再打开，这个插件可以让企业证书应用忽略掉签限制，恢复正常使用。
+ 
  适合使用企业签名安装应用、又不想频繁重新签名的用户。
- .
- ---
- .
- - 当前版本：1.0
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：Deon
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（所有已安装应用）
+ 
+ **使用方式**：安装后自动生效，企业证书掉签的应用可直接重新打开，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.7days-antirevoke.html?v=1.0.368155dd
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.7days-antirevoke.json?v=1.0.26c5241d
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.7days-antirevoke.html?v=1.0.c0c83314
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.7days-antirevoke.json?v=1.0.617fc760
 Filename: debs/com.novenazha.iosios.net.7days-antirevoke_1.0_iphoneos-arm64.deb
 Size: 5340
 MD5sum: aca0a049a759c6bd6c15184fe808c146
@@ -27073,20 +27030,16 @@ Maintainer: 诺泽娜
 Depends: firmware (>= 5.0), mobilesubstrate
 Conflicts: byg.iosios.net.QDReader
 Replaces: byg.iosios.net.QDReader
-Description: 起点读书去广告加速
- .
- 针对起点读书 App 的优化插件，去除开屏广告，并让激励视频更快播放，减少等待时间。
- .
- ---
- .
- - 当前版本：0.1-1
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：iosrxwy
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 针对起点读书 App 的优化插件，去除开屏广告，并让激励视频更快播放，减少等待时间。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：起点读书 App
+ 
+ **使用方式**：安装后打开起点读书即可生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.qdreader.html?v=0.1-1.d91a71cc
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.qdreader.json?v=0.1-1.7177b4cb
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.qdreader.html?v=0.1-1.7c32ed38
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.qdreader.json?v=0.1-1.9bc52f83
 Filename: debs/com.novenazha.iosios.net.qdreader_0.1-1_iphoneos-arm64.deb
 Size: 104360
 MD5sum: f801551beae2e610ea6cb530082944ae
@@ -27104,20 +27057,16 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader
 Conflicts: byg.iosios.net.betteralarmrootless
 Replaces: byg.iosios.net.betteralarmrootless
-Description: BetterAlarm 个性闹钟
- .
- 一款界面美观的定时器与闹钟应用，界面与功能均可个性化自定义，闹钟提醒方式多样。
- .
- ---
- .
- - 当前版本：1.4.1
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：NoisyFlake
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 一款界面美观的定时器与闹钟应用，界面与功能均可个性化自定义，闹钟提醒方式多样。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（主屏与后台计时）
+ 
+ **使用方式**：安装后打开时钟应用使用，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.betteralarmrootless.html?v=1.4.1.2cf27b74
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.betteralarmrootless.json?v=1.4.1.c3237b2c
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.betteralarmrootless.html?v=1.4.1.6e1bf2fa
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.betteralarmrootless.json?v=1.4.1.d68f0953
 Filename: debs/com.novenazha.iosios.net.betteralarmrootless_1.4.1_iphoneos-arm64.deb
 Size: 297100
 MD5sum: 440dae5b79d0812eaf2918c79157a6b2
@@ -27135,22 +27084,18 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.novenazha.altlist
 Conflicts: com.zqbb.dynamic120hz, byg.iosios.net.dynamic120hz
 Replaces: byg.iosios.net.dynamic120hz
-Description: Dynamic 真皮 120Hz
- .
- 解锁 iPhone 屏幕原本被限制的动态刷新率，让 ProMotion 机型从 80Hz 提升到 120Hz，滑动与滚动更顺滑。
- .
+Description: 解锁 iPhone 屏幕原本被限制的动态刷新率，让 ProMotion 机型从 80Hz 提升到 120Hz，滑动与滚动更顺滑。
+ 
  注意：提高刷新率会增加一点耗电量，介意电量的用户请自行斟酌。
- .
- ---
- .
- - 当前版本：3.3.3-3k
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：zqbb
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（主屏与系统动画）
+ 
+ **使用方式**：安装后自动生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.dynamic120hz.html?v=3.3.3-3k.35c11132
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.dynamic120hz.json?v=3.3.3-3k.239c68ee
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.dynamic120hz.html?v=3.3.3-3k.243ba83d
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.dynamic120hz.json?v=3.3.3-3k.98955156
 Filename: debs/com.novenazha.iosios.net.dynamic120hz_3.3.3-3k_iphoneos-arm64.deb
 Size: 391756
 MD5sum: a64ea51fa9339141a70adbbb40141a9a
@@ -27168,20 +27113,16 @@ Maintainer: 诺泽娜
 Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5000)
 Conflicts: byg.iosios.net.neteasemusichook
 Replaces: byg.iosios.net.neteasemusichook
-Description: 网易云音乐增强
- .
- 针对网易云音乐 App 的增强插件，去除各处广告与限制项。
- .
- ---
- .
- - 当前版本：1.1
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：Acreson
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 针对网易云音乐 App 的增强插件，去除各处广告与限制项。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：网易云音乐 App
+ 
+ **使用方式**：安装后打开网易云音乐即可生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.neteasemusichook.html?v=1.1.5d685489
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.neteasemusichook.json?v=1.1.fce04d46
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.neteasemusichook.html?v=1.1.392e871d
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.neteasemusichook.json?v=1.1.90d7d02b
 Filename: debs/com.novenazha.iosios.net.neteasemusichook_1.1_iphoneos-arm64.deb
 Size: 5380
 MD5sum: b49e329d2ce8b340128c58128b0ff3a8
@@ -27199,22 +27140,18 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware(>=15.0), preferenceloader
 Conflicts: com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, byg.iosios.net.snapper3
 Replaces: byg.iosios.net.snapper3
-Description: Snapper 3 智能截图
- .
- 功能完整的智能截图工具，支持长截图、标注编辑、OCR 文字识别等，并修复了 OCR 识图问题。插件自带中文界面。
- .
+Description: 功能完整的智能截图工具，支持长截图、标注编辑、OCR 文字识别等，并修复了 OCR 识图问题。插件自带中文界面。
+ 
  与 Snapper 2 等旧版截图插件互相冲突，请二选一安装。
- .
- ---
- .
- - 当前版本：1.0.2
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：Jonathan Winger-lang
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（主屏与多任务界面）
+ 
+ **使用方式**：安装后打开 Snapper 3 即可使用，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.snapper3.html?v=1.0.2.1779f886
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.snapper3.json?v=1.0.2.76affa63
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.snapper3.html?v=1.0.2.5f6ad5a4
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.snapper3.json?v=1.0.2.865fbed7
 Filename: debs/com.novenazha.iosios.net.snapper3_1.0.2_iphoneos-arm64.deb
 Size: 911860
 MD5sum: 2dd0daf14b3dab58420542a97ca22039
@@ -27232,20 +27169,16 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: byg.iosios.net.locktouchxs
 Replaces: byg.iosios.net.locktouchxs
-Description: LockTouchX 应用锁
- .
- 为应用添加 Touch ID（面容 ID）锁定验证，类似 iOS 18 自带的安全功能。开启后长按 App 图标即可为其单独加锁。
- .
- ---
- .
- - 当前版本：1.3-18+debug
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：MrDeNsor
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 为应用添加 Touch ID（面容 ID）锁定验证，类似 iOS 18 自带的安全功能。开启后长按 App 图标即可为其单独加锁。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（主屏 App 图标）
+ 
+ **使用方式**：安装后在主屏长按目标 App 图标即可为它加锁，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.locktouchxs.html?v=1.3-18+debug.049f0f3d
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.locktouchxs.json?v=1.3-18+debug.20567d6f
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.locktouchxs.html?v=1.3-18+debug.f6cbd642
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.locktouchxs.json?v=1.3-18+debug.5f8735f5
 Filename: debs/com.novenazha.iosios.net.locktouchxs_1.3-18+debug_iphoneos-arm64.deb
 Size: 22156
 MD5sum: 67b01865f00d35df844ca1132fa4b343
@@ -27263,20 +27196,16 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: byg.iosios.net.better.bili
 Replaces: byg.iosios.net.better.bili
-Description: BetterBili 哔哩哔哩增强
- .
- 功能更全面的哔哩哔哩增强插件，支持港澳特别版与原版，包含净化精简与 4K 画质等多个注入组件。
- .
- ---
- .
- - 当前版本：2.3.3
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：LF
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 功能更全面的哔哩哔哩增强插件，支持港澳特别版与原版，包含净化精简与 4K 画质等多个注入组件。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：哔哩哔哩 App（含港澳特别版）
+ 
+ **使用方式**：安装后打开哔哩哔哩即可生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.better.bili.html?v=2.3.3.ec3f6ecc
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.better.bili.json?v=2.3.3.35539042
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.better.bili.html?v=2.3.3.0fd2bc14
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.better.bili.json?v=2.3.3.a6d0b6a5
 Filename: debs/com.novenazha.iosios.net.better.bili_2.3.3_iphoneos-arm64.deb
 Size: 6815492
 MD5sum: 78088f01b2b76989b20caa924f2cb092
@@ -27294,22 +27223,18 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: byg.iosios.net.wps.rootless
 Replaces: byg.iosios.net.wps.rootless
-Description: WPS Office 破解
- .
- 让 WPS Office 登录后直接获得超级会员权益，稻壳相关限制已解除。
- .
+Description: 让 WPS Office 登录后直接获得超级会员权益，稻壳相关限制已解除。
+ 
  测试版本为 V11.34.2，若新版本失效，请降级回 11.34.2 使用。
- .
- ---
- .
- - 当前版本：0.0.1
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：iOSign
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：WPS Office App
+ 
+ **使用方式**：安装后打开 WPS Office 即可生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.wps.rootless.html?v=0.0.1.5b95898b
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.wps.rootless.json?v=0.0.1.e0385163
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.wps.rootless.html?v=0.0.1.80f761cb
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.wps.rootless.json?v=0.0.1.34a5acad
 Filename: debs/com.novenazha.iosios.net.wps.rootless_0.0.1_iphoneos-arm64.deb
 Size: 3372
 MD5sum: 696a0614bbcb4e7b03ffeb5caffcc328
@@ -27327,20 +27252,16 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate
 Conflicts: com.dvntm.infuseplus, byg.iosios.net.infuseplus
 Replaces: byg.iosios.net.infuseplus
-Description: Infuse Plus 播放器增强
- .
- Infuse 播放器增强插件，开放原本需要付费的专业功能，并可自定义播放与通知中心表现。
- .
- ---
- .
- - 当前版本：2.6
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：dvntm
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: Infuse 播放器增强插件，开放原本需要付费的专业功能，并可自定义播放与通知中心表现。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：Infuse 播放器 App
+ 
+ **使用方式**：安装后打开 Infuse 即可生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.infuseplus.html?v=2.6.c871c5f1
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.infuseplus.json?v=2.6.761aca06
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.infuseplus.html?v=2.6.1044880d
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.infuseplus.json?v=2.6.4bb09da1
 Filename: debs/com.novenazha.iosios.net.infuseplus_2.6_iphoneos-arm64.deb
 Size: 498112
 MD5sum: b4d14536eaa01df67b62b9befc397b5d
@@ -27358,20 +27279,16 @@ Maintainer: 诺泽娜
 Depends: firmware (>= 13.0), mobilesubstrate
 Conflicts: cax.zhumi.ThemeManager.rootless, byg.iosios.net.ThemeManager.rootlesss
 Replaces: byg.iosios.net.ThemeManager.rootlesss
-Description: ThemeManager 微信主题
- .
- 微信主题管理插件，可在应用内切换与管理微信主题。多数主题需在插件方渠道获取，部分主题免费。
- .
- ---
- .
- - 当前版本：1.6.5
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：zhumi
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 微信主题管理插件，可在应用内切换与管理微信主题。多数主题需在插件方渠道获取，部分主题免费。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（主题与外观）
+ 
+ **使用方式**：安装后打开主题管理应用使用，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.thememanager.rootlesss.html?v=1.6.5.64cadb69
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.thememanager.rootlesss.json?v=1.6.5.09bd4451
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.thememanager.rootlesss.html?v=1.6.5.0a7ae604
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.thememanager.rootlesss.json?v=1.6.5.738279db
 Filename: debs/com.novenazha.iosios.net.thememanager.rootlesss_1.6.5_iphoneos-arm64.deb
 Size: 1923304
 MD5sum: 28c335b3ea376411d76a78ad75a8e8f6
@@ -27389,27 +27306,23 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Conflicts: byg.iosios.net.o2pro
 Replaces: byg.iosios.net.o2pro
-Description: o2Pro 分屏
- .
- 功能较多的分屏插件，目前免费开放了来电视频、灵动岛等部分功能，其余功能需付费激活。
- .
+Description: 注意，目前免费的只有来电视频功能，alive，还有一些灵动岛之类的功能！大家看清楚，据说以后会逐步开放新的功能！其他未免费功能开启可能导致安全模式！O2Pro 分屏，褒贬不一，具体功能可以看介绍，觉得不好的用户，下载测试之后觉得不行的可以卸载。
+ 
  提示：在未授权情况下强行开启付费功能可能导致进入安全模式，请谨慎尝试。
- .
- ---
- .
- - 当前版本：18.9.17-4
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：lzsxcl
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（主屏与多任务界面）
+ 
+ **使用方式**：安装后打开 o2Pro 即可使用，部分功能需付费激活
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.o2pro.html?v=18.9.17-4.7b6a7b33
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.o2pro.json?v=18.9.17-4.4246c2e1
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.o2pro.html?v=18.9.17-4.60437caa
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.o2pro.json?v=18.9.17-4.ff83546d
 Filename: debs/com.novenazha.iosios.net.o2pro_18.9.17-4_iphoneos-arm64.deb
-Size: 13285280
-MD5sum: 7b5ebf8ddd40c463b8fa6558a2ce6e07
-SHA1: 14f9bf315b3c07ae280e49b07b50351bad68863b
-SHA256: 4ec154841538095f55cb04e0d1caf0f11e95d02935acfc4ccb3869200acd6024
+Size: 13285820
+MD5sum: 3139f1d74813116e887af91205783493
+SHA1: 6a03ad6ad2b25d0728159e40eb7dbe146d04adce
+SHA256: 36a2e4c1bd738c7d8a8713623930da677b6c855d1bad8cc6d335f9edb9e1f23e
 Installed-Size: 32108
 
 Package: com.novenazha.iosios.net.verxina
@@ -27422,20 +27335,16 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, com.novenazha.nzn, openssl
 Conflicts: byg.iosios.net.verxina
 Replaces: byg.iosios.net.verxina
-Description: Verxina 拓展 Dock
- .
- 扩展坞增强插件，让 Dock 栏更好用：可打开应用、应用资料库与 URL Scheme、控制媒体播放、查看电池信息，并能从扩展坞弹出。
- .
- ---
- .
- - 当前版本：1.0
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：uz.ra
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 扩展坞增强插件，让 Dock 栏更好用：可打开应用、应用资料库与 URL Scheme、控制媒体播放、查看电池信息，并能从扩展坞弹出。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（主屏与系统界面）
+ 
+ **使用方式**：安装后自动生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.verxina.html?v=1.0.427c9801
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.verxina.json?v=1.0.51579aa8
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.verxina.html?v=1.0.80809bc9
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.verxina.json?v=1.0.b95d6198
 Filename: debs/com.novenazha.iosios.net.verxina_1.0_iphoneos-arm64.deb
 Size: 7482260
 MD5sum: 10f5b86612ba7efd1bb85a2977a25882
@@ -27453,20 +27362,16 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: byg.iosios.net.showmytouches
 Replaces: byg.iosios.net.showmytouches
-Description: ShowMyTouches 触摸轨迹
- .
- 在屏幕上显示触摸轨迹的插件，基于开源方案并增加了滑动轨迹效果，便于演示与录制操作过程。
- .
- ---
- .
- - 当前版本：1.2.1
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：dvntm & SINI
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 在屏幕上显示触摸轨迹的插件，基于开源方案并增加了滑动轨迹效果，便于演示与录制操作过程。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（屏幕显示层）
+ 
+ **使用方式**：安装后自动生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.showmytouches.html?v=1.2.1.af01035a
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.showmytouches.json?v=1.2.1.a951299e
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.showmytouches.html?v=1.2.1.edcb14ad
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.showmytouches.json?v=1.2.1.8626e197
 Filename: debs/com.novenazha.iosios.net.showmytouches_1.2.1_iphoneos-arm64.deb
 Size: 82972
 MD5sum: ee86576c4da9d4229b5f0b72fb532820
@@ -27484,20 +27389,16 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate
 Conflicts: byg.iosios.net.mango
 Replaces: byg.iosios.net.mango
-Description: Mango 芒果分屏
- .
- 功能较全的分屏插件，完整功能需授权激活；免费部分已包含液态玻璃、视频壁纸、双击锁屏、音量键锁屏等。
- .
- ---
- .
- - 当前版本：1.0.2-1
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：go
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 功能较全的分屏插件，完整功能需授权激活；免费部分已包含液态玻璃、视频壁纸、双击锁屏、音量键锁屏等。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（主屏与多任务界面）
+ 
+ **使用方式**：安装后打开 Mango 即可使用，需授权激活以使用完整功能
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.mango.html?v=1.0.2-1.746ef597
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.mango.json?v=1.0.2-1.d093aeeb
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.mango.html?v=1.0.2-1.ac6a7f8f
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.mango.json?v=1.0.2-1.7e238fbd
 Filename: debs/com.novenazha.iosios.net.mango_1.0.2-1_iphoneos-arm64.deb
 Size: 19914820
 MD5sum: 300b59540b47eb24235c9a927b31d24b
@@ -27515,20 +27416,16 @@ Maintainer: 诺泽娜
 Depends: firmware (>= 9.0), mobilesubstrate
 Conflicts: byg.iosios.net.bdtbnoads
 Replaces: byg.iosios.net.bdtbnoads
-Description: 百度贴吧 去广告
- .
- 针对百度贴吧 App 的去广告插件，覆盖启动广告、贴内广告、信息流推荐、直播入口、签到推荐弹窗等，并补充了长按保存视频与双击保存到相册的功能。
- .
- ---
- .
- - 当前版本：1.2-8
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：Netskao
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 针对百度贴吧 App 的去广告插件，覆盖启动广告、贴内广告、信息流推荐、直播入口、签到推荐弹窗等，并补充了长按保存视频与双击保存到相册的功能。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：百度贴吧 App
+ 
+ **使用方式**：安装后打开百度贴吧即可生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.bdtbnoads.html?v=1.2-8.764f48e2
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.bdtbnoads.json?v=1.2-8.3e38fc1c
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.bdtbnoads.html?v=1.2-8.ff988e40
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.bdtbnoads.json?v=1.2-8.46187671
 Filename: debs/com.novenazha.iosios.net.bdtbnoads_1.2-8_iphoneos-arm64.deb
 Size: 65680
 MD5sum: b45a66c9de9ae4780db68bdfa031cec0
@@ -27546,20 +27443,16 @@ Maintainer: 诺泽娜
 Depends: firmware (>= 11.0), mobilesubstrate
 Conflicts: byg.iosios.net.cnnoads
 Replaces: byg.iosios.net.cnnoads
-Description: 菜鸟 去广告
- .
- 针对菜鸟 App 的去广告插件，覆盖启动页、列表推荐、顶部横幅、随机悬浮推荐与底部发现入口等广告位。
- .
- ---
- .
- - 当前版本：1.2-1
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：Netskao
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 针对菜鸟 App 的去广告插件，覆盖启动页、列表推荐、顶部横幅、随机悬浮推荐与底部发现入口等广告位。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：菜鸟 App
+ 
+ **使用方式**：安装后打开菜鸟即可生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cnnoads.html?v=1.2-1.92ea44f7
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cnnoads.json?v=1.2-1.fc4b4118
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cnnoads.html?v=1.2-1.bcba5de5
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cnnoads.json?v=1.2-1.2d7059d5
 Filename: debs/com.novenazha.iosios.net.cnnoads_1.2-1_iphoneos-arm64.deb
 Size: 55888
 MD5sum: dca0d43ecaf7270dc9fae4f8c8aee378
@@ -27577,20 +27470,16 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: byg.iosios.net.aweme
 Replaces: byg.iosios.net.aweme
-Description: 抖音增强
- .
- 针对抖音 App 的增强插件，处理了图层失效与闪退问题，提供去广告、无水印下载与界面净化等能力。
- .
- ---
- .
- - 当前版本：1.0.7
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：SWING
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Description: 针对抖音 App 的增强插件，处理了图层失效与闪退问题，提供去广告、无水印下载与界面净化等能力。
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：抖音 App（com.ss.iphone.ugc.Aweme）
+ 
+ **使用方式**：安装后打开抖音即可生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.aweme.html?v=1.0.7.c369019f
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.aweme.json?v=1.0.7.210fc88e
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.aweme.html?v=1.0.7.e141713b
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.aweme.json?v=1.0.7.80f93603
 Filename: debs/com.novenazha.iosios.net.aweme_1.0.7_iphoneos-arm64.deb
 Size: 67964
 MD5sum: abae1d2a2c8a9b94624666b60f169def
@@ -27608,22 +27497,18 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
 Conflicts: byg.iosios.net.dismissalert-rootless
 Replaces: byg.iosios.net.dismissalert-rootless
-Description: 屏蔽软件弹窗
- .
- 强制关闭系统与应用弹出的提示窗口，例如授权弹窗、App 签名到期弹窗等。
- .
+Description: 强制关闭系统与应用弹出的提示窗口，例如授权弹窗、App 签名到期弹窗等。
+ 
  若在当前系统版本上无效，通常是尚未适配，等待插件更新即可。
- .
- ---
- .
- - 当前版本：1.0.0
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：lenglengyu
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（系统与应用弹窗）
+ 
+ **使用方式**：安装后自动生效，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.dismissalert-rootless.html?v=1.0.0.e1817f85
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.dismissalert-rootless.json?v=1.0.0.c025a2d8
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.dismissalert-rootless.html?v=1.0.0.22483ecc
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.dismissalert-rootless.json?v=1.0.0.e3bf3ca3
 Filename: debs/com.novenazha.iosios.net.dismissalert-rootless_1.0.0_iphoneos-arm64.deb
 Size: 108396
 MD5sum: 0c4f4bf1a78205af9377bc05bee7ef5d
@@ -27641,24 +27526,20 @@ Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, com.novenazha.altlist
 Conflicts: byg.iosios.net.qsyy
 Replaces: byg.iosios.net.qsyy
-Description: 悬浮工具箱
- .
- 一个功能集中的悬浮工具箱插件，可在设置中长按任意插件标题呼出设置面板。
- .
+Description: 一个功能集中的悬浮工具箱插件，可在设置中长按任意插件标题呼出设置面板。
+ 
  支持实时翻译插件界面语言（配合截图识字或 AI 翻译效率更高），可一次处理多个插件。另有修改通话时间与记录、修改联系人、隐藏设备实际信息、导入输入法词库、去广告等能力。
- .
+ 
  注意：高级功能需要付费激活。
- .
- ---
- .
- - 当前版本：2.2.2-5
- - 适用架构：Rootless（iphoneos-arm64）
- - 作者：来了老弟
- - 插件形态：注入式插件，无独立设置面板
- - 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+ 
+ **插件形态**：注入式插件，无独立设置面板
+ 
+ **作用范围**：全局（主屏与各应用界面）
+ 
+ **使用方式**：在设置中长按任意插件标题即可呼出设置面板，无需额外配置
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.qsyy.html?v=2.2.2-5.a4b26dbc
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.qsyy.json?v=2.2.2-5.f0fe8f02
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.qsyy.html?v=2.2.2-5.82b22601
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.qsyy.json?v=2.2.2-5.a0fd0ff8
 Filename: debs/com.novenazha.iosios.net.qsyy_2.2.2-5_iphoneos-arm64.deb
 Size: 2083392
 MD5sum: 6e8dfa3ee4418d121a55ed0ef251eea4
@@ -27687,3 +27568,46 @@ SHA1: 19eb9fbb809a38c7f6c7140f16dd8b434bd7aeeb
 SHA256: 53ad99fbee63f7f47f195a173f8d78dbfece75ffa91bd95a8c9d3112129930c9
 Installed-Size: 799
 
+Package: com.novenazha.jkclub.app
+Name: JKClub
+Version: 1.0.9
+Architecture: iphoneos-arm64
+Section: Utilities
+Author: JKClub
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0)
+Conflicts: com.jkclub.app
+Replaces: com.jkclub.app
+Description: JKClub
+ 插件形态：注入式插件，无独立设置面板
+ 实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.jkclub.app.html?v=1.0.9.a5f17e9a
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.jkclub.app.json?v=1.0.9.b1841274
+Filename: debs/com.novenazha.jkclub.app_1.0.9_iphoneos-arm64.deb
+Size: 1192340
+MD5sum: 3c6abea0925e7e1f04bfed2f44992c34
+SHA1: 35bf14a2213ecc2444f57ab3b8aec1b5bcabd817
+SHA256: f4124ebad10326d31563e3d296a47b364d790ed35fdc5788203bdaf2aa7320bc
+Installed-Size: 2420
+
+Package: com.novenazha.iosios.net.awemedownloadmedia
+Name: 抖音下载-Rootless
+Version: 1.1-8
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: Netskao
+Maintainer: 诺泽娜
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.netskao.awemedownloadmedia, byg.iosios.net.awemedownloadmedia
+Replaces: byg.iosios.net.awemedownloadmedia
+Description: 抖音下载插件，在抖音界面右下角显示下载按钮，支持无水印保存图片、视频与 LivePhoto。
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.awemedownloadmedia.html?v=1.1-8.ab96b0bc
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.awemedownloadmedia.json?v=1.1-8.2c4e5608
+Filename: debs/com.novenazha.iosios.net.awemedownloadmedia_1.1-8_iphoneos-arm64.deb
+Size: 146832
+MD5sum: 6cc9dd2fd3227ecff9f62fe450b38962
+SHA1: fd30d8d5b83fc32073c42ca8f02438223c024db6
+SHA256: af3149a8b5a6e59c035ab9e609d424ece5f523f63a1473a7957460d2b059ecf8
+Installed-Size: 456

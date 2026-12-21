@@ -1,0 +1,59 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
+ "tintColor": "#A2E9FC",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
+   "views": [
+    {
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "抖音下载插件，在抖音界面右下角显示下载按钮，支持无水印保存图片、视频与 LivePhoto。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：抖音 App\n\n**使用方式**：安装后打开抖音即可生效，无需额外配置"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**功能一览**\n\n- **下载按钮**：在抖音界面右下角显示下载按钮\n- **无水印保存**：保存图片、视频与 LivePhoto 时均不带水印\n- **图片与视频**：同时支持图片与视频两种内容的保存\n- **LivePhoto**：支持保存实况照片 LivePhoto"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**补充说明**\n\n- 作者仅在抖音 31.7.0 及更高版本上进行测试，低版本可能不显示下载按钮；遇到闪退多为抖音更新导致，等待适配即可。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.1-8**\n- 适用架构：Rootless（iphoneos-arm64）\n- 作者：Netskao"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.1-8\n\n- 下载按钮：在抖音界面右下角显示下载按钮\n- 无水印保存：保存图片、视频与 LivePhoto 时均不带水印\n- 图片与视频：同时支持图片与视频两种内容的保存\n- LivePhoto：支持保存实况照片 LivePhoto"
+    }
+   ]
+  }
+ ]
+}

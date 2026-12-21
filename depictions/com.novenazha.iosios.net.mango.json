@@ -1,13 +1,57 @@
 {
- "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
  "tintColor": "#A2E9FC",
  "tabs": [
   {
-   "title": "详情",
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
    "views": [
     {
-     "markdown": "功能较全的分屏插件，完整功能需授权激活；免费部分已包含液态玻璃、视频壁纸、双击锁屏、音量键锁屏等。",
-     "title": "Mango 芒果分屏"
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "功能较全的分屏插件，完整功能需授权激活；免费部分已包含液态玻璃、视频壁纸、双击锁屏、音量键锁屏等。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：全局（主屏与多任务界面）\n\n**使用方式**：安装后打开 Mango 即可使用，需授权激活以使用完整功能"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **分屏**：完整的应用分屏能力\n- **液态玻璃**：免费部分已包含液态玻璃效果\n- **视频壁纸**：支持视频壁纸\n- **锁屏手势**：双击锁屏、音量键锁屏\n- **授权激活**：完整功能需授权激活，免费部分同样可用"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 完整功能需授权激活；未激活时免费部分可正常使用。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.2-1**\n- 适用架构：Rootless（iphoneos-arm64）\n- 作者：go"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.0.2-1\n\n- 多应用分屏，界面可自定义\n- 免费提供液态玻璃效果\n- 免费提供视频壁纸、双击锁屏、音量键锁屏"
     }
    ]
   }

@@ -1,13 +1,57 @@
 {
- "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "headerImage": "https://nuozena.github.io/zena-repo/header-banner.jpg",
  "tintColor": "#A2E9FC",
  "tabs": [
   {
-   "title": "详情",
+   "class": "DepictionStackView",
+   "tabname": "角色详情",
    "views": [
     {
-     "markdown": "功能较多的分屏插件，目前免费开放了来电视频、灵动岛等部分功能，其余功能需付费激活。\n\n提示：在未授权情况下强行开启付费功能可能导致进入安全模式，请谨慎尝试。",
-     "title": "o2Pro 分屏"
+     "class": "DepictionButtonView",
+     "text": "欢迎使用诺泽娜的越狱源",
+     "action": "",
+     "tintColor": "#A2E9FC"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "功能较多的分屏插件，目前免费开放了来电视频、灵动岛等部分功能，其余功能需付费激活。\n\n提示：在未授权情况下强行开启付费功能可能导致进入安全模式，请谨慎尝试。\n**插件形态**：注入式插件，无独立设置面板\n\n**作用范围**：全局（主屏与多任务界面）\n\n**使用方式**：安装后打开 o2Pro 即可使用，部分功能需付费激活"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **分屏**：功能较全的应用分屏能力\n- **来电视频**：免费开放来电视频等功能\n- **灵动岛**：免费开放灵动岛相关功能\n- **付费激活**：其余功能需付费激活后使用"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 在未授权情况下强行开启付费功能可能导致进入安全模式，请谨慎尝试。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**18.9.17-4**\n- 适用架构：Rootless（iphoneos-arm64）\n- 作者：lzsxcl"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "抽取记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 18.9.17-4\n\n- 支持多应用分屏使用\n- 免费开放来电视频、灵动岛等部分功能\n- 未授权开启付费功能可能导致安全模式"
     }
    ]
   }
