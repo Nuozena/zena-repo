@@ -22,13 +22,6 @@
           "class": "DepictionSeparatorView"
         },
         {
-          "class": "DepictionMarkdownView",
-          "markdown": "**版本演进**\n\n**0.0.1-7**\n- 在桌面上随机挑一个APP图标随机干一件坏事\n**0.0.1-6**\n- 在桌面上随机挑一个APP图标随机干一件坏事\n**0.0.1-4**\n- 在桌面上随机挑一个APP图标随机干一件坏事"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
           "class": "DepictionSubheaderView",
           "title": "版本信息"
         },
@@ -44,7 +37,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**0.0.1-7**\n- 在桌面上随机挑一个APP图标随机干一件坏事\n**0.0.1-6**\n- 在桌面上随机挑一个APP图标随机干一件坏事\n**0.0.1-4**\n- 在桌面上随机挑一个APP图标随机干一件坏事"
+          "markdown": "**0.0.1-7**\n- 在桌面上随机挑一个APP图标随机干一件坏事\n\n**0.0.1-6**\n- 在桌面上随机挑一个APP图标随机干一件坏事\n\n**0.0.1-4**\n- 在桌面上随机挑一个APP图标随机干一件坏事"
         }
       ]
     }

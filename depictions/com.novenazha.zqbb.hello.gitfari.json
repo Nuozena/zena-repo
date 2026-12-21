@@ -37,7 +37,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.1.6**\n- 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。\n**1.1.1**\n- 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。"
+          "markdown": "**1.1.6**\n- 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。\n\n**1.1.1**\n- 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。"
         }
       ]
     }

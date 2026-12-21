@@ -44,7 +44,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.1.9**\n- 触摸轨迹可视化\n**1.1.8**\n- 触摸轨迹可视化"
+          "markdown": "**1.1.9**\n- 触摸轨迹可视化\n\n**1.1.8**\n- 触摸轨迹可视化"
         }
       ]
     }
