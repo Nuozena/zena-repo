@@ -391,7 +391,7 @@ Package: com.novenazha.777qwq.triggr
 Name: Triggr CN
 Version: 5.9
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 777qwq
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, com.novenazha.altlist, firmware (>= 15.0)
@@ -848,7 +848,7 @@ Package: com.novenazha.adolfoi.simplehome
 Name: SimpleHome - 禁用桌面Today和资源库
 Version: 1.1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Adolfoi_
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -897,7 +897,7 @@ Package: com.novenazha.ai-config-gui
 Name: AI-Config-GUI
 Version: 3.4.0-1+debug
 Architecture: iphoneos-arm64
-Section: 开发工具
+Section: 实用工具
 Author: DaFei
 Maintainer: DaFei
 Depends: firmware (>= 14.0), libvterm0,libvterm-bin
@@ -1524,7 +1524,7 @@ Package: com.novenazha.axs.yincamera
 Name: 高端摄隐
 Version: 5.2.0-28
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Axs
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
@@ -1692,7 +1692,7 @@ Package: com.novenazha.banana.dockicon
 Name: DarkIcon
 Version: 0.9.9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: hades
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 19.0)
@@ -1719,7 +1719,7 @@ Package: com.novenazha.banana.duoicon
 Name: Lunora DuoIcon
 Version: 0.1.7
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Banana
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
@@ -1755,7 +1755,7 @@ Package: com.novenazha.banana.dynamicmusicbg
 Name: DynamicMusicBG
 Version: 1.0.17
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Banana
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -1782,7 +1782,7 @@ Package: com.novenazha.banana.dynamicnotch
 Name: DynamicNotch · 动态刘海
 Version: 0.1.4
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Banana
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 27.0), iya.banana.audioservice (>= 1.0.4)
@@ -1809,7 +1809,7 @@ Package: com.novenazha.banana.facetimeaudioenabler
 Name: FaceTime Audio Enabler
 Version: 1.0.6
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: hxhlb
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -1836,7 +1836,7 @@ Package: com.novenazha.banana.hide2less
 Name: 隐根转无根
 Version: 0.1.3
 Architecture: iphoneos-arm64e
-Section: Utilities
+Section: 实用工具
 Author: Banana
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), dpkg (>= 1.21.18), ldid, shell-cmds
@@ -1897,7 +1897,7 @@ Package: com.novenazha.banana.iphoneduoflow
 Name: DuoFlow
 Version: 0.1.5
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Banana
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
@@ -1924,7 +1924,7 @@ Package: com.novenazha.banana.iphoneduoicon
 Name: Lunora
 Version: 1.1.9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Banana
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
@@ -1961,7 +1961,7 @@ Package: com.novenazha.banana.jumpguard
 Name: JumpGuard
 Version: 0.1.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: hades
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.novenazha.altlist
@@ -1990,7 +1990,7 @@ Package: com.novenazha.banana.multitask
 Name: 一芽分屏 (Iya Split)
 Version: 0.1.9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Banana
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
@@ -2026,7 +2026,7 @@ Package: com.novenazha.banana.musichaptics
 Name: MusicHaptics
 Version: 0.2.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Banana
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, iya.banana.audioservice (>= 1.0.2), firmware (>= 15.0)
@@ -2053,7 +2053,7 @@ Package: com.novenazha.banana.openspace
 Name: OpenSpace
 Version: 0.1.3
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: banana
 Maintainer: 诺泽娜
 Depends: firmware (>= 17.0), mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -2084,7 +2084,7 @@ Package: com.novenazha.banana.replacedefapp
 Name: ReplaceDefApp
 Version: 0.1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Banana
 Maintainer: 诺泽娜
 Depends: firmware (>= 17.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -2111,7 +2111,7 @@ Package: com.novenazha.banana.springboardaction
 Name: SpringBoardAction
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Banana
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.0), firmware (<< 19.0)
@@ -2138,7 +2138,7 @@ Package: com.novenazha.banana.springboardgame
 Name: SpringBoardGame
 Version: 0.0.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: hxhlb
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
@@ -2378,7 +2378,7 @@ Package: com.novenazha.binglan.snapframe
 Name: SnapFrame Lite
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 冰蓝
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -2452,7 +2452,7 @@ Package: com.novenazha.brend0n.nolowpowermode30secautolock
 Name: NoLowPowerMode30SecAutoLock
 Version: 0.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Brend0n <brendonjkding@126.com>
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -2476,7 +2476,7 @@ Package: com.novenazha.brend0n.nopassafterrespringsafe
 Name: NoPassAfterRespring (Safe)
 Version: 0.0.2
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Brend0n <brendonjkding@126.com>
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -2555,7 +2555,7 @@ Package: com.novenazha.brkr1.tweaks.betterccvpn
 Name: VPN切换
 Version: 3.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Ntonia
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
@@ -2604,7 +2604,7 @@ Package: com.novenazha.brunonfl.wicellswitcher
 Name: WiCellSwitcher
 Version: 2.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Bruno Andrade <brubiluco@globo.com>
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, ws.hbang.common (>= 1.11)
@@ -2760,7 +2760,7 @@ Package: com.novenazha.cameronkatri.quickactions
 Name: QuickActions
 Version: 1.0.0-2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Cameron Katri <me+quickactions@cameronkatri.com>
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -2873,7 +2873,7 @@ Package: com.novenazha.charlieleung.trollopenjb
 Name: TrollOpen 分屏
 Version: 1.3.7
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Charlie Leung
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.novenazha.altlist
@@ -2980,7 +2980,7 @@ Package: com.novenazha.colorblack.bottomx.floatingball
 Name: Bottom-x 悬浮球
 Version: 6.126
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: kanuo
 Maintainer: 诺泽娜
 Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 16.0), firmware (<< 18.0)
@@ -3016,7 +3016,7 @@ Package: com.novenazha.crctdd.dockdaoying
 Name: 桌面底栏倒影
 Version: 0.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: crctdd
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
@@ -3040,7 +3040,7 @@ Package: com.novenazha.crctdd.jyfypbj
 Name: 禁用负一屏编辑
 Version: 0.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: crctdd
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
@@ -3064,7 +3064,7 @@ Package: com.novenazha.crctdd.pyvideo
 Name: PyVideo
 Version: 0.0.7
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: crctdd
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
@@ -3090,7 +3090,7 @@ Package: com.novenazha.crctdd.shorbar
 Name: ShortBar
 Version: 1.0.8
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: crctdd
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
@@ -3126,7 +3126,7 @@ Package: com.novenazha.crctdd.taplink
 Name: TapLink
 Version: 0.0.9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: crctdd
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
@@ -3217,7 +3217,7 @@ Package: com.novenazha.dfterm
 Name: DFTerminal
 Version: 2.0.0
 Architecture: iphoneos-arm64
-Section: 终端工具
+Section: 实用工具
 Author: DaFei
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), libvterm-bin (>= 0.1)
@@ -3240,7 +3240,7 @@ Package: com.novenazha.doimty.fiona
 Name: Fiona
 Version: 0.3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: doimty
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0)
@@ -3264,7 +3264,7 @@ Package: com.novenazha.doimty.insulation
 Name: insulation
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: be-huge & doimty
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -3290,7 +3290,7 @@ Package: com.novenazha.doimty.norecentsdock
 Name: NoRecentsDock
 Version: 1.3.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 灰灰
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
@@ -3315,7 +3315,7 @@ Package: com.novenazha.doimty.nrmanager
 Name: NR Manager
 Version: 1.7.5
 Architecture: iphoneos-arm64
-Section: Control Center (Modules)
+Section: 控制中心
 Author: doimty
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, com.opa334.ccsupport
@@ -3349,7 +3349,7 @@ Package: com.novenazha.doimty.promotion
 Name: ProMotion 120Hz
 Version: 1.0.15-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: doimty
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -3373,7 +3373,7 @@ Package: com.novenazha.doimty.urlschemeguard
 Name: URL Scheme Guard Core
 Version: 0.6.3.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: doimty
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
@@ -3401,7 +3401,7 @@ Package: com.novenazha.doimty.vedette
 Name: Vedette
 Version: 1.2.3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: doimty
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.novenazha.altlist
@@ -3453,7 +3453,7 @@ Package: com.novenazha.dvntm.fbo
 Name: FilesBrowsingOnly
 Version: 0.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: dvntm
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -3477,7 +3477,7 @@ Package: com.novenazha.fiore.calculatorhistory
 Name: 计算器添加历史按钮
 Version: 1.1.3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Donato Fiore
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
@@ -3528,7 +3528,7 @@ Package: com.novenazha.h4x.threadspulse
 Name: ThreadsPulse
 Version: 1.33.0+2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: h4x_0x30vm
 Maintainer: 诺泽娜
 Conflicts: com.h4x.threadspulse
@@ -3550,7 +3550,7 @@ Package: com.novenazha.hang.douyinclockdock
 Name: 抖音Pro
 Version: 1.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 航
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -3573,7 +3573,7 @@ Package: com.novenazha.hang.douyinsearchfix
 Name: 抖音搜索禁止刷新
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 航
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -3597,7 +3597,7 @@ Package: com.novenazha.hang.keyboardeffects
 Name: 键盘特效
 Version: 1.7
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 航
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -3624,7 +3624,7 @@ Package: com.novenazha.hang.noti
 Name: 通知验证码复制
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 航
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -3648,7 +3648,7 @@ Package: com.novenazha.hang.squidgesturepro-ios17fix
 Name: 乌贼手势 iOS 17 补丁
 Version: 2.3
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 航
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0)
@@ -3673,7 +3673,7 @@ Package: com.novenazha.hang.tubiao
 Name: 锁屏时间自定义
 Version: 1.2
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 航
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -3732,7 +3732,7 @@ Package: com.novenazha.hius.halfipad
 Name: HalFiPad (iOS 15 适配版)
 Version: 3.9.25
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Roxy99999
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
@@ -3857,7 +3857,7 @@ Package: com.novenazha.hmmzzz.fontmanager
 Name: MarkFont
 Version: 0.3.8
 Architecture: iphoneos-arm64e
-Section: Utilities
+Section: 实用工具
 Author: Hmmzzz
 Maintainer: 诺泽娜
 Depends: firmware (>= 16.0), uikittools
@@ -3886,7 +3886,7 @@ Package: com.novenazha.hmmzzz.marktheme
 Name: MarkTheme
 Version: 0.3.3
 Architecture: iphoneos-arm64
-Section: Utilities
+Section: 实用工具
 Author: Hmmzzz
 Maintainer: 诺泽娜
 Depends: firmware (>= 17.0), uikittools, ellekit (>= 1.2)
@@ -3968,7 +3968,7 @@ Name: DYYY
 Version: 2.3-0
 Architecture: iphoneos-arm64
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: huami
 Maintainer: 诺泽娜
 Depends: firmware (>= 5.0), mobilesubstrate
@@ -3992,7 +3992,7 @@ Package: com.novenazha.hx.shihua
 Name: SilkCursor
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 半生年华
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -4016,7 +4016,7 @@ Package: com.novenazha.hypicfix
 Name: 醒图国际版修复工具
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Depends: firmware (>=15.0), mobilesubstrate
@@ -4071,7 +4071,7 @@ Package: com.novenazha.imkpatil.homebarsizer
 Name: HomeBarSizer
 Version: 1.3.3
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: doimty
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
@@ -19159,7 +19159,7 @@ Package: com.novenazha.iyaway.swapmem
 Name: SwapMem
 Version: 1.2.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: gavin & Banana
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
@@ -19187,7 +19187,7 @@ Package: com.novenazha.jaysuen.evocenter
 Name: Evo Center
 Version: 4.2.0-beta.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: chatgpt5.6sol, chatgpt6.1sol, JaySuen
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader, cy+cpu.arm64e
@@ -19216,7 +19216,7 @@ Package: com.novenazha.jaysuen.evocenter.arm64
 Name: Evo Center（Legacy）
 Version: 4.2.0-beta.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: chatgpt5.6sol, chatgpt6.1sol, JaySuen
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader, cy+cpu.arm64
@@ -19246,7 +19246,7 @@ Package: com.novenazha.jibo.monitor
 Name: 季伯监控
 Version: 1.0.5
 Architecture: iphoneos-arm64
-Section: Applications
+Section: 应用程序
 Author: 季伯
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0)
@@ -19273,7 +19273,7 @@ Package: com.novenazha.jiboteng.lockclear
 Name: 季伯一键清通知
 Version: 1.1.0~beta2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 季伯腾
 Maintainer: 诺泽娜
 Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
@@ -19307,7 +19307,7 @@ Package: com.novenazha.jiboteng.prefsorganizer
 Name: 季伯归类
 Version: 2.0.9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 季伯腾
 Maintainer: 诺泽娜
 Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
@@ -19332,7 +19332,7 @@ Package: com.novenazha.jiboteng.screenshot
 Name: 季伯截图
 Version: 1.0.7
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 季伯腾
 Maintainer: 诺泽娜
 Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
@@ -19366,7 +19366,7 @@ Package: com.novenazha.jiboteng.sileotranslate
 Name: 季伯 sileo 翻译
 Version: 0.1.0-beta3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 季伯腾
 Maintainer: 诺泽娜
 Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
@@ -19397,7 +19397,7 @@ Package: com.novenazha.jiboteng.split
 Name: 季伯分屏
 Version: 0.7.9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 季伯腾
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
@@ -19431,7 +19431,7 @@ Installed-Size: 1220Package: com.novenazha.jkclub.app
 Name: JKClub
 Version: 1.0.9
 Architecture: iphoneos-arm64
-Section: Utilities
+Section: 实用工具
 Author: JKClub
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0)
@@ -19450,7 +19450,7 @@ Package: com.novenazha.kernelrw.adytum
 Name: Adytum
 Version: 3.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Kernelrw <drtramadolmorphine@gmail.com>
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0), com.novenazha.altlist, com.opa334.ccsupport, preferenceloader
@@ -19522,7 +19522,7 @@ Package: com.novenazha.lclrc.cccalc
 Name: CCCalc
 Version: 2.1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: gilesgc & paisseon & lclrc
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -19546,7 +19546,7 @@ Package: com.novenazha.lclrc.controltab
 Name: ControlTab - 控制Safari标签页
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SquidForce
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -19570,7 +19570,7 @@ Package: com.novenazha.lclrc.hammerit
 Name: Hammer It
 Version: 1.7.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: lclrc(SquidForce)
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, com.novenazha.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
@@ -19597,7 +19597,7 @@ Package: com.novenazha.lclrc.recordanywhere
 Name: 锁屏录屏RecordAnywhere
 Version: 1.1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Muirey03 & lclrc
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -19621,7 +19621,7 @@ Package: com.novenazha.lclrc.recordanywhere
 Name: RecordAnywhere
 Version: 1.1.0-1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Muirey03 & lclrc
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -19644,7 +19644,7 @@ Package: com.novenazha.lenglengyu.baidunetdiskoutput
 Name: 百度网盘导出文件
 Version: 1.0.1K
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 冷冷雨
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -19694,7 +19694,7 @@ Package: com.novenazha.lenglengyu.vmoonpro
 Name: Vmoon Pro
 Version: 0.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: lenglengyu
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -19742,7 +19742,7 @@ Package: com.novenazha.llld.actionbarreborn
 Name: ActionBarReborn
 Version: 1.1-2
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Netskao
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), mobilesubstrate
@@ -19862,7 +19862,7 @@ Package: com.novenazha.llld.bfb
 Name: 音量亮度增加百分比
 Version: 0.1-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), mobilesubstrate
@@ -19910,7 +19910,7 @@ Package: com.novenazha.llld.dock5
 Name: Dock5个图标
 Version: 1.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -19933,7 +19933,7 @@ Package: com.novenazha.llld.dyy
 Name: 自定义电话图片
 Version: 1.4
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 h_h_x_t
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -19983,7 +19983,7 @@ Package: com.novenazha.llld.fixdh
 Name: phonefix
 Version: 0.0.2
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 h_h_x_t
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -20008,7 +20008,7 @@ Package: com.novenazha.llld.fixdh1
 Name: phonefix
 Version: 0.0.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 h_h_x_t
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -20106,7 +20106,7 @@ Package: com.novenazha.llld.hideallbar
 Name: 隐藏底部横条
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: netskao
 Maintainer: 诺泽娜
 Depends: mobilesubstrate,oldabi
@@ -20130,7 +20130,7 @@ Package: com.novenazha.llld.keyboard
 Name: 强制第三方输入法
 Version: 1.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -20180,7 +20180,7 @@ Package: com.novenazha.llld.kztm
 Name: 控制中心透明
 Version: 0.0.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -20237,7 +20237,7 @@ Package: com.novenazha.llld.nlrq
 Name: 放大农历日期
 Version: 0.0.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -20286,7 +20286,7 @@ Package: com.novenazha.llld.qqdsq
 Name: 芭比Q
 Version: 1.3.5
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 X：h_h_x_t
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
@@ -20310,7 +20310,7 @@ Package: com.novenazha.llld.sdxj
 Name: 隐藏手电相机
 Version: 0.0.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -20440,7 +20440,7 @@ Package: com.novenazha.llld.tmts
 Name: 全局透明Max
 Version: 0.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟 X：h_h_x_t
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
@@ -20579,7 +20579,7 @@ Package: com.novenazha.llld.ycdock
 Name: 隐藏Dock背景
 Version: 1.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 来了老弟
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -20659,7 +20659,7 @@ Package: com.novenazha.lns.pogr
 Name: PodsGrant
 Version: 0.5.5~prerelease3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Ruphane
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -20685,7 +20685,7 @@ Package: com.novenazha.local.cleandrawer
 Name: CleanDrawer
 Version: 1.2-2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 半生年华
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -20735,7 +20735,7 @@ Package: com.novenazha.local.wechatvideostay
 Name: WeChatVideoStay 视频号防误触回顶
 Version: 1.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Mallin
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -20810,7 +20810,7 @@ Package: com.novenazha.mg.pavo
 Name: Pavo
 Version: 1.5.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: M哥
 Maintainer: 诺泽娜
 Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
@@ -20844,7 +20844,7 @@ Package: com.novenazha.miguelaka95.bettercc
 Name: BetterCC
 Version: 0.0.51
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Miguelaka95 <miguelaka95@gmail.com>
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 14), ws.hbang.common (>= 1.17), com.opa334.ccsupport
@@ -20880,7 +20880,7 @@ Package: com.novenazha.mjh.abcjailbreakbypass
 Name: 农行越狱检测屏蔽
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Conflicts: im.mjh.abcjailbreakbypass
@@ -20902,7 +20902,7 @@ Package: com.novenazha.mjh.bodianadkiller
 Name: 波点音乐去广告
 Version: 1.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Conflicts: im.mjh.bodianadkiller
@@ -20924,7 +20924,7 @@ Package: com.novenazha.mjh.ccbjailbreakshield
 Name: 建行越狱检测屏蔽
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Conflicts: im.mjh.ccbjailbreakshield
@@ -20946,7 +20946,7 @@ Package: com.novenazha.mjh.duolingofocus
 Name: 多邻国专注
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Conflicts: im.mjh.duolingofocus
@@ -20968,7 +20968,7 @@ Package: com.novenazha.mjh.fakeperm
 Name: 虚拟权限 · Fake Permission
 Version: 9.0.4
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), preferenceloader
@@ -20990,7 +20990,7 @@ Package: com.novenazha.mjh.icbcjailbreakbypass
 Name: 工商银行越狱检测屏蔽
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Conflicts: im.mjh.icbcjailbreakbypass
@@ -21012,7 +21012,7 @@ Package: com.novenazha.mjh.myeyeclean
 Name: 喵眼精灵去广告
 Version: 0.1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Conflicts: im.mjh.myeyeclean
@@ -21034,7 +21034,7 @@ Package: com.novenazha.mjh.qishuiadkiller
 Name: 汽水音乐去广告
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: junhong
 Maintainer: 诺泽娜
 Conflicts: im.mjh.qishuiadkiller
@@ -21057,7 +21057,7 @@ Package: com.novenazha.mjh.spdbadblock
 Name: 浦大喜奔去开屏广告
 Version: 0.2.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Conflicts: com.mjh.spdbadblock
@@ -21080,7 +21080,7 @@ Package: com.novenazha.mjh.spdbadblock
 Name: 浦大喜奔去开屏广告
 Version: 0.2.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Conflicts: im.mjh.spdbadblock
@@ -21103,7 +21103,7 @@ Package: com.novenazha.mjh.uuscreenswitch
 Name: UU远控切屏
 Version: 1.0.3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: junhong
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0)
@@ -21127,7 +21127,7 @@ Package: com.novenazha.mjh.xianyuadblock
 Name: 闲鱼助手
 Version: 3.3.3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: junhong
 Maintainer: 诺泽娜
 Conflicts: im.mjh.xianyuadblock
@@ -21149,7 +21149,7 @@ Package: com.novenazha.mjh.xiaoyingclean
 Name: 小鹰看看去广告
 Version: 0.1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Conflicts: im.mjh.xiaoyingclean
@@ -21171,7 +21171,7 @@ Package: com.novenazha.mlgm.airdropx
 Name: AirDropX
 Version: 1.0.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: firmware (>= 16.2), mobilesubstrate
@@ -21195,7 +21195,7 @@ Package: com.novenazha.mlgm.appdata
 Name: AppData
 Version: 1.4.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Fouad Raheb <support@fouadraheb.com>
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
@@ -21226,7 +21226,7 @@ Package: com.novenazha.mlgm.autovarclean
 Name: Auto VarClean
 Version: 1.1.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, launchctl, com.novenazha.mlgm.actra
@@ -21251,7 +21251,7 @@ Name: Clone
 Version: 0.9
 Architecture: iphoneos-arm64
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), ellekit (>= 1.2), preferenceloader (>= 2.2.8), com.novenazha.altlist (>= 1.0.11), com.opa334.libsandy (>= 1.1.6-4)
@@ -21278,7 +21278,7 @@ Package: com.novenazha.mlgm.idata
 Name: iData
 Version: 1.3.8
 Architecture: iphoneos-arm64
-Section: Applications
+Section: 应用程序
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), apt, dpkg
@@ -21304,7 +21304,7 @@ Package: com.novenazha.mlgm.ilog
 Name: iLog
 Version: 1.3.2
 Architecture: iphoneos-arm64
-Section: Applications
+Section: 应用程序
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0)
@@ -21330,7 +21330,7 @@ Package: com.novenazha.mlgm.isgkb
 Name: iSgkb
 Version: 1.1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
@@ -21357,7 +21357,7 @@ Package: com.novenazha.mlgm.iwxkb
 Name: iWxkb
 Version: 1.1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
@@ -21384,7 +21384,7 @@ Package: com.novenazha.mlgm.kayoko
 Name: Kayoko
 Version: 5.1.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.novenazha.altlist
@@ -21420,7 +21420,7 @@ Package: com.novenazha.mlgm.mobileuse
 Name: Mobile Use
 Version: 1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), ldid
@@ -21446,7 +21446,7 @@ Package: com.novenazha.mlgm.prefnest
 Name: PrefNest
 Version: 1.2.3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader
@@ -21474,7 +21474,7 @@ Name: Pullover-X窗口调度版
 Version: 1.8.80~cardposition
 Architecture: iphoneos-arm64
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: kanuo
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
@@ -21510,7 +21510,7 @@ Package: com.novenazha.mlgm.taploom
 Name: Taploom
 Version: 1.1.9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: mlgm
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
@@ -21629,7 +21629,7 @@ Package: com.novenazha.netskao.batterycycletime
 Name: 电池周期
 Version: 5.01
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Ntonia
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
@@ -21653,7 +21653,7 @@ Package: com.novenazha.netskao.classickeyboardxs
 Name: ClassicKeyboardXS
 Version: 1.1-9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Netskao
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
@@ -21677,7 +21677,7 @@ Package: com.novenazha.newterm3
 Name: NewTerm 3 Beta
 Version: 3.0~beta1
 Architecture: iphoneos-arm64
-Section: 终端工具
+Section: 实用工具
 Author: HASHBANG Productions
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
@@ -21895,7 +21895,7 @@ Package: com.novenazha.ntonia.picsewcc
 Name: Picsew-cc模块
 Version: 1.1.1
 Architecture: iphoneos-arm64
-Section: Control Center (Modules)
+Section: 控制中心
 Author: Ntonia
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
@@ -21940,7 +21940,7 @@ Package: com.novenazha.oakstheawesome.solo
 Name: solo-卡诺中文版
 Version: 1.0.1-12
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: kanuo
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate, preferenceloader
@@ -22000,7 +22000,7 @@ Package: com.novenazha.postbox
 Name: PostBox 插件邮库
 Version: 2.0.5
 Architecture: iphoneos-arm64
-Section: 应用软件
+Section: 应用程序
 Author: 诺泽娜
 Maintainer: 诺泽娜
 Conflicts: com.huayuarc.repomgr, com.simplycode.PostBox, com.yourepo.arm64-debs.postboxrootless
@@ -22020,7 +22020,7 @@ Package: com.novenazha.ps.recordpause
 Name: RecordPause
 Version: 2.0.7
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: PoomSmart
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 9.0), firmware (<< 18.0)
@@ -22045,7 +22045,7 @@ Package: com.novenazha.ps.smoothcursorios13
 Name: SmoothCursor (iOS 13+)
 Version: 0.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: PoomSmart
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 6.0)
@@ -22069,7 +22069,7 @@ Package: com.novenazha.qianuo.chatassist
 Name: ChatAssist
 Version: 0.1.67
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: kanuo
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), preferenceloader, uikittools
@@ -22098,7 +22098,7 @@ Package: com.novenazha.qianuo.dyadaptive
 Name: 抖音窗口自适应（测试版）
 Version: 0.1.2~test2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: kanuo
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -22133,7 +22133,7 @@ Package: com.novenazha.qianuo.smartdeck.app
 Name: SmartDeck App
 Version: 0.8.19
 Architecture: iphoneos-arm64
-Section: Applications
+Section: 应用程序
 Author: kanuo
 Maintainer: 诺泽娜
 Depends: uikittools, mobilesubstrate, firmware (>= 16.0), firmware (<< 17.3.2)
@@ -22157,7 +22157,7 @@ Package: com.novenazha.qiop1379.swipeextenderx
 Name: SwipeExtenderX
 Version: 1.6.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: MiRO <tweaks_support@miro92.com>
 Maintainer: 诺泽娜
 Depends: firmware (>=14.0), mobilesubstrate, org.thebigboss.libcolorpicker
@@ -22195,7 +22195,7 @@ Name: CPU智能温控(iOS16/17)
 Version: 2.1.8-6
 Architecture: iphoneos-arm64
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: qq391160
 Maintainer: 诺泽娜
 Depends: firmware (>= 16.0)
@@ -22231,7 +22231,7 @@ Package: com.novenazha.qqallinone.control
 Name: QQ彩虹糖
 Version: 9.3.78-1.86
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Hao
 Maintainer: 诺泽娜
 Conflicts: local.qqallinone.control
@@ -22264,7 +22264,7 @@ Name: QuickLaunch
 Version: 0.1.94
 Architecture: iphoneos-arm64
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: kanuo
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader, uikittools
@@ -22294,7 +22294,7 @@ Package: com.novenazha.qwq.pczhexecutor
 Name: Powercuts 汉化补丁
 Version: 0.6.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 777qwq
 Maintainer: 诺泽娜
 Conflicts: cn.qwq.pczhexecutor
@@ -22347,7 +22347,7 @@ Package: com.novenazha.qy.ultraswitcher
 Name: Ultra Switcher
 Version: 4.9.1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Ultra Team
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
@@ -22370,7 +22370,7 @@ Package: com.novenazha.root.noicisland
 Name: NoIsland
 Version: 0.15
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: root
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
@@ -22416,7 +22416,7 @@ Package: com.novenazha.saihgupr.remotecompanioncn
 Name: RemoteCompanion CN (Externalized)
 Version: 470
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 777qwq yaowell
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -22492,7 +22492,7 @@ Package: com.novenazha.sharehotspotvpn.tweak
 Name: VPN热点共享
 Version: 1.4.10
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: zhuifeng
 Maintainer: 诺泽娜
 Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
@@ -22527,7 +22527,7 @@ Package: com.novenazha.sini.ccautobrightness
 Name: CCAutoBrightness
 Version: 1.0.0-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Mr.Zhang <mr_zhang_00@163.com>
 Maintainer: 诺泽娜
 Depends: com.opa334.ccsupport
@@ -22550,7 +22550,7 @@ Package: com.novenazha.sini.cclockscreen
 Name: CCLockScreen
 Version: 1.1.0-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Mr.Zhang <mr_zhang_00@163.com>
 Maintainer: 诺泽娜
 Depends: com.opa334.ccsupport
@@ -22573,7 +22573,7 @@ Package: com.novenazha.sini.ccrespring
 Name: CCRespring
 Version: 2.0.0-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Mr.Zhang <mr_zhang_00@163.com>
 Maintainer: 诺泽娜
 Depends: com.opa334.ccsupport
@@ -22598,7 +22598,7 @@ Package: com.novenazha.sini.fixset
 Name: FixSet
 Version: 1.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: @bswbw
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -22622,7 +22622,7 @@ Package: com.novenazha.sini.flexloader
 Name: FlexLoader
 Version: 5.25.19-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Mr.Zhang <mr_zhang_00@163.com>
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, com.novenazha.altlist (>=1.0.4), preferenceloader
@@ -22656,7 +22656,7 @@ Package: com.novenazha.sini.singlevpn
 Name: SingleVPN
 Version: 2.1-2
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 82Flex <82flex@gmail.com>
 Maintainer: 诺泽娜
 Depends: firmware (>= 14.0), mobilesubstrate
@@ -22685,7 +22685,7 @@ Package: com.novenazha.sini921.ccborder
 Name: CCBorder
 Version: 1.1.2-44
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: fiore & p2kdev & SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 16.0), com.opa334.libsandy
@@ -22721,7 +22721,7 @@ Package: com.novenazha.sini921.chromahomebarx
 Name: ChromaHomeBarX
 Version: 1.3-3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Afnan Ahmad & SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -22748,7 +22748,7 @@ Package: com.novenazha.sini921.cursorpro
 Name: CursorPro
 Version: 0.0.1-4
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), com.novenazha.altlist
@@ -22783,7 +22783,7 @@ Package: com.novenazha.sini921.cylinderreborn
 Name: CylinderReborn
 Version: 1.2.0-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Ryan Nair & SINI
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.6011), preferenceloader
@@ -22811,7 +22811,7 @@ Package: com.novenazha.sini921.disabledwarning
 Name: DisabledWarning
 Version: 0.0.1-2
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -22835,7 +22835,7 @@ Package: com.novenazha.sini921.ersatz
 Name: Ersatz
 Version: 1.0.1-2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Skitty & SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader
@@ -22864,7 +22864,7 @@ Package: com.novenazha.sini921.folderpro
 Name: FolderPro
 Version: 0.0.1-39
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -22900,7 +22900,7 @@ Package: com.novenazha.sini921.freepip
 Name: FreePIP
 Version: 0.0.6-3
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Soh Satoh & SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -22936,7 +22936,7 @@ Package: com.novenazha.sini921.griddy
 Name: Griddy
 Version: 1.0.5-1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: mikifp & SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -22965,7 +22965,7 @@ Package: com.novenazha.sini921.kayokolite
 Name: KayokoLite
 Version: 4.3.3-19
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
@@ -23001,7 +23001,7 @@ Package: com.novenazha.sini921.liquidglassswitch
 Name: LiquidGlassSwitch
 Version: 0.0.1-9
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), com.novenazha.altlist, com.opa334.libsandy
@@ -23025,7 +23025,7 @@ Package: com.novenazha.sini921.lockscreenhelper
 Name: LockScreenHelper
 Version: 0.0.1-21
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), com.novenazha.altlist, com.opa334.libsandy
@@ -23061,7 +23061,7 @@ Package: com.novenazha.sini921.lstimeseconds
 Name: LSTimeSeconds
 Version: 0.0.5-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: b4db1r3 & SINI
 Maintainer: 诺泽娜
 Conflicts: com.sini921.lstimeseconds
@@ -23091,7 +23091,7 @@ Package: com.novenazha.sini921.morecomplications
 Name: MoreComplications
 Version: 1.0-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Skitty & SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), preferenceloader
@@ -23120,7 +23120,7 @@ Package: com.novenazha.sini921.pscamera
 Name: PSCamera
 Version: 0.0.1-5
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: PoomSmart & SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -23181,7 +23181,7 @@ Package: com.novenazha.sini921.quickappskill
 Name: QuickAppsKill
 Version: 0.0.1-14
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -23217,7 +23217,7 @@ Package: com.novenazha.sini921.randommagic
 Name: RandomMagic
 Version: 0.0.1-7
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -23249,7 +23249,7 @@ Package: com.novenazha.sini921.removequickactionsbutton
 Name: RemoveQuickActionsButton
 Version: 0.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -23273,7 +23273,7 @@ Package: com.novenazha.sini921.smoothinstall
 Name: SmoothInstall
 Version: 0.0.1-1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -23297,7 +23297,7 @@ Package: com.novenazha.sini921.switchpro
 Name: SwitchPro
 Version: 0.0.1-9
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), com.novenazha.altlist
@@ -23330,7 +23330,7 @@ Package: com.novenazha.snapbackup
 Name: SnapBackup 备份恢复
 Version: 3.8.11
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: kanuo
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, apt, dpkg, coreutils, sed
@@ -23644,7 +23644,7 @@ Package: com.novenazha.spoofnotify
 Name: 通知权限伪装
 Version: 1.0.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Junhong
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0)
@@ -23674,7 +23674,7 @@ Package: com.novenazha.squidforce.disablebreadcrumb
 Name: 禁用面包屑(左上角快速返回上一个应用) - DisableBreadcrumb
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SquidForce
 Maintainer: 诺泽娜
 Conflicts: com.squidforce.disablebreadcrumb
@@ -23697,7 +23697,7 @@ Package: com.novenazha.squidforce.doubletapflipcamera
 Name: 双击翻转相机镜头 - DoubleTapFlipCamera
 Version: 1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SquidForce
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 1.1.5000)
@@ -23721,7 +23721,7 @@ Package: com.novenazha.squidforce.simplehomelite
 Name: SimpleHome青春版 - 只禁用资源库
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: SquidForce
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -23764,7 +23764,7 @@ Package: com.novenazha.subdiox.storeswitcher2
 Name: StoreSwitcher 2
 Version: 1.0.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: subdiox
 Maintainer: 诺泽娜
 Depends: firmware (>= 11), mobilesubstrate
@@ -23788,7 +23788,7 @@ Package: com.novenazha.sunshinesong.split-view-pro
 Name: split view pro-ios17优化版
 Version: 2.1.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: kanuo
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.novenazha.altlist
@@ -23824,7 +23824,7 @@ Package: com.novenazha.susudear.screencore
 Name: screencore-窗口调度版
 Version: 2.0.3+windowscheduler.12-79.duo3.148
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: kanuo
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, com.novenazha.altlist
@@ -24052,7 +24052,7 @@ Package: com.novenazha.tsangbaby.arcx
 Name: Arc-X
 Version: 1.1.3
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, com.novenazha.altlist, firmware (>= 15.0)
@@ -24088,7 +24088,7 @@ Package: com.novenazha.tsangbaby.copylite
 Name: CopyLite
 Version: 1.8.6
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.libsandy
@@ -24123,7 +24123,7 @@ Package: com.novenazha.tsangbaby.galaxy
 Name: Galaxy
 Version: 1.2.3
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), preferenceloader
@@ -24150,7 +24150,7 @@ Package: com.novenazha.tsangbaby.kbrc
 Name: GlassBoard
 Version: 1.3.13
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
@@ -24174,7 +24174,7 @@ Package: com.novenazha.tsangbaby.notchhome
 Name: NotchHome
 Version: 0.5.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -24198,7 +24198,7 @@ Package: com.novenazha.tsangbaby.ntfy
 Name: Ntfy
 Version: 1.0.5
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -24228,7 +24228,7 @@ Package: com.novenazha.tsangbaby.pp
 Name: PP Battery
 Version: 1.1.8
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
@@ -24258,7 +24258,7 @@ Name: PullOver X
 Version: 2.5.9
 Architecture: iphoneos-arm64
 Priority: optional
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
@@ -24293,7 +24293,7 @@ Package: com.novenazha.tsangbaby.randomiconsflip
 Name: Random Icon Flip
 Version: 0.1.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -24317,7 +24317,7 @@ Package: com.novenazha.tsangbaby.recorddot
 Name: RecordDot
 Version: 0.3.5
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -24351,7 +24351,7 @@ Package: com.novenazha.tsangbaby.springanimation
 Name: SpringAnimation
 Version: 0.0.2
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
@@ -24375,7 +24375,7 @@ Package: com.novenazha.tsangbaby.springdance
 Name: SpringDance
 Version: 2.4.0
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -24399,7 +24399,7 @@ Package: com.novenazha.tsangbaby.storeid
 Name: StoreID
 Version: 0.3.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Tsangbaby
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -24423,7 +24423,7 @@ Package: com.novenazha.udevs.dockx
 Name: DockX
 Version: 2.6.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: udevs
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware(>=14.0)
@@ -24452,7 +24452,7 @@ Package: com.novenazha.udevs.perseus
 Name: Perseus
 Version: 1.5.0~ios17
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: udevs
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), ellekit, preferenceloader, iya.banana.hide2less.compat (>= 0.1.0)
@@ -24475,7 +24475,7 @@ Package: com.novenazha.uuhelper
 Name: uu 远控增强
 Version: 1.0.5
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: junhong
 Maintainer: 诺泽娜
 Conflicts: uuhelper
@@ -24945,7 +24945,7 @@ Package: com.novenazha.wkk.keyboardcatx
 Name: 键盘小猫
 Version: 1.0-5
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: wkk
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
@@ -24975,7 +24975,7 @@ Package: com.novenazha.wkk.kunicondance
 Name: KunIconDance
 Version: 1.0-1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: wkk
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -25042,7 +25042,7 @@ Package: com.novenazha.xhwy.cellcorner
 Name: 页面圆角
 Version: 1.2.10
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: 剑来
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -25066,7 +25066,7 @@ Package: com.novenazha.xx.translomatic2026
 Name: xx翻译服务
 Version: 1.6.6
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: xx
 Maintainer: 诺泽娜
 Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
@@ -25309,7 +25309,7 @@ Package: com.novenazha.xybp888.noapplemobilerepair
 Name: NoAppleMobileRepair
 Version: 0.0.1-104
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: 常用插件
 Author: xybp888
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -25356,7 +25356,7 @@ Package: com.novenazha.yaowell.alarmvibrate
 Name: AlarmVibrate
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: yaowell
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
@@ -25379,7 +25379,7 @@ Package: com.novenazha.yaowell.batterymirrorlite
 Name: BatteryMirror Lite
 Version: 1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: yaowell futur3sn0w
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -25403,7 +25403,7 @@ Package: com.novenazha.yaowell.cowbellx
 Name: CowbellX
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: yaowell
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -25427,7 +25427,7 @@ Package: com.novenazha.yaowell.dndhaptics
 Name: DND Haptics
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: yaowell
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.opa334.ccsupport
@@ -25451,7 +25451,7 @@ Package: com.novenazha.yaowell.hideavcontrols
 Name: HideAVControls
 Version: 1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: yaowell
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
@@ -25475,7 +25475,7 @@ Package: com.novenazha.ygxmm.hg999
 Name: 红果短剧插件
 Version: 5.2.0-96
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: ygxmm
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -25500,7 +25500,7 @@ Package: com.novenazha.ygxmm.ks999
 Name: 快手增强
 Version: 5.2.0-53
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: ygxmm
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -25561,7 +25561,7 @@ Package: com.novenazha.zegeyoudaoli.home27
 Name: 27Home
 Version: 2.1.63
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: ngkhoi&泽哥
 Maintainer: 诺泽娜
 Depends: mobilesubstrate | ellekit, preferenceloader
@@ -25597,7 +25597,7 @@ Package: com.novenazha.zegeyoudaoli.torchtimeout
 Name: 定时关闭手电筒
 Version: 1.0.6
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: 泽哥
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -25646,7 +25646,7 @@ Package: com.novenazha.zhuifeng.allowringinmute
 Name: 静音响铃
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: zhuifeng
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate | ellekit, preferenceloader
@@ -25676,7 +25676,7 @@ Package: com.novenazha.zhuifeng.dateinfo
 Name: 快捷时间胶囊
 Version: 1.5.7
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: zhuifeng
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
@@ -25712,7 +25712,7 @@ Package: com.novenazha.zhuifeng.nobgalbumaccess
 Name: 禁止后台读取相册
 Version: 1.0.2
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: zhuifeng
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate | ellekit, preferenceloader, com.novenazha.altlist
@@ -25791,7 +25791,7 @@ Package: com.novenazha.zqbb.hello.gitfari
 Name: Hello GitFari
 Version: 1.1.6
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: zqbb
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
@@ -26610,6 +26610,7 @@ Package: oldabi
 Name: Legacy arm64e Support
 Version: 0.2.3
 Architecture: iphoneos-arm64
+Section: 系统组件
 Author: Evelyn
 Maintainer: Evelyn
 Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
@@ -26627,6 +26628,7 @@ Package: oldabi
 Name: Legacy arm64e Support
 Version: 0.3
 Architecture: iphoneos-arm64
+Section: 系统组件
 Author: Evelyn
 Maintainer: Evelyn
 Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
@@ -26644,6 +26646,7 @@ Package: oldabi
 Name: Legacy arm64e Support
 Version: 0.3.1
 Architecture: iphoneos-arm64
+Section: 系统组件
 Author: Evelyn
 Maintainer: Dhinak G <dhinak@dhinak.net>
 Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
@@ -26661,6 +26664,7 @@ Package: oldabi
 Name: Legacy arm64e Support
 Version: 0.3.2
 Architecture: iphoneos-arm64
+Section: 系统组件
 Author: Evelyn
 Maintainer: Evelyn
 Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
@@ -26754,7 +26758,7 @@ Package: com.novenazha.yttxcs.bidl
 Name: BiliDownloader「哔哩哔哩视频导出」
 Version: 1.1.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: LNSSPsd
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 5.0)
@@ -26792,7 +26796,7 @@ Package: com.novenazha.johndie.triggr
 Name: Triggr
 Version: 2.1.0
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Jond_ie
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, firmware (>= 15.0)
@@ -26832,7 +26836,7 @@ Package: com.novenazha.sini921.atria
 Name: Atria
 Version: 1.4.1-8
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: ren7995 & SINI
 Maintainer: 诺泽娜
 Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
@@ -26873,7 +26877,7 @@ Package: com.novenazha.sini921.classicfolders3
 Name: ClassicFolders3
 Version: 3.0.6-12
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: CoolStar & Lizynz & SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -26915,7 +26919,7 @@ Package: com.novenazha.zooah.swipedeck
 Name: SwipeDeck - 快捷助手
 Version: 0.6.9-12
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: zooah212
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), preferenceloader
@@ -27010,7 +27014,7 @@ Package: com.novenazha.iosios.net.betteralarmrootless
 Name: BetterAlarm 个性闹钟
 Version: 1.4.1
 Architecture: iphoneos-arm64
-Section: 杂七杂八
+Section: 杂项收藏
 Author: NoisyFlake
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader
@@ -27037,7 +27041,7 @@ Package: com.novenazha.iosios.net.dynamic120hz
 Name: Dynamic 真皮 120Hz
 Version: 3.3.3-3k
 Architecture: iphoneos-arm64
-Section: 系统增强
+Section: 系统优化
 Author: zqbb
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.novenazha.altlist
@@ -27093,7 +27097,7 @@ Package: com.novenazha.iosios.net.snapper3
 Name: Snapper 3 智能截图
 Version: 1.0.2
 Architecture: iphoneos-arm64
-Section: 系统增强
+Section: 系统优化
 Author: Jonathan Winger-lang
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, firmware(>=15.0), preferenceloader
@@ -27176,7 +27180,7 @@ Package: com.novenazha.iosios.net.wps.rootless
 Name: WPS Office 破解
 Version: 0.0.1
 Architecture: iphoneos-arm64
-Section: 自研插件
+Section: 软件破解
 Author: iOSign
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -27259,7 +27263,7 @@ Package: com.novenazha.iosios.net.o2pro
 Name: o2Pro 分屏
 Version: 18.9.17-4
 Architecture: iphoneos-arm64
-Section: 杂七杂八
+Section: 杂项收藏
 Author: lzsxcl
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
@@ -27288,7 +27292,7 @@ Package: com.novenazha.iosios.net.verxina
 Name: Verxina 拓展 Dock
 Version: 1.0
 Architecture: iphoneos-arm64
-Section: 杂七杂八
+Section: 杂项收藏
 Author: uz.ra
 Maintainer: 诺泽娜
 Depends: mobilesubstrate, preferenceloader, com.novenazha.nzn, openssl
@@ -27315,7 +27319,7 @@ Package: com.novenazha.iosios.net.showmytouches
 Name: ShowMyTouches 触摸轨迹
 Version: 1.2.1
 Architecture: iphoneos-arm64
-Section: 杂七杂八
+Section: 杂项收藏
 Author: dvntm & SINI
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -27342,7 +27346,7 @@ Package: com.novenazha.iosios.net.mango
 Name: Mango 芒果分屏
 Version: 1.0.2-1
 Architecture: iphoneos-arm64
-Section: 系统增强
+Section: 系统优化
 Author: go
 Maintainer: 诺泽娜
 Depends: mobilesubstrate
@@ -27479,7 +27483,7 @@ Package: com.novenazha.iosios.net.qsyy
 Name: 悬浮工具箱
 Version: 2.2.2-5
 Architecture: iphoneos-arm64
-Section: 杂七杂八
+Section: 杂项收藏
 Author: 来了老弟
 Maintainer: 诺泽娜
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, com.novenazha.altlist
@@ -27510,7 +27514,7 @@ Package: com.novenazha.renet
 Name: 连个锤子-越狱联网一键修复-Rootless
 Version: 1.2.1
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Tinyapps.cn
 Maintainer: 诺泽娜
 Depends: firmware (>= 5.1.1)
@@ -27531,7 +27535,7 @@ Package: com.novenazha.jkclub.app
 Name: JKClub
 Version: 1.0.9
 Architecture: iphoneos-arm64
-Section: Utilities
+Section: 实用工具
 Author: JKClub
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0)
@@ -27554,7 +27558,7 @@ Package: com.novenazha.iosios.net.awemedownloadmedia
 Name: 抖音下载-Rootless
 Version: 1.1-8
 Architecture: iphoneos-arm64
-Section: Tweaks
+Section: 常用插件
 Author: Netskao
 Maintainer: 诺泽娜
 Depends: firmware (>= 15.0), mobilesubstrate
