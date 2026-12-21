@@ -125,10 +125,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.html?v=2.0.1.3f8ddf77
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.ginsu.comet.json?v=2.0.1.c461c5ec
 Filename: debs/com.ginsu.comet_2.0.1_iphoneos-arm64.deb
-Size: 105236
-MD5sum: c6fc9acd1a768262dbea18c60887d6c7
-SHA1: c98a7ac01ca51a43694b6b35aa19e3dacbf7c0af
-SHA256: e62bf46064a1f1cd4df1ce14bce11cc7acb798b9ff5fa53d6f73d2f82017bdb5
+Size: 117630
+MD5sum: 84892e36b1901168ad61cf7940f9f382
+SHA1: 4fedef4d3faa284e66fa5f90654d8dec287be917
+SHA256: 429a6fb33bec01c38224017dd7cbaf68085f6ba3743a193fb9876e3e109278f1
 Installed-Size: 687
 
 Package: com.novenazha.0xkuj.bettercccrashprotect
@@ -217,11 +217,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.0xkuj.safarix.html?v=1.9.9.1.1c3fab3b
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.0xkuj.safarix.json?v=1.9.9.1.2dfa5583
 Filename: debs/com.novenazha.0xkuj.safarix_1.9.9.1_iphoneos-arm64.deb
-Size: 322276
-MD5sum: ac8d7b9916d351b37c0960d981a0e948
-SHA1: 017e0cd7f783831b0d2f27fcbf29a491f846257c
-SHA256: 95e5552dabf6f89ea0de68a6adb30a728b9095fad3ebb183c63a818ad99c2551
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/safarix/js.json
+Size: 340078
+MD5sum: 8612699b389ca40a84641f640a5e9b79
+SHA1: 7a23c963759ecd3ef569d3c687e21e3163039f76
+SHA256: bdd9100d7cffc1af0d82bc614c4a3e33919d502f14322893659f39387280a4ac
 
 Package: com.novenazha.25mao.leftpan
 Name: 左滑返回
@@ -525,12 +524,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.Axs.keyboardcat.html?v=5.2.0-2.8c6224e3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.Axs.keyboardcat.json?v=5.2.0-2.7687a0dc
 Filename: debs/com.novenazha.Axs.keyboardcat_5.2.0-2_iphoneos-arm64.deb
-Size: 169856
-MD5sum: f41ba2cf10cd8bc0d064a0c2dd967aa0
-SHA1: dc309da61df9aaa541bd5b11d1809d66bd73de86
-SHA256: 16d8d59c6ea3193919e48cef4fd219492f02bda622ff0e5a2f73b6d9f2302e97
+Size: 176854
+MD5sum: 0230390a35935f2834379afe51d12e33
+SHA1: ad271de58254e6efac228fff1a36eb7b86e3d858
+SHA256: 8f6d1b6fd47ae6aa21e487caa15507ea17f34f6eeb5dc97963c5fbf93129c0b1
 Installed-Size: 898
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
 Package: com.novenazha.a0.resumerecafterflip
 Name: Camera Resume Rec
@@ -1450,12 +1448,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.keyboardcat.html?v=5.2.0-10.6ea44bb1
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.axs.keyboardcat.json?v=5.2.0-10.3c8f9653
 Filename: debs/com.novenazha.axs.keyboardcat_5.2.0-10_iphoneos-arm64.deb
-Size: 52916
-MD5sum: f542a60f35491abad55dc352d30038ef
-SHA1: 43ff960310e0ac4d85ec4bfa54e968e35566ff4c
-SHA256: c50a4a2b2592412b0a9a6966e4faa1d95608429a5bb9b15b2240215439ee1f8f
+Size: 57572
+MD5sum: 6fef32a9bc486253062c467c928dee4c
+SHA1: c57c68f5d189e368631c361417b6880f6579336e
+SHA256: 7732138336dbca4b1f7655473f45079fb761f70f0a6d11e607b77772841f7dc1
 Installed-Size: 468
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
 Package: com.novenazha.axs.screenlocktime
 Name: ScreenLock Time
@@ -2782,10 +2779,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cameronkatri.quickactions.html?v=1.0.0-2.681a163c
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.cameronkatri.quickactions.json?v=1.0.0-2.1f49c4d9
 Filename: debs/com.novenazha.cameronkatri.quickactions_1.0.0-2_iphoneos-arm64.deb
-Size: 40268
-MD5sum: 36a1769518fc9da62f0124402135cb93
-SHA1: 06ea33b7ccbdcfa04786d70c8185fb9d95247d92
-SHA256: 17d741cd863ac0302fe9ee1864b16d814a2c6e087d19ba3f7a21e93d102f0b8f
+Size: 42944
+MD5sum: 838ef9aeb967810c0d9f230de3918f61
+SHA1: 8be7f8e4192b2da40d50f665f40ec0a3dabb6a80
+SHA256: f272c07f81cea69959a709426b6880bd52902ca6b8180c95b61b7486d2e9ffde
 Installed-Size: 458
 
 Package: com.novenazha.chargelimiter
@@ -2902,12 +2899,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.charlieleung.trollopenjb.html?v=1.3.7.5cb9d310
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.charlieleung.trollopenjb.json?v=1.3.7.ede4e58d
 Filename: debs/com.novenazha.charlieleung.trollopenjb_1.3.7_iphoneos-arm64.deb
-Size: 1121656
-MD5sum: ce2451631537d749fbcee3fe94a0e054
-SHA1: 966cc2a1ed251ec4694a2e219ddffbc6f2d25fc4
-SHA256: 9b25bdcc9fbc5303855b316213590205541ed148edfff129b9f134b937f52f13
+Size: 1313382
+MD5sum: dcf1cb32b39828403d5b6e2cffe676d0
+SHA1: 2a09f77426684594bc6f8d6ca74209c61abc2d40
+SHA256: 36187a3c8971f59a3b7b99514a922f4eca7d32b00d1256eec59c89bb7514eb95
 Installed-Size: 4460
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/trollopenjb/js.json
 
 Package: com.novenazha.charlieleung.watchpairingcompat
 Name: Watch Pairing Compat
@@ -3010,12 +3006,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.colorblack.bottomx.floatingball.html?v=6.126.ed984df1
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.colorblack.bottomx.floatingball.json?v=6.126.21421a97
 Filename: debs/com.novenazha.colorblack.bottomx.floatingball_6.126_iphoneos-arm64.deb
-Size: 1613248
-MD5sum: 793ccbb8f5de64b83b8a989f8f17d54b
-SHA1: 87d306c95eec5eb95a59eaeafb77747d12b05116
-SHA256: 381acd430a399030baf4f30844631b93ab8bad4826070278b68f4fe39638f313
+Size: 1729794
+MD5sum: c39da86e46211473da50f784f2dbd590
+SHA1: 181e7081e5671c0fad5d966b7c83afbe8743e6d6
+SHA256: 1f7d04ef06a5f4b9c454b0645e90af19e632d3e1ca69d05f7cdef58d74bcec1b
 Installed-Size: 4216
-Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.colorblack.bottomx.floatingball.json
 
 Package: com.novenazha.crctdd.dockdaoying
 Name: 桌面底栏倒影
@@ -3423,10 +3418,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.doimty.vedette.html?v=1.2.3.4a69c011
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.doimty.vedette.json?v=1.2.3.8b9d1bd7
 Filename: debs/com.novenazha.doimty.vedette_1.2.3_iphoneos-arm64.deb
-Size: 401744
-MD5sum: f72a253f87a369abdc11682dbbc6fa94
-SHA1: feb1ebc436f8bc937f438455c7254213beabdeea
-SHA256: cdd7af6d5b7d42997fcb7b462e888d5acf2c212b4b2325779958afcaec2ec8c9
+Size: 467640
+MD5sum: 623199a8c83e6f971cc6a8a04520c6ca
+SHA1: 254b2484498109a3abe24dfe2c5dee5a860a07ca
+SHA256: 741c54f000dfa9dfd7e466a4a1ab14181b1fe6cca0deb167ea4f3dff7dee1686
 Installed-Size: 1996
 
 Package: com.novenazha.duckduck.randomapp
@@ -3496,12 +3491,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.fiore.calculatorhistory.html?v=1.1.3.89558975
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.fiore.calculatorhistory.json?v=1.1.3.122de981
 Filename: debs/com.novenazha.fiore.calculatorhistory_1.1.3_iphoneos-arm64.deb
-Size: 16752
-MD5sum: eaed8ef5fa9affab9e7bc9f712017243
-SHA1: 083434c963036f81f64ca43d5c9d424cc5f8be7a
-SHA256: 38f9293ff74e930055382ea9be86cf4e37a664295f27c4deebeb102f5762bdc7
+Size: 18362
+MD5sum: 9cb3b7899aff8703a18fe09682e6d05e
+SHA1: cbf08e095fc6be1c2a35791a2c0e6ea33c83524b
+SHA256: 5b2e3b21b1c507798f6e1a8bc289c80a3673fb753ec7e6ad37f7d150b1bbafed
 Installed-Size: 204
-Sileodepiction: https://lclrc.github.io/repo/depictions/native/com.fiore.calculatorhistory/depiction.json
 
 Package: com.novenazha.fkj233.watchfix
 Name: WatchFix
@@ -3881,13 +3875,12 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hmmzzz.fontmanager.html?v=0.3.8.0e5bc3a8
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hmmzzz.fontmanager.json?v=0.3.8.a1fcfdca
 Filename: debs/com.novenazha.hmmzzz.fontmanager_0.3.8_iphoneos-arm64e.deb
-Size: 496320
-MD5sum: 6d1c07fe0b2bfea0a6ba035b2446e97c
-SHA1: 0f86310a66ff38b206381fc509d1a01e2d4cd9c2
-SHA256: 9566cb1c813b69c713d50da754f3ae817e93d8294c01aca7c12601d855ae56ce
+Size: 574286
+MD5sum: 77096e83acf0034547b35b0432a60760
+SHA1: 2c116d2701f4156a31bf39eb13b97fc8b00b6cd9
+SHA256: 0224689b93c783fb32863484e941982a4136bea9bc4c65fd9956c0bf3077273d
 Installed-Size: 2512
 Homepage: https://hmmzzz.github.io/repo/
-Sileodepiction: https://hmmzzz.github.io/repo/depictions/markfont/sileo.json
 
 Package: com.novenazha.hmmzzz.marktheme
 Name: MarkTheme
@@ -3917,13 +3910,12 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hmmzzz.marktheme.html?v=0.3.3.3caa1e7b
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.hmmzzz.marktheme.json?v=0.3.3.72dd01ad
 Filename: debs/com.novenazha.hmmzzz.marktheme_0.3.3_iphoneos-arm64.deb
-Size: 2441208
-MD5sum: ca76a321dedca0bf92e33d28104eb070
-SHA1: 8523206d7fd92e17c1da809a8eea7a8eeda13dd0
-SHA256: f770a6452e84572a186d40a56e8ccb5784f94ce888ff3ca2b3ca4621223ddf1d
+Size: 2660644
+MD5sum: 90a86c6f0b94463039f58293bf1f3524
+SHA1: 2e7617b7e34b92a2d13875ee03a935c607664263
+SHA256: 0603312f94c6278e653ca48d5f9e5a8716c3a6c3e5ddb2dc5c7b6f65d643f7ff
 Installed-Size: 8680
 Homepage: https://github.com/Hmmzzz/MarkTheme
-Sileodepiction: https://hmmzzz.github.io/repo/depictions/marktheme/sileo.json
 
 Package: com.novenazha.hookkit
 Name: HookKit Framework-Rootless
@@ -7411,14 +7403,14 @@ Description: Toggle Wi-Fi and Bluetooth On/Off from Control Center (iOS 15+).在
  插件形态：注入式插件，无独立设置面板
  作用范围：桌面 SpringBoard
  实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
-Icon: https://nuozena.github.io/zena-repo/cconoff-icon.png
+Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cconandoff.html?v=1.1.0.1c28e316
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.iosios.net.cconandoff.json?v=1.1.0.8b731969
 Filename: debs/com.novenazha.iosios.net.cconandoff_1.1.0_iphoneos-arm64.deb
-Size: 5764
-MD5sum: 3f6142e059433a1abf12fda4a42ec1dd
-SHA1: 2efb38700e98d0d115d915496e258584f04e82f9
-SHA256: cc035d4ff59e8048b0499be21fb705159438663e92ccea28f0e2665bd948acdf
+Size: 5888
+MD5sum: 74e68c6bc017b1094cd3bcc35fe38288
+SHA1: 9696d7598f044dd2f1b294da9f0a56ceabc69809
+SHA256: c0dc16a75b221eff9f9515cdda8e3643caebafbe820e9688b117a2180afdc776
 Installed-Size: 152
 
 Package: com.novenazha.iosios.net.ccpay
@@ -19213,13 +19205,12 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.jaysuen.evocenter.html?v=4.2.0-beta.1.e82d9f67
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.jaysuen.evocenter.json?v=4.2.0-beta.1.31f75476
 Filename: debs/com.novenazha.jaysuen.evocenter_4.2.0-beta.1_iphoneos-arm64.deb
-Size: 908704
-MD5sum: bdaf1ee5e3fff70ca4c770d1291b41b8
-SHA1: 023243ad842c447fecdc4b11aa530bb0ffadaa13
-SHA256: 95d642ae3b73883ce80fb9ade1d1065c76e5315b223ef3e413cdeb295f67867d
+Size: 1028264
+MD5sum: cd1bcaa31f8c80e573659ee334f91666
+SHA1: 35f4cfb9a35f7e09f8d650a8b201e448222470d6
+SHA256: ddaaa291e7db914a78fcafbb05b5d52d53cfa16431eca324d504ecd488ef12ec
 Installed-Size: 12900
 Homepage: https://eleveny123.github.io/evocenter.html
-Sileodepiction: https://eleveny123.github.io/EvoCenter/native.json?v=4.2.0-beta.1&r=beta42-20261117
 
 Package: com.novenazha.jaysuen.evocenter.arm64
 Name: Evo Center（Legacy）
@@ -19244,13 +19235,12 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.jaysuen.evocenter.arm64.html?v=4.2.0-beta.1.9140990d
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.jaysuen.evocenter.arm64.json?v=4.2.0-beta.1.298911db
 Filename: debs/com.novenazha.jaysuen.evocenter.arm64_4.2.0-beta.1_iphoneos-arm64.deb
-Size: 922132
-MD5sum: 9c5d7dceb8a2cff97e041638b1410ac3
-SHA1: 44f70354d25c1d30bacfe828f23654b36097c161
-SHA256: 0f548a6e65ac2d2210c07df24aeedb61c5f396d465ced9908c53713c69e29208
+Size: 1046266
+MD5sum: 1dbe7de4cb4e90f7076cba063dad4d6a
+SHA1: c48504cee41b5c7ef41b83272606019dd9672ac2
+SHA256: 5c061e34723ad798529806ba88e6c7749faf5ee054a650dbae67b202c92d8234
 Installed-Size: 12908
 Homepage: https://eleveny123.github.io/legacy.html
-Sileodepiction: https://eleveny123.github.io/EvoCenter/native-legacy.json?v=4.2.0-beta.1&r=beta42-20261117
 
 Package: com.novenazha.jibo.monitor
 Name: 季伯监控
@@ -19450,10 +19440,6 @@ Replaces: com.jkclub.app
 Description: JKClub
  插件形态：注入式插件，无独立设置面板
  实现方式：通过 Substrate 注入目标进程，修改系统界面与行为，无需额外配置
-Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.jkclub.app.html?v=1.0.9.a5f17e9a
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.jkclub.app.json?v=1.0.9.b1841274
-Filename: debs/com.novenazha.jkclub.app_1.0.9_iphoneos-arm64.deb
 Size: 1192340
 MD5sum: 3c6abea0925e7e1f04bfed2f44992c34
 SHA1: 35bf14a2213ecc2444f57ab3b8aec1b5bcabd817
@@ -19482,10 +19468,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.kernelrw.adytum.html?v=3.0.cc647a83
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.kernelrw.adytum.json?v=3.0.cdfd36af
 Filename: debs/com.novenazha.kernelrw.adytum_3.0_iphoneos-arm64.deb
-Size: 292120
-MD5sum: 6b24511ad00e08ae5b33334e93add498
-SHA1: 18f1ae24b6da8fafe7534a0e1f450164d42b6c99
-SHA256: a912e121b79ce3d524ce13acc16305e257ad2c6a78a5d19a03345d88c6785b8e
+Size: 326714
+MD5sum: 821bbd7f2d84e2ba6d51c4e0268adebd
+SHA1: 8a8885eab3b0484776fe462f8cf8e3cb47de8a02
+SHA256: da5bab4d9dcd1e4c7618d4cb6c64c512d30a1ce8f00cc0e0e9afa9be683f85aa
 Installed-Size: 2757
 
 Package: com.novenazha.keyboard
@@ -19721,10 +19707,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lenglengyu.vmoonpro.html?v=0.0.1.d11a5656
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.lenglengyu.vmoonpro.json?v=0.0.1.215a744c
 Filename: debs/com.novenazha.lenglengyu.vmoonpro_0.0.1_iphoneos-arm64.deb
-Size: 110120
-MD5sum: 7f5f3b65f1b1c670b533baf03d82c02f
-SHA1: de9a53a6efa619bda9150bb8c23d9e9862761bbb
-SHA256: 0c1ac84a6cbe6bf64accd289026676151642a34c05a9898f3d415f8c605f8475
+Size: 127756
+MD5sum: d0833a56eeff83a581da1b7bf162e7c9
+SHA1: da226fc0657318962a2681aa6d6586f548546ee4
+SHA256: 271a62b3e27fbff42cf0ce7a0f0f36e271e1977c89e8aa1c92ed34d629f09ed2
 Installed-Size: 660
 
 Package: com.novenazha.llld.2playerbj
@@ -20847,13 +20833,12 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.mg.pavo.html?v=1.5.0.cf2b7a32
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.mg.pavo.json?v=1.5.0.e47181df
 Filename: debs/com.novenazha.mg.pavo_1.5.0_iphoneos-arm64.deb
-Size: 2423660
-MD5sum: 242ddb90b996ca444e0f6a55ffa0a5fc
-SHA1: ba93c2498437831b32c7419ebd48be177a72b8a2
-SHA256: 670ab6d941a1e5b7e1a78b8e5c9c1810e65c95ce7f422c8e4f9bac4a3887c8d4
+Size: 2613106
+MD5sum: 260f201bfb53d7125ec63aaa9feda0c0
+SHA1: bfb63d82ba9cc879f8a2370f048d77206aa12a3e
+SHA256: bfce248b7b4bb1ce7c466f4a0eb4936399646dee1a57ae2cbeffb09073c57ceb
 Installed-Size: 7078
 Suggests: com.opa334.ccsupport
-Sileodepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
 
 Package: com.novenazha.miguelaka95.bettercc
 Name: BetterCC
@@ -21425,12 +21410,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.mlgm.kayoko.html?v=5.1.2.0b708850
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.mlgm.kayoko.json?v=5.1.2.76303576
 Filename: debs/com.novenazha.mlgm.kayoko_5.1.2_iphoneos-arm64.deb
-Size: 823900
-MD5sum: 9c5d28f64a94df97a69935ac9d3cb152
-SHA1: 1120f3545e935d51fd5f228d61f0b0db9522f977
-SHA256: a2041d9ea97382f6ccdf19127378b84de87d260750093e49d4e5a848d10b039d
+Size: 934072
+MD5sum: 827ec4d8b60853314c808aa4a8c641ed
+SHA1: 6596b97badf32d6c97db1b72bf53773124f41511
+SHA256: 9ecf3a1ee5c49af337211c32c849c997d3ab39f0d7ca3953da5655b9d3e9e62d
 Installed-Size: 3896
-Sileodepiction: https://mlgm66.github.io/depictions/com.mlgm.kayoko/depiction.json
 
 Package: com.novenazha.mlgm.mobileuse
 Name: Mobile Use
@@ -21516,12 +21500,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.mlgm.pulloverx.html?v=1.8.80~cardposition.3e40900f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.mlgm.pulloverx.json?v=1.8.80~cardposition.194de0c5
 Filename: debs/com.novenazha.mlgm.pulloverx_1.8.80_cardposition_iphoneos-arm64.deb
-Size: 326260
-MD5sum: 6033ddd191f65c596ad9139d968a7d81
-SHA1: 73e9410fa2d1048f0f5725520c404df39e45afdd
-SHA256: 7abc254476a60cde603b89afb504e1b924507929735a1f581f3dc4dac2c4cc75
+Size: 366888
+MD5sum: 15da8277d8aef8835b845052bfd21a27
+SHA1: 689bce584e546fc081e3754ce79e0cbefac2bf62
+SHA256: cfd48506690f93f5a6a9683baa538b75ef4788c1406e525d08f487e10e308c35
 Dev: kanuo
-Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.mlgm.pulloverx.json
 
 Package: com.novenazha.mlgm.taploom
 Name: Taploom
@@ -21984,12 +21967,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.oakstheawesome.solo.html?v=1.0.1-12.730cc902
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.oakstheawesome.solo.json?v=1.0.1-12.38ffbb49
 Filename: debs/com.novenazha.oakstheawesome.solo_1.0.1-12_iphoneos-arm64.deb
-Size: 564872
-MD5sum: aaf2196407a69702c4254b351fc550fa
-SHA1: ba1f015eea3d16648b9ed8ffd8697377b5cf6cb0
-SHA256: 6e4f11b9be83ed6b714d879fc454448c4921537bd92763e574fc08e780f51f54
+Size: 649600
+MD5sum: 53837f0458b6d9daeee5acc75ce3302b
+SHA1: 3e5430bce68d9470e1bae19e46f7887b69565ee3
+SHA256: 27070b5f1f3c3f831f2e1807b8f00f6ece3a9250d1eaca973ba54994303dc43f
 Installed-Size: 2460
-Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.oakstheawesome.solo.json
 
 Package: com.novenazha.pingfan.wechat
 Name: 微信虚拟视频-Rootless
@@ -22053,10 +22035,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ps.recordpause.html?v=2.0.7.34934997
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.ps.recordpause.json?v=2.0.7.5be6c358
 Filename: debs/com.novenazha.ps.recordpause_2.0.7_iphoneos-arm64.deb
-Size: 11732
-MD5sum: ca9d3e968dc4893bb18de775be6fa9c3
-SHA1: 3e278ba28b7f66d4a5924bffd4a916faf58b6980
-SHA256: ff03fa6d1a6708d3d679a4784be14e7e29034e17964a0d69a373551b714bbd94
+Size: 12652
+MD5sum: 60fc53e5f928dd442ac0b95927a3420e
+SHA1: 873b0a98b68b86195391267b3ab1897161913ecb
+SHA256: 06ee6a0f5661c261dbf9436650a782fa07906dbbdb284a1d16334c40ea297263
 Installed-Size: 184
 
 Package: com.novenazha.ps.smoothcursorios13
@@ -22106,12 +22088,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.qianuo.chatassist.html?v=0.1.67.95672625
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.qianuo.chatassist.json?v=0.1.67.5c6128db
 Filename: debs/com.novenazha.qianuo.chatassist_0.1.67_iphoneos-arm64.deb
-Size: 598332
-MD5sum: 923f7bd060b349a051afb91e34960622
-SHA1: d62f043e7edec9f93dce6e3ba5acf06874856fda
-SHA256: 484459a730e9589f68d1537f87b40759220c657715d5668da9e50a2eed094401
+Size: 704062
+MD5sum: ba4a87f7dae1612134668cf78507ca2a
+SHA1: c736c47e23258120eb18507429f7d0128e9b77c6
+SHA256: f2ff6a88c25851b62c1f06831416751f968ec5f160c398587d02cd0e0bcb1007
 Installed-Size: 3228
-Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.qianuo.chatassist.json
 
 Package: com.novenazha.qianuo.dyadaptive
 Name: 抖音窗口自适应（测试版）
@@ -22143,11 +22124,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.qianuo.dyadaptive.html?v=0.1.2~test2.b332f033
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.qianuo.dyadaptive.json?v=0.1.2~test2.1f4f4584
 Filename: debs/com.novenazha.qianuo.dyadaptive_0.1.2_test2_iphoneos-arm64.deb
-Size: 9296
-MD5sum: 09358d0c75440c50bea184858d67055a
-SHA1: a93f4e3a0abe4b0eca2b7f31832c7476b4c1d08c
-SHA256: af8bec4dc8767b25daab490bdd7d92e0bd94fa59921aac559ebfaaf2ffb9a896
-Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.qianuo.dyadaptive.json
+Size: 9844
+MD5sum: bc076112f9f0aae42684ba3ffa374f07
+SHA1: 6259117ff504c49cb2c6c14e77af9e629e4a96a1
+SHA256: e471f603226eaa66d72924a35beb134b13db6709f751e72fd2154f9c0947c9b5
 
 Package: com.novenazha.qianuo.smartdeck.app
 Name: SmartDeck App
@@ -22167,12 +22147,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.qianuo.smartdeck.app.html?v=0.8.19.c2ff2838
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.qianuo.smartdeck.app.json?v=0.8.19.e2b21f20
 Filename: debs/com.novenazha.qianuo.smartdeck.app_0.8.19_iphoneos-arm64.deb
-Size: 358028
-MD5sum: c6a7c5eaa59cc7cbeeee0f7a163166e8
-SHA1: a505dbb5cf9a21a102873997250557321239f58f
-SHA256: 608ed0a730e6dee081470342da530dd08590b26dbd52223563808890c47e02c6
+Size: 412084
+MD5sum: e7c732af85c3e61117123b633566cf88
+SHA1: ec4061d0a11c99acf76e849d85bacd898766a9d8
+SHA256: e77e58d9092f2fe0e774e28c5a239aa9a5a1341b57bbddbe46e8ade8e06db720
 Installed-Size: 1688
-Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.qianuo.smartdeck.json
 
 Package: com.novenazha.qiop1379.swipeextenderx
 Name: SwipeExtenderX
@@ -22205,10 +22184,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.qiop1379.swipeextenderx.html?v=1.6.2.dd71a9cd
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.qiop1379.swipeextenderx.json?v=1.6.2.207b8287
 Filename: debs/com.novenazha.qiop1379.swipeextenderx_1.6.2_iphoneos-arm64.deb
-Size: 91164
-MD5sum: 6294b74cd4a6010ecfae02c094771c69
-SHA1: 7c40bf0ef1f97ca3e4b3681defb31cea661b9ffc
-SHA256: 09e74255e0d23fa4c144ea23e6b64842ef1d0eedf070abe1c433899b43dec97c
+Size: 102720
+MD5sum: 9193cc50ca0f05b6db8ee302ab495f86
+SHA1: d208dd5e370571b2045a4b60b4a5b6bae631db8b
+SHA256: eee3388c1c6ad5f203aba7d096e061dc8c11abf34d44b294c0a6f7cb64a2181f
 Installed-Size: 614
 
 Package: com.novenazha.qq391160.cpucore
@@ -22305,12 +22284,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.quicklaunch.tweak.html?v=0.1.94.ebf07492
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.quicklaunch.tweak.json?v=0.1.94.90f7a115
 Filename: debs/com.novenazha.quicklaunch.tweak_0.1.94_iphoneos-arm64.deb
-Size: 672192
-MD5sum: 4bd98f1a45280e9f8becb09003cf7923
-SHA1: 727101651dc2093252a8a2c6b32e22fc97c2b444
-SHA256: 48d6947bf74fd0024d8a3af595863acc40f1ee34368124ca7a775667cb4adf03
+Size: 756330
+MD5sum: 8441ed9a67a6b45e93f53ff231b7c5c9
+SHA1: 23432ffb57ac35baa2bb36a67ebc3b5f01822fe7
+SHA256: 665c2251fdeb59583b0c753d7e07104d391eb9755e37e30cbb80bf39098cbed1
 Installed-Size: 3932
-Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.quicklaunch.tweak.json
 
 Package: com.novenazha.qwq.pczhexecutor
 Name: Powercuts 汉化补丁
@@ -22539,12 +22517,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sharehotspotvpn.tweak.html?v=1.4.10.f26dcbb3
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sharehotspotvpn.tweak.json?v=1.4.10.c9a26be5
 Filename: debs/com.novenazha.sharehotspotvpn.tweak_1.4.10_iphoneos-arm64.deb
-Size: 122368
-MD5sum: 0b7ae83a06a7acbf1a9c5be1ede6d062
-SHA1: 61be8e5d2fea180084b408405689399063063d4d
-SHA256: a90eac9493cf801612a2adcbfed0eb6c8e95c68b5f0964f757b9cf92c12ebce4
+Size: 135360
+MD5sum: 47d581c3fbd32bc8792f53337eb39ca2
+SHA1: 88ff1c50e34551ba6add6368e1f5a84e729de206
+SHA256: 436cdb1d5100bc488513a8ae8e37093609d4e7573b8b5c0ba739ad984c770f9a
 Installed-Size: 1200
-Sileodepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
 
 Package: com.novenazha.sini.ccautobrightness
 Name: CCAutoBrightness
@@ -22635,12 +22612,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini.fixset.html?v=1.1.1a0f542b
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini.fixset.json?v=1.1.9bc73233
 Filename: debs/com.novenazha.sini.fixset_1.1_iphoneos-arm64e.deb
-Size: 36780
-MD5sum: 5bec3cdf51067dabab529855b9063d24
-SHA1: f07ac9ad9f521869919feba375dd3595c9632630
-SHA256: 9e4f2098bf7a69be6f278373d6d22d2a346a302ad4aac18f634353bed4297098
+Size: 41328
+MD5sum: f3812b8af22f22391d8da51e77ff6204
+SHA1: 5c1e844e1d096a8823bce9b4ed518cb784483b92
+SHA256: 0549f7faacca29b580b7a9374ee8d4dd0e12846a9e272a76079a211dabc130dc
 Installed-Size: 123
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/fixset/js.json
 
 Package: com.novenazha.sini.flexloader
 Name: FlexLoader
@@ -22699,12 +22675,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini.singlevpn.html?v=2.1-2.f2b7de5f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini.singlevpn.json?v=2.1-2.43576bca
 Filename: debs/com.novenazha.sini.singlevpn_2.1-2_iphoneos-arm64e.deb
-Size: 35404
-MD5sum: 5597b39277ae7679516c8fb700fb295d
-SHA1: 656df94c50af4db1de22f859721fd966841c286f
-SHA256: 8ab05a75f429e900171152f2569a14bbd115efa21bcee1b5ec733bb1b634c04a
+Size: 37204
+MD5sum: 25fd3e61463127717698a5eafe008d2d
+SHA1: c32fa754f69bfb84a378b7c8bb8dbfd8ffee96ec
+SHA256: 74dc7329387936e4e49797c8f30a1ebdba7c49125cce9fc0b415e3b8958bb628
 Installed-Size: 420
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/singlevpn/js.json
 
 Package: com.novenazha.sini921.ccborder
 Name: CCBorder
@@ -22850,12 +22825,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.disabledwarning.html?v=0.0.1-2.8d357364
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.disabledwarning.json?v=0.0.1-2.e4847eda
 Filename: debs/com.novenazha.sini921.disabledwarning_0.0.1-2_iphoneos-arm64e.deb
-Size: 3572
-MD5sum: 4d44de5ffde0c774248d07782622c9ad
-SHA1: 4493d826f9e3c242fbf26afe12b9d8860d5db5a8
-SHA256: 932b763872e7c7d5ac1e6b34ca187347b1bfb464453ca8660419f41c570efae7
+Size: 3564
+MD5sum: 9cb2d8874e3e640b05ad6fb24508b1a5
+SHA1: c054bd1b5280f41d5b84ffb9531113ef74c80264
+SHA256: 13effc6a73f33283d4d37178abb11f0e58cd4f2bae0fe49f234825c92669c742
 Installed-Size: 168
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/disabledwarning/js.json
 
 Package: com.novenazha.sini921.ersatz
 Name: Ersatz
@@ -22952,12 +22926,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.freepip.html?v=0.0.6-3.3abc45df
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.freepip.json?v=0.0.6-3.0e8cd5d6
 Filename: debs/com.novenazha.sini921.freepip_0.0.6-3_iphoneos-arm64e.deb
-Size: 43220
-MD5sum: 221761843c6997c626208e329ac200aa
-SHA1: 2a2fab4286ee5ce2831c3a5fe24daa8df83a3948
-SHA256: 94548e8bec489d8e7a9d14c894fa6b72b5c66cfc2aa08d0cf930bee1282698c8
+Size: 47016
+MD5sum: 2d19810d4ad978a31bab439fcb15aa5d
+SHA1: f9798dc5388f723adf989561b3c78e97df5bf1cb
+SHA256: 6f3c6fc295bd0d365aac42fc032fef2a29205e8cc7ca8a78239a297a85786ddc
 Installed-Size: 440
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/freepip/js.json
 
 Package: com.novenazha.sini921.griddy
 Name: Griddy
@@ -22982,12 +22955,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.griddy.html?v=1.0.5-1.47904816
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.griddy.json?v=1.0.5-1.3b33ac7e
 Filename: debs/com.novenazha.sini921.griddy_1.0.5-1_iphoneos-arm64e.deb
-Size: 42068
-MD5sum: 27ff848f0acf64d402b3ea22e5fda08d
-SHA1: 79364cc1b6dda2f66715212f15c79ba9c8bd3485
-SHA256: 5e07fd8b1a27437721f3a06d80c77871cac30d44046698f7cca2bd47f04d164a
+Size: 45440
+MD5sum: ca77009690c5e44f5f8fa7fa32f781ed
+SHA1: 87e3cafef3b0b78a44b7627cd774e7fc84efcb17
+SHA256: 098a8f7d0215ecc70743dd9fe032512f4af6109b948d3657229665b7a50e28cb
 Installed-Size: 428
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/griddy/js.json
 
 Package: com.novenazha.sini921.kayokolite
 Name: KayokoLite
@@ -23043,12 +23015,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.liquidglassswitch.html?v=0.0.1-9.698c4776
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.liquidglassswitch.json?v=0.0.1-9.24059ca2
 Filename: debs/com.novenazha.sini921.liquidglassswitch_0.0.1-9_iphoneos-arm64e.deb
-Size: 117112
-MD5sum: 2d272290ff5b59e297d9339ad4e9c3bd
-SHA1: 121ead935819e267ad8afe32d02f41a342d86271
-SHA256: 55ad2dc6ce5e0d770e6e667cdcca5a62c53a6cb63444dbed2177f3b08016a0dd
+Size: 128022
+MD5sum: 6d92d7092f801442259dcf594a275741
+SHA1: e6be72a79513bcfba129e84d2195c5f8882224ee
+SHA256: adb87a22e719808940074072a265e7e20f3010d7178f272662cda2b06844c545
 Installed-Size: 660
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/liquidglassswitch/js.json
 
 Package: com.novenazha.sini921.lockscreenhelper
 Name: LockScreenHelper
@@ -23316,12 +23287,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.smoothinstall.html?v=0.0.1-1.494bf6c4
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.smoothinstall.json?v=0.0.1-1.049923cd
 Filename: debs/com.novenazha.sini921.smoothinstall_0.0.1-1_iphoneos-arm64e.deb
-Size: 5744
-MD5sum: 9bda22d8b0893429ff3d131b17a3b94c
-SHA1: 2700584f3452b707fb1d235fcef02aedb8c719ba
-SHA256: a2f577bc1c9529241f794496fd48e504b5ae73f01d21b79c307c56c9068485ce
+Size: 5988
+MD5sum: a49cdb2afba92fda3e021d92a281b6d6
+SHA1: cabca2d060770d446ee3725760e589cade6acf7c
+SHA256: 219b94b112b2f0978e345b98deb7750afa4eac437da3ba10467722debd768084
 Installed-Size: 168
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/smoothinstall/js.json
 
 Package: com.novenazha.sini921.switchpro
 Name: SwitchPro
@@ -23386,13 +23356,12 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.snapbackup.html?v=3.8.11.3abf3481
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.snapbackup.json?v=3.8.11.29fd3c77
 Filename: debs/com.novenazha.snapbackup_3.8.11_iphoneos-arm64.deb
-Size: 1253248
-MD5sum: 1921e033d62cd50bfe029f7512a7c484
-SHA1: 5b7da1c40346f49de6043b602c4935f915641966
-SHA256: 46f03c6527b50e38206bfd505f48271308e34d7c271cb2a7aaf6f891a91b0a97
+Size: 1433068
+MD5sum: 6ec7da63ba07536e1805cab9b8683ff6
+SHA1: 1181c120edb5c390e635146f8307685e490b31cb
+SHA256: eb9a339888f323f58fedc1503ed528b35171e58c6697edf96536086106138adf
 Installed-Size: 648
 Dev: kanuo
-Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.snapbackup.json
 
 Package: com.novenazha.spark.snowboard
 Name: SnowBoard滑雪板主题平台-Rootless
@@ -23846,11 +23815,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sunshinesong.split-view-pro.html?v=2.1.0.bd3d14d5
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sunshinesong.split-view-pro.json?v=2.1.0.328304bf
 Filename: debs/com.novenazha.sunshinesong.split-view-pro_2.1.0_iphoneos-arm64e.deb
-Size: 1689696
-MD5sum: 2cc4d1da810f5ed2e454c118f18755c9
-SHA1: 5564924cfa998fcee15af6245c9b7333c83fb207
-SHA256: 74e9d81a46d78620be7b46d777cec5aa07c3899c137716d7ff8a5b5863dace6a
-Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.sunshinesong.split-view-pro.json
+Size: 1944686
+MD5sum: bbc24ba950c054a40731cb8b76ead81c
+SHA1: f744096ad76625837bafe7993c6dc4fd9a1275af
+SHA256: 94557c3b7f691e0e5dfe67437f9f47ca65224b7d6d0cc4711acc98a492af81c4
 
 Package: com.novenazha.susudear.screencore
 Name: screencore-窗口调度版
@@ -23881,12 +23849,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.susudear.screencore.html?v=2.0.3+windowscheduler.12-79.duo3.148.b84c459d
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.susudear.screencore.json?v=2.0.3+windowscheduler.12-79.duo3.148.28ffa5b6
 Filename: debs/com.novenazha.susudear.screencore_2.0.3_windowscheduler.12-79.duo3.148_iphoneos-arm64.deb
-Size: 2005548
-MD5sum: 2304b99c7238e11e51f0771a2eb44222
-SHA1: 80b57267e13ea40fde5fcea7ed28f5794e451dae
-SHA256: 38159072457075a11d781b5b90353706ed867c9029da46b2d8f6936afaa7fb12
+Size: 2307244
+MD5sum: 65bf31e5a8621bb0e7b54a4f9863706a
+SHA1: c07e0c235ed5fa7d4e21fa918dc44011c9ab3bd9
+SHA256: b897008f017ba66cea510f98019f088a613f79df9407af02d103e23120eea19e
 Installed-Size: 13061
-Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.susudear.screencore.json
 X-Aspect-Ratio: native,16:9,5:3,16:10,18:10; per-session-canvas.1
 X-Aspect-Ratio-Base-Sha256: 0ecd946fe8210a79f69b117a809a96eaa6036dd9bbcbb61187d5b4f3405b7552
 X-Callback-Lifetime: copy-native-completion.copy-queued-delivery.once.release.1
@@ -24173,12 +24140,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.tsangbaby.galaxy.html?v=1.2.3.9b65fdc0
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.tsangbaby.galaxy.json?v=1.2.3.fb97c0de
 Filename: debs/com.novenazha.tsangbaby.galaxy_1.2.3_iphoneos-arm64.deb
-Size: 804344
-MD5sum: 48056de621bdf02485cddcbdb204f4c0
-SHA1: 0261c9fc897598640fb85d3fa70732e762366a9c
-SHA256: 6a684121a2952655f864c1d788d06779041f2301f03541f47d85468b7585d695
+Size: 920360
+MD5sum: 41299064fc7044d0ad16eccc391b00ec
+SHA1: 69af7004c1258a9c21b4069f8045d58a690c5be9
+SHA256: 320c8f6d0cccd07e6654afe4d0b2b62a5afe18f835c0e4e6e58530779abbf55d
 Installed-Size: 3228
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.novenazha.tsangbaby.kbrc
 Name: GlassBoard
@@ -24281,12 +24247,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.tsangbaby.pp.html?v=1.1.8.1ed01f4e
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.tsangbaby.pp.json?v=1.1.8.dbc454fa
 Filename: debs/com.novenazha.tsangbaby.pp_1.1.8_iphoneos-arm64.deb
-Size: 107088
-MD5sum: 7195d07f98202267c478907ff236b1f9
-SHA1: bc3cb7feaac7697c0df310d695307839155e1f17
-SHA256: 522a52970fe1bf02c45a67f12c4a219e43483afc36882c87bfcc8bf4219c4f5d
+Size: 113962
+MD5sum: b9754aef9ff556f66ca04149fde9946c
+SHA1: d196e49cdc92b595ba75c3386edcfead9c515493
+SHA256: 2fa788aef1fbdd98a174e3a266086791522c359bbcf56c795203fcfed0c0d418
 Installed-Size: 556
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
 
 Package: com.novenazha.tsangbaby.pulloverx
 Name: PullOver X
@@ -24318,12 +24283,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.tsangbaby.pulloverx.html?v=2.5.9.886b8786
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.tsangbaby.pulloverx.json?v=2.5.9.8712bc7c
 Filename: debs/com.novenazha.tsangbaby.pulloverx_2.5.9_iphoneos-arm64.deb
-Size: 746232
-MD5sum: eddf0159c0916a38013fa8188d496f3b
-SHA1: 6b8400b76132575a346e107f0144b74d82879f4f
-SHA256: 24ed076533b0c21219cee7b412d21091a1d272cc9e662db82a539c76d557edaf
+Size: 840080
+MD5sum: 1cc89676241140b7ed8a69fa277fc434
+SHA1: 87ef8976c8fb021759d27ed3b39c265a84de0ed1
+SHA256: 773e804f4135b80b3a6d1137ac6370c8845425ec32fc27b37dfadac1ff5518c8
 Dev: Tsangbaby
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
 
 Package: com.novenazha.tsangbaby.randomiconsflip
 Name: Random Icon Flip
@@ -24343,12 +24307,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.tsangbaby.randomiconsflip.html?v=0.1.1.e8c8a33f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.tsangbaby.randomiconsflip.json?v=0.1.1.5b395c84
 Filename: debs/com.novenazha.tsangbaby.randomiconsflip_0.1.1_iphoneos-arm64e.deb
-Size: 34036
-MD5sum: 604fa417fbc28d894550c87d0dc939ea
-SHA1: b9047a878d26927b851755aa81095be9b180007d
-SHA256: d6cf63150b731f73dfc0acac7f7df1dc4a072e3c68517ae63cb891e55d6c1f15
+Size: 38302
+MD5sum: 10e3d532118105ae0370563e951f5767
+SHA1: 2a7b6717f5dc842d065defccd424671a2b1bd19e
+SHA256: d1e2dd3918d037f14e50b01759661f208a2653c9211a5d3f25ad19824300018f
 Installed-Size: 172
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.randomiconsflip/depiction.json
 
 Package: com.novenazha.tsangbaby.recorddot
 Name: RecordDot
@@ -25359,12 +25322,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xybp888.noapplemobilerepair.html?v=0.0.1-104.f44425ec
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.xybp888.noapplemobilerepair.json?v=0.0.1-104.23c9e0e4
 Filename: debs/com.novenazha.xybp888.noapplemobilerepair_0.0.1-104_iphoneos-arm64e.deb
-Size: 10820
-MD5sum: d93b03255eca0a26193809c8f729a33d
-SHA1: 5c74a0ed056eceac22e64fa6041192c243b8818c
-SHA256: df56134965f41517c487089112a9101deb9b4179ee7859b200148a969b2b1022
+Size: 11586
+MD5sum: a097be6291b23e491c209f77fc3b19bc
+SHA1: 05dcafb45984d365514515dbe6780d0fd8b94360
+SHA256: 352ed5ab55ceaafa0aab6596d4fea63e02cc5750204e7273ed12b1e3b7328aa2
 Installed-Size: 152
-Sileodepiction: https://apt.htv123.com/sileo/185
 
 Package: com.novenazha.yan.anitime
 Name: AniTime动漫锁屏
@@ -25704,10 +25666,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zhuifeng.allowringinmute.html?v=1.0.0.3c5fd794
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zhuifeng.allowringinmute.json?v=1.0.0.ecffd86b
 Filename: debs/com.novenazha.zhuifeng.allowringinmute_1.0.0_iphoneos-arm64.deb
-Size: 29592
-MD5sum: c0774345742da687a597f76dbd79dc7e
-SHA1: 29721850a9f007d409e434fc4325b8b386f57dae
-SHA256: bddfd4754d8f73db8f15409d3f4aa518174b34504a7cfc6d16f823af2d1a4e2b
+Size: 29816
+MD5sum: 7a31bcce3a3d858b38b8810be4289aac
+SHA1: c0b4eb5dd0ede50f333d2a908571d95b7b1fb3a0
+SHA256: a7e938a19ee9335d2b1e9f2d4f49c779df7f2a0593c40d7386d1bb3e64832e40
 Installed-Size: 380
 
 Package: com.novenazha.zhuifeng.dateinfo
@@ -25740,12 +25702,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zhuifeng.dateinfo.html?v=1.5.7.f0b823d0
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zhuifeng.dateinfo.json?v=1.5.7.05a6768b
 Filename: debs/com.novenazha.zhuifeng.dateinfo_1.5.7_iphoneos-arm64.deb
-Size: 301264
-MD5sum: 65ce915604f39ddfe029706473d335fc
-SHA1: 994ded4ee2c69ac3799556523ad0bc317596cabd
-SHA256: c688b2717052cc9959cb857a7da39adfd27c8621c46998cc91b0c4ea8fc8c0c1
+Size: 345462
+MD5sum: 9b1e6e11d32182bfb481438afb0455a6
+SHA1: 98403ea4b66b76085229ecef5e1fd732e0fabbc3
+SHA256: 8d302c616933e2d49b795568382a250b78f3b5c9c5e09e7f833b560f402cc52b
 Installed-Size: 1888
-Sileodepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 
 Package: com.novenazha.zhuifeng.nobgalbumaccess
 Name: 禁止后台读取相册
@@ -25773,12 +25734,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zhuifeng.nobgalbumaccess.html?v=1.0.2.ae987bec
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zhuifeng.nobgalbumaccess.json?v=1.0.2.348f95e8
 Filename: debs/com.novenazha.zhuifeng.nobgalbumaccess_1.0.2_iphoneos-arm64.deb
-Size: 49828
-MD5sum: 08dec229facd573aa7f8df9b0dfa270d
-SHA1: ab13fec6835bb46158c23377f3739313f1bbb3dd
-SHA256: 518acc20e40e8d0b03a1cdd13ce948c24698aa7d17157299678947f583465ed1
+Size: 53518
+MD5sum: 50b4e76dcad08593ad75d1c11b5ce568
+SHA1: 0df6455f9d030b800c2340f16171ccd42a4c1162
+SHA256: 220fabead6e8b480a803f860c60d5c0fc903389feb15f6669fc58ebdf2961950
 Installed-Size: 440
-Sileodepiction: https://temple002.github.io/zhuifeng/depictions/nobgalbum.json
 
 Package: com.novenazha.zhuti.iosios.net.visionos
 Name: VisioniOS26主题
@@ -25845,12 +25805,11 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.hello.gitfari.html?v=1.1.6.995e1a6c
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zqbb.hello.gitfari.json?v=1.1.6.1b35f275
 Filename: debs/com.novenazha.zqbb.hello.gitfari_1.1.6_iphoneos-arm64.deb
-Size: 43868
-MD5sum: d9f686913b59660e7d85edd837e12527
-SHA1: a3e54d7d1fb50f3c352996e95946bcf9eb227628
-SHA256: 106038b4ea3a67f97eace90ffd9ceca056a4f43506109451964eb114dd40d130
+Size: 45850
+MD5sum: 8868fb1b69bb513ca2603c7b7f537be7
+SHA1: 054a54eac4252028e965be072652993d81869277
+SHA256: ae51fa81bbe559f108e1b1091be7ff359367f48945b73916493b0662a37727d1
 Installed-Size: 368
-Sileodepiction: https://apt.002599.xyz/web/cn.zqbb.hello.gitfari
 
 Package: com.novenazha.zqbb.hello.gradientsound
 Name: Hello GradientSound
@@ -26041,10 +26000,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.html?v=1.0.2.d0957a46
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/dev.theos.orion14.json?v=1.0.2.a4dd2fc0
 Filename: debs/dev.theos.orion14_1.0.2_iphoneos-arm64.deb
-Size: 93540
-MD5sum: cb1b11627d97accdf6767823226b06a3
-SHA1: a8a1608a915b0cd180adeef5cf5fdf8ecab95cff
-SHA256: 854c15fc2dd8180a460748c4df9c0faa14c0568e7f13228ea5c96f0c321dbf1d
+Size: 105364
+MD5sum: 013e642d6d3b05b3c9c4d17bf6daad20
+SHA1: 2029c726365a6450411d2680923ef7d70fb444d1
+SHA256: f3ebe04e250ecd2b354f5511e46080da37b7417e967aae2c7b94972e07ef6e50
 Installed-Size: 514
 
 Package: ellekit
@@ -26823,10 +26782,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.yttxcs.bidl.html?v=1.1.1.f8b9274e
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.yttxcs.bidl.json?v=1.1.1.c9c47b6e
 Filename: debs/com.novenazha.yttxcs.bidl_1.1.1_iphoneos-arm64.deb
-Size: 6342316
-MD5sum: 45c26b5dbf151e7091b5fc36c0a70809
-SHA1: 42d692d23f99f30a5479d2ea120f80f1cbb8484d
-SHA256: 0ae36c064b6adbb24c444ce74266f0c7c4ce75e3f3e7d57286f106293f411c22
+Size: 7336108
+MD5sum: 842ee6ab95b8fd1f3be31ec987841533
+SHA1: 96c267a66a9b209634adffc8f0ed07c3d223100b
+SHA256: a61906f13750d21f70151efab97a967bd01b795919b93183971f258dd4ab9525
 Installed-Size: 19549
 
 Package: com.novenazha.johndie.triggr
@@ -26863,10 +26822,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.johndie.triggr.html?v=2.1.0.44d1c81e
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.johndie.triggr.json?v=2.1.0.ca2e8e13
 Filename: debs/com.novenazha.johndie.triggr_2.1.0_iphoneos-arm64.deb
-Size: 290392
-MD5sum: a5c1d668169f5515eff507141e9da8e7
-SHA1: 5b67f8a46a808a3ffa61093a295d9cd5bb175178
-SHA256: 1af9b6c6c3072700970f8bc45b2f0981e95ea053393e6010cb57407b47c51887
+Size: 332894
+MD5sum: 94e545cafb5cd45ef4c4febfea96bc20
+SHA1: ecf04ed7f4762461d67c286c3d9e98c2d1088214
+SHA256: e6332e94c8acb3c55689261cc4e2c3aaac710d5b7f587ef25d9cbec56e8223ff
 Installed-Size: 2156
 
 Package: com.novenazha.sini921.atria
@@ -26904,10 +26863,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.atria.html?v=1.4.1-8.e3abf5f7
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.atria.json?v=1.4.1-8.89ac1ee1
 Filename: debs/com.novenazha.sini921.atria_1.4.1-8_iphoneos-arm64.deb
-Size: 215260
-MD5sum: 82376ae234e50658a607d52b257c938b
-SHA1: a9755b2d8e6d645f64e123c4e3545f462674f10a
-SHA256: 739a0bf7abf8e2a02e2fd69fa8439f497987247cbfe363b1b9393021de0ad601
+Size: 231704
+MD5sum: 333e26c3c5ecacb6490b43c3800892ed
+SHA1: 6c93ff018fcc1e40ed3301284eb96d0b85f21fa3
+SHA256: 800a3c99423b11e0f0e4657cca167e2fef8ff690f2b84a023533b1368fddc5fa
 Installed-Size: 1008
 
 Package: com.novenazha.sini921.classicfolders3
@@ -26946,10 +26905,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.classicfolders3.html?v=3.0.6-12.5d1c79e7
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.sini921.classicfolders3.json?v=3.0.6-12.e8895317
 Filename: debs/com.novenazha.sini921.classicfolders3_3.0.6-12_iphoneos-arm64.deb
-Size: 3233004
-MD5sum: 5600bfde9ef764b21c3e4293c4c88bf1
-SHA1: 73988ccca926509b30c9ef63db5590adf028d94f
-SHA256: 8fa65d070c65ddd7dc6e235fbac7d0960a649686ddba8c418ea88e82316b38dc
+Size: 3244980
+MD5sum: b7abafac9b6899cb1ea065695764dd5c
+SHA1: 0b7a301bd147fb92f1ccf725749409f0035bd465
+SHA256: 625406a133606dc509ecc242d840f6b8f9f91dc433e0a2a6988c789503f54177
 Installed-Size: 4272
 
 Package: com.novenazha.zooah.swipedeck
@@ -26984,10 +26943,10 @@ Icon: https://nuozena.github.io/zena-repo/repo-icon.png
 Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zooah.swipedeck.html?v=0.6.9-12.2f515a0f
 SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.zooah.swipedeck.json?v=0.6.9-12.b23159bf
 Filename: debs/com.novenazha.zooah.swipedeck_0.6.9-12_iphoneos-arm64.deb
-Size: 2710364
-MD5sum: b18ae8635bbbbf87ee4cfba1de344c69
-SHA1: 550a8cb2145e6156a70b5522ed1961ac12d823f8
-SHA256: 6334b7fd5093afb9694be1f05f98819cfed4eeb1d7ad4a0e902330c467fdde8f
+Size: 2999158
+MD5sum: c7871bf98a899d5f26b2103b1eea3f07
+SHA1: 53d6c7899233f3569cf140642811762db1ff0ecc
+SHA256: 30aab267b4829e1b972472f580a058752733c791acfe9335cc9649d4c6ebab7f
 Installed-Size: 8468
 
 Package: com.novenazha.iosios.net.7days-antirevoke
