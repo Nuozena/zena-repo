@@ -27,7 +27,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 当前版本：**1.7**\n- 开发者：chaoge"
+          "markdown": "- 当前版本：**1.8**\n- 开发者：诺泽娜"
         }
       ]
     },
@@ -37,7 +37,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.7**\n- 充电限制器，可设置电量上限，充满自动停止充电\n- 自带中文界面，保护电池健康"
+          "markdown": "**1.8**\n- 充电限制器，可设置电量上限，充满自动停止充电\n- 自带中文界面，保护电池健康"
         }
       ]
     }
