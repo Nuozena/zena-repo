@@ -2787,7 +2787,7 @@ Installed-Size: 458
 
 Package: com.novenazha.chargelimiter
 Name: ChargeLimiter 充电限制器
-Version: 1.8.1
+Version: 1.8.2
 Architecture: iphoneos-arm64
 Priority: optional
 Section: 系统插件
@@ -2798,13 +2798,13 @@ Conflicts: local.chargelimiter
 Replaces: local.chargelimiter
 Description: 充电限制器，可设置电量上限，充满自动停止充电，保护电池健康，自带中文界面。
 Icon: https://nuozena.github.io/zena-repo/repo-icon.png
-Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.html?v=1.8.1.12556d5a
-SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.json?v=1.8.1.d627195e
-Filename: debs/com.novenazha.chargelimiter_1.8.1_iphoneos-arm64.deb
-Size: 2016712
-MD5sum: 157dfe26255f55d68dbb4eb224ce868f
-SHA1: 6933def610f2c19e0cb733c025ae00827cc9a389
-SHA256: 065acd3d36d2a5d4a58a3d85877b43675fb289f6d232c8bfcb0e1f1ce342b427
+Depiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.html?v=1.8.2.fcb1c6da
+SileoDepiction: https://nuozena.github.io/zena-repo/depictions/com.novenazha.chargelimiter.json?v=1.8.2.3bd139e3
+Filename: debs/com.novenazha.chargelimiter_1.8.2_iphoneos-arm64.deb
+Size: 2016656
+MD5sum: 0f76cd154b634b57951bef71ce26b888
+SHA1: 6a8685e4512135acdfe0b0514192a997dddbd0a5
+SHA256: d7ffee0f149a4a6f355ffb963cfe4e781e11195401e8e4025da3580fdadd3699
 Installed-Size: 2412
 
 Package: com.novenazha.charlieleung.openmask
